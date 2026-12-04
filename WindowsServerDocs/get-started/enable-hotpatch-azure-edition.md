@@ -13,7 +13,7 @@ description: 'Learn how to enable Hotpatch for Windows Server Datacenter: Azure 
 author: robinharwood
 ms.author: roharwoo
 ms.topic: how-to
-ms.date: 2024-11-15T00:00:00.0000000Z
+ms.date: 2026-12-03T00:00:00.0000000Z
 locale: en-us
 document_id: c8228819-98c5-dfc3-ecaf-a89ea4e4e093
 document_version_independent_id: c8228819-98c5-dfc3-ecaf-a89ea4e4e093
@@ -33,12 +33,12 @@ item_type: Content
 source_path: WindowsServerDocs/get-started/enable-hotpatch-azure-edition.md
 cmProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/289b8734-3abd-4162-bc19-e661c3f4c940
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3dfe9005-13cb-4d91-be75-60fd92cba00d
 spProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a94795e-9024-410d-b38e-b67941440893
-- https://authoring-docs-microsoft.poolparty.biz/devrel/de3e9d45-756e-43ff-93c2-451fc0181705
 platformId: bd528530-6a86-b02d-1cc4-e1e5d283daa5
 ---
 
@@ -99,7 +99,7 @@ Before you can enable Hotpatch for your VM, you must prepare your computer using
     $parameters = $parameters = @{
         Path = $registryPath
         Name = "HotPatchTableSize"
-        Value = "0x1000"
+        Value = "0x2000"
         Force = $True
         PropertyType = "DWORD"
     }
