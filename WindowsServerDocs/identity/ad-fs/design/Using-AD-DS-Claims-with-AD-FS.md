@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Using AD DS Claims with AD FS | Microsoft Learn
+description: 'Learn more about: Using AD DS Claims with AD FS'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/design/using-ad-ds-claims-with-ad-fs
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 9d67a070-9a5c-084f-592e-bb469aae2091
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,38 +14,26 @@ ms.subservice: ad-fs
 ms.update-cycle: 1095-days
 ms.author: justinha
 author: Justinha
-description: 'Learn more about: Using AD DS Claims with AD FS'
-ms.date: 2024-02-13T00:00:00.0000000Z
+ms.date: 2024-02-13T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: c3d6f841-5d33-e5f8-8123-d2f3f9304160
 document_version_independent_id: 92e9f997-799d-ecc2-c64e-e5c35af50869
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-fs/design/Using-AD-DS-Claims-with-AD-FS.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-fs/design/using-ad-ds-claims-with-ad-fs
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-fs/design/Using-AD-DS-Claims-with-AD-FS.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-platformId: 9d67a070-9a5c-084f-592e-bb469aae2091
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-fs/design/Using-AD-DS-Claims-with-AD-FS.md
 ---
 
-# Using AD DS Claims with AD FS | Microsoft Learn
+# Using AD DS Claims with AD FS
 
 You can enable richer access control for federated applications by using Active Directory Domain Services (AD DS)-issued user and device claims together with Active Directory Federation Services (AD FS).
 

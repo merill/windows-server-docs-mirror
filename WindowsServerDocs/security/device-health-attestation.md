@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Device Health Attestation | Microsoft Learn
+description: 'Learn more about: Device Health Attestation'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/security/device-health-attestation
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 219114e6-70ff-dec9-bca0-515e0bf8e5e3
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: 'Learn more about: Device Health Attestation'
 ms.topic: concept-article
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2024-10-25T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-10-25T00:00:00Z
 document_id: c83a63b4-fc94-5218-3b1a-0083d0fe0f47
 document_version_independent_id: 6d2687b7-9b35-5d76-31b1-39ac86af7b6c
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/security/device-health-attestation.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security/device-health-attestation
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/security/device-health-attestation.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f9cf537e-3e5a-4f31-a8e2-d06c28985eda
-- https://authoring-docs-microsoft.poolparty.biz/devrel/486161dc-fa28-4625-9b1c-1a21d690bc8d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e0ffb20c-01c6-407b-a9bd-29111652a1dc
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b0200c40-0bea-4a73-a79b-8c68e19d3d16
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5dd28c86-729c-4723-ab5a-57e26fcec2a8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3904bce4-d817-48cf-85fd-b6146fca83b7
-platformId: 219114e6-70ff-dec9-bca0-515e0bf8e5e3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/security/device-health-attestation.md
 ---
 
-# Device Health Attestation | Microsoft Learn
+# Device Health Attestation
 
 Introduced in Windows 10, version 1507, Device Health Attestation (DHA) included the following:
 

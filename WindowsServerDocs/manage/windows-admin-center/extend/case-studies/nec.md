@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Windows Admin Center SDK Case Study - NEC | Microsoft Learn
+description: Windows Admin Center SDK Case Study - NEC
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/extend/case-studies/nec
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 0a6ec594-e2ac-c493-e9b8-f9055ad81c28
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-admin-center
 ms.update-cycle: 365-days
 feedback_product_url: https://aka.ms/wacfeedback
-description: Windows Admin Center SDK Case Study - NEC
 ms.topic: partner-tools
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2019-04-01T00:00:00.0000000Z
+ms.date: 2019-04-01T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: e9f4bcde-2217-eaf2-f642-dae8e58f5aa1
 document_version_independent_id: 3a3cfafb-3c5c-337a-c650-65a6cd4df3bd
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/manage/windows-admin-center/extend/case-studies/nec.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage/windows-admin-center/extend/case-studies/nec
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/manage/windows-admin-center/extend/case-studies/nec.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 0a6ec594-e2ac-c493-e9b8-f9055ad81c28
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/manage/windows-admin-center/extend/case-studies/nec.md
 ---
 
-# Windows Admin Center SDK Case Study - NEC | Microsoft Learn
+# Windows Admin Center SDK Case Study - NEC
 
 NEC provides products for businesses, ranging from terminals to network and computer equipment, software products and service platforms, as well as integrated platforms based on these products and services.
 

@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Upgrade a guarded fabric to Windows Server 2019 | Microsoft Learn
+description: 'Learn more about: Upgrade a guarded fabric to Windows Server 2019'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/security/guarded-fabric-shielded-vm/guarded-fabric-upgrade-to-2019
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: fb85748e-8b7f-726f-b132-f80885eee881
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: 'Learn more about: Upgrade a guarded fabric to Windows Server 2019'
 ms.topic: upgrade-and-migration-article
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2018-11-21T00:00:00.0000000Z
-locale: en-us
+ms.date: 2018-11-21T00:00:00Z
 document_id: 837d8f1d-af60-d217-b476-acaf55d3b430
 document_version_independent_id: 03e34f63-a60d-3c2c-9c9b-07f65cd5d1cf
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/security/guarded-fabric-shielded-vm/guarded-fabric-upgrade-to-2019.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security/guarded-fabric-shielded-vm/guarded-fabric-upgrade-to-2019
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/security/guarded-fabric-shielded-vm/guarded-fabric-upgrade-to-2019.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: fb85748e-8b7f-726f-b132-f80885eee881
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/security/guarded-fabric-shielded-vm/guarded-fabric-upgrade-to-2019.md
 ---
 
-# Upgrade a guarded fabric to Windows Server 2019 | Microsoft Learn
+# Upgrade a guarded fabric to Windows Server 2019
 
 This article describes the steps necessary to upgrade an existing guarded fabric from Windows Server 2016, Windows Server version 1709 or Windows Server version 1803 to Windows Server 2019.
 

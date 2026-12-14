@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: arp | Microsoft Learn
+description: Reference article for the arp command, which displays and modifies entries in the Address Resolution Protocol (arp) cache used to store IP addresses and their resolved physical addresses in Windows.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/arp
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: b69f442a-a1a2-b03f-6236-7dd36a2ae79d
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the arp command, which displays and modifies entries in the Address Resolution Protocol (arp) cache used to store IP addresses and their resolved physical addresses in Windows.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-08-15T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-08-15T00:00:00Z
 document_id: c00e2fe2-9fd8-daf6-40d7-be1314afdd0d
 document_version_independent_id: c87aa303-588e-8ced-c34f-3de0b6d08571
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/arp.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/arp
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/arp.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: b69f442a-a1a2-b03f-6236-7dd36a2ae79d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/arp.md
 ---
 
-# arp | Microsoft Learn
+# arp
 
 The `arp` command displays and modifies entries in the Address Resolution Protocol (ARP) cache. The ARP cache contains one or more tables that are used to store IP addresses and their resolved Ethernet or Token Ring physical addresses. There's a separate table for each Ethernet or Token Ring network adapter installed on your computer.
 

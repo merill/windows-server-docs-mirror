@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Step 2 Prepare Cluster Servers | Microsoft Learn
+description: Learn how to prepare additional servers to add to the cluster.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-access/ras/cluster/configure/step-2-prepare-cluster-servers
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 0359c51d-d3b5-eac6-9788-60a1be6bbb8f
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote
 ms.update-cycle: 1095-days
-description: Learn how to prepare additional servers to add to the cluster.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2020-08-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2020-08-07T00:00:00Z
 document_id: ce3ccaf1-c015-aab9-e834-f46e5747ede9
 document_version_independent_id: 4f61f3ac-4279-be17-2444-49e6cf94388c
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-access/ras/cluster/configure/Step-2-Prepare-Cluster-Servers.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-access/ras/cluster/configure/step-2-prepare-cluster-servers
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-access/ras/cluster/configure/Step-2-Prepare-Cluster-Servers.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/97159432-14a9-4307-a469-d2f2c75f0e33
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-- https://authoring-docs-microsoft.poolparty.biz/devrel/50565c62-5f6b-4687-be38-323113c72c2e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 0359c51d-d3b5-eac6-9788-60a1be6bbb8f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-access/ras/cluster/configure/Step-2-Prepare-Cluster-Servers.md
 ---
 
-# Step 2 Prepare Cluster Servers | Microsoft Learn
+# Step 2 Prepare Cluster Servers
 
 Before you can configure a cluster deployment, you prepare additional servers to add to the cluster.
 

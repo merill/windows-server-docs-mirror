@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Scale out your RDS deployment by adding an RD Session Host farm | Microsoft Learn
+description: Add a second RD Session Host to your RDS environment.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/rds-scale-rdsh-farm
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: cf3e64c2-aadd-42a9-52b6-789f4a96c967
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote-desktop-services
 ms.update-cycle: 1095-days
-description: Add a second RD Session Host to your RDS environment.
 ms.author: roharwoo
-ms.date: 2024-07-03T00:00:00.0000000Z
+ms.date: 2024-07-03T00:00:00Z
 ms.topic: how-to
 author: robinharwood
-locale: en-us
 document_id: 967d766e-6d2e-7f4d-dc25-3b77ebc5073f
 document_version_independent_id: 967d766e-6d2e-7f4d-dc25-3b77ebc5073f
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-desktop-services/rds-scale-rdsh-farm.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-desktop-services/rds-scale-rdsh-farm
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-desktop-services/rds-scale-rdsh-farm.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ddab3cd8-636f-4a91-896e-1c23f399a6bd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f409bb5d-e203-40c5-9d95-0ee717231beb
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: cf3e64c2-aadd-42a9-52b6-789f4a96c967
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-desktop-services/rds-scale-rdsh-farm.md
 ---
 
-# Scale out your RDS deployment by adding an RD Session Host farm | Microsoft Learn
+# Scale out your RDS deployment by adding an RD Session Host farm
 
 You can improve the availability and scale of your RDS deployment by adding a Remote Desktop Session Host (RDSH) farm.
 

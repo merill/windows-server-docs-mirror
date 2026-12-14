@@ -1,41 +1,36 @@
 ---
-layout: Landing
 title: Software Defined Networking (SDN) | Microsoft Learn
+description: Learn about the features, technology, and deployment of Software Defined Networking (SDN).
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/sdn/
-summary: Learn about the features, technology, and deployment of Software Defined Networking (SDN).
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: ef017d06-ca22-c897-093b-bb4749fc5ba2
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: landing
+summary: Learn about the features, technology, and deployment of Software Defined Networking (SDN).
+schema: Landing
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: sdn
 ms.update-cycle: 1095-days
-description: Learn about the features, technology, and deployment of Software Defined Networking (SDN).
 ms.topic: landing-page
 author: AnirbanPaul
 ms.author: anpaul
-ms.date: 2020-06-12T00:00:00.0000000Z
-locale: en-us
+ms.date: 2020-06-12T00:00:00Z
 document_id: 00a30833-721d-308a-2c7e-5d315d3d0082
 document_version_independent_id: 17f65f5e-dee9-ce47-eac9-7a717d598080
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/sdn/index.yml
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: landing
 toc_rel: ../toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/sdn/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/sdn/index.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: ef017d06-ca22-c897-093b-bb4749fc5ba2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/sdn/index.yml
 ---
 
 # Software Defined Networking (SDN)

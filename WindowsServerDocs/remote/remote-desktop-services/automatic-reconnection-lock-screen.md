@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Disable Automatic Reconnection in Remote Desktop Service for Windows Server | Microsoft Learn
+description: Learn about the Remote Desktop Services Automatic Reconnection feature, lock screen security, and how to disable Automatic Reconnection.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/automatic-reconnection-lock-screen
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: fc51426c-b85b-2e5f-911b-5a3e910b83e3
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote-desktop-services
 ms.update-cycle: 1095-days
-description: Learn about the Remote Desktop Services Automatic Reconnection feature, lock screen security, and how to disable Automatic Reconnection.
 author: robinharwood
 ms.author: roharwoo
 ms.reviewer: spatnaik
 ms.topic: how-to
-ms.date: 2024-07-03T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-07-03T00:00:00Z
 document_id: 363444be-6d96-f0d2-6ea0-899d081b2d8f
 document_version_independent_id: 363444be-6d96-f0d2-6ea0-899d081b2d8f
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-desktop-services/automatic-reconnection-lock-screen.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-desktop-services/automatic-reconnection-lock-screen
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-desktop-services/automatic-reconnection-lock-screen.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ddab3cd8-636f-4a91-896e-1c23f399a6bd
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f409bb5d-e203-40c5-9d95-0ee717231beb
-platformId: fc51426c-b85b-2e5f-911b-5a3e910b83e3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-desktop-services/automatic-reconnection-lock-screen.md
 ---
 
-# Disable Automatic Reconnection in Remote Desktop Service for Windows Server | Microsoft Learn
+# Disable Automatic Reconnection in Remote Desktop Service for Windows Server
 
 Learn about Automatic Reconnection in Remote Desktop Service (RDS), lock screen security, and how to disable Automatic Reconnection for RDS session hosts and clients using Server Manager, Group Policy, and Remote Desktop Protocol (RDP) properties.
 

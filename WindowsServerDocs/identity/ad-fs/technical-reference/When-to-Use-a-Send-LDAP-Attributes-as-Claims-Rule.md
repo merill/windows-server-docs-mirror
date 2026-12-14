@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: When to Use a Send LDAP Attributes as Claims Rule | Microsoft Learn
+description: 'Learn more about: When to Use a Send LDAP Attributes as Claims Rule'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/technical-reference/when-to-use-a-send-ldap-attributes-as-claims-rule
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: a413d0f5-b24d-0c02-11b6-43d880a59715
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,34 +14,26 @@ ms.subservice: ad-fs
 ms.update-cycle: 1095-days
 ms.author: justinha
 author: Justinha
-description: 'Learn more about: When to Use a Send LDAP Attributes as Claims Rule'
-ms.date: 2024-02-13T00:00:00.0000000Z
+ms.date: 2024-02-13T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 93b49909-c66c-08f9-eeaa-b2971d8720c0
 document_version_independent_id: 79086d14-e83f-8775-f86e-01f93937f689
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-fs/technical-reference/When-to-Use-a-Send-LDAP-Attributes-as-Claims-Rule.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-fs/technical-reference/when-to-use-a-send-ldap-attributes-as-claims-rule
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-fs/technical-reference/When-to-Use-a-Send-LDAP-Attributes-as-Claims-Rule.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: a413d0f5-b24d-0c02-11b6-43d880a59715
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-fs/technical-reference/When-to-Use-a-Send-LDAP-Attributes-as-Claims-Rule.md
 ---
 
-# When to Use a Send LDAP Attributes as Claims Rule | Microsoft Learn
+# When to Use a Send LDAP Attributes as Claims Rule
 
 You can use this rule in Active Directory Federation Services (AD FS) when you want to issue outgoing claims that contain actual Lightweight Directory Access Protocol (LDAP) attribute values that exist in an attribute store and then associate a claim type with each of the LDAP attributes. For more information about attribute stores, see [The Role of Attribute Stores](the-role-of-attribute-stores).
 

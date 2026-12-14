@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: title | Microsoft Learn
+description: Reference article for the title command, which creates a title for the Command Prompt window.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/title
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 7edce41f-9d20-1f40-84ae-8ba9e490284b
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the title command, which creates a title for the Command Prompt window.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2017-10-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2017-10-16T00:00:00Z
 document_id: f05b63c9-f06b-4b8c-5348-3b0117ac0035
 document_version_independent_id: 7c99c37f-2a03-0051-4c54-7bdafacb714b
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/title.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/title
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/title.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 7edce41f-9d20-1f40-84ae-8ba9e490284b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/title.md
 ---
 
-# title | Microsoft Learn
+# title
 
 Creates a title for the Command Prompt window.
 

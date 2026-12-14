@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Understand Direct Access (DAX) and create DAX volumes with persistent memory devices | Microsoft Learn
+description: This article provides information on DAX and how to configure it with persistent memory modules.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/storage-spaces/persistent-memory-direct-access
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: f8708e49-5293-6ad4-bcae-8831d7ea09c5
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage-spaces
 ms.update-cycle: 1095-days
-description: This article provides information on DAX and how to configure it with persistent memory modules.
 author: robinharwood
 ms.author: roharwoo
 ms.topic: how-to
-ms.date: 2021-05-14T00:00:00.0000000Z
-locale: en-us
+ms.date: 2021-05-14T00:00:00Z
 document_id: 3b807e0a-b239-6d79-7c9a-3b8d67c863a6
 document_version_independent_id: 88e18190-dcbd-56d9-3bc3-68e307977238
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/storage-spaces/persistent-memory-direct-access.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/storage-spaces/persistent-memory-direct-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/storage-spaces/persistent-memory-direct-access.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: f8708e49-5293-6ad4-bcae-8831d7ea09c5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/storage-spaces/persistent-memory-direct-access.md
 ---
 
-# Understand Direct Access (DAX) and create DAX volumes with persistent memory devices | Microsoft Learn
+# Understand Direct Access (DAX) and create DAX volumes with persistent memory devices
 
 **Direct access (DAX)** treats persistent memory devices as byte-addressable memory to get the lowest latency, providing direct access to byte-addressable memory rather than following normal file system block I/O conventions. The app directly modifies the persistent memory, bypassing the software overhead of the I/O stack. When used properly by DAX-aware code (that is, by memory mapping data), this can provide significant performance benefits. However, DAX has a number of issues, and it won’t provide significant benefits without DAX-aware code.
 

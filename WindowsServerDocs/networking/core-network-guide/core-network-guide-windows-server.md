@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Core network guidance for Windows Server | Microsoft Learn
+description: This topic provides an overview of the Core Network Guide, which allows you to plan and deploy the core components required for a fully functioning network and a new Active Directory domain in a new forest with Windows Server 2016
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/core-network-guide/core-network-guide-windows-server
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 30ac070c-7148-3cae-c166-8ca818189657
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: This topic provides an overview of the Core Network Guide, which allows you to plan and deploy the core components required for a fully functioning network and a new Active Directory domain in a new forest with Windows Server 2016
 ms.topic: concept-article
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2020-08-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2020-08-07T00:00:00Z
 document_id: c9818999-40c8-8a7d-3815-768ec08076b4
 document_version_independent_id: 5363eef0-4f5e-3f09-d40c-e04032223050
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/core-network-guide/core-network-guide-windows-server.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/core-network-guide/core-network-guide-windows-server
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/core-network-guide/core-network-guide-windows-server.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-platformId: 30ac070c-7148-3cae-c166-8ca818189657
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/core-network-guide/core-network-guide-windows-server.md
 ---
 
-# Core network guidance for Windows Server | Microsoft Learn
+# Core network guidance for Windows Server
 
 This topic provides an overview of the Core network guidance for Windows Server® 2016, and contains the following sections.
 

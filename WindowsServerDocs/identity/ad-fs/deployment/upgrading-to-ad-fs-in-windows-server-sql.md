@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Upgrade to AD FS on Windows Server 2016 with SQL Server | Microsoft Learn
+description: Upgrade to AD FS on Windows Server 2016 with SQL Server, including joining a farm and raising the FBL level.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/deployment/upgrading-to-ad-fs-in-windows-server-sql
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: c0fcef19-0252-e612-961d-50b9e43cc0b1
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,37 +14,27 @@ ms.subservice: ad-fs
 ms.update-cycle: 1095-days
 ms.author: justinha
 author: Justinha
-description: Upgrade to AD FS on Windows Server 2016 with SQL Server, including joining a farm and raising the FBL level.
-ms.date: 2024-05-24T00:00:00.0000000Z
+ms.date: 2024-05-24T00:00:00Z
 ms.topic: upgrade-and-migration-article
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 9f02b39a-271d-fed9-5700-1e849f66d7cc
 document_version_independent_id: 9797c82c-0d33-f412-6fc8-2c9f197a602a
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-fs/deployment/upgrading-to-ad-fs-in-windows-server-sql.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-fs/deployment/upgrading-to-ad-fs-in-windows-server-sql
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-fs/deployment/upgrading-to-ad-fs-in-windows-server-sql.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f9cf537e-3e5a-4f31-a8e2-d06c28985eda
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6c57776-ab71-4356-880c-c5ff411d7fe1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b0200c40-0bea-4a73-a79b-8c68e19d3d16
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e2d3fbf8-36df-4730-9ac5-e1c53887f039
-platformId: c0fcef19-0252-e612-961d-50b9e43cc0b1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-fs/deployment/upgrading-to-ad-fs-in-windows-server-sql.md
 ---
 
-# Upgrade to AD FS on Windows Server 2016 with SQL Server | Microsoft Learn
+# Upgrade to AD FS on Windows Server 2016 with SQL Server
 
 Important
 

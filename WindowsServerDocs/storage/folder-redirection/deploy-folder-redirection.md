@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Deploy Folder Redirection with Offline Files | Microsoft Learn
+description: Learn how to deploy Folder Redirection and Offline Files together, including the steps needed to control access to the redirected files.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/folder-redirection/deploy-folder-redirection
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: a886e1bf-6e01-3c31-673b-eb64785f2659
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: Learn how to deploy Folder Redirection and Offline Files together, including the steps needed to control access to the redirected files.
 ms.topic: install-set-up-deploy
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2023-03-20T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-03-20T00:00:00Z
 document_id: 3273d609-8cdb-19b8-6e72-e6c763904c47
 document_version_independent_id: cf80c8f5-49f6-43a4-bb8e-b5849beb818b
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/folder-redirection/deploy-folder-redirection.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/folder-redirection/deploy-folder-redirection
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/folder-redirection/deploy-folder-redirection.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ddab3cd8-636f-4a91-896e-1c23f399a6bd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f409bb5d-e203-40c5-9d95-0ee717231beb
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: a886e1bf-6e01-3c31-673b-eb64785f2659
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/folder-redirection/deploy-folder-redirection.md
 ---
 
-# Deploy Folder Redirection with Offline Files | Microsoft Learn
+# Deploy Folder Redirection with Offline Files
 
 > 
 > \*\*

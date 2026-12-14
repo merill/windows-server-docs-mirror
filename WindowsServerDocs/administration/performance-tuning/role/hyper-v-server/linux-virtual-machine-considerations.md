@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Linux Virtual Machine Considerations | Microsoft Learn
+description: Linux and BSD virtual machine
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/performance-tuning/role/hyper-v-server/linux-virtual-machine-considerations
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: fc82bd44-23bb-f5f5-d600-545a8b076ba7
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: administration
 ms.update-cycle: 1095-days
-description: Linux and BSD virtual machine
 ms.topic: best-practice
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2017-10-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2017-10-16T00:00:00Z
 document_id: abdb4980-2b1c-4e01-be98-f70cce95c8fc
 document_version_independent_id: 33446c96-6f05-b08a-73cd-44bfde22b012
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/performance-tuning/role/hyper-v-server/linux-virtual-machine-considerations.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/performance-tuning/role/hyper-v-server/linux-virtual-machine-considerations
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/performance-tuning/role/hyper-v-server/linux-virtual-machine-considerations.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: fc82bd44-23bb-f5f5-d600-545a8b076ba7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/performance-tuning/role/hyper-v-server/linux-virtual-machine-considerations.md
 ---
 
-# Linux Virtual Machine Considerations | Microsoft Learn
+# Linux Virtual Machine Considerations
 
 Linux and BSD virtual machines have additional considerations compared to Windows virtual machines in Hyper-V.
 

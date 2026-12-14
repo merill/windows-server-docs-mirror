@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: What is KDFv2 for AD FS? | Microsoft Learn
+description: Describes the new Key Derivation Function (KDF) called "KDFv2" for AD FS
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/operations/what-is-kdfv2
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 744ea3c3-3445-96a3-37e7-9440fe7b701e
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,38 +14,26 @@ ms.subservice: ad-fs
 ms.update-cycle: 1095-days
 ms.author: justinha
 author: Justinha
-description: Describes the new Key Derivation Function (KDF) called "KDFv2" for AD FS
 ms.topic: how-to
-ms.date: 2024-02-13T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-02-13T00:00:00Z
 document_id: 375cd459-751a-a839-50fb-ec5e1dc89853
 document_version_independent_id: 375cd459-751a-a839-50fb-ec5e1dc89853
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-fs/operations/what-is-kdfv2.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-fs/operations/what-is-kdfv2
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-fs/operations/what-is-kdfv2.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 744ea3c3-3445-96a3-37e7-9440fe7b701e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-fs/operations/what-is-kdfv2.md
 ---
 
-# What is KDFv2 for AD FS? | Microsoft Learn
+# What is KDFv2 for AD FS?
 
 On July 13, 2021, updates were released for AD FS to address token replay attacks, as described in [CVE-2021-33779](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-33779). These updates introduce new settings to enable and control a new, Key Derivation Function (KDF) called "KDFv2". This new version of KDF is more secure than the previous version. This document describes new settings enabled by the security fix for [CVE-2021-33779](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-33779), and how to enable these settings in different deployment scenarios. For product-specific KB numbers and related downloads, please refer to links provided in the CVE article.
 

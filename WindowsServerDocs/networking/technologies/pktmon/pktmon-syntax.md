@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Pktmon command formatting | Microsoft Learn
+description: Provides an overview of Pktmon command formatting with a quick start guide and provides guidance on usage.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/technologies/pktmon/pktmon-syntax
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 8f839e04-617c-a175-eb88-aff0b2946d80
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Provides an overview of Pktmon command formatting with a quick start guide and provides guidance on usage.
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2021-10-27T00:00:00.0000000Z
-locale: en-us
+ms.date: 2021-10-27T00:00:00Z
 document_id: 0fb8988c-aa09-bf6b-3eab-5e872faf2fc6
 document_version_independent_id: eeb7f936-c102-3cdd-8dd8-01da871d6a6c
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/technologies/pktmon/pktmon-syntax.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/technologies/pktmon/pktmon-syntax
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/technologies/pktmon/pktmon-syntax.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 8f839e04-617c-a175-eb88-aff0b2946d80
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/technologies/pktmon/pktmon-syntax.md
 ---
 
-# Pktmon command formatting | Microsoft Learn
+# Pktmon command formatting
 
 Packet Monitor (Pktmon) is an in-box, cross-component network diagnostics tool for Windows. It can be used for packet capture, packet drop detection, packet filtering and counting. The tool is especially helpful in virtualization scenarios, like container networking and SDN, because it provides visibility within the networking stack. Packet Monitor is available in-box via pktmon.exe command on Windows 10 and Windows Server 2019 (Version 1809 and later). You can use this topic to learn how to understand pktmon syntax, command formatting, and output. For a complete list of commands, see [pktmon syntax](../../../administration/windows-commands/pktmon).
 

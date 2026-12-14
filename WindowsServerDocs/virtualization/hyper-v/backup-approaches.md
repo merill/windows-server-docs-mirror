@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Hyper-V Backup Approaches | Microsoft Learn
+description: Provides and describes the approaches for utilizing Hyper-V to create backup virtual machines.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/backup-approaches
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 8b8011b9-de09-bb49-391a-c4e6c8584121
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: Provides and describes the approaches for utilizing Hyper-V to create backup virtual machines.
 ms.topic: concept-article
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-06-17T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-06-17T00:00:00Z
 document_id: f776fb66-ab2d-6107-86d2-ba3e4b9caf97
 document_version_independent_id: f776fb66-ab2d-6107-86d2-ba3e4b9caf97
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/backup-approaches.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/backup-approaches
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/backup-approaches.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: 8b8011b9-de09-bb49-391a-c4e6c8584121
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/backup-approaches.md
 ---
 
-# Hyper-V Backup Approaches | Microsoft Learn
+# Hyper-V Backup Approaches
 
 Hyper-V allows you to backup virtual machines (VMs), from the host operating system, without the need to run custom backup software inside the virtual machine. There are several approaches that are available for developers to utilize depending on their needs.
 

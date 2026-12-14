@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Reviewing DNS Concepts | Microsoft Learn
+description: 'Learn more about: Reviewing DNS Concepts'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/reviewing-dns-concepts
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: dfb99fbc-fee2-c5a9-1ad3-936557799627
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: 'Learn more about: Reviewing DNS Concepts'
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-05-12T00:00:00.0000000Z
+ms.date: 2025-05-12T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 5bc287e3-d343-a151-506b-3920a8b20a31
 document_version_independent_id: b6ee7957-c598-1f94-a62f-f6d749e00678
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/plan/Reviewing-DNS-Concepts.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/plan/reviewing-dns-concepts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/plan/Reviewing-DNS-Concepts.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: dfb99fbc-fee2-c5a9-1ad3-936557799627
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/plan/Reviewing-DNS-Concepts.md
 ---
 
-# Reviewing DNS Concepts | Microsoft Learn
+# Reviewing DNS Concepts
 
 Domain Name System (DNS) is a distributed database that represents a namespace. The namespace contains all of the information needed for any client to look up any name. Any DNS server can answer queries about any name within its namespace. A DNS server answers queries in one of the following ways:
 

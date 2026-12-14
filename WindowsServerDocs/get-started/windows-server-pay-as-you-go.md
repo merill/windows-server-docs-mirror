@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Configure Windows Server Pay-as-you-go with Azure Arc | Microsoft Learn
+description: Set up usage-based licensing for Windows Server with Pay-as-you-go licensing with Azure Arc billed through your Azure subscription.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/get-started/windows-server-pay-as-you-go
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 062470b5-df18-3040-2c73-4f682d2a501e
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: getting-started
 ms.update-cycle: 365-days
-description: Set up usage-based licensing for Windows Server with Pay-as-you-go licensing with Azure Arc billed through your Azure subscription.
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-06-27T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-06-27T00:00:00Z
 document_id: a47e7261-4c8d-bc0f-6110-0b36bada74fe
 document_version_independent_id: a47e7261-4c8d-bc0f-6110-0b36bada74fe
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/get-started/windows-server-pay-as-you-go.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: get-started/windows-server-pay-as-you-go
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/get-started/windows-server-pay-as-you-go.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
-platformId: 062470b5-df18-3040-2c73-4f682d2a501e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/get-started/windows-server-pay-as-you-go.md
 ---
 
-# Configure Windows Server Pay-as-you-go with Azure Arc | Microsoft Learn
+# Configure Windows Server Pay-as-you-go with Azure Arc
 
 Azure Arc's Pay-as-you-go subscription licensing option is an alternative to the conventional perpetual licensing for Windows Server 2025. With Pay-as-you-go, you can deploy a Windows Server device, license it, and only pay for as much as you use. This feature is facilitated through Azure Arc and billed via your Azure subscription. You have the flexibility to disable Pay-as-you-go whenever necessary. Additionally, you can use Pay-as-you-go for free for the first seven days after enabling it as a trial. Windows Server Pay-as-you-go is an Azure service and the detailed usage rights are provided in the [Microsoft Product Terms](https://www.microsoft.com/licensing/terms/welcome/welcomepage).
 

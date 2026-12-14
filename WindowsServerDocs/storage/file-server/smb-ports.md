@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Configure alternative SMB ports for Windows Server 2025 | Microsoft Learn
+description: How to configure alternative SMB ports on Windows Server 2025
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/file-server/smb-ports
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: ca5e0a29-34da-4df5-1dc7-af90ccb188a4
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: How to configure alternative SMB ports on Windows Server 2025
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2024-10-25T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-10-25T00:00:00Z
 document_id: 7770a03c-8c21-334e-7e5c-cad460ef48e9
 document_version_independent_id: 7770a03c-8c21-334e-7e5c-cad460ef48e9
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/file-server/smb-ports.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/file-server/smb-ports
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/file-server/smb-ports.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a23d1459-ff4f-4288-9c98-4f3aadd3dfc9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d5608e6c-9521-4a4c-8ca0-7a000d2f4bfd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: ca5e0a29-34da-4df5-1dc7-af90ccb188a4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/file-server/smb-ports.md
 ---
 
-# Configure alternative SMB ports for Windows Server 2025 | Microsoft Learn
+# Configure alternative SMB ports for Windows Server 2025
 
 You can use the SMB client to connect to alternative TCP, QUIC, and RDMA ports. However, you can only connect to alternative ports if the SMB server is configured to support listening on that port.
 

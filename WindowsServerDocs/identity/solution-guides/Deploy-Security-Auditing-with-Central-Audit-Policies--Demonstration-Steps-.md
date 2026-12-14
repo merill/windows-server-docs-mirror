@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Deploy Security Auditing with Central Audit Policies (Demonstration Steps) | Microsoft Learn
+description: 'Learn more about: Deploy Security Auditing with Central Audit Policies (Demonstration Steps)'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/solution-guides/deploy-security-auditing-with-central-audit-policies--demonstration-steps-
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: df0c7da5-1112-4480-ce80-8deb11286bdc
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: 'Learn more about: Deploy Security Auditing with Central Audit Policies (Demonstration Steps)'
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2024-02-13T00:00:00.0000000Z
+ms.date: 2024-02-13T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: e631fb23-34d6-bd20-0173-39e0b66c57a9
 document_version_independent_id: 95cd99bd-75d5-adc2-7776-7f6bc093cd1d
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/solution-guides/Deploy-Security-Auditing-with-Central-Audit-Policies--Demonstration-Steps-.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/solution-guides/deploy-security-auditing-with-central-audit-policies--demonstration-steps-
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/solution-guides/Deploy-Security-Auditing-with-Central-Audit-Policies--Demonstration-Steps-.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: df0c7da5-1112-4480-ce80-8deb11286bdc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/solution-guides/Deploy-Security-Auditing-with-Central-Audit-Policies--Demonstration-Steps-.md
 ---
 
-# Deploy Security Auditing with Central Audit Policies (Demonstration Steps) | Microsoft Learn
+# Deploy Security Auditing with Central Audit Policies (Demonstration Steps)
 
 In this scenario, you will audit access to files in the Finance Documents folder by using the Finance Policy that you created in [Deploy a Central Access Policy (Demonstration Steps)](deploy-a-central-access-policy--demonstration-steps-). If a user who is not authorized to access the folder attempts to access it, the activity is captured in the event viewer. The following steps are required to test this scenario.
 

@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Active Directory Forest Recovery - Perform initial recovery | Microsoft Learn
+description: Beginning with a writeable DC in the forest root domain, complete the steps in this section in order to restore the first DC.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-perform-initial-recovery
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: d1b88a65-53d2-87a1-ddf9-bfd31995d035
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: Beginning with a writeable DC in the forest root domain, complete the steps in this section in order to restore the first DC.
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2023-07-10T00:00:00.0000000Z
+ms.date: 2023-07-10T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 3308d5cf-d797-a38a-54e8-674e84c1784c
 document_version_independent_id: 3308d5cf-d797-a38a-54e8-674e84c1784c
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-perform-initial-recovery.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-perform-initial-recovery
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-perform-initial-recovery.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: d1b88a65-53d2-87a1-ddf9-bfd31995d035
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-perform-initial-recovery.md
 ---
 
-# Active Directory Forest Recovery - Perform initial recovery | Microsoft Learn
+# Active Directory Forest Recovery - Perform initial recovery
 
 This section includes the following steps:
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Name Resolution for Perimeter and Internet Clients | Microsoft Learn
+description: 'Learn more about: Name Resolution for Perimeter and Internet Clients'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/deployment/name-resolution-for-perimeter-and-internet-clients
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: a9b78b12-15f3-8f7b-764d-495fa83cd11e
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,38 +14,26 @@ ms.subservice: ad-fs
 ms.update-cycle: 1095-days
 ms.author: justinha
 author: Justinha
-description: 'Learn more about: Name Resolution for Perimeter and Internet Clients'
-ms.date: 2024-02-13T00:00:00.0000000Z
+ms.date: 2024-02-13T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 2227cc75-a405-6062-6143-a63b40e21c2b
 document_version_independent_id: d7ca37d9-a3ee-cd72-12e7-a6bc4b79e049
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-fs/deployment/Name-Resolution-for-Perimeter-and-Internet-Clients.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-fs/deployment/name-resolution-for-perimeter-and-internet-clients
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-fs/deployment/Name-Resolution-for-Perimeter-and-Internet-Clients.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: a9b78b12-15f3-8f7b-764d-495fa83cd11e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-fs/deployment/Name-Resolution-for-Perimeter-and-Internet-Clients.md
 ---
 
-# Name Resolution for Perimeter and Internet Clients | Microsoft Learn
+# Name Resolution for Perimeter and Internet Clients
 
 So that name resolution can work successfully for a federation server proxy in an Active Directory Federation Services (AD FS) scenario in which one or more Domain Name System (DNS) zones serve both the perimeter network and Internet clients, the following tasks must be completed:
 

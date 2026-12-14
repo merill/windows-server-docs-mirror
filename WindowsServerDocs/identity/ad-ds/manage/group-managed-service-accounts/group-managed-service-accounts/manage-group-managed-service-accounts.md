@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Manage Group Managed Service Accounts | Microsoft Learn
+description: Learn how to manage and use Group Managed Service Accounts (gMSA) in Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-managed-service-accounts/group-managed-service-accounts/manage-group-managed-service-accounts
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: e025ce9d-98f8-87c6-c1cb-27621fd97b8b
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: Learn how to manage and use Group Managed Service Accounts (gMSA) in Windows Server.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2026-04-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-04-16T00:00:00Z
 document_id: 199cb03f-cc85-441e-945c-120844d00e7b
 document_version_independent_id: 199cb03f-cc85-441e-945c-120844d00e7b
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/manage/group-managed-service-accounts/group-managed-service-accounts/manage-group-managed-service-accounts.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/manage/group-managed-service-accounts/group-managed-service-accounts/manage-group-managed-service-accounts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/manage/group-managed-service-accounts/group-managed-service-accounts/manage-group-managed-service-accounts.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: e025ce9d-98f8-87c6-c1cb-27621fd97b8b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/manage/group-managed-service-accounts/group-managed-service-accounts/manage-group-managed-service-accounts.md
 ---
 
-# Manage Group Managed Service Accounts | Microsoft Learn
+# Manage Group Managed Service Accounts
 
 In this article, learn how to enable and use group Managed Service Accounts (gMSA) in Windows Server.
 

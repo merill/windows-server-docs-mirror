@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Netdom trust | Microsoft Learn
+description: Netdom trust is a command-line utility that manages, establishes, verifies, or resets trust relationships between domains in Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netdom-trust
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 20d822d5-5109-c7c4-32de-16152ada7c8e
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Netdom trust is a command-line utility that manages, establishes, verifies, or resets trust relationships between domains in Windows Server.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-06-09T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-06-09T00:00:00Z
 document_id: 1baa15be-65b3-d051-e8a6-733439a0e961
 document_version_independent_id: 1baa15be-65b3-d051-e8a6-733439a0e961
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/netdom-trust.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/netdom-trust
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/netdom-trust.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 20d822d5-5109-c7c4-32de-16152ada7c8e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/netdom-trust.md
 ---
 
-# Netdom trust | Microsoft Learn
+# Netdom trust
 
 The `netdom trust` command allows administrators to manage, establish, verify, or reset trust relationships between domains. It's available if you have the Active Directory Domain Services (AD DS) server role installed. It's also available if you install the AD DS tools that are part of the Remote Server Administration Tools (RSAT). For more information, see [How to Administer Microsoft Windows Client and Server Computers Locally and Remotely](/en-us/previous-versions/windows/it-pro/windows-server-2008-R2-and-2008/ee649281%28v=ws.10%29).
 

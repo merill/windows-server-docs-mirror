@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Advanced Audit Policy Configuration settings | Microsoft Learn
+description: The Advanced Audit Policy Configuration settings in Group Policy allows admins to specify which security events are audited on Windows systems for tracking activities, security monitoring, and incident detection.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/security-best-practices/advanced-audit-policy-configuration
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: aae2a0a4-5f74-1e72-bd99-a1d19f2fcfe3
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: The Advanced Audit Policy Configuration settings in Group Policy allows admins to specify which security events are audited on Windows systems for tracking activities, security monitoring, and incident detection.
 ms.topic: concept-article
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-05-29T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-05-29T00:00:00Z
 document_id: 7073c65e-d292-e168-574f-89341c58880f
 document_version_independent_id: 7073c65e-d292-e168-574f-89341c58880f
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/plan/security-best-practices/advanced-audit-policy-configuration.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/plan/security-best-practices/advanced-audit-policy-configuration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/plan/security-best-practices/advanced-audit-policy-configuration.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-platformId: aae2a0a4-5f74-1e72-bd99-a1d19f2fcfe3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/plan/security-best-practices/advanced-audit-policy-configuration.md
 ---
 
-# Advanced Audit Policy Configuration settings | Microsoft Learn
+# Advanced Audit Policy Configuration settings
 
 The Advanced Audit Policy Configuration settings are found under **Computer Configuration\Windows Settings\Security Settings\Advanced Audit Policy Configuration\System Audit Policies** in Group Policy. These settings enable organizations to monitor compliance with key business and security requirements by tracking specific activities, such as:
 

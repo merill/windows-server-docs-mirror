@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: mapadmin | Microsoft Learn
+description: Reference article for the mapadmin command, which manages User Name Mapping for Microsoft Services for Network File System.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/mapadmin
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: ab44dc79-e5a0-0d2a-fda7-6b3695bd23f7
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the mapadmin command, which manages User Name Mapping for Microsoft Services for Network File System.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2017-10-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2017-10-16T00:00:00Z
 document_id: faacc0c5-92fc-fc79-aa3e-576d899e43f1
 document_version_independent_id: e104e508-da7d-b184-98a3-275a8fdb3400
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/mapadmin.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/mapadmin
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/mapadmin.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: ab44dc79-e5a0-0d2a-fda7-6b3695bd23f7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/mapadmin.md
 ---
 
-# mapadmin | Microsoft Learn
+# mapadmin
 
 The **mapadmin** command-line utility administers User Name Mapping on the local or remote computer running Microsoft Services for Network File System. If you are logged on with an account that does not have administrative credentials, you can specify a user name and password of an account that does.
 

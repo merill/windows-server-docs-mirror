@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Network-Related Performance Counters | Microsoft Learn
+description: Learn about the counters that are relevant to managing network performance.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/technologies/network-subsystem/net-sub-performance-counters
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 4970a162-4255-6741-422c-69b0a7f66ea9
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Learn about the counters that are relevant to managing network performance.
 ms.topic: concept-article
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2021-10-27T00:00:00.0000000Z
-locale: en-us
+ms.date: 2021-10-27T00:00:00Z
 document_id: 74c62d45-faca-7256-d5c7-392416b239d1
 document_version_independent_id: 6c1b228d-7c27-2601-4289-86f8e5164ebe
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/technologies/network-subsystem/net-sub-performance-counters.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/technologies/network-subsystem/net-sub-performance-counters
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/technologies/network-subsystem/net-sub-performance-counters.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 4970a162-4255-6741-422c-69b0a7f66ea9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/technologies/network-subsystem/net-sub-performance-counters.md
 ---
 
-# Network-Related Performance Counters | Microsoft Learn
+# Network-Related Performance Counters
 
 This topic lists the counters that are relevant to managing network performance, and contains the following sections.
 

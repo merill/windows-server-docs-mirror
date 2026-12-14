@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Control your tool's visibility in a solution | Microsoft Learn
+description: Control your tool's visibility in a solution Windows Admin Center SDK (Project Honolulu)
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/extend/guides/dynamic-tool-display
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 4caeabe0-d452-a51d-bd9b-83ae5100bfd5
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-admin-center
 ms.update-cycle: 365-days
 feedback_product_url: https://aka.ms/wacfeedback
-description: Control your tool's visibility in a solution Windows Admin Center SDK (Project Honolulu)
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2018-09-18T00:00:00.0000000Z
-locale: en-us
+ms.date: 2018-09-18T00:00:00Z
 document_id: d7bd3cdc-d8da-90d4-1755-0a9bf54a7c9e
 document_version_independent_id: 30023ac9-bfeb-5bd3-d58b-62329e466ff9
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/manage/windows-admin-center/extend/guides/dynamic-tool-display.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage/windows-admin-center/extend/guides/dynamic-tool-display
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/manage/windows-admin-center/extend/guides/dynamic-tool-display.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 4caeabe0-d452-a51d-bd9b-83ae5100bfd5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/manage/windows-admin-center/extend/guides/dynamic-tool-display.md
 ---
 
-# Control your tool's visibility in a solution | Microsoft Learn
+# Control your tool's visibility in a solution
 
 There might be times when you want to exclude (or hide) your extension or tool from the available tools list. For example, if your tool targets only Windows Server 2016 (not older versions), you might not want a user who connects to a Windows Server 2012 R2 server to see your tool at all. (Imagine the user experience - they click on it, wait for the tool to load, only to get a message that its features aren't available for their connection.) You can define when to show (or hide) your feature in the tool's manifest.json file.
 

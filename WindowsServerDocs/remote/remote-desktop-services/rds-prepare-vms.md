@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Prepare your virtual machines for Remote Desktop | Microsoft Learn
+description: Get your VMs ready for Remote Desktop components
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/rds-prepare-vms
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 336ba029-e688-7835-532c-d8531cefd2a9
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote-desktop-services
 ms.update-cycle: 1095-days
-description: Get your VMs ready for Remote Desktop components
 ms.author: roharwoo
-ms.date: 2024-07-03T00:00:00.0000000Z
+ms.date: 2024-07-03T00:00:00Z
 ms.topic: how-to
 author: robinharwood
-locale: en-us
 document_id: 3a666d34-ab94-d1cf-1f1b-66b838b97537
 document_version_independent_id: a00d3b55-bb1d-f997-4ec2-27a0fd96278b
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-desktop-services/rds-prepare-vms.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-desktop-services/rds-prepare-vms
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-desktop-services/rds-prepare-vms.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ddab3cd8-636f-4a91-896e-1c23f399a6bd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f409bb5d-e203-40c5-9d95-0ee717231beb
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 336ba029-e688-7835-532c-d8531cefd2a9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-desktop-services/rds-prepare-vms.md
 ---
 
-# Prepare your virtual machines for Remote Desktop | Microsoft Learn
+# Prepare your virtual machines for Remote Desktop
 
 You can install Remote Desktop Services components on physical servers or on virtual machines.
 

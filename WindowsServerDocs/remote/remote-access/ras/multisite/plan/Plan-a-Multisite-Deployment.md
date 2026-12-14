@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Plan a Multisite Deployment | Microsoft Learn
+description: Learn about the planning steps required in order to deploy  Windows Server 2016 or  Windows Server 2012  Remote Access in a multisite configuration.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-access/ras/multisite/plan/plan-a-multisite-deployment
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: f8cb3efe-2bc2-aef2-e7a0-9a8b9135a48e
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote
 ms.update-cycle: 1095-days
-description: Learn about the planning steps required in order to deploy  Windows Server 2016 or  Windows Server 2012  Remote Access in a multisite configuration.
 ms.topic: concept-article
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2020-08-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2020-08-07T00:00:00Z
 document_id: fcdbdecb-73ea-540b-d306-d919954d7741
 document_version_independent_id: ce5cdbf2-a6d0-804b-8cfa-dcfd9138e6d4
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-access/ras/multisite/plan/Plan-a-Multisite-Deployment.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-access/ras/multisite/plan/plan-a-multisite-deployment
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-access/ras/multisite/plan/Plan-a-Multisite-Deployment.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: f8cb3efe-2bc2-aef2-e7a0-9a8b9135a48e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-access/ras/multisite/plan/Plan-a-Multisite-Deployment.md
 ---
 
-# Plan a Multisite Deployment | Microsoft Learn
+# Plan a Multisite Deployment
 
 Windows Server 2016, Windows Server 2012 combine DirectAccess and Routing and Remote Access Service (RRAS) VPN into a single Remote Access role. This overview provides an introduction to the planning steps required in order to deploy Windows Server 2016 or Windows Server 2012 Remote Access in a multisite configuration.
 

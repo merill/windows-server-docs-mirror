@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Anycast DNS overview | Microsoft Learn
+description: This topic provides a brief overview of Anycast DNS
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/dns/deploy/anycast
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: f3e877c8-ba44-dc16-1d69-77215a04e6cc
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: This topic provides a brief overview of Anycast DNS
 ms.topic: overview
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2023-02-13T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-02-13T00:00:00Z
 document_id: c6d044aa-feb5-8c47-0362-6ccd3e36f262
 document_version_independent_id: e8994596-ef61-f6a3-16d3-e6a2bf8d17c9
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/dns/deploy/anycast.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/dns/deploy/anycast
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/dns/deploy/anycast.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: f3e877c8-ba44-dc16-1d69-77215a04e6cc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/dns/deploy/anycast.md
 ---
 
-# Anycast DNS overview | Microsoft Learn
+# Anycast DNS overview
 
 This topic provides information about how Anycast DNS works.
 
@@ -91,11 +84,11 @@ The following procedure demonstrates how native BGP on Windows Server can be use
 Configure your Hyper-V server as follows:
 
 - 2 private virtual switch networks are configured
-    - A mock Internet network 131.253.1.0/24
+    - A mock Internet network 192.0.2.0/24
     - A mock intranet network 10.10.10.0/24
-- 2 client VMs are attached to the 131.253.1.0/24 network
+- Connect two client VMs to the 192.0.2.0/24 network.
 - 2 server VMs are attached to the 10.10.10.0/24 network
-- 1 server is dual-homed and attached to both the 131.253.1.0/24 and 10.10.10.0/24 networks.
+- Connect one dual-homed server to both the 192.0.2.0/24 and 10.10.10.0/24 networks.
 
 ### Virtual machine network configuration
 
@@ -103,18 +96,18 @@ Configure network settings on virtual machines with the following settings:
 
 1. Client1, client2
 
-- Client1: 131.253.1.1
-- Client2: 131.253.1.2
+- Client1: 192.0.2.1
+- Client2: 192.0.2.2
 - Subnet mask: 255.255.255.0
-- DNS: 51.51.51.51
-- Gateway: 131.253.1.254
+- DNS: 198.51.100.51
+- Gateway: 192.0.2.254
 
 1. Gateway (Windows Server)
 
-- NIC1: 131.253.1.254, subnet 255.255.255.0
+- NIC1: 192.0.2.254, subnet 255.255.255.0
 - NIC2: 10.10.10.254, subnet 255.255.255.0
-- DNS: 51.51.51.51
-- Gateway: 131.253.1.100 (can be ignored for the demo)
+- DNS: 198.51.100.51
+- Gateway: 192.0.2.100 (can be ignored for the demo)
 
 1. DC001 (Windows Server)
 
@@ -155,7 +148,7 @@ The **Install-Module** command requires Internet access. This can be done by tem
 
 ```PowerShell
 $primary_interface = (Get-NetAdapter |?{$_.Status -eq "Up" -and !$_.Virtual}).Name
-$loopback_ipv4 = '51.51.51.51'
+$loopback_ipv4 = '198.51.100.51'
 $loopback_ipv4_length = '32'
 $loopback_name = 'Loopback'
 Install-Module -Name LoopbackAdapter -MinimumVersion 1.2.0.0 -Force
@@ -196,7 +189,7 @@ Install-WindowsFeature RemoteAccess -IncludeManagementTools
 Install-RemoteAccess -VpnType RoutingOnly
 Add-BgpRouter -BgpIdentifier “10.10.10.1” -LocalASN 65511
 Add-BgpPeer -Name "Labgw" -LocalIPAddress 10.10.10.1 -PeerIPAddress 10.10.10.254 -PeerASN 8075 –LocalASN 65511
-Add-BgpCustomRoute -Network 51.51.51.0/24
+Add-BgpCustomRoute -Network 198.51.100.0/24
 ```
 
 1. DC002
@@ -206,7 +199,7 @@ Install-WindowsFeature RemoteAccess -IncludeManagementTools
 Install-RemoteAccess -VpnType RoutingOnly
 Add-BgpRouter -BgpIdentifier "10.10.10.2" -LocalASN 65511
 Add-BgpPeer -Name "Labgw" -LocalIPAddress 10.10.10.2 -PeerIPAddress 10.10.10.254 -PeerASN 8075 –LocalASN 65511
-Add-BgpCustomRoute -Network 51.51.51.0/24
+Add-BgpCustomRoute -Network 198.51.100.0/24
 ```
 
 ### Summary diagram
@@ -221,21 +214,21 @@ Add-BgpCustomRoute -Network 51.51.51.0/24
 
     `PS C:\> Get-BgpRouteInformation`
 
-    DestinationNetwork NextHop LearnedFromPeer State LocalPref MED ------------------ ------- --------------- ----- --------- --- 51.51.51.0/24 10.10.10.1 DC001 Best 51.51.51.0/24 10.10.10.2 DC002 Best
-2. On client1 and client2, verify that you can reach 51.51.51.51
+    DestinationNetwork NextHop LearnedFromPeer State LocalPref MED ------------------ ------- --------------- ----- --------- --- 198.51.100.0/24 10.10.10.1 DC001 Best 198.51.100.0/24 10.10.10.2 DC002 Best
+2. On client1 and client2, verify that you can reach 198.51.100.51
 
-    `PS C:\> ping 51.51.51.51`
+    `PS C:\> ping 198.51.100.51`
 
-    Pinging 51.51.51.51 with 32 bytes of data: Reply from 51.51.51.51: bytes=32 time&lt;1ms TTL=126 Reply from 51.51.51.51: bytes=32 time&lt;1ms TTL=126 Reply from 51.51.51.51: bytes=32 time&lt;1ms TTL=126 Reply from 51.51.51.51: bytes=32 time&lt;1ms TTL=126
+    Pinging 198.51.100.51 with 32 bytes of data: Reply from 198.51.100.51: bytes=32 time&lt;1ms TTL=126 Reply from 198.51.100.51: bytes=32 time&lt;1ms TTL=126 Reply from 198.51.100.51: bytes=32 time&lt;1ms TTL=126 Reply from 198.51.100.51: bytes=32 time&lt;1ms TTL=126
 
-    Ping statistics for 51.51.51.51: Packets: Sent = 4, Received = 4, Lost = 0 (0% loss), Approximate round trip times in milliseconds: Minimum = 0ms, Maximum = 0ms, Average = 0ms
+    Ping statistics for 198.51.100.51: Packets: Sent = 4, Received = 4, Lost = 0 (0% loss), Approximate round trip times in milliseconds: Minimum = 0ms, Maximum = 0ms, Average = 0ms
 
     Note
 
     If ping fails, also check there are no firewall rules blocking ICMP.
 3. On client1 and client2, use nslookup or dig to query the TXT record. Examples of both are shown.
 
-    `PS C:\> dig server.zone.tst TXT +short``PS C:\> nslookup -type=txt server.zone.tst 51.51.51.51`
+    `PS C:\> dig server.zone.tst TXT +short``PS C:\> nslookup -type=txt server.zone.tst 198.51.100.51`
 
     One client displays “DC001” and the other client displays “DC002”, verifying that Anycast is working properly. You can also query from the gateway server.
 4. Next, disable the Ethernet adapter on DC001.
@@ -243,11 +236,11 @@ Add-BgpCustomRoute -Network 51.51.51.0/24
     `PS C:\> (Get-NetAdapter).Name` Loopback Ethernet 2`PS C:\> Disable-NetAdapter "Ethernet 2"` Confirm Are you sure you want to perform this action? Disable-NetAdapter 'Ethernet 2' [Y] Yes [A] Yes to All [N] No [L] No to All [S] Suspend [?] Help (default is "Y"):`PS C:\> (Get-NetAdapter).Status` Up Disabled
 5. Confirm that DNS clients that were previously receiving responses from DC001 have switched to DC002.
 
-    `PS C:\> nslookup -type=txt server.zone.tst 51.51.51.51` Server: UnKnown Address: 51.51.51.51
+    `PS C:\> nslookup -type=txt server.zone.tst 198.51.100.51` Server: UnKnown Address: 198.51.100.51
 
     server.zone.tst text =
 
-    "DC001"`PS C:\> nslookup -type=txt server.zone.tst 51.51.51.51` Server: UnKnown Address: 51.51.51.51
+    "DC001"`PS C:\> nslookup -type=txt server.zone.tst 198.51.100.51` Server: UnKnown Address: 198.51.100.51
 
     server.zone.tst text =
 

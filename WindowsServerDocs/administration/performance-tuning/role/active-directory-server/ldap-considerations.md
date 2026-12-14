@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: LDAP considerations in ADDS performance tuning | Microsoft Learn
+description: LDAP considerations in Active Directory workloads
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/performance-tuning/role/active-directory-server/ldap-considerations
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: fd423e7b-d5bc-94ca-2c93-44822747e11b
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: administration
 ms.update-cycle: 1095-days
-description: LDAP considerations in Active Directory workloads
 ms.topic: best-practice
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2017-10-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2017-10-16T00:00:00Z
 document_id: 9d29a789-1da4-15fe-b147-ee7d26c8fbe2
 document_version_independent_id: 88861372-bef7-0dd4-1859-25fb5f18d28b
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/performance-tuning/role/active-directory-server/ldap-considerations.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/performance-tuning/role/active-directory-server/ldap-considerations
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/performance-tuning/role/active-directory-server/ldap-considerations.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: fd423e7b-d5bc-94ca-2c93-44822747e11b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/performance-tuning/role/active-directory-server/ldap-considerations.md
 ---
 
-# LDAP considerations in ADDS performance tuning | Microsoft Learn
+# LDAP considerations in ADDS performance tuning
 
 Important
 

@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Scale-Out File Server for application data overview for Windows Server | Microsoft Learn
+description: How to plan for and deploy a Scale-Out File Server. This allows sharing the same folder from multiple nodes of the same cluster for file-based server application storage availability.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/failover-clustering/sofs-overview
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 929b1224-ee77-4880-1721-605f7b51afaa
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: failover-clustering
 ms.update-cycle: 1095-days
-description: How to plan for and deploy a Scale-Out File Server. This allows sharing the same folder from multiple nodes of the same cluster for file-based server application storage availability.
 ms.topic: overview
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-02-06T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-02-06T00:00:00Z
 document_id: 07d7bf3d-4ab7-3f11-acb2-840d86090042
 document_version_independent_id: ba1dc68b-297a-3c2f-2e99-4f42367e89f7
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/failover-clustering/sofs-overview.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: failover-clustering/sofs-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/failover-clustering/sofs-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 929b1224-ee77-4880-1721-605f7b51afaa
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/failover-clustering/sofs-overview.md
 ---
 
-# Scale-Out File Server for application data overview for Windows Server | Microsoft Learn
+# Scale-Out File Server for application data overview for Windows Server
 
 Scale-Out File Server is designed to provide scale-out file shares that are continuously available for file-based server application storage. Scale-out file shares allow you to share the same folder from multiple nodes of the same cluster. This scenario focuses on how to plan for and deploy Scale-Out File Server.
 

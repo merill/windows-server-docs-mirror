@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: BranchCache | Microsoft Learn
+description: This topic provides an overview of BranchCache in Windows Server 2016
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/branchcache/branchcache
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 521cc955-2f69-96a4-e775-5a4b579f2d97
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: This topic provides an overview of BranchCache in Windows Server 2016
 ms.topic: concept-article
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2020-08-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2020-08-07T00:00:00Z
 document_id: 0212de03-fc90-e9e2-e3a6-14e3a028b7dc
 document_version_independent_id: fa649f37-6908-3fa4-a65e-7b1a230c1c63
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/branchcache/BranchCache.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/branchcache/branchcache
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/branchcache/BranchCache.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 521cc955-2f69-96a4-e775-5a4b579f2d97
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/branchcache/BranchCache.md
 ---
 
-# BranchCache | Microsoft Learn
+# BranchCache
 
 This topic, which is intended for Information Technology (IT) professionals, provides overview information about BranchCache, including BranchCache modes, features, capabilities, and the BranchCache functionality that is available in different operating systems.
 

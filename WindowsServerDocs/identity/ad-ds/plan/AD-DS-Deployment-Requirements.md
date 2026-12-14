@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: AD DS Deployment Requirements | Microsoft Learn
+description: 'Learn more about: AD DS Deployment Requirements'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/ad-ds-deployment-requirements
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: da32639c-649a-c9f9-0c6e-95f196e2f203
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: 'Learn more about: AD DS Deployment Requirements'
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-05-12T00:00:00.0000000Z
+ms.date: 2025-05-12T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: d9e1c0ce-d11c-281f-4a77-72c3bc2d6684
 document_version_independent_id: db07d8ed-2912-6c3d-5c27-b2a2a313af91
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/plan/AD-DS-Deployment-Requirements.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/plan/ad-ds-deployment-requirements
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/plan/AD-DS-Deployment-Requirements.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: da32639c-649a-c9f9-0c6e-95f196e2f203
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/plan/AD-DS-Deployment-Requirements.md
 ---
 
-# AD DS Deployment Requirements | Microsoft Learn
+# AD DS Deployment Requirements
 
 The structure of your existing environment determines your strategy for deploying Windows Server 2008 Active Directory Domain Services (AD DS). If you are creating an AD DS environment and you do not have an existing domain structure, complete your AD DS design before you begin creating your AD DS environment. Then, you can deploy a new forest root domain and deploy the rest of your domain structure according to your design.
 

@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Deploy a quorum witness for a failover cluster in Windows Server | Microsoft Learn
+description: Learn how to deploy a cluster quorum witness in Windows Server using Failover Cluster Manager, PowerShell, and Windows Admin Center.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/failover-clustering/deploy-quorum-witness
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 2117236d-a281-8766-16f4-ef137c9ec319
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: failover-clustering
 ms.update-cycle: 1095-days
-description: Learn how to deploy a cluster quorum witness in Windows Server using Failover Cluster Manager, PowerShell, and Windows Admin Center.
 ms.author: roharwoo
 author: robinharwood
 ms.topic: how-to
-ms.date: 2025-06-16T00:00:00.0000000Z
+ms.date: 2025-06-16T00:00:00Z
 zone_pivot_groups: quorum-witness
-locale: en-us
 document_id: 8399c41b-beba-c0c2-04c5-c6b8d1061e81
 document_version_independent_id: a420d534-e0b5-47a3-13bb-a297d3da1f09
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/failover-clustering/deploy-quorum-witness.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: failover-clustering/deploy-quorum-witness
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/failover-clustering/deploy-quorum-witness.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 2117236d-a281-8766-16f4-ef137c9ec319
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/failover-clustering/deploy-quorum-witness.md
 ---
 
-# Deploy a quorum witness for a failover cluster in Windows Server | Microsoft Learn
+# Deploy a quorum witness for a failover cluster in Windows Server
 
 This article describes three types of quorum witnesses that can be deployed to the specific needs and topology of your environment. By understanding these witness types, you can tailor your cluster configuration to best fit the specific design and resiliency needs of your network environment.
 

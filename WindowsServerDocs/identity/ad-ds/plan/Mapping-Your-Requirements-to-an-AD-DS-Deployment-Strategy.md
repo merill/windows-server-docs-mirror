@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Mapping Your Requirements to an AD DS Deployment Strategy | Microsoft Learn
+description: 'Learn more about: Mapping Your Requirements to an AD DS Deployment Strategy'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/mapping-your-requirements-to-an-ad-ds-deployment-strategy
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 2950a1d9-7273-4815-0de7-0691b3de3abd
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: 'Learn more about: Mapping Your Requirements to an AD DS Deployment Strategy'
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-05-12T00:00:00.0000000Z
+ms.date: 2025-05-12T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 84c25bd1-4030-4cee-8383-8c3d8e77ed31
 document_version_independent_id: e697f0f6-ef95-d6d4-7027-dde0423d3362
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/plan/Mapping-Your-Requirements-to-an-AD-DS-Deployment-Strategy.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/plan/mapping-your-requirements-to-an-ad-ds-deployment-strategy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/plan/Mapping-Your-Requirements-to-an-AD-DS-Deployment-Strategy.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 2950a1d9-7273-4815-0de7-0691b3de3abd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/plan/Mapping-Your-Requirements-to-an-AD-DS-Deployment-Strategy.md
 ---
 
-# Mapping Your Requirements to an AD DS Deployment Strategy | Microsoft Learn
+# Mapping Your Requirements to an AD DS Deployment Strategy
 
 After you finish reviewing and identifying the Active Directory Domain Services (AD DS) design and deployment requirements and you determine which of them are related to your specific deployment, you can map those requirements to a specific AD DS deployment strategy.
 

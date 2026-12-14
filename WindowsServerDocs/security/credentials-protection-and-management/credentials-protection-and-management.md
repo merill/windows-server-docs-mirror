@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Credentials Protection and Management | Microsoft Learn
+description: Learn about features and methods introduced in Windows Server 2012 R2 and Windows 8.1 for credential protection and domain authentication controls to reduce credential theft.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/security/credentials-protection-and-management/credentials-protection-and-management
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 24c39bd0-f2bf-21b3-5b79-9159dba429a5
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: Learn about features and methods introduced in Windows Server 2012 R2 and Windows 8.1 for credential protection and domain authentication controls to reduce credential theft.
 ms.topic: concept-article
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2016-10-12T00:00:00.0000000Z
-locale: en-us
+ms.date: 2016-10-12T00:00:00Z
 document_id: b831836c-41f3-f7cf-a1a4-9ea8cb48f2f1
 document_version_independent_id: 4924d174-7116-d4cc-42c3-4a37437e6e64
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/security/credentials-protection-and-management/credentials-protection-and-management.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security/credentials-protection-and-management/credentials-protection-and-management
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/security/credentials-protection-and-management/credentials-protection-and-management.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ddab3cd8-636f-4a91-896e-1c23f399a6bd
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f409bb5d-e203-40c5-9d95-0ee717231beb
-platformId: 24c39bd0-f2bf-21b3-5b79-9159dba429a5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/security/credentials-protection-and-management/credentials-protection-and-management.md
 ---
 
-# Credentials Protection and Management | Microsoft Learn
+# Credentials Protection and Management
 
 This topic for the IT professional discusses features and methods introduced in Windows Server 2012 R2 and Windows 8.1 for credential protection and domain authentication controls to reduce credential theft.
 

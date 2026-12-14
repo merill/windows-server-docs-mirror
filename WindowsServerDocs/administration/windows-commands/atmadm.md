@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: atmadm | Microsoft Learn
+description: Reference article for the atmadm command, which monitors connections and addresses that are registered by the atM call Manager on an asynchronous transfer mode (atM) network.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/atmadm
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 3acd0c4c-170a-db82-a0cb-e9a549a11a34
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the atmadm command, which monitors connections and addresses that are registered by the atM call Manager on an asynchronous transfer mode (atM) network.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2017-10-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2017-10-16T00:00:00Z
 document_id: a79e5001-b50a-c310-d65b-8480330bd4c3
 document_version_independent_id: 47d60da8-585c-273d-c332-d0b784258eda
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/atmadm.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/atmadm
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/atmadm.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 3acd0c4c-170a-db82-a0cb-e9a549a11a34
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/atmadm.md
 ---
 
-# atmadm | Microsoft Learn
+# atmadm
 
 Monitors connections and addresses that are registered by the atM call Manager on an asynchronous transfer mode (atM) network. You can use **atmadm** to display statistics for incoming and outgoing calls on atM adapters. Used without parameters, **atmadm** displays statistics for monitoring the status of active atM connections.
 

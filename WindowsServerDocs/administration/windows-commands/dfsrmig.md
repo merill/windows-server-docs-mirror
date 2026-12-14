@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: dfsrmig | Microsoft Learn
+description: Reference article for the dfsrmig command, which migrates SYSvol replication from FRS to DFS Replication, provides information about the progress of the migration, and modifies AD DS objects to support the migration.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/dfsrmig
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 7b87a542-1955-18e9-6061-7c5f3503de0c
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the dfsrmig command, which migrates SYSvol replication from FRS to DFS Replication, provides information about the progress of the migration, and modifies AD DS objects to support the migration.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2022-01-03T00:00:00.0000000Z
-locale: en-us
+ms.date: 2022-01-03T00:00:00Z
 document_id: 3b39d577-4c79-3dbd-bf5e-4b1bf551f73e
 document_version_independent_id: 4bead400-5af7-bd08-5bfe-8297cbc8dd85
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/dfsrmig.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/dfsrmig
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/dfsrmig.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 7b87a542-1955-18e9-6061-7c5f3503de0c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/dfsrmig.md
 ---
 
-# dfsrmig | Microsoft Learn
+# dfsrmig
 
 The migration tool for the DFS Replication service, dfsrmig.exe, is installed with the DFS Replication service. This tool migrates SYSvol replication from File Replication Service (FRS) to Distributed File System (DFS) Replication. It also provides information about the progress of the migration and modifies Active Directory Domain Services (AD DS) objects to support the migration.
 

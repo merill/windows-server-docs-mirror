@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Managing RID Issuance | Microsoft Learn
+description: 'Learn more about: Managing RID Issuance'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/managing-rid-issuance
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 18f1d903-2db3-f214-503a-0827bc0a65bb
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: 'Learn more about: Managing RID Issuance'
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-05-12T00:00:00.0000000Z
+ms.date: 2025-05-12T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 9546422e-6495-a640-7fd9-59ca62f4cdb5
 document_version_independent_id: 03406f30-e995-2a39-0ef8-8be8680996cd
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/manage/Managing-RID-Issuance.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/manage/managing-rid-issuance
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/manage/Managing-RID-Issuance.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 18f1d903-2db3-f214-503a-0827bc0a65bb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/manage/Managing-RID-Issuance.md
 ---
 
-# Managing RID Issuance | Microsoft Learn
+# Managing RID Issuance
 
 This article explains the change to the RID master FSMO role, including the new issuance and monitoring functionality in the RID master and how to analyze and troubleshoot RID issuance.
 

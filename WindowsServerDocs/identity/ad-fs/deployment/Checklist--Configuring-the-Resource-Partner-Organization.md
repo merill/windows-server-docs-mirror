@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Checklist - Configuring the Resource Partner Organization | Microsoft Learn
+description: 'Learn more about: Checklist: Configuring the Resource Partner Organization'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/deployment/checklist--configuring-the-resource-partner-organization
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 17da6fb8-ff73-1379-6d2b-a3ea0f631326
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,34 +14,26 @@ ms.subservice: ad-fs
 ms.update-cycle: 1095-days
 ms.author: justinha
 author: Justinha
-description: 'Learn more about: Checklist: Configuring the Resource Partner Organization'
-ms.date: 2024-02-13T00:00:00.0000000Z
+ms.date: 2024-02-13T00:00:00Z
 ms.topic: checklist
-locale: en-us
 document_id: f52fd4bb-a3e8-45b4-1dbf-68b0292c4232
 document_version_independent_id: 726078ab-f04b-b3c6-bcbd-b1260f4c34b6
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-fs/deployment/Checklist--Configuring-the-Resource-Partner-Organization.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-fs/deployment/checklist--configuring-the-resource-partner-organization
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-fs/deployment/Checklist--Configuring-the-Resource-Partner-Organization.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 17da6fb8-ff73-1379-6d2b-a3ea0f631326
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-fs/deployment/Checklist--Configuring-the-Resource-Partner-Organization.md
 ---
 
-# Checklist - Configuring the Resource Partner Organization | Microsoft Learn
+# Checklist - Configuring the Resource Partner Organization
 
 The resource partner organization contains the Web servers hosting the Web-based applications that will be accessed by users in the account partner. Administrators in this organization must use the AD FS Management snap-in to create claims provider trusts to represent their trust relationships with account partner organizations. In turn, the account partner administrator must create relying party trusts for each account partner organization that they want to trust.
 

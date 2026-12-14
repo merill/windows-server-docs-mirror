@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Certificate Management for Windows Admin Center | Microsoft Learn
+description: Learn how to manage gateway and agent certificates in Windows Admin Center Virtualization Mode by using Active Directory Certificate Services.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/manage-virtualization-mode-certificates
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 2536a840-2e9b-9a43-64d9-f841615ea514
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-admin-center
 ms.update-cycle: 365-days
 feedback_product_url: https://aka.ms/wacfeedback
-description: Learn how to manage gateway and agent certificates in Windows Admin Center Virtualization Mode by using Active Directory Certificate Services.
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2026-10-15T00:00:00.0000000Z
+ms.date: 2026-10-15T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 9817b692-fd15-4c89-a069-e7631758ef40
 document_version_independent_id: 9817b692-fd15-4c89-a069-e7631758ef40
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/manage/windows-admin-center/manage-virtualization-mode-certificates.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage/windows-admin-center/manage-virtualization-mode-certificates
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/manage/windows-admin-center/manage-virtualization-mode-certificates.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-platformId: 2536a840-2e9b-9a43-64d9-f841615ea514
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/manage/windows-admin-center/manage-virtualization-mode-certificates.md
 ---
 
-# Certificate Management for Windows Admin Center | Microsoft Learn
+# Certificate Management for Windows Admin Center
 
 Windows Admin Center Virtualization Mode uses certificates to protect browser connections to the gateway and authenticate managed nodes. Managing these certificates helps you maintain secure access and prevent expired agent certificates from causing node connection failures.
 

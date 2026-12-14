@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: AD Forest Recovery - Backing up the System State data | Microsoft Learn
+description: 'Learn more about: AD Forest Recovery - Backing up the System State data'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-backing-up-system-state
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 46a3f13a-58e6-eddc-60db-0107c456b5ee
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: 'Learn more about: AD Forest Recovery - Backing up the System State data'
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-05-12T00:00:00.0000000Z
+ms.date: 2025-05-12T00:00:00Z
 ms.topic: how-to
 ms.custom: 9238cb27-0020-42f7-90d6-fcebf7e3c0bc, inhenkel
-locale: en-us
 document_id: 84bbc536-ec1f-f3b1-a76c-d5698c88fe6e
 document_version_independent_id: 84bbc536-ec1f-f3b1-a76c-d5698c88fe6e
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-backing-up-system-state.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-backing-up-system-state
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-backing-up-system-state.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 46a3f13a-58e6-eddc-60db-0107c456b5ee
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-backing-up-system-state.md
 ---
 
-# AD Forest Recovery - Backing up the System State data | Microsoft Learn
+# AD Forest Recovery - Backing up the System State data
 
 Use the following procedure to perform a system state backup on a Domain Controller (DC) by using Windows Server Backup or wbadmin.exe.
 

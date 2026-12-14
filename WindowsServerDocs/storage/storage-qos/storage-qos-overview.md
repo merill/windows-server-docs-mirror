@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Storage Quality of Service | Microsoft Learn
+description: 'Learn more about: Storage Quality of Service'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/storage-qos/storage-qos-overview
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 72ace982-e080-28f6-a4a4-51b9a08d82e0
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: 'Learn more about: Storage Quality of Service'
 ms.author: roharwoo
 ms.topic: how-to
 author: robinharwood
-ms.date: 2016-10-10T00:00:00.0000000Z
-locale: en-us
+ms.date: 2016-10-10T00:00:00Z
 document_id: 3bc2e384-d640-7671-f285-54e0f410260b
 document_version_independent_id: deea7488-7425-5d41-9727-1dfaff911320
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/storage-qos/storage-qos-overview.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/storage-qos/storage-qos-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/storage-qos/storage-qos-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: 72ace982-e080-28f6-a4a4-51b9a08d82e0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/storage-qos/storage-qos-overview.md
 ---
 
-# Storage Quality of Service | Microsoft Learn
+# Storage Quality of Service
 
 Storage Quality of Service (QoS) in Windows Server 2016 provides a way to centrally monitor and manage storage performance for virtual machines using Hyper-V and the Scale-Out File Server roles. The feature automatically improves storage resource fairness between multiple virtual machines using the same file server cluster and allows policy-based minimum and maximum performance goals to be configured in units of normalized IOPS.
 

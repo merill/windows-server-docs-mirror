@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Configure virtual network peering | Microsoft Learn
+description: Configuring the virtual network peering involves creating two virtual networks that get peered.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/sdn/vnet-peering/sdn-configure-vnet-peering
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 469b25f2-740d-0261-b973-e500d32c76df
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: sdn
 ms.update-cycle: 1095-days
-description: Configuring the virtual network peering involves creating two virtual networks that get peered.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2021-11-04T00:00:00.0000000Z
-locale: en-us
+ms.date: 2021-11-04T00:00:00Z
 document_id: 41665e20-342b-7159-fb70-7124b4032877
 document_version_independent_id: 9fd51973-a722-0ffe-c013-045d1b95c1e1
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/sdn/vnet-peering/sdn-configure-vnet-peering.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/sdn/vnet-peering/sdn-configure-vnet-peering
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/sdn/vnet-peering/sdn-configure-vnet-peering.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/20ed8455-bc18-4537-87a4-83784e7b2a39
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9a7f703b-30bb-4d62-9eb4-97213f571849
-platformId: 469b25f2-740d-0261-b973-e500d32c76df
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/sdn/vnet-peering/sdn-configure-vnet-peering.md
 ---
 
-# Configure virtual network peering | Microsoft Learn
+# Configure virtual network peering
 
 In this procedure, you use Windows PowerShell to create two virtual networks, each with one subnet. Then, you configure peering between the two virtual networks to enable connectivity between them.
 

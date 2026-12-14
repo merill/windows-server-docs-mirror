@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: SMB Policy Controller (preview) overview in Windows Server | Microsoft Learn
+description: SMB Policy Controller aligns host-wide and share-specific SMB settings in Windows Server. Learn how profiles, intent, and reconciliation work.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/file-server/smb-policy-controller
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: d12a2a3d-45e6-85b4-09ac-01b9f7133c2e
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: SMB Policy Controller aligns host-wide and share-specific SMB settings in Windows Server. Learn how profiles, intent, and reconciliation work.
 ms.topic: concept-article
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2026-11-11T00:00:00.0000000Z
+ms.date: 2026-11-11T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 137a8968-4e14-9a1b-bd44-4361c6be62f6
 document_version_independent_id: 137a8968-4e14-9a1b-bd44-4361c6be62f6
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/file-server/smb-policy-controller.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/file-server/smb-policy-controller
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/file-server/smb-policy-controller.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: d12a2a3d-45e6-85b4-09ac-01b9f7133c2e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/file-server/smb-policy-controller.md
 ---
 
-# SMB Policy Controller (preview) overview in Windows Server | Microsoft Learn
+# SMB Policy Controller (preview) overview in Windows Server
 
 SMB Policy Controller (preview) stores an administrator-defined Server Message Block (SMB) configuration and keeps managed settings aligned with it. Use SMB Policy Controller to maintain a consistent SMB configuration for a server or an existing share. An *intent* is a saved configuration that specifies the SMB settings for a server or share. The controller stores the configuration, applies the managed settings, and attempts to correct any settings that drift.
 

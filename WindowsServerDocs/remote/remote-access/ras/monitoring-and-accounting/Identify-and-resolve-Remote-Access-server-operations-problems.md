@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Identify and resolve Remote Access server operations problems | Microsoft Learn
+description: Learn how to identify Remote Access server operations issues, their root causes, and the resolution required to fix the issues.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-access/ras/monitoring-and-accounting/identify-and-resolve-remote-access-server-operations-problems
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 832c8942-64be-d2c4-a58b-501a5be7953f
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote
 ms.update-cycle: 1095-days
-description: Learn how to identify Remote Access server operations issues, their root causes, and the resolution required to fix the issues.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2020-08-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2020-08-07T00:00:00Z
 document_id: 4aef8c47-9a4e-44f5-a0d5-4c84f9047d03
 document_version_independent_id: 38d52ebd-df58-7d7d-f2c5-aea9bf75c6bb
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-access/ras/monitoring-and-accounting/Identify-and-resolve-Remote-Access-server-operations-problems.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-access/ras/monitoring-and-accounting/identify-and-resolve-remote-access-server-operations-problems
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-access/ras/monitoring-and-accounting/Identify-and-resolve-Remote-Access-server-operations-problems.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-platformId: 832c8942-64be-d2c4-a58b-501a5be7953f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-access/ras/monitoring-and-accounting/Identify-and-resolve-Remote-Access-server-operations-problems.md
 ---
 
-# Identify and resolve Remote Access server operations problems | Microsoft Learn
+# Identify and resolve Remote Access server operations problems
 
 **Note:** Windows Server 2012 combines DirectAccess and Routing and Remote Access Service (RRAS) into a single Remote Access role.
 

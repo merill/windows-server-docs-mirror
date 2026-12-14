@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Client Access Control policies in Active Directory Federation Services 2.0 | Microsoft Learn
+description: 'Learn more about: Client Access Control policies in AD FS 2.0'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/operations/access-control-policies-in-ad-fs-2
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 28cb4a6c-cf8e-e9de-cdde-381cbd3836fb
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,38 +14,26 @@ ms.subservice: ad-fs
 ms.update-cycle: 1095-days
 ms.author: justinha
 author: Justinha
-description: 'Learn more about: Client Access Control policies in AD FS 2.0'
-ms.date: 2025-04-08T00:00:00.0000000Z
+ms.date: 2025-04-08T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 7b28154a-89f5-942d-ed5f-a6c0286687de
 document_version_independent_id: 4fcdb03a-3f62-1eaf-40b0-388c061d3262
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-fs/operations/Access-Control-Policies-in-AD-FS-2.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-fs/operations/access-control-policies-in-ad-fs-2
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-fs/operations/Access-Control-Policies-in-AD-FS-2.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-platformId: 28cb4a6c-cf8e-e9de-cdde-381cbd3836fb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-fs/operations/Access-Control-Policies-in-AD-FS-2.md
 ---
 
-# Client Access Control policies in Active Directory Federation Services 2.0 | Microsoft Learn
+# Client Access Control policies in Active Directory Federation Services 2.0
 
 A client access policies in Active Directory Federation Services 2.0 allow you to restrict or grant users access to resources. This document describes how to enable client access policies in AD FS 2.0 and how to configure the most common scenarios.
 

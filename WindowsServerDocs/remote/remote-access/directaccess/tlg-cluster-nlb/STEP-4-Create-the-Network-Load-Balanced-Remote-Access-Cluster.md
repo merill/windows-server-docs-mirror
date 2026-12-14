@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: STEP 4 Create the Network Load Balanced Remote Access Cluster | Microsoft Learn
+description: Learn how to create and test a network load balanced Remote Access cluster.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-access/directaccess/tlg-cluster-nlb/step-4-create-the-network-load-balanced-remote-access-cluster
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: f23b283a-0d20-5cc0-0209-064be02ae2ee
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote
 ms.update-cycle: 1095-days
-description: Learn how to create and test a network load balanced Remote Access cluster.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2020-08-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2020-08-07T00:00:00Z
 document_id: 91e97d82-0d0b-761d-8562-490bc23e846c
 document_version_independent_id: c437d5d3-57b2-671c-008a-d2ec91b7e5e5
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-access/directaccess/tlg-cluster-nlb/STEP-4-Create-the-Network-Load-Balanced-Remote-Access-Cluster.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-access/directaccess/tlg-cluster-nlb/step-4-create-the-network-load-balanced-remote-access-cluster
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-access/directaccess/tlg-cluster-nlb/STEP-4-Create-the-Network-Load-Balanced-Remote-Access-Cluster.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: f23b283a-0d20-5cc0-0209-064be02ae2ee
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-access/directaccess/tlg-cluster-nlb/STEP-4-Create-the-Network-Load-Balanced-Remote-Access-Cluster.md
 ---
 
-# STEP 4 Create the Network Load Balanced Remote Access Cluster | Microsoft Learn
+# STEP 4 Create the Network Load Balanced Remote Access Cluster
 
 Windows Server 2016, Windows Server 2012 R2 and Windows Server 2012 enable you to create clusters of Remote Access servers. A cluster acts as a single logical server and provides centralized configuration and management for the servers in the cluster. When using Network Load Balancing (NLB) there is support for up to 8 Remote Access members in a single cluster. Remote Access clusters provide high availability and load balancing of connections from DirectAccess clients to the internal network.
 

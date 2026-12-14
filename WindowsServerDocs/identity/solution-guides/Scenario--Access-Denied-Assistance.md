@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Scenario Access-Denied Assistance | Microsoft Learn
+description: 'Learn more about: Scenario: Access-Denied Assistance'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/solution-guides/scenario--access-denied-assistance
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 7539e788-5fc9-ab0f-2110-aad382ffa573
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: 'Learn more about: Scenario: Access-Denied Assistance'
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2023-06-06T00:00:00.0000000Z
+ms.date: 2023-06-06T00:00:00Z
 ms.topic: example-scenario
-locale: en-us
 document_id: b425f69f-cfa7-d0e2-a2a5-687336655688
 document_version_independent_id: 2aad22a4-5360-2d4a-7d65-939672595184
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/solution-guides/Scenario--Access-Denied-Assistance.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/solution-guides/scenario--access-denied-assistance
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/solution-guides/Scenario--Access-Denied-Assistance.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6c57776-ab71-4356-880c-c5ff411d7fe1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e2d3fbf8-36df-4730-9ac5-e1c53887f039
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 7539e788-5fc9-ab0f-2110-aad382ffa573
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/solution-guides/Scenario--Access-Denied-Assistance.md
 ---
 
-# Scenario Access-Denied Assistance | Microsoft Learn
+# Scenario Access-Denied Assistance
 
 Users will get an access-denied message when they try to access shared files and folders on a file server for which they do not have permissions. Administrators often do not have the appropriate context to troubleshoot the access issue, which makes it hard to resolve the issue.
 

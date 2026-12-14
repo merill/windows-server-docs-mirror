@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Shielded VMs - Preparing a VM Shielding Helper VHD | Microsoft Learn
+description: 'Learn more about: Shielded VMs - Preparing a VM Shielding Helper VHD'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/security/guarded-fabric-shielded-vm/guarded-fabric-vm-shielding-helper-vhd
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: f75b40f4-1ad1-f512-3eb6-6a8d2d3be9c3
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: 'Learn more about: Shielded VMs - Preparing a VM Shielding Helper VHD'
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2018-08-29T00:00:00.0000000Z
-locale: en-us
+ms.date: 2018-08-29T00:00:00Z
 document_id: fe22d23a-9579-36c4-e3e2-62c02a986d8a
 document_version_independent_id: 0d4f9362-afa5-aa67-635c-23adada467b3
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/security/guarded-fabric-shielded-vm/guarded-fabric-vm-shielding-helper-vhd.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security/guarded-fabric-shielded-vm/guarded-fabric-vm-shielding-helper-vhd
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/security/guarded-fabric-shielded-vm/guarded-fabric-vm-shielding-helper-vhd.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: f75b40f4-1ad1-f512-3eb6-6a8d2d3be9c3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/security/guarded-fabric-shielded-vm/guarded-fabric-vm-shielding-helper-vhd.md
 ---
 
-# Shielded VMs - Preparing a VM Shielding Helper VHD | Microsoft Learn
+# Shielded VMs - Preparing a VM Shielding Helper VHD
 
 Important
 

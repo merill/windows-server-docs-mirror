@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Hardware Requirements for Windows Server | Microsoft Learn
+description: Review the minimum hardware requirements for CPU, memory (RAM), storage, and network needed to install and run Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/get-started/hardware-requirements
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 22d801e5-84b3-bb9d-6c83-95bf01ac090e
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: getting-started
 ms.update-cycle: 365-days
-description: Review the minimum hardware requirements for CPU, memory (RAM), storage, and network needed to install and run Windows Server.
 ms.topic: concept-article
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-07-02T00:00:00.0000000Z
+ms.date: 2025-07-02T00:00:00Z
 zone_pivot_groups: windows-os-version
-locale: en-us
 document_id: 32754531-b03c-cecd-e5c6-2b57fcd03586
 document_version_independent_id: 6af72327-1828-7845-3d67-6903de50d69c
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/get-started/hardware-requirements.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: get-started/hardware-requirements
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/get-started/hardware-requirements.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: 22d801e5-84b3-bb9d-6c83-95bf01ac090e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/get-started/hardware-requirements.md
 ---
 
-# Hardware Requirements for Windows Server | Microsoft Learn
+# Hardware Requirements for Windows Server
 
 To install Windows Server correctly, your computer must meet the minimum hardware requirements outlined in this article. If your computer falls short of these requirements, the product might not install properly. Actual requirements vary based on your system configuration, applications, and features that are installed.
 

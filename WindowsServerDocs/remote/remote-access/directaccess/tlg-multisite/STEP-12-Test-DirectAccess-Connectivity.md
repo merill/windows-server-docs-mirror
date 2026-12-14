@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: STEP 12 Test DirectAccess Connectivity | Microsoft Learn
+description: Learn how to make sure client computers that are located on the Internet or Homenet networks have the correct group policy settings.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-access/directaccess/tlg-multisite/step-12-test-directaccess-connectivity
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: a33f5e4b-396e-f424-eed0-333c97e63abb
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote
 ms.update-cycle: 1095-days
-description: Learn how to make sure client computers that are located on the Internet or Homenet networks have the correct group policy settings.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2020-08-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2020-08-07T00:00:00Z
 document_id: 2f2c3860-e166-542b-cfdc-285d9841f040
 document_version_independent_id: ac6d9ab9-e35c-751a-1f18-d8f70f68e6f2
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-access/directaccess/tlg-multisite/STEP-12-Test-DirectAccess-Connectivity.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-access/directaccess/tlg-multisite/step-12-test-directaccess-connectivity
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-access/directaccess/tlg-multisite/STEP-12-Test-DirectAccess-Connectivity.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: a33f5e4b-396e-f424-eed0-333c97e63abb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-access/directaccess/tlg-multisite/STEP-12-Test-DirectAccess-Connectivity.md
 ---
 
-# STEP 12 Test DirectAccess Connectivity | Microsoft Learn
+# STEP 12 Test DirectAccess Connectivity
 
 Before you can test connectivity from the client computers when they are located on the Internet or Homenet networks, you must make sure they have the correct group policy settings.
 

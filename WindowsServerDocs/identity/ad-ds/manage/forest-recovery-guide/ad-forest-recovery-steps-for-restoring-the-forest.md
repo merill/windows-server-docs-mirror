@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: AD Forest Recovery - Steps for Restoring the forest | Microsoft Learn
+description: This section provides an overview of the recommended path for recovering a forest. The forest recovery steps are described in detail later.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-steps-for-restoring-the-forest
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: d6dae808-ca74-47d3-28fa-fe3955c80c25
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: This section provides an overview of the recommended path for recovering a forest. The forest recovery steps are described in detail later.
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2023-06-21T00:00:00.0000000Z
+ms.date: 2023-06-21T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: b1c76b4a-bdec-2939-8845-c9a1fdb82cfc
 document_version_independent_id: b1c76b4a-bdec-2939-8845-c9a1fdb82cfc
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-steps-for-restoring-the-forest.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-steps-for-restoring-the-forest
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-steps-for-restoring-the-forest.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: d6dae808-ca74-47d3-28fa-fe3955c80c25
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-steps-for-restoring-the-forest.md
 ---
 
-# AD Forest Recovery - Steps for Restoring the forest | Microsoft Learn
+# AD Forest Recovery - Steps for Restoring the forest
 
 This section provides an overview of the recommended path for recovering a forest. The forest recovery steps are described in detail later.
 

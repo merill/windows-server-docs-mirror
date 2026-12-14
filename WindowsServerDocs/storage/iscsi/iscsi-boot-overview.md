@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: iSCSI target boot overview | Microsoft Learn
+description: 'Learn more about: iSCSI target boot overview'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/iscsi/iscsi-boot-overview
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 27e5bdfe-cfcc-1b6c-23ef-13d6a9d36ee9
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: 'Learn more about: iSCSI target boot overview'
 ms.topic: concept-article
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2018-09-11T00:00:00.0000000Z
-locale: en-us
+ms.date: 2018-09-11T00:00:00Z
 document_id: 13dc5b01-2374-8f65-9825-64bc0c894854
 document_version_independent_id: d0613293-3c71-2326-9b8b-dddcfb170ed9
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/iscsi/iscsi-boot-overview.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/iscsi/iscsi-boot-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/iscsi/iscsi-boot-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 27e5bdfe-cfcc-1b6c-23ef-13d6a9d36ee9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/iscsi/iscsi-boot-overview.md
 ---
 
-# iSCSI target boot overview | Microsoft Learn
+# iSCSI target boot overview
 
 > 
 > \*\*

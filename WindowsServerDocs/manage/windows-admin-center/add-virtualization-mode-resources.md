@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Add Hyper-V Resources in Windows Admin Center | Microsoft Learn
+description: Learn how to add Hyper-V hosts and clusters, configure networking and storage, and monitor onboarding in Windows Admin Center Virtualization Mode.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/add-virtualization-mode-resources
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 41b45c22-0b60-15a7-2cdd-21ec004b1cb1
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-admin-center
 ms.update-cycle: 365-days
 feedback_product_url: https://aka.ms/wacfeedback
-description: Learn how to add Hyper-V hosts and clusters, configure networking and storage, and monitor onboarding in Windows Admin Center Virtualization Mode.
 author: robinharwood
 ms.author: roharwoo
 ms.topic: how-to
-ms.date: 2026-11-10T00:00:00.0000000Z
+ms.date: 2026-11-10T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 1e7c64b0-b0a2-e09f-8a34-96424d2265cb
 document_version_independent_id: 1e7c64b0-b0a2-e09f-8a34-96424d2265cb
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/manage/windows-admin-center/add-virtualization-mode-resources.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage/windows-admin-center/add-virtualization-mode-resources
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/manage/windows-admin-center/add-virtualization-mode-resources.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 41b45c22-0b60-15a7-2cdd-21ec004b1cb1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/manage/windows-admin-center/add-virtualization-mode-resources.md
 ---
 
-# Add Hyper-V Resources in Windows Admin Center | Microsoft Learn
+# Add Hyper-V Resources in Windows Admin Center
 
 Windows Admin Center Virtualization Mode organizes Hyper-V hosts and clusters into resource groups for centralized compute management. Resource groups give you a consistent scope for networking, storage, and Hyper-V settings across the compute resources you manage. This procedure applies only to supported Standard and Datacenter editions of Windows Server 2025 and Windows Server 2022 with the March 2026 cumulative update or a later cumulative update.
 

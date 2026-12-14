@@ -1,50 +1,41 @@
 ---
-layout: Conceptual
 title: Roles, Role Services, and Features included in Windows Server - Server Core | Microsoft Learn
+description: Learn about what roles and features are included in Windows Server Server Core.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/server-core/server-core-roles-and-services
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 9aa5d364-9308-7ad8-a50e-3d469b1c03ae
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: administration
 ms.update-cycle: 1095-days
-description: Learn about what roles and features are included in Windows Server Server Core.
 ms.mktglfcycl: manage
 ms.sitesec: library
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-03-12T00:00:00.0000000Z
+ms.date: 2025-03-12T00:00:00Z
 ms.topic: feature-guide
-locale: en-us
 document_id: 6103ae47-7634-9ca9-aa94-200cddcda251
 document_version_independent_id: 53da51a4-cd45-d56a-4c78-80d84a2e9473
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/server-core/server-core-roles-and-services.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/server-core/server-core-roles-and-services
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/server-core/server-core-roles-and-services.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-platformId: 9aa5d364-9308-7ad8-a50e-3d469b1c03ae
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/server-core/server-core-roles-and-services.md
 ---
 
-# Roles, Role Services, and Features included in Windows Server - Server Core | Microsoft Learn
+# Roles, Role Services, and Features included in Windows Server - Server Core
 
 This article describes the roles, role services, and features available in the Server Core installation option of Windows Server. This information can help you determine if the Server Core option suits your environment. Given the extensive list, you might want to search for a specific role or feature. If your search doesn't yield results, it means that particular role or feature isn't included in Server Core.
 

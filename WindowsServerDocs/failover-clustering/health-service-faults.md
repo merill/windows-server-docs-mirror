@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Health Service faults | Microsoft Learn
+description: 'Learn more about: Health Service faults'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/failover-clustering/health-service-faults
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 8b23adfe-19dd-299b-1d4c-d1a12488444b
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: failover-clustering
 ms.update-cycle: 1095-days
-description: 'Learn more about: Health Service faults'
 ms.author: roharwoo
 ms.topic: concept-article
 author: robinharwood
-ms.date: 2017-10-05T00:00:00.0000000Z
-locale: en-us
+ms.date: 2017-10-05T00:00:00Z
 document_id: a2fa957a-0a68-c674-a9af-69e28220e988
 document_version_independent_id: 3aa101b7-665f-5a88-4265-7f5c5e25ccec
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/failover-clustering/health-service-faults.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: failover-clustering/health-service-faults
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/failover-clustering/health-service-faults.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7696cda6-0510-47f6-8302-71bb5d2e28cf
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/69c76c32-967e-4c65-b89a-74cc527db725
-platformId: 8b23adfe-19dd-299b-1d4c-d1a12488444b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/failover-clustering/health-service-faults.md
 ---
 
-# Health Service faults | Microsoft Learn
+# Health Service faults
 
 > 
 > Applies to: Windows Server 2016

@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Deploy Network File System | Microsoft Learn
+description: Step-by-step guide to deploying NFS on Windows Server, including installation, authentication methods, and file share creation.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/nfs/deploy-nfs
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 901280e8-ce73-8213-c280-20f3e132f995
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: Step-by-step guide to deploying NFS on Windows Server, including installation, authentication methods, and file share creation.
 ms.topic: install-set-up-deploy
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-05-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-05-16T00:00:00Z
 document_id: e3e1c909-4060-8150-9052-7aa0c4c83ab7
 document_version_independent_id: 0cc481af-638f-e4e9-0969-2338e3817215
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/nfs/deploy-nfs.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/nfs/deploy-nfs
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/nfs/deploy-nfs.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 901280e8-ce73-8213-c280-20f3e132f995
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/nfs/deploy-nfs.md
 ---
 
-# Deploy Network File System | Microsoft Learn
+# Deploy Network File System
 
 Network File System (NFS) provides a file sharing solution that lets you transfer files between computers running Windows Server and UNIX operating systems by using the NFS protocol. This article describes the steps you should follow to install NFS and create your first NFS share.
 

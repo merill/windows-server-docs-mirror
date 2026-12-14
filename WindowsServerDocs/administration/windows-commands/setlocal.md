@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: setlocal | Microsoft Learn
+description: Reference article for the setlocal command, which starts localization of environment variables in a batch file.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/setlocal
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: f3afd670-6283-7855-9120-2c403ec7c10c
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the setlocal command, which starts localization of environment variables in a batch file.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2017-10-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2017-10-16T00:00:00Z
 document_id: 2c1319ea-20fb-948f-dc98-622d106439ca
 document_version_independent_id: d8e5fe91-62d8-1565-f625-dbde41df0dec
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/setlocal.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/setlocal
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/setlocal.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86a4b315-a9f1-4577-b985-6fb0e0e67420
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/96ac410d-d052-4707-8007-df31dd0fe041
-platformId: f3afd670-6283-7855-9120-2c403ec7c10c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/setlocal.md
 ---
 
-# setlocal | Microsoft Learn
+# setlocal
 
 Starts localization of environment variables in a batch file. Localization continues until a matching **endlocal** command is encountered or the end of the batch file is reached.
 

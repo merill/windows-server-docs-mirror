@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Windows Server hardware power considerations | Microsoft Learn
+description: Considerations about Windows Server hardware power.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/performance-tuning/hardware/power
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: cbdad6b3-ce1a-847c-2118-eb9e8112da13
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: administration
 ms.update-cycle: 1095-days
-description: Considerations about Windows Server hardware power.
 ms.topic: best-practice
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2017-10-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2017-10-16T00:00:00Z
 document_id: 2c14f0fc-9740-146b-cc79-647067757c2e
 document_version_independent_id: 80d3a36a-4000-adde-505f-63cb67ec202b
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/performance-tuning/hardware/power.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/performance-tuning/hardware/power
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/performance-tuning/hardware/power.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: cbdad6b3-ce1a-847c-2118-eb9e8112da13
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/performance-tuning/hardware/power.md
 ---
 
-# Windows Server hardware power considerations | Microsoft Learn
+# Windows Server hardware power considerations
 
 It is important to recognize the increasing importance of energy efficiency in enterprise and data center environments. High performance and low-energy usage are often conflicting goals, but by carefully selecting server components, you can achieve the correct balance between them. The following sections lists guidelines for power characteristics and capabilities of server hardware components.
 

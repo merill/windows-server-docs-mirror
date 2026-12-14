@@ -1,46 +1,41 @@
 ---
-layout: Conceptual
 title: Install DHCP relay agent for Windows Server | Microsoft Learn
+description: Learn how to install a DHCP relay agent on a computer running the Windows Server operating system.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/technologies/dhcp/dhcp-deploy-relay-agent
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 694ba552-9196-58d9-532a-e806d2c093b9
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Learn how to install a DHCP relay agent on a computer running the Windows Server operating system.
 ms.topic: quickstart
 author: robinharwood
 ms.author: roharwoo
 ms.custom: template-quickstart, team=cloud_advocates
 ms.contributors: orthomas
-ms.date: 2024-01-12T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-01-12T00:00:00Z
 document_id: 77ae4cbd-2a20-68e6-8c87-d0e3b6cf052a
 document_version_independent_id: 77ae4cbd-2a20-68e6-8c87-d0e3b6cf052a
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/technologies/dhcp/dhcp-deploy-relay-agent.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/technologies/dhcp/dhcp-deploy-relay-agent
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/technologies/dhcp/dhcp-deploy-relay-agent.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 694ba552-9196-58d9-532a-e806d2c093b9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/technologies/dhcp/dhcp-deploy-relay-agent.md
 ---
 
-# Install DHCP relay agent for Windows Server | Microsoft Learn
+# Install DHCP relay agent for Windows Server
 
 This article shows you how to install and configure a Dynamic Host Configuration Protocol (DHCP) Relay Agent on a computer running Windows Server. A DHCP relay agent works as an intermediary between DHCP clients and DHCP servers that aren't on the same subnet or local network. The DHCP Relay Agent forwards DHCP broadcast messages from clients to remote server, letting clients obtain IP addresses and other network configuration information from a DHCP server located on a different subnet.
 

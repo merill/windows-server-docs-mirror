@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Administer Software Restriction Policies | Microsoft Learn
+description: Learn how to administer application control policies using Software Restriction Policies (SRP) beginning with Windows Server 2008 and Windows Vista.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/software-restriction-policies/administer-software-restriction-policies
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 92e14032-2e35-6e6a-79e3-1edc92883e8d
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: Learn how to administer application control policies using Software Restriction Policies (SRP) beginning with Windows Server 2008 and Windows Vista.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2016-10-12T00:00:00.0000000Z
-locale: en-us
+ms.date: 2016-10-12T00:00:00Z
 document_id: 28a06a11-59fd-1a36-1e94-ecf088f4c3f3
 document_version_independent_id: 9b05d267-d03a-adc3-f7cb-4a037191ec7a
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/software-restriction-policies/administer-software-restriction-policies.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/software-restriction-policies/administer-software-restriction-policies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/software-restriction-policies/administer-software-restriction-policies.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 92e14032-2e35-6e6a-79e3-1edc92883e8d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/software-restriction-policies/administer-software-restriction-policies.md
 ---
 
-# Administer Software Restriction Policies | Microsoft Learn
+# Administer Software Restriction Policies
 
 This topic for the IT professional contains procedures how to administer application control policies using Software Restriction Policies (SRP) beginning with Windows Server 2008 and Windows Vista.
 

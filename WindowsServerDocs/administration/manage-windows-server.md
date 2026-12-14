@@ -1,41 +1,36 @@
 ---
-layout: Landing
 title: Windows Server Management documentation | Microsoft Learn
+description: Learn about tools, recommendations and guidance on managing Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/manage-windows-server
-summary: Once you have deployed Windows Server into your environment, including the specific roles for the features and functions you need, the next step is managing those servers. Windows Server includes a number of tools to help you understand your Windows Server environment, manage specific servers, fine-tune performance, and eventually automate many management tasks.
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 52527b8b-5917-b863-75ba-a431ddce4a19
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: landing
+summary: Once you have deployed Windows Server into your environment, including the specific roles for the features and functions you need, the next step is managing those servers. Windows Server includes a number of tools to help you understand your Windows Server environment, manage specific servers, fine-tune performance, and eventually automate many management tasks.
+schema: Landing
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: administration
 ms.update-cycle: 1095-days
-description: Learn about tools, recommendations and guidance on managing Windows Server.
 ms.topic: landing-page
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2022-02-25T00:00:00.0000000Z
-locale: en-us
+ms.date: 2022-02-25T00:00:00Z
 document_id: 77be9c46-7889-4a16-74cf-d6b4b3323480
 document_version_independent_id: e9c2970f-1c27-b7e4-19d9-946a03bf502d
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/manage-windows-server.yml
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: landing
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/manage-windows-server
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/manage-windows-server.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 52527b8b-5917-b863-75ba-a431ddce4a19
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/manage-windows-server.yml
 ---
 
 # Windows Server Management documentation

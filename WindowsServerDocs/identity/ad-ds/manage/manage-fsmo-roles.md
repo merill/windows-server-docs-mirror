@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Transfer Flexible Single Master Operations roles in Windows Server | Microsoft Learn
+description: Learn how to transfer FSMO roles in Active Directory Domain Services (AD DS) to optimize performance and simplify administration.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/manage-fsmo-roles
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 56efb8e3-773c-0b39-fa1b-9d508c6047f1
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: Learn how to transfer FSMO roles in Active Directory Domain Services (AD DS) to optimize performance and simplify administration.
 author: Orin-Thomas
 ms.topic: how-to
 ms.author: orthomas
 contributor: orthomas
-ms.date: 2024-07-01T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-07-01T00:00:00Z
 document_id: d6897e20-d537-81c8-035d-e8678f7130de
 document_version_independent_id: d6897e20-d537-81c8-035d-e8678f7130de
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/manage/manage-fsmo-roles.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/manage/manage-fsmo-roles
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/manage/manage-fsmo-roles.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 56efb8e3-773c-0b39-fa1b-9d508c6047f1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/manage/manage-fsmo-roles.md
 ---
 
-# Transfer Flexible Single Master Operations roles in Windows Server | Microsoft Learn
+# Transfer Flexible Single Master Operations roles in Windows Server
 
 When you create a new domain, the Active Directory Domain Services Installation Wizard automatically assigns all the domain-level Flexible Single Master Operations (FSMO) to the first domain controller that is created in that domain. When you create a new forest, the wizard also assigns the two forest-level operations master roles to the first domain controller. After the domain is created and functioning, you might want to transfer various operations master roles to different domain controllers to optimize performance and simplify administration.
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Add a Federation Server to a Federation Server Farm | Microsoft Learn
+description: 'Learn more about: Add a Federation Server to a Federation Server Farm'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/deployment/add-a-federation-server-to-a-federation-server-farm
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: e25b911b-d8af-7e64-2e12-c8a12df003d3
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,34 +14,26 @@ ms.subservice: ad-fs
 ms.update-cycle: 1095-days
 ms.author: justinha
 author: Justinha
-description: 'Learn more about: Add a Federation Server to a Federation Server Farm'
-ms.date: 2024-02-13T00:00:00.0000000Z
+ms.date: 2024-02-13T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 6d9663e6-ab72-ea9d-2a89-467e6328e926
 document_version_independent_id: 64a7e6af-8b9f-0af6-87c5-05ee529368c2
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-fs/deployment/Add-a-Federation-Server-to-a-Federation-Server-Farm.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-fs/deployment/add-a-federation-server-to-a-federation-server-farm
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-fs/deployment/Add-a-Federation-Server-to-a-Federation-Server-Farm.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: e25b911b-d8af-7e64-2e12-c8a12df003d3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-fs/deployment/Add-a-Federation-Server-to-a-Federation-Server-Farm.md
 ---
 
-# Add a Federation Server to a Federation Server Farm | Microsoft Learn
+# Add a Federation Server to a Federation Server Farm
 
 After you install the Federation Service role service and configure the required certificates on a computer, you are ready to configure the computer to become a federation server. You can use the following procedure to join a computer to a new federation server farm.
 

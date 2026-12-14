@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Performance history for drives | Microsoft Learn
+description: 'Learn more about: Performance history for drives'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/storage-spaces/performance-history-for-drives
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: a9909812-777b-0349-c46c-afc137a86552
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage-spaces
 ms.update-cycle: 1095-days
-description: 'Learn more about: Performance history for drives'
 ms.author: roharwoo
 ms.topic: concept-article
 author: robinharwood
-ms.date: 2018-02-02T00:00:00.0000000Z
-locale: en-us
+ms.date: 2018-02-02T00:00:00Z
 document_id: 99b7d4ea-d38d-d8e4-3056-f4aba683f80d
 document_version_independent_id: 3e5cb3ec-2669-a84e-4404-62493ed6ba2f
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/storage-spaces/performance-history-for-drives.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/storage-spaces/performance-history-for-drives
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/storage-spaces/performance-history-for-drives.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c783a8fb-cf36-41ad-90c6-0692a0540484
-platformId: a9909812-777b-0349-c46c-afc137a86552
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/storage-spaces/performance-history-for-drives.md
 ---
 
-# Performance history for drives | Microsoft Learn
+# Performance history for drives
 
 This sub-topic of [Performance history for Storage Spaces Direct](performance-history) describes in detail the performance history collected for drives. Performance history is available for every drive in the cluster storage subsystem, regardless of bus or media type. However, it is not available for OS boot drives.
 

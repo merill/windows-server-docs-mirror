@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Upgrade a Storage Spaces Direct cluster | Microsoft Learn
+description: Upgrade your Storage Spaces Direct cluster efficiently. Review supported upgrade methods, prerequisites, and how to keep your workloads running.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/storage-spaces/upgrade-storage-spaces-direct
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 24fd54bc-b45c-57a6-4533-78ffbf09a1aa
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage-spaces
 ms.update-cycle: 1095-days
-description: Upgrade your Storage Spaces Direct cluster efficiently. Review supported upgrade methods, prerequisites, and how to keep your workloads running.
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-06-27T00:00:00.0000000Z
+ms.date: 2025-06-27T00:00:00Z
 ms.topic: upgrade-and-migration-article
-locale: en-us
 document_id: 6601b75e-d22b-fd18-9d01-22abd77ea29b
 document_version_independent_id: 49290480-8846-6dc1-a122-9a00686fbd26
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/storage-spaces/upgrade-storage-spaces-direct.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/storage-spaces/upgrade-storage-spaces-direct
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/storage-spaces/upgrade-storage-spaces-direct.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 24fd54bc-b45c-57a6-4533-78ffbf09a1aa
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/storage-spaces/upgrade-storage-spaces-direct.md
 ---
 
-# Upgrade a Storage Spaces Direct cluster | Microsoft Learn
+# Upgrade a Storage Spaces Direct cluster
 
 Upgrading a Storage Spaces Direct cluster to a newer version of Windows Server helps you take advantage of the latest features, security updates, and performance improvements. This article describes supported upgrade options for Storage Spaces Direct clusters running Windows Server 2016, including methods that minimize or eliminate virtual machine (VM) downtime. Learn about prerequisites, limitations, and step-by-step instructions for each upgrade approach, so you can choose the best method for your organization's needs.
 

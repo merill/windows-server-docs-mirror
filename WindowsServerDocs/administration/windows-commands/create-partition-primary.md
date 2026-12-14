@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: create partition primary | Microsoft Learn
+description: Reference article for the create partition primary command, which creates a primary partition on the basic disk with focus.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/create-partition-primary
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 851187ad-e6fe-2350-3c4d-d7deb514029c
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the create partition primary command, which creates a primary partition on the basic disk with focus.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2017-10-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2017-10-16T00:00:00Z
 document_id: 86c8ba93-ecd4-1f80-75d2-ce3f5c54a1cb
 document_version_independent_id: dea4484a-3957-47d5-c5d8-51847a8c52c1
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/create-partition-primary.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/create-partition-primary
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/create-partition-primary.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/97159432-14a9-4307-a469-d2f2c75f0e33
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/50565c62-5f6b-4687-be38-323113c72c2e
-platformId: 851187ad-e6fe-2350-3c4d-d7deb514029c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/create-partition-primary.md
 ---
 
-# create partition primary | Microsoft Learn
+# create partition primary
 
 Creates a primary partition on the basic disk with focus. After the partition has been created, the focus automatically shifts to the new partition.
 

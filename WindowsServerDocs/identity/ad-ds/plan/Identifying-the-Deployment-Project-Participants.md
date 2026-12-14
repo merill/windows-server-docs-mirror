@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Identifying the Deployment Project Participants | Microsoft Learn
+description: 'Learn more about: Identifying the Deployment Project Participants'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/identifying-the-deployment-project-participants
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: f8052d0b-4271-baa0-8463-18ec47a76def
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: 'Learn more about: Identifying the Deployment Project Participants'
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-05-12T00:00:00.0000000Z
+ms.date: 2025-05-12T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: f72de409-4d58-fb26-ea96-1a5ff8a7bbfe
 document_version_independent_id: 6614f268-b234-dae1-dc3c-c6d92d939a87
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/plan/Identifying-the-Deployment-Project-Participants.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/plan/identifying-the-deployment-project-participants
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/plan/Identifying-the-Deployment-Project-Participants.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: f8052d0b-4271-baa0-8463-18ec47a76def
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/plan/Identifying-the-Deployment-Project-Participants.md
 ---
 
-# Identifying the Deployment Project Participants | Microsoft Learn
+# Identifying the Deployment Project Participants
 
 The first step in establishing a deployment project for Active Directory Domain Service (AD DS) is to establish the design and deployment project teams that will be responsible for managing the design phase and deployment phase of the Active Directory project cycle. In addition, you must identify the individuals and groups who will be responsible for owning and maintaining the directory after the deployment is completed.
 

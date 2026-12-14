@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Certificate template concepts in Windows Server | Microsoft Learn
+description: This article describes certificate templates concepts for Active Directory Certificate Services in Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-cs/certificate-template-concepts
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: be8a4fa8-97e1-10e6-864c-75c04145dcde
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: This article describes certificate templates concepts for Active Directory Certificate Services in Windows Server.
 author: Orin-Thomas
 ms.topic: concept-article
 ms.author: orthomas
-ms.date: 2024-02-18T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-02-18T00:00:00Z
 document_id: f4a24c3e-066e-42b0-e9da-96063226f481
 document_version_independent_id: f4a24c3e-066e-42b0-e9da-96063226f481
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-cs/certificate-template-concepts.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-cs/certificate-template-concepts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-cs/certificate-template-concepts.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: be8a4fa8-97e1-10e6-864c-75c04145dcde
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-cs/certificate-template-concepts.md
 ---
 
-# Certificate template concepts in Windows Server | Microsoft Learn
+# Certificate template concepts in Windows Server
 
 Certificate templates can greatly simplify the task of administering an Active Directory Certificate Services (AD CS) certification authority (CA) by allowing an administrator to issue certificates preconfigured for selected tasks. The Certificate Templates snap-in allows an administrator to perform the following tasks:
 

@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Manage Cluster Shared Volumes | Microsoft Learn
+description: Learn how to manage Cluster Shared Volumes (CSVs) in a failover cluster in Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/failover-clustering/failover-cluster-manage-cluster-shared-volumes
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: e159faa7-36ae-0a10-e6c6-9b2ea3ba333c
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: failover-clustering
 ms.update-cycle: 1095-days
-description: Learn how to manage Cluster Shared Volumes (CSVs) in a failover cluster in Windows Server.
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-07-08T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-07-08T00:00:00Z
 document_id: 0dc76fdb-e714-2f10-1f47-351bc9ec3d5b
 document_version_independent_id: 0dc76fdb-e714-2f10-1f47-351bc9ec3d5b
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/failover-clustering/failover-cluster-manage-cluster-shared-volumes.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: failover-clustering/failover-cluster-manage-cluster-shared-volumes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/failover-clustering/failover-cluster-manage-cluster-shared-volumes.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: e159faa7-36ae-0a10-e6c6-9b2ea3ba333c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/failover-clustering/failover-cluster-manage-cluster-shared-volumes.md
 ---
 
-# Manage Cluster Shared Volumes | Microsoft Learn
+# Manage Cluster Shared Volumes
 
 Cluster Shared Volumes (CSVs) are a Windows Server and Azure Local feature that enables multiple nodes in a failover cluster to concurrently access the same NTFS or ReFS volume. This shared access is essential for high-availability workloads such as Hyper-V and Scale-Out File Server, allowing virtual machines and applications to move seamlessly between cluster nodes without requiring changes to drive letters or mount points. CSVs streamline storage management, enhance flexibility, and support continuous availability. You can manage CSVs using tools like Failover Cluster Manager and Windows PowerShell, which provide capabilities for adding disks, configuring caching, and performing backups.
 

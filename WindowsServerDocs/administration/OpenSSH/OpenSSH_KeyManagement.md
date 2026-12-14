@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Key-Based Authentication in OpenSSH for Windows | Microsoft Learn
+description: Find out about OpenSSH Server key-based authentication, generation, and deployment for Windows. See how to use built-in Windows tools or PowerShell to manage keys.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/openssh/openssh_keymanagement
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 11351d8c-c0df-14eb-8ed3-0f25b2ce360d
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: administration
 ms.update-cycle: 1095-days
-description: Find out about OpenSSH Server key-based authentication, generation, and deployment for Windows. See how to use built-in Windows tools or PowerShell to manage keys.
-ms.date: 2025-10-03T00:00:00.0000000Z
+ms.date: 2025-10-03T00:00:00Z
 ms.topic: concept-article
 ms.author: roharwoo
 author: robinharwood
-locale: en-us
 document_id: 4c89b7b3-c05f-b517-6109-04e6a97195c3
 document_version_independent_id: 1e4b742e-d999-2c1e-a396-dc149f7ac76b
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/OpenSSH/OpenSSH_KeyManagement.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/openssh/openssh_keymanagement
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/OpenSSH/OpenSSH_KeyManagement.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 11351d8c-c0df-14eb-8ed3-0f25b2ce360d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/OpenSSH/OpenSSH_KeyManagement.md
 ---
 
-# Key-Based Authentication in OpenSSH for Windows | Microsoft Learn
+# Key-Based Authentication in OpenSSH for Windows
 
 Most authentication in Windows environments is done with a username/password pair, which works well for systems that share a common domain. When you work across domains, such as between on-premises and cloud-hosted systems, this type of authentication becomes vulnerable to brute force intrusions.
 

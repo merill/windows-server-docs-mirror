@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Remote Desktop Services roles | Microsoft Learn
+description: Learn about the roles within a Remote Desktop Services environment in Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/rds-roles
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 357b759b-f0cf-ed5d-fb61-b8a4bffc460d
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote-desktop-services
 ms.update-cycle: 1095-days
-description: Learn about the roles within a Remote Desktop Services environment in Windows Server.
 author: robinharwood
-ms.date: 2024-07-03T00:00:00.0000000Z
+ms.date: 2024-07-03T00:00:00Z
 ms.topic: concept-article
 ms.author: roharwoo
-locale: en-us
 document_id: a1bbff09-e56c-ee53-a7c2-0033db5b28df
 document_version_independent_id: d2cc7e14-e7a1-7e89-46ac-eed77bfb8298
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-desktop-services/rds-roles.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-desktop-services/rds-roles
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-desktop-services/rds-roles.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ddab3cd8-636f-4a91-896e-1c23f399a6bd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f409bb5d-e203-40c5-9d95-0ee717231beb
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: 357b759b-f0cf-ed5d-fb61-b8a4bffc460d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-desktop-services/rds-roles.md
 ---
 
-# Remote Desktop Services roles | Microsoft Learn
+# Remote Desktop Services roles
 
 This article describes the roles within a Remote Desktop Services environment.
 

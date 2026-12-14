@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Group Policy preferences in Windows | Microsoft Learn
+description: Group Policy Preferences allow administrators to configure, deploy, and manage user and computer settings in Active Directory with greater flexibility in Windows.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-preferences
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: d5e73884-0fc2-105a-b795-f792f5696d4d
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: Group Policy Preferences allow administrators to configure, deploy, and manage user and computer settings in Active Directory with greater flexibility in Windows.
 ms.topic: concept-article
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-06-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-06-16T00:00:00Z
 document_id: a00b9933-aab6-3208-1902-d9ee5f9cf6e4
 document_version_independent_id: a00b9933-aab6-3208-1902-d9ee5f9cf6e4
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/manage/group-policy/group-policy-preferences.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/manage/group-policy/group-policy-preferences
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/manage/group-policy/group-policy-preferences.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: d5e73884-0fc2-105a-b795-f792f5696d4d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/manage/group-policy/group-policy-preferences.md
 ---
 
-# Group Policy preferences in Windows | Microsoft Learn
+# Group Policy preferences in Windows
 
 Group Policy preferences enhance Group Policy by allowing administrators to configure additional settings beyond standard policy options. While both preferences and policy settings are stored in the Windows registry, policy settings take precedence and can override preferences when conflicts occur.
 

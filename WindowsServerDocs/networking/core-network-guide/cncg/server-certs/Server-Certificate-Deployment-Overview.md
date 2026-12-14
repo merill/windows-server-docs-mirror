@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Server Certificate Deployment Overview | Microsoft Learn
+description: Learn about the Server certificate deployment components and the deployment process.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/core-network-guide/cncg/server-certs/server-certificate-deployment-overview
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 2db8e160-7755-39cd-79b9-d215c1340ff0
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Learn about the Server certificate deployment components and the deployment process.
 ms.topic: concept-article
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2020-08-07T00:00:00.0000000Z
+ms.date: 2020-08-07T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: cca9f847-12d8-9a35-ac4f-a66206ea4268
 document_version_independent_id: c12b1de2-d8fe-3fc1-1818-a3ff6aad5bf8
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/core-network-guide/cncg/server-certs/Server-Certificate-Deployment-Overview.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/core-network-guide/cncg/server-certs/server-certificate-deployment-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/core-network-guide/cncg/server-certs/Server-Certificate-Deployment-Overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-platformId: 2db8e160-7755-39cd-79b9-d215c1340ff0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/core-network-guide/cncg/server-certs/Server-Certificate-Deployment-Overview.md
 ---
 
-# Server Certificate Deployment Overview | Microsoft Learn
+# Server Certificate Deployment Overview
 
 This topic contains the following sections.
 

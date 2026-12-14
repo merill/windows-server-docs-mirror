@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: What is System Insights? | Microsoft Learn
+description: Discover how System Insights uses predictive analytics in Windows Server to forecast and manage server resources.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/manage/system-insights/overview
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: a30f9435-0bf2-770a-f548-ab8f5c768a8c
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: manage
 ms.update-cycle: 1095-days
-description: Discover how System Insights uses predictive analytics in Windows Server to forecast and manage server resources.
 ms.topic: overview
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-06-02T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-06-02T00:00:00Z
 document_id: 36246389-e0ce-8632-4393-7b08912e94e2
 document_version_independent_id: 84388f36-9def-db80-39e4-d5430ea0823d
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/manage/system-insights/overview.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../administration/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage/system-insights/overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/manage/system-insights/overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: a30f9435-0bf2-770a-f548-ab8f5c768a8c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/manage/system-insights/overview.md
 ---
 
-# What is System Insights? | Microsoft Learn
+# What is System Insights?
 
 System Insights brings predictive analytics to Windows Server, enabling you to forecast and manage server resources proactively. By analyzing local system data with machine learning models, System Insights helps you anticipate potential issues and optimize resource usage—reducing the need for reactive troubleshooting. This overview explains how System Insights works, its key features, and how you can use it to improve server management.
 

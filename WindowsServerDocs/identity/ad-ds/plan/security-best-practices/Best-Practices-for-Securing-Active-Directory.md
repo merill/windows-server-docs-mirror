@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Best practices for securing Active Directory | Microsoft Learn
+description: Learn more about best practices for securing Active Directory.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/security-best-practices/best-practices-for-securing-active-directory
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 52deeaf9-5bbf-60f2-cc2d-7584616a52a2
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: Learn more about best practices for securing Active Directory.
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-05-21T00:00:00.0000000Z
+ms.date: 2025-05-21T00:00:00Z
 ms.topic: best-practice
-locale: en-us
 document_id: 2c1a07a2-6191-0e09-748d-c3f526e0ed00
 document_version_independent_id: 636f4465-11b0-5a12-2f12-0d05f6b05b86
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/plan/security-best-practices/Best-Practices-for-Securing-Active-Directory.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/plan/security-best-practices/best-practices-for-securing-active-directory
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/plan/security-best-practices/Best-Practices-for-Securing-Active-Directory.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-platformId: 52deeaf9-5bbf-60f2-cc2d-7584616a52a2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/plan/security-best-practices/Best-Practices-for-Securing-Active-Directory.md
 ---
 
-# Best practices for securing Active Directory | Microsoft Learn
+# Best practices for securing Active Directory
 
 Attacks against computing infrastructure have increased over the last decade in all parts of the world. We live in an age of cyber-warfare, cybercrime, and hacktivism. As a result, organizations of all sizes all over the world have had to deal with information leaks, theft of intellectual property (IP), denial-of-service (DDoS) attacks, or even destroyed infrastructure.
 

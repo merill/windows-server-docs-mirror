@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Understanding (the Lack of) Distributed File Locking in DFSR | Microsoft Learn
+description: This article discusses the absence of a multi-host distributed file locking mechanism within Windows, and specifically within folders replicated by DFSR.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/troubleshoot/understanding-the-lack-of-distributed-file-locking-in-dfsr
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: dab406cd-bfd0-954a-a5f2-bc3da9791f98
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: troubleshoot
 ms.update-cycle: 1095-days
-description: This article discusses the absence of a multi-host distributed file locking mechanism within Windows, and specifically within folders replicated by DFSR.
-ms.date: 2020-06-10T00:00:00.0000000Z
+ms.date: 2020-06-10T00:00:00Z
 author: robinharwood
 ms.author: roharwoo
 ms.topic: troubleshooting
-locale: en-us
 document_id: c321e85a-93bd-31d4-97ea-21596f73da6b
 document_version_independent_id: 75009676-6682-6746-2da2-eb97455e0b3b
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/troubleshoot/understanding-the-lack-of-distributed-file-locking-in-dfsr.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../storage/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: troubleshoot/understanding-the-lack-of-distributed-file-locking-in-dfsr
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/troubleshoot/understanding-the-lack-of-distributed-file-locking-in-dfsr.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: dab406cd-bfd0-954a-a5f2-bc3da9791f98
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/troubleshoot/understanding-the-lack-of-distributed-file-locking-in-dfsr.md
 ---
 
-# Understanding (the Lack of) Distributed File Locking in DFSR | Microsoft Learn
+# Understanding (the Lack of) Distributed File Locking in DFSR
 
 This article discusses the absence of a multi-host distributed file locking mechanism within Windows, and specifically within folders replicated by DFSR.
 

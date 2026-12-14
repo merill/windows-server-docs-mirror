@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Shielded VMs for tenants - Creating a template disk - optional | Microsoft Learn
+description: 'Learn more about: Shielded VMs for tenants - Creating a template disk (optional)'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/security/guarded-fabric-shielded-vm/guarded-fabric-tenant-creates-template-disk
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: e2062241-9441-776d-e921-90d38d70265e
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: 'Learn more about: Shielded VMs for tenants - Creating a template disk (optional)'
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2018-08-29T00:00:00.0000000Z
-locale: en-us
+ms.date: 2018-08-29T00:00:00Z
 document_id: 0cfe3d3d-048e-5e20-cf70-2c5ddc6841a1
 document_version_independent_id: df87c19a-a10b-50d4-6ca6-a36511e6e6c9
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/security/guarded-fabric-shielded-vm/guarded-fabric-tenant-creates-template-disk.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security/guarded-fabric-shielded-vm/guarded-fabric-tenant-creates-template-disk
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/security/guarded-fabric-shielded-vm/guarded-fabric-tenant-creates-template-disk.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-platformId: e2062241-9441-776d-e921-90d38d70265e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/security/guarded-fabric-shielded-vm/guarded-fabric-tenant-creates-template-disk.md
 ---
 
-# Shielded VMs for tenants - Creating a template disk - optional | Microsoft Learn
+# Shielded VMs for tenants - Creating a template disk - optional
 
 To create a new shielded VM, you will need to use a specially prepared, signed template disk. Metadata from signed template disks helps ensure that the disks are not modified after they have been created and allows you as a tenant to restrict which disks can be used to create your shielded VMs. One way to provide this disk is for you, the tenant, to create it, as described in this topic.
 

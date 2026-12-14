@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Group Policy Settings Used in Windows Authentication | Microsoft Learn
+description: Learn about the use and impact of Group Policy settings in the authentication process.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/security/windows-authentication/group-policy-settings-used-in-windows-authentication
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: bee1c047-15c9-8214-5ccf-71cfb739ec63
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: Learn about the use and impact of Group Policy settings in the authentication process.
 ms.topic: concept-article
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2016-10-12T00:00:00.0000000Z
-locale: en-us
+ms.date: 2016-10-12T00:00:00Z
 document_id: 3f96d923-5bcd-362e-a299-b4fe007e4e9c
 document_version_independent_id: 32b78435-776d-bb56-92ac-95559995b7a3
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/security/windows-authentication/group-policy-settings-used-in-windows-authentication.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security/windows-authentication/group-policy-settings-used-in-windows-authentication
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/security/windows-authentication/group-policy-settings-used-in-windows-authentication.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: bee1c047-15c9-8214-5ccf-71cfb739ec63
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/security/windows-authentication/group-policy-settings-used-in-windows-authentication.md
 ---
 
-# Group Policy Settings Used in Windows Authentication | Microsoft Learn
+# Group Policy Settings Used in Windows Authentication
 
 This reference topic for the IT professional describes the use and impact of Group Policy settings in the authentication process.
 

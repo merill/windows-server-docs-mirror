@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: NPS Templates | Microsoft Learn
+description: This topic provides an overview of Network Policy Server Templates in Windows Server 2016.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/technologies/nps/nps-templates
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 604b1eda-8b6b-fe56-d651-7c1d48ffadd7
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: This topic provides an overview of Network Policy Server Templates in Windows Server 2016.
 ms.topic: concept-article
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2020-08-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2020-08-07T00:00:00Z
 document_id: 329eda3a-bde5-b3b8-88f1-36a131a44982
 document_version_independent_id: f74762fe-1068-b734-5025-0e99faecd4a1
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/technologies/nps/nps-templates.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/technologies/nps/nps-templates
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/technologies/nps/nps-templates.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 604b1eda-8b6b-fe56-d651-7c1d48ffadd7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/technologies/nps/nps-templates.md
 ---
 
-# NPS Templates | Microsoft Learn
+# NPS Templates
 
 Network Policy Server (NPS) templates allow you to create configuration elements, such as Remote Authentication Dial-In User Service (RADIUS) clients or shared secrets, that you can reuse on the local NPS and export for use on other NPSs.
 

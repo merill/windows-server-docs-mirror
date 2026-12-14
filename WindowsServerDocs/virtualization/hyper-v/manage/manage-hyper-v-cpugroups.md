@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Virtual Machine Resource Controls | Microsoft Learn
+description: Using VM CPU Groups
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/manage/manage-hyper-v-cpugroups
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 9569ce92-100c-53b6-fe80-b5f45faf95c4
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: Using VM CPU Groups
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2018-06-18T00:00:00.0000000Z
+ms.date: 2018-06-18T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 0b2da0e5-56d2-7bfa-588e-7549a8be8520
 document_version_independent_id: fd43e60d-fff6-9935-5607-e098e3166d09
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/manage/manage-hyper-v-cpugroups.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/manage/manage-hyper-v-cpugroups
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/manage/manage-hyper-v-cpugroups.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 9569ce92-100c-53b6-fe80-b5f45faf95c4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/manage/manage-hyper-v-cpugroups.md
 ---
 
-# Virtual Machine Resource Controls | Microsoft Learn
+# Virtual Machine Resource Controls
 
 This article describes Hyper-V resource and isolation controls for virtual machines. These capabilities, which we'll refer to as Virtual Machine CPU Groups, or just "CPU groups", were introduced in Windows Server 2016. CPU groups allow Hyper-V administrators to better manage and allocate the host's CPU resources across guest virtual machines. Using CPU groups, Hyper-V administrators can:
 

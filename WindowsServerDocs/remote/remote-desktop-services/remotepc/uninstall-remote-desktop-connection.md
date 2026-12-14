@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Uninstall and Reinstall the Remote Desktop Connection App in Windows | Microsoft Learn
+description: Learn how to uninstall and reinstall the Remote Desktop Connection app in Windows 11. Follow step-by-step instructions to manage this built-in app.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/remotepc/uninstall-remote-desktop-connection
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: aaf5de3b-76d4-62e4-48cf-c97d56c86fa2
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote-desktop-services
 ms.update-cycle: 1095-days
-description: Learn how to uninstall and reinstall the Remote Desktop Connection app in Windows 11. Follow step-by-step instructions to manage this built-in app.
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-06-05T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-06-05T00:00:00Z
 document_id: 3189a29c-76b1-3dec-e9a9-34e98825f61d
 document_version_independent_id: 3189a29c-76b1-3dec-e9a9-34e98825f61d
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-desktop-services/remotepc/uninstall-remote-desktop-connection.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-desktop-services/remotepc/uninstall-remote-desktop-connection
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-desktop-services/remotepc/uninstall-remote-desktop-connection.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ddab3cd8-636f-4a91-896e-1c23f399a6bd
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f409bb5d-e203-40c5-9d95-0ee717231beb
-platformId: aaf5de3b-76d4-62e4-48cf-c97d56c86fa2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-desktop-services/remotepc/uninstall-remote-desktop-connection.md
 ---
 
-# Uninstall and Reinstall the Remote Desktop Connection App in Windows | Microsoft Learn
+# Uninstall and Reinstall the Remote Desktop Connection App in Windows
 
 Remote Desktop Connection is a built-in Windows app that allows you to connect remotely to other computers. Starting with Windows 11 version 23H2, you can uninstall this app if you no longer need it. This article provides step-by-step instructions on how to uninstall the Remote Desktop Connection app and how to reinstall it later if necessary.
 

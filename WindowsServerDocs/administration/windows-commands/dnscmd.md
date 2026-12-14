@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Dnscmd | Microsoft Learn
+description: Reference article for the dnscmd command, which is a command-line interface for managing DNS servers.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/dnscmd
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 309e56c8-38be-8fa7-ea0d-05a07c5c7051
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the dnscmd command, which is a command-line interface for managing DNS servers.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2024-03-21T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-03-21T00:00:00Z
 document_id: 708cd94f-5ac0-3d74-1e4d-3fb32c24d142
 document_version_independent_id: 747d7471-a27b-bb25-3d3d-4222fc48698e
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/dnscmd.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/dnscmd
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/dnscmd.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-platformId: 309e56c8-38be-8fa7-ea0d-05a07c5c7051
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/dnscmd.md
 ---
 
-# Dnscmd | Microsoft Learn
+# Dnscmd
 
 A command-line interface for managing DNS servers. This utility is useful in scripting batch files to help automate routine DNS management tasks, or to perform simple unattended setup and configuration of new DNS servers on your network.
 

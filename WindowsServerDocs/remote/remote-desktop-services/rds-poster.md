@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Remote Desktop Services - planning poster | Microsoft Learn
+description: Provides an overview of planning, deploying, and running Remote Desktop Services
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/rds-poster
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 24a0a196-0c9c-cc29-0556-17b3a73946ab
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote-desktop-services
 ms.update-cycle: 1095-days
-description: Provides an overview of planning, deploying, and running Remote Desktop Services
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2024-07-03T00:00:00.0000000Z
+ms.date: 2024-07-03T00:00:00Z
 ms.topic: overview
-locale: en-us
 document_id: 21a70fac-0bd9-f70c-09c6-c68480370a3a
 document_version_independent_id: 58b2beac-41ed-b3a9-be88-f91df5e2375e
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-desktop-services/rds-poster.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-desktop-services/rds-poster
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-desktop-services/rds-poster.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ddab3cd8-636f-4a91-896e-1c23f399a6bd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7814ca69-56be-4667-8a46-86327796c328
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f409bb5d-e203-40c5-9d95-0ee717231beb
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f15dfcd0-2664-48ba-bb88-f1f86eadbfd1
-platformId: 24a0a196-0c9c-cc29-0556-17b3a73946ab
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-desktop-services/rds-poster.md
 ---
 
-# Remote Desktop Services - planning poster | Microsoft Learn
+# Remote Desktop Services - planning poster
 
 ## Azure Virtual Desktop
 

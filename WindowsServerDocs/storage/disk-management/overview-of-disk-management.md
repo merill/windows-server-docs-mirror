@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Overview of Disk Management | Microsoft Learn
+description: Learn how to use the Disk Management system utility in Windows to initialize drives, extend volumes, shrink partitions, and change drive letters.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/disk-management/overview-of-disk-management
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 4cf82621-cdad-c345-898b-a8bde5cdbf6a
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: Learn how to use the Disk Management system utility in Windows to initialize drives, extend volumes, shrink partitions, and change drive letters.
-ms.date: 2025-06-24T00:00:00.0000000Z
+ms.date: 2025-06-24T00:00:00Z
 ms.topic: concept-article
 author: robinharwood
 ms.author: roharwoo
-locale: en-us
 document_id: 71f2f298-d7e1-02d4-029f-38a6fa6f440b
 document_version_independent_id: e69cb941-3ab6-8fdd-ff12-1f761eeb8241
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/disk-management/overview-of-disk-management.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/disk-management/overview-of-disk-management
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/disk-management/overview-of-disk-management.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 4cf82621-cdad-c345-898b-a8bde5cdbf6a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/disk-management/overview-of-disk-management.md
 ---
 
-# Overview of Disk Management | Microsoft Learn
+# Overview of Disk Management
 
 Disk Management is a system utility in Windows for advanced storage operations. You can use the utility to see information about each drive on your computer and all partitions in each drive. The utility shows partition details, including statistics and the amount of space allocated or used.
 

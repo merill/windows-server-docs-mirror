@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Manage Windows Virtual Machines with PowerShell Direct | Microsoft Learn
+description: Manage Windows Virtual Machines with PowerShell Direct.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/powershell-direct
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 0f1dd7bd-6a00-e3e7-e6a8-d3c3508ce3d2
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: Manage Windows Virtual Machines with PowerShell Direct.
 keywords: windows 10, hyper-v, powershell, integration services, integration components, automation, powershell direct
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2016-05-02T00:00:00.0000000Z
+ms.date: 2016-05-02T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: c5fb026b-031a-1e66-fa04-bcae30be4047
 document_version_independent_id: c5fb026b-031a-1e66-fa04-bcae30be4047
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/powershell-direct.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/powershell-direct
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/powershell-direct.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: 0f1dd7bd-6a00-e3e7-e6a8-d3c3508ce3d2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/powershell-direct.md
 ---
 
-# Manage Windows Virtual Machines with PowerShell Direct | Microsoft Learn
+# Manage Windows Virtual Machines with PowerShell Direct
 
 You can use PowerShell Direct to run arbitrary PowerShell in a Windows 10 or greater, or Windows Server 2016 or newer, virtual machine from your Hyper-V host. Use PowerShell Direct regardless of network configuration or remote management settings.
 

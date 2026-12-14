@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Delegate Management Permissions for DFS Namespaces | Microsoft Learn
+description: This article describes how to delegate management permissions for DFS namespaces, and which groups can execute namespace tasks by default
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/dfs-namespaces/delegate-management-permissions-for-dfs-namespaces
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 579704de-aa3c-2d43-3a2d-ba46cf365857
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: This article describes how to delegate management permissions for DFS namespaces, and which groups can execute namespace tasks by default
-ms.date: 2017-06-05T00:00:00.0000000Z
+ms.date: 2017-06-05T00:00:00Z
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-locale: en-us
 document_id: 0aff1e99-89dc-9b39-c5e4-14c7b4ff694f
 document_version_independent_id: 202bb8fd-880d-7f31-0513-f45ced734d43
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/dfs-namespaces/delegate-management-permissions-for-dfs-namespaces.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/dfs-namespaces/delegate-management-permissions-for-dfs-namespaces
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/dfs-namespaces/delegate-management-permissions-for-dfs-namespaces.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 579704de-aa3c-2d43-3a2d-ba46cf365857
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/dfs-namespaces/delegate-management-permissions-for-dfs-namespaces.md
 ---
 
-# Delegate Management Permissions for DFS Namespaces | Microsoft Learn
+# Delegate Management Permissions for DFS Namespaces
 
 The following table describes the groups that can perform basic namespace tasks by default, and the method for delegating the ability to perform these tasks:
 

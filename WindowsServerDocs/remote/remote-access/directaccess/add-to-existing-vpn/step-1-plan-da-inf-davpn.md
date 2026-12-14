@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Step 1 Plan DirectAccess Infrastructure | Microsoft Learn
+description: Learn how to perform planning for the infrastructure required for the DirectAccess deployment.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-access/directaccess/add-to-existing-vpn/step-1-plan-da-inf-davpn
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 3325493d-7ea3-dbec-0ff6-57c4b54912e6
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote
 ms.update-cycle: 1095-days
-description: Learn how to perform planning for the infrastructure required for the DirectAccess deployment.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2020-08-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2020-08-07T00:00:00Z
 document_id: 69388454-d577-ae7a-d5c8-493fb0f9c787
 document_version_independent_id: c41e2883-c42a-92e1-7fbf-2138c9d1902f
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-access/directaccess/add-to-existing-vpn/step-1-plan-da-inf-davpn.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-access/directaccess/add-to-existing-vpn/step-1-plan-da-inf-davpn
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-access/directaccess/add-to-existing-vpn/step-1-plan-da-inf-davpn.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 3325493d-7ea3-dbec-0ff6-57c4b54912e6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-access/directaccess/add-to-existing-vpn/step-1-plan-da-inf-davpn.md
 ---
 
-# Step 1 Plan DirectAccess Infrastructure | Microsoft Learn
+# Step 1 Plan DirectAccess Infrastructure
 
 The first step of planning for a basic Remote Access deployment on a single server is to perform planning for the infrastructure required for the deployment. This topic describes the infrastructure planning steps:
 

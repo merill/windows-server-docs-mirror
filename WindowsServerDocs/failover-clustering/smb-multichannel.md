@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Simplified SMB Multichannel and Multi-NIC Cluster Networks | Microsoft Learn
+description: Learn more about Simplified SMB Multichannel and Multi-NIC Cluster Networks.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/failover-clustering/smb-multichannel
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: c54fa0b1-0886-0549-e804-0983e13dcaf4
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: failover-clustering
 ms.update-cycle: 1095-days
-description: Learn more about Simplified SMB Multichannel and Multi-NIC Cluster Networks.
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-01-24T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-01-24T00:00:00Z
 document_id: 0afc2ef6-663a-92fb-a911-43337091e0c6
 document_version_independent_id: 62c36af9-5222-53b3-981d-97a3ccfdbb28
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/failover-clustering/smb-multichannel.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: failover-clustering/smb-multichannel
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/failover-clustering/smb-multichannel.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cbe4ca68-43ac-4375-aba5-5945a6394c20
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ced846cc-6a3c-4c8f-9dfb-3de0e90e2742
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: c54fa0b1-0886-0549-e804-0983e13dcaf4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/failover-clustering/smb-multichannel.md
 ---
 
-# Simplified SMB Multichannel and Multi-NIC Cluster Networks | Microsoft Learn
+# Simplified SMB Multichannel and Multi-NIC Cluster Networks
 
 Simplified SMB Multichannel and Multi-Network Interface Card (NIC) Cluster Networks is a feature that enables the use of multiple NICs on the same cluster network subnet, and automatically enables SMB Multichannel.
 

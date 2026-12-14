@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Best practices for running FreeBSD on Hyper-V | Microsoft Learn
+description: Provides recommendations for running FreeBSD on virtual machines
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/best-practices-for-running-freebsd-on-hyper-v
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 8a2e240c-132c-af3f-b321-15d6b371f4af
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: Provides recommendations for running FreeBSD on virtual machines
 ms.topic: best-practice
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2021-01-08T00:00:00.0000000Z
-locale: en-us
+ms.date: 2021-01-08T00:00:00Z
 document_id: 3478bff8-f57f-679a-192d-46faeab23015
 document_version_independent_id: e4c1b6a1-4a87-a524-ecf6-d3022fb4eaa1
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/Best-practices-for-running-FreeBSD-on-Hyper-V.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/best-practices-for-running-freebsd-on-hyper-v
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/Best-practices-for-running-FreeBSD-on-Hyper-V.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 8a2e240c-132c-af3f-b321-15d6b371f4af
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/Best-practices-for-running-FreeBSD-on-Hyper-V.md
 ---
 
-# Best practices for running FreeBSD on Hyper-V | Microsoft Learn
+# Best practices for running FreeBSD on Hyper-V
 
 This topic contains a list of recommendations for running FreeBSD as a guest operating system on a Hyper-V virtual machine.
 

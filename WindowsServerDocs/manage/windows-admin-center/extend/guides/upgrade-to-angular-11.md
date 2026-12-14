@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Upgrade Windows Admin Center extensions to Angular 11 | Microsoft Learn
+description: Guide on how to upgrade existing Windows Admin Center extensions to Angular 11
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/extend/guides/upgrade-to-angular-11
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: b5c920df-837f-0ce7-0edd-974e144524e0
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-admin-center
 ms.update-cycle: 365-days
 feedback_product_url: https://aka.ms/wacfeedback
-description: Guide on how to upgrade existing Windows Admin Center extensions to Angular 11
 ms.topic: upgrade-and-migration-article
 author: davannaw-msft
 ms.author: dawhite
-ms.date: 2021-11-01T00:00:00.0000000Z
-locale: en-us
+ms.date: 2021-11-01T00:00:00Z
 document_id: 7e45815d-18e6-e5c0-7eb6-621b8eb4d82a
 document_version_independent_id: 7e45815d-18e6-e5c0-7eb6-621b8eb4d82a
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/manage/windows-admin-center/extend/guides/upgrade-to-angular-11.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage/windows-admin-center/extend/guides/upgrade-to-angular-11
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/manage/windows-admin-center/extend/guides/upgrade-to-angular-11.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: b5c920df-837f-0ce7-0edd-974e144524e0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/manage/windows-admin-center/extend/guides/upgrade-to-angular-11.md
 ---
 
-# Upgrade Windows Admin Center extensions to Angular 11 | Microsoft Learn
+# Upgrade Windows Admin Center extensions to Angular 11
 
 Windows Admin Center is upgrading to Angular 11.0! This upgrade brings in the latest in features, security, and performance, and we're excited to have it available for you. So far, the shell of Windows Admin Center has been upgraded and it is your turn to update your extensions. Follow the steps in this document to get your extension updated.
 

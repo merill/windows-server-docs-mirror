@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Virtual network peering | Microsoft Learn
+description: 'Learn more about: Virtual network peering'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/sdn/vnet-peering/sdn-vnet-peering
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 907dba19-2d12-ce6d-fa8d-fd8f6717b02c
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: sdn
 ms.update-cycle: 1095-days
-description: 'Learn more about: Virtual network peering'
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2021-11-04T00:00:00.0000000Z
-locale: en-us
+ms.date: 2021-11-04T00:00:00Z
 document_id: b4d9e1bc-c889-255c-6d4b-0178a18b2509
 document_version_independent_id: 900d1a40-60ce-7225-64a9-11fd2d5e42c2
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/sdn/vnet-peering/sdn-vnet-peering.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/sdn/vnet-peering/sdn-vnet-peering
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/sdn/vnet-peering/sdn-vnet-peering.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/20ed8455-bc18-4537-87a4-83784e7b2a39
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9a7f703b-30bb-4d62-9eb4-97213f571849
-platformId: 907dba19-2d12-ce6d-fa8d-fd8f6717b02c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/sdn/vnet-peering/sdn-vnet-peering.md
 ---
 
-# Virtual network peering | Microsoft Learn
+# Virtual network peering
 
 Virtual network peering lets you connect two virtual networks seamlessly. Once peered, for connectivity purposes, the virtual networks appear as one.
 

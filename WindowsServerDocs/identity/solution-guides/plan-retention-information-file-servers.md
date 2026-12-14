@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Plan for retention of information on file servers | Microsoft Learn
+description: Plan how you can retain information on file servers.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/solution-guides/plan-retention-information-file-servers
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: b4cfd5b4-67ed-a692-665b-ca2c6f8d07b7
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: Plan how you can retain information on file servers.
 ms.topic: concept-article
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2022-04-01T00:00:00.0000000Z
-locale: en-us
+ms.date: 2022-04-01T00:00:00Z
 document_id: 32264732-660e-1779-9984-0fd38399fa7c
 document_version_independent_id: 32264732-660e-1779-9984-0fd38399fa7c
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/solution-guides/plan-retention-information-file-servers.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/solution-guides/plan-retention-information-file-servers
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/solution-guides/plan-retention-information-file-servers.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-platformId: b4cfd5b4-67ed-a692-665b-ca2c6f8d07b7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/solution-guides/plan-retention-information-file-servers.md
 ---
 
-# Plan for retention of information on file servers | Microsoft Learn
+# Plan for retention of information on file servers
 
 A data retention policy is important for any organization. You can use the following information to plan how you retain information in your organization.
 

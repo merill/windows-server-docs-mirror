@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: 'Submit certificate requests to AD CS using a PKCS #10 or PKCS #7 file in Windows Server | Microsoft Learn'
+description: 'Learn how to submit a certificate in CA Web Enrollment role service by using a PKCS #10 file or a PKCS #7 file in Windows Server'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-cs/submit-pkcs-certificate-request
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: ce6772ca-957d-d54a-6118-f590ab419069
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: 'Learn how to submit a certificate in CA Web Enrollment role service by using a PKCS #10 file or a PKCS #7 file in Windows Server'
 author: robinharwood
 ms.author: roharwoo
 ms.topic: how-to
-ms.date: 2023-09-09T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-09-09T00:00:00Z
 document_id: 14255e43-1554-27fb-46f9-991c1e149935
 document_version_independent_id: 14255e43-1554-27fb-46f9-991c1e149935
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-cs/submit-pkcs-certificate-request.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-cs/submit-pkcs-certificate-request
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-cs/submit-pkcs-certificate-request.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: ce6772ca-957d-d54a-6118-f590ab419069
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-cs/submit-pkcs-certificate-request.md
 ---
 
-# Submit certificate requests to AD CS using a PKCS #10 or PKCS #7 file in Windows Server | Microsoft Learn
+# Submit certificate requests to AD CS using a PKCS #10 or PKCS #7 file in Windows Server
 
 This article shows you how to submit a certificate in Certification Authority (CA) Web Enrollment role service by using a PKCS #10 file or a PKCS #7 file. The CA Web Enrollment role service provides a set of web pages that allow interaction with the Certification Authority role service. For more information about the CA Web Enrollment role service, see [Certification Authority Web Enrollment Guidance](certification-authority-role).
 

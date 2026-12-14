@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: KMS activation known issues | Microsoft Learn
+description: Describes common issues that may occur during the KMS activation process, and provides resolutions and guidance
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/get-started/activation-troubleshoot-kms-issues
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 108c58bb-dcfe-3388-5472-90d0571f19f1
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: getting-started
 ms.update-cycle: 365-days
-description: Describes common issues that may occur during the KMS activation process, and provides resolutions and guidance
 ms.topic: troubleshooting
-ms.date: 2019-10-03T00:00:00.0000000Z
+ms.date: 2019-10-03T00:00:00Z
 author: robinharwood
 ms.author: roharwoo
-locale: en-us
 document_id: de139c03-aab6-8215-ff68-68a524cc6c3c
 document_version_independent_id: 8213e624-17f0-e5ea-5c2c-52a9c5f6f69a
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/get-started/activation-troubleshoot-kms-issues.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: get-started/activation-troubleshoot-kms-issues
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/get-started/activation-troubleshoot-kms-issues.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-platformId: 108c58bb-dcfe-3388-5472-90d0571f19f1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/get-started/activation-troubleshoot-kms-issues.md
 ---
 
-# KMS activation known issues | Microsoft Learn
+# KMS activation known issues
 
 [**Try our Virtual Agent**](https://vsa.services.microsoft.com/v1.0/?partnerId=7d74cf73-5217-4008-833f-87a1a278f2cb&amp;flowId=DMC&amp;initialQuery=31806237) - It can help you quickly identify and fix common issues related to KMS and MAK activation
 

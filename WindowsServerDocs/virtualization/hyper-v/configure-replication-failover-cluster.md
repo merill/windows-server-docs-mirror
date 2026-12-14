@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Enable Hyper-V Replica on a failover cluster | Microsoft Learn
+description: Learn how to configure replication for virtual machines going to Hyper-V hosts in a failover cluster using Hyper-V Replica.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/configure-replication-failover-cluster
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: f7001fcf-6c14-74a5-b754-4e213911b13b
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: Learn how to configure replication for virtual machines going to Hyper-V hosts in a failover cluster using Hyper-V Replica.
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2026-04-28T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-04-28T00:00:00Z
 document_id: 1eec9c6c-50db-84cd-47b1-9043c455fc0e
 document_version_independent_id: 1eec9c6c-50db-84cd-47b1-9043c455fc0e
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/configure-replication-failover-cluster.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/configure-replication-failover-cluster
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/configure-replication-failover-cluster.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-platformId: f7001fcf-6c14-74a5-b754-4e213911b13b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/configure-replication-failover-cluster.md
 ---
 
-# Enable Hyper-V Replica on a failover cluster | Microsoft Learn
+# Enable Hyper-V Replica on a failover cluster
 
 Hyper-V Replica helps you protect your workloads by replicating virtual machines (VMs) between Hyper-V hosts running Windows Server. This article explains how to enable Hyper-V Replica on a failover cluster by using Windows Admin Center - Virtualization mode, Failover Cluster Manager, or PowerShell.
 

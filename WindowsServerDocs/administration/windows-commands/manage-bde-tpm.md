@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: manage-bde tpm | Microsoft Learn
+description: Reference article for the manage-bde tpm command, which configures the computer's Trusted Platform Module (TPM).
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/manage-bde-tpm
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: c084d292-538c-4615-5ff2-3f953947cf82
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the manage-bde tpm command, which configures the computer's Trusted Platform Module (TPM).
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2023-08-29T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-08-29T00:00:00Z
 document_id: c00fc666-2988-82e3-9391-b39dfab356ff
 document_version_independent_id: 6f6452e7-9bad-4c4b-3d43-f3964327e60f
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/manage-bde-tpm.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/manage-bde-tpm
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/manage-bde-tpm.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: c084d292-538c-4615-5ff2-3f953947cf82
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/manage-bde-tpm.md
 ---
 
-# manage-bde tpm | Microsoft Learn
+# manage-bde tpm
 
 Configures the computer's Trusted Platform Module (TPM).
 

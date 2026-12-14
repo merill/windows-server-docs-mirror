@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: What is DHCP Server in Windows Server? | Microsoft Learn
+description: Discover how Windows Server DHCP simplifies automated IP management, reduces configuration errors, and enhances network efficiency with this powerful protocol.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/technologies/dhcp/dhcp-top
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 716581bb-06f2-a35d-619f-4c420945456b
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Discover how Windows Server DHCP simplifies automated IP management, reduces configuration errors, and enhances network efficiency with this powerful protocol.
 ms.topic: overview
 ms.author: roharwoo
 author: robinharwood
 ai-usage: ai-assisted
-ms.date: 2025-05-13T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-05-13T00:00:00Z
 document_id: 954e0962-fc03-814d-8033-138701993466
 document_version_independent_id: 6fb6878d-af07-918f-7fe0-c796e44fa8a4
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/technologies/dhcp/dhcp-top.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/technologies/dhcp/dhcp-top
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/technologies/dhcp/dhcp-top.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-platformId: 716581bb-06f2-a35d-619f-4c420945456b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/technologies/dhcp/dhcp-top.md
 ---
 
-# What is DHCP Server in Windows Server? | Microsoft Learn
+# What is DHCP Server in Windows Server?
 
 Dynamic Host Configuration Protocol (DHCP) Server in Windows Server automates the assignment and management of IP addresses and related network configurations. By centralizing these tasks, DHCP Server reduces manual effort, minimizes errors, and ensures efficient use of IP address resources across your network.
 

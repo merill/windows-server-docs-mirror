@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Netdom remove | Microsoft Learn
+description: Netdom remove is a command-line utility that removes a workstation or server from a domain in Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netdom-remove
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: eed35459-316e-a303-e15c-c8771cbfedbd
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Netdom remove is a command-line utility that removes a workstation or server from a domain in Windows Server.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-06-09T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-06-09T00:00:00Z
 document_id: 43d746e8-5696-606f-a6e0-907516f2c57e
 document_version_independent_id: 43d746e8-5696-606f-a6e0-907516f2c57e
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/netdom-remove.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/netdom-remove
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/netdom-remove.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: eed35459-316e-a303-e15c-c8771cbfedbd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/netdom-remove.md
 ---
 
-# Netdom remove | Microsoft Learn
+# Netdom remove
 
 The `netdom remove` command removes a workstation or server from a domain. It's available if you have the Active Directory Domain Services (AD DS) server role installed. It's also available if you install the AD DS tools that are part of the Remote Server Administration Tools (RSAT). For more information, see [How to Administer Microsoft Windows Client and Server Computers Locally and Remotely](/en-us/previous-versions/windows/it-pro/windows-server-2008-R2-and-2008/ee649281%28v=ws.10%29).
 

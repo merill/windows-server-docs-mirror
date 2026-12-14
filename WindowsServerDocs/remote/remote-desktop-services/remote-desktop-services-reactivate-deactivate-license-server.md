@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Reactivate or deactivate the Remote Desktop Services license server | Microsoft Learn
+description: Reactivate or deactivate the Remote Desktop Services license server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/remote-desktop-services-reactivate-deactivate-license-server
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 46ba9dee-7587-294b-75c1-ceb691016a54
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote-desktop-services
 ms.update-cycle: 1095-days
-description: Reactivate or deactivate the Remote Desktop Services license server.
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2024-07-03T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-07-03T00:00:00Z
 document_id: 83ac3668-f2ed-5297-9185-bbc0da60dd82
 document_version_independent_id: 83ac3668-f2ed-5297-9185-bbc0da60dd82
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-desktop-services/remote-desktop-services-reactivate-deactivate-license-server.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-desktop-services/remote-desktop-services-reactivate-deactivate-license-server
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-desktop-services/remote-desktop-services-reactivate-deactivate-license-server.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ddab3cd8-636f-4a91-896e-1c23f399a6bd
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f409bb5d-e203-40c5-9d95-0ee717231beb
-platformId: 46ba9dee-7587-294b-75c1-ceb691016a54
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-desktop-services/remote-desktop-services-reactivate-deactivate-license-server.md
 ---
 
-# Reactivate or deactivate the Remote Desktop Services license server | Microsoft Learn
+# Reactivate or deactivate the Remote Desktop Services license server
 
 In this article learn how-to reactivate or deactivate a Remote Desktop Services license server automatically over the internet, using a web browser, or by telephone.
 

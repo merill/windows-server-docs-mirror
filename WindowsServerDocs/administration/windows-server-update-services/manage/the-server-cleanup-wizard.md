@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Server Cleanup wizard | Microsoft Learn
+description: Windows Server Update Service (WSUS) article - How to use the Server Cleanup wizard to manage disk space.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-server-update-services/manage/the-server-cleanup-wizard
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 9990c34c-20f6-9149-46f1-114d7920be6b
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: wsus
 ms.update-cycle: 1095-days
-description: Windows Server Update Service (WSUS) article - How to use the Server Cleanup wizard to manage disk space.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2023-05-10T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-05-10T00:00:00Z
 document_id: 2e9e9c15-b10c-4a86-e02f-2292f3755f48
 document_version_independent_id: f343b9a3-b7ef-dd1c-158b-a2a112b16fd2
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-server-update-services/manage/the-server-cleanup-wizard.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-server-update-services/manage/the-server-cleanup-wizard
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-server-update-services/manage/the-server-cleanup-wizard.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 9990c34c-20f6-9149-46f1-114d7920be6b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-server-update-services/manage/the-server-cleanup-wizard.md
 ---
 
-# Server Cleanup wizard | Microsoft Learn
+# Server Cleanup wizard
 
 Applies to: Windows Server 2022, Windows Server 2019, Windows Server 2016, Windows Server 2012 R2, Windows Server 2012
 

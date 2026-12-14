@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Configure AIA and Path Validation in AD CS - Windows Server | Microsoft Learn
+description: Configure AIA issuer-certificate retrieval and validate certificate-path and revocation endpoints on Windows Server 2025.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-cs/configure-certificate-path-validation-revocation-policy
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: abdd39c1-555b-cdf3-d1a8-d712279d9e22
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: Configure AIA issuer-certificate retrieval and validate certificate-path and revocation endpoints on Windows Server 2025.
 author: Orin-Thomas
 ms.author: orthomas
 ms.topic: how-to
-ms.date: 2026-08-17T00:00:00.0000000Z
+ms.date: 2026-08-17T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 1157eb69-7c35-cca2-becb-a962a4ea1bed
 document_version_independent_id: 1157eb69-7c35-cca2-becb-a962a4ea1bed
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-cs/configure-certificate-path-validation-revocation-policy.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-cs/configure-certificate-path-validation-revocation-policy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-cs/configure-certificate-path-validation-revocation-policy.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a23d1459-ff4f-4288-9c98-4f3aadd3dfc9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d5608e6c-9521-4a4c-8ca0-7a000d2f4bfd
-platformId: abdd39c1-555b-cdf3-d1a8-d712279d9e22
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-cs/configure-certificate-path-validation-revocation-policy.md
 ---
 
-# Configure AIA and Path Validation in AD CS - Windows Server | Microsoft Learn
+# Configure AIA and Path Validation in AD CS - Windows Server
 
 Certificate path validation is the process a Windows client uses to build and verify a certificate's chain of trust. This process includes locating the issuing certification authority (CA) certificate and checking whether the certificate is revoked. When a client can't reach the endpoints that supply this information, certificate-dependent connections can fail, or a client might accept a certificate that it should reject.
 

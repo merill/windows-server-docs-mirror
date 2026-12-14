@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: What is Nested Virtualization for Hyper-V? | Microsoft Learn
+description: Nested virtualization in Hyper-V lets you run Hyper-V inside a VM. Learn how it works, supported scenarios, and when to use it in your environment.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/nested-virtualization
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: f9aa7868-f03e-0c2e-3726-5e0b8f6f2077
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: Nested virtualization in Hyper-V lets you run Hyper-V inside a VM. Learn how it works, supported scenarios, and when to use it in your environment.
 author: robinharwood
 ms.author: roharwoo
 ms.topic: concept-article
-ms.date: 2025-06-10T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-06-10T00:00:00Z
 document_id: dbeb6f36-6435-e79b-4c53-032dfc6e5989
 document_version_independent_id: dbeb6f36-6435-e79b-4c53-032dfc6e5989
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/nested-virtualization.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/nested-virtualization
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/nested-virtualization.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-platformId: f9aa7868-f03e-0c2e-3726-5e0b8f6f2077
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/nested-virtualization.md
 ---
 
-# What is Nested Virtualization for Hyper-V? | Microsoft Learn
+# What is Nested Virtualization for Hyper-V?
 
 Nested virtualization is a feature that lets you run Hyper-V inside a Hyper-V virtual machine (VM). This article explains how nested virtualization works, its benefits, and when to use it in your environment. For example, nested virtualization can be useful for:
 

@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: RAS Gateway High Availability | Microsoft Learn
+description: You can use this topic to learn about high availability configurations for the RAS Multitenant Gateway for Software Defined Networking (SDN) in Windows Server 2019 and 2016.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/sdn/technologies/network-function-virtualization/ras-gateway-high-availability
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 5ddcc0fe-4acd-258d-499d-1989500fd0be
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: sdn
 ms.update-cycle: 1095-days
-description: You can use this topic to learn about high availability configurations for the RAS Multitenant Gateway for Software Defined Networking (SDN) in Windows Server 2019 and 2016.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2021-10-28T00:00:00.0000000Z
+ms.date: 2021-10-28T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 3075b1ac-fb9f-a645-7519-db5ae62e1d62
 document_version_independent_id: d0f546bc-93a6-ff5b-251e-14c8e43d14dc
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/sdn/technologies/network-function-virtualization/RAS-Gateway-High-Availability.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/sdn/technologies/network-function-virtualization/ras-gateway-high-availability
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/sdn/technologies/network-function-virtualization/RAS-Gateway-High-Availability.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/486161dc-fa28-4625-9b1c-1a21d690bc8d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5dd28c86-729c-4723-ab5a-57e26fcec2a8
-platformId: 5ddcc0fe-4acd-258d-499d-1989500fd0be
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/sdn/technologies/network-function-virtualization/RAS-Gateway-High-Availability.md
 ---
 
-# RAS Gateway High Availability | Microsoft Learn
+# RAS Gateway High Availability
 
 You can use this topic to learn about high availability configurations for the RAS Multitenant Gateway for Software Defined Networking (SDN).
 

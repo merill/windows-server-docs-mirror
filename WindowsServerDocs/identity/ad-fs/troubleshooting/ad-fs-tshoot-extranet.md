@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: AD FS Troubleshooting - Users Can't Sign in by Using AD FS from an External Network | Microsoft Learn
+description: Learn how to troubleshoot various aspects of Active Directory Federation Services (AD FS) sign-in from an extranet.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/troubleshooting/ad-fs-tshoot-extranet
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 234c4bbd-d411-800a-4d78-a5d95892d84d
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,34 +14,26 @@ ms.subservice: ad-fs
 ms.update-cycle: 1095-days
 ms.author: justinha
 author: Justinha
-description: Learn how to troubleshoot various aspects of Active Directory Federation Services (AD FS) sign-in from an extranet.
-ms.date: 2024-10-14T00:00:00.0000000Z
+ms.date: 2024-10-14T00:00:00Z
 ms.topic: troubleshooting-general
-locale: en-us
 document_id: 3b57eb77-e998-c22a-5c72-9eae6f8fca22
 document_version_independent_id: 3b57eb77-e998-c22a-5c72-9eae6f8fca22
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-fs/troubleshooting/ad-fs-tshoot-extranet.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-fs/troubleshooting/ad-fs-tshoot-extranet
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-fs/troubleshooting/ad-fs-tshoot-extranet.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 234c4bbd-d411-800a-4d78-a5d95892d84d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-fs/troubleshooting/ad-fs-tshoot-extranet.md
 ---
 
-# AD FS Troubleshooting - Users Can't Sign in by Using AD FS from an External Network | Microsoft Learn
+# AD FS Troubleshooting - Users Can't Sign in by Using AD FS from an External Network
 
 This article helps to resolve sign-in issues with Active Directory Federation Services (AD FS) from an external network. Use this article if users can't authenticate by using AD FS from an outside corporate network.
 
@@ -103,7 +98,7 @@ Sign in to the primary AD FS server to see if there are any issues with bindings
 ```powershell
 param
 (
-  [switch]$syncproxytrustcerts = $TRUE
+  [switch]$syncproxytrustcerts = $TRUE
 )
 function checkhttpsyscertbindings()
 {
@@ -114,38 +109,38 @@ $i = 1
 $certbindingissuedetected = $FALSE
 while($i -lt $httpsslcertoutput.count)
 {
-        $ipport = $FALSE
-        $hostnameport = $FALSE
-        if ( ( $httpsslcertoutput[$i] -match "IP:port" ) ) { $ipport = $TRUE }
-        elseif ( ( $httpsslcertoutput[$i] -match "Hostname:port" ) ) { $hostnameport = $TRUE }
-        # Check for IP specific certificate bindings
-        if ( ( $ipport -eq $TRUE ) )
-        {
-            $httpsslcertoutput[$i]
-            $ipbindingparsed = $httpsslcertoutput[$i].split(":")
-            if ( ( $ipbindingparsed[2].trim() -ne "0.0.0.0" ) -and ( $ipbindingparsed[3].trim() -eq "443") )
-            {
-                $warning = "There's an IP specific binding on IP " + $ipbindingparsed[2].trim() + " which may conflict with the AD FS port 443 cert binding." | Write-Warning
-                $certbindingissuedetected = $TRUE
-            }
-           
-            $i = $i + 14
-            continue
-        }
-        # check that CTL Store is set for ADFS service binding
-        elseif ( $hostnameport -eq $TRUE )
-        {
-            $httpsslcertoutput[$i]
-            $ipbindingparsed = $httpsslcertoutput[$i].split(":")
-            if ( ( $ipbindingparsed[2].trim() -eq $adfsservicefqdn ) -and ( $ipbindingparsed[3].trim() -eq "443") -and ( $httpsslcertoutput[$i+10].split(":")[1].trim() -ne "AdfsTrustedDevices" ) )
-            {
-                Write-Warning "ADFS Service binding doesn't have CTL Store Name set to AdfsTrustedDevices"
-                $certbindingissuedetected = $TRUE
-            }
-        $i = $i + 14
-        continue
-        }
-    $i++
+        $ipport = $FALSE
+        $hostnameport = $FALSE
+        if ( ( $httpsslcertoutput[$i] -match "IP:port" ) ) { $ipport = $TRUE }
+        elseif ( ( $httpsslcertoutput[$i] -match "Hostname:port" ) ) { $hostnameport = $TRUE }
+        # Check for IP specific certificate bindings
+        if ( ( $ipport -eq $TRUE ) )
+        {
+            $httpsslcertoutput[$i]
+            $ipbindingparsed = $httpsslcertoutput[$i].split(":")
+            if ( ( $ipbindingparsed[2].trim() -ne "0.0.0.0" ) -and ( $ipbindingparsed[3].trim() -eq "443") )
+            {
+                $warning = "There's an IP specific binding on IP " + $ipbindingparsed[2].trim() + " which may conflict with the AD FS port 443 cert binding." | Write-Warning
+                $certbindingissuedetected = $TRUE
+            }
+           
+            $i = $i + 14
+            continue
+        }
+        # check that CTL Store is set for ADFS service binding
+        elseif ( $hostnameport -eq $TRUE )
+        {
+            $httpsslcertoutput[$i]
+            $ipbindingparsed = $httpsslcertoutput[$i].split(":")
+            if ( ( $ipbindingparsed[2].trim() -eq $adfsservicefqdn ) -and ( $ipbindingparsed[3].trim() -eq "443") -and ( $httpsslcertoutput[$i+10].split(":")[1].trim() -ne "AdfsTrustedDevices" ) )
+            {
+                Write-Warning "ADFS Service binding doesn't have CTL Store Name set to AdfsTrustedDevices"
+                $certbindingissuedetected = $TRUE
+            }
+        $i = $i + 14
+        continue
+        }
+    $i++
 }
 if ( $certbindingissuedetected -eq $FALSE ) { Write-Host "Check Passed: No certificate binding issues detected" }
 }
@@ -157,70 +152,70 @@ Write-Host; Write-Host "2 Checking AdfsTrustedDevices cert store for nonself sig
 $certlist = Get-Childitem cert:\LocalMachine\AdfsTrustedDevices -recurse | Where-Object {$_.Issuer -ne $_.Subject}
 if ( $certlist.count -gt 0 )
 {
-    Write-Warning "The following nonself signed certificates are present in the AdfsTrustedDevices store and should be removed"
-    $certlist | Format-List Subject
+    Write-Warning "The following nonself signed certificates are present in the AdfsTrustedDevices store and should be removed"
+    $certlist | Format-List Subject
 }
 else { Write-Host "Check Passed: No nonself signed certs present in AdfsTrustedDevices cert store" }
 }
 
 function checkproxytrustcerts
 {
-    param ([bool]$repair=$FALSE)
-    Write-Host; Write-Host("3 Checking AdfsTrustedDevices cert store is in sync with ADFS Proxy Trust config")
-    $doc = new-object Xml
-    $doc.Load("$env:windir\ADFS\Microsoft.IdentityServer.Servicehost.exe.config")
-    $connString = $doc.configuration.'microsoft.identityServer.service'.policystore.connectionString
-    $command = "Select ServiceSettingsData from [IdentityServerPolicy].[ServiceSettings]"
-    $cli = new-object System.Data.SqlClient.SqlConnection
-    $cli.ConnectionString = $connString
-    $cmd = new-object System.Data.SqlClient.SqlCommand
-    $cmd.CommandText = $command
-    $cmd.Connection = $cli
-    $cli.Open()
-    $configString = $cmd.ExecuteScalar()
-    $configXml = new-object XML
-    $configXml.LoadXml($configString)
-    $rawCerts = $configXml.ServiceSettingsData.SecurityTokenService.ProxyTrustConfiguration._subjectNameIndex.KeyValueOfstringArrayOfX509Certificate29zVOn6VQ.Value.X509Certificate2
-    #$ctl = dir cert:\LocalMachine\ADFSTrustedDevices
-    $store = new-object System.Security.Cryptography.X509Certificates.X509Store("ADFSTrustedDevices","LocalMachine")
-    $store.open("MaxAllowed")
-    $atLeastOneMismatch = $FALSE
-    $badCerts = @()
-    foreach($rawCert in $rawCerts)
-    {   
-        $rawCertBytes = [System.Convert]::FromBase64String($rawCert.RawData.'#text')
-        $cert=New-Object System.Security.Cryptography.X509Certificates.X509Certificate2(,$rawCertBytes)
-        $now = Get-Date
-        if ( ($cert.NotBefore -lt $now) -and ($cert.NotAfter -gt $now))
-        {
-            $certThumbprint = $cert.Thumbprint
-         $certSubject = $cert.Subject
-         $ctlMatch = dir cert:\localmachine\ADFSTrustedDevices\$certThumbprint -ErrorAction SilentlyContinue
-         if ($ctlMatch -eq $null)
-         {
-       $atLeastOneMismatch = $TRUE
-          Write-Warning "This cert isn't in the CTL: $certThumbprint – $certSubject"
-   
-       if ($repair -eq $TRUE)
-       {
-        write-Warning "Attempting to repair"
-        $store.Add($cert)
-        Write-Warning "Repair successful"
-       }
-                else
-                {
-                    Write-Warning ("Please install KB.2964735 or re-run script with -syncproxytrustcerts switch to add missing Proxy Trust certs to AdfsTrustedDevices cert store")
-                }
-   
-         }
-        }
-    }
-    $store.Close()
- 
-    if ($atLeastOneMismatch -eq $FALSE)
-    {
-     Write-Host("Check Passed: No mismatched certs found. CTL is in sync with DB content")
-    }
+    param ([bool]$repair=$FALSE)
+    Write-Host; Write-Host("3 Checking AdfsTrustedDevices cert store is in sync with ADFS Proxy Trust config")
+    $doc = new-object Xml
+    $doc.Load("$env:windir\ADFS\Microsoft.IdentityServer.Servicehost.exe.config")
+    $connString = $doc.configuration.'microsoft.identityServer.service'.policystore.connectionString
+    $command = "Select ServiceSettingsData from [IdentityServerPolicy].[ServiceSettings]"
+    $cli = new-object System.Data.SqlClient.SqlConnection
+    $cli.ConnectionString = $connString
+    $cmd = new-object System.Data.SqlClient.SqlCommand
+    $cmd.CommandText = $command
+    $cmd.Connection = $cli
+    $cli.Open()
+    $configString = $cmd.ExecuteScalar()
+    $configXml = new-object XML
+    $configXml.LoadXml($configString)
+    $rawCerts = $configXml.ServiceSettingsData.SecurityTokenService.ProxyTrustConfiguration._subjectNameIndex.KeyValueOfstringArrayOfX509Certificate29zVOn6VQ.Value.X509Certificate2
+    #$ctl = dir cert:\LocalMachine\ADFSTrustedDevices
+    $store = new-object System.Security.Cryptography.X509Certificates.X509Store("ADFSTrustedDevices","LocalMachine")
+    $store.open("MaxAllowed")
+    $atLeastOneMismatch = $FALSE
+    $badCerts = @()
+    foreach($rawCert in $rawCerts)
+    {   
+        $rawCertBytes = [System.Convert]::FromBase64String($rawCert.RawData.'#text')
+        $cert=New-Object System.Security.Cryptography.X509Certificates.X509Certificate2(,$rawCertBytes)
+        $now = Get-Date
+        if ( ($cert.NotBefore -lt $now) -and ($cert.NotAfter -gt $now))
+        {
+            $certThumbprint = $cert.Thumbprint
+         $certSubject = $cert.Subject
+         $ctlMatch = dir cert:\localmachine\ADFSTrustedDevices\$certThumbprint -ErrorAction SilentlyContinue
+         if ($ctlMatch -eq $null)
+         {
+       $atLeastOneMismatch = $TRUE
+          Write-Warning "This cert isn't in the CTL: $certThumbprint – $certSubject"
+   
+       if ($repair -eq $TRUE)
+       {
+        write-Warning "Attempting to repair"
+        $store.Add($cert)
+        Write-Warning "Repair successful"
+       }
+                else
+                {
+                    Write-Warning ("Please install KB.2964735 or re-run script with -syncproxytrustcerts switch to add missing Proxy Trust certs to AdfsTrustedDevices cert store")
+                }
+   
+         }
+        }
+    }
+    $store.Close()
+ 
+    if ($atLeastOneMismatch -eq $FALSE)
+    {
+     Write-Host("Check Passed: No mismatched certs found. CTL is in sync with DB content")
+    }
 }
 checkhttpsyscertbindings
 checkadfstrusteddevicesstore

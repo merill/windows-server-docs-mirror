@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: ksetup dumpstate | Microsoft Learn
+description: Reference article for the ksetup dumpstate command, which displays the current state of realm settings for all realms that are defined on the computer.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ksetup-dumpstate
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 4ad6dcd4-f104-3767-4057-9cbcd2e3fa80
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the ksetup dumpstate command, which displays the current state of realm settings for all realms that are defined on the computer.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2017-10-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2017-10-16T00:00:00Z
 document_id: 161a2c30-8240-bddf-3de3-569d55d217d5
 document_version_independent_id: 32b5605a-ecb6-a043-0593-e2a34a913064
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/ksetup-dumpstate.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/ksetup-dumpstate
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/ksetup-dumpstate.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 4ad6dcd4-f104-3767-4057-9cbcd2e3fa80
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/ksetup-dumpstate.md
 ---
 
-# ksetup dumpstate | Microsoft Learn
+# ksetup dumpstate
 
 Displays the current state of realm settings for all realms that are defined on the computer. This command displays the same output as the **ksetup** command.
 

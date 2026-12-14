@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Remote Desktop URI scheme | Microsoft Learn
+description: Learn about the Uniform Resource Identifier scheme for Remote Desktop clients
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/remote-desktop-uri
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: b4b1c635-aa81-b931-20cc-fb92e67f6765
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote-desktop-services
 ms.update-cycle: 1095-days
-description: Learn about the Uniform Resource Identifier scheme for Remote Desktop clients
 ms.topic: concept-article
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2024-07-03T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-07-03T00:00:00Z
 document_id: 52243ef6-6e78-3b42-a5d2-33b17c0401bd
 document_version_independent_id: 52243ef6-6e78-3b42-a5d2-33b17c0401bd
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-desktop-services/remote-desktop-uri.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-desktop-services/remote-desktop-uri
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-desktop-services/remote-desktop-uri.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ddab3cd8-636f-4a91-896e-1c23f399a6bd
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f409bb5d-e203-40c5-9d95-0ee717231beb
-platformId: b4b1c635-aa81-b931-20cc-fb92e67f6765
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-desktop-services/remote-desktop-uri.md
 ---
 
-# Remote Desktop URI scheme | Microsoft Learn
+# Remote Desktop URI scheme
 
 This document defines the format of Uniform Resource Identifiers (URIs) for Remote Desktop. These URI schemes allow for Remote Desktop clients to be invoked with various commands.
 

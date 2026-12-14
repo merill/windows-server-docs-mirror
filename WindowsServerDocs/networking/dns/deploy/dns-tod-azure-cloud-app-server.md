@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: DNS Responses Based on Time of Day with an Azure Cloud App Server | Microsoft Learn
+description: Learn how to use DNS responses based on time of day with an Azure Cloud App Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/dns/deploy/dns-tod-azure-cloud-app-server
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: eb559e62-7f8e-2cc8-7603-9ae42d94e9c9
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Learn how to use DNS responses based on time of day with an Azure Cloud App Server.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2021-01-05T00:00:00.0000000Z
-locale: en-us
+ms.date: 2021-01-05T00:00:00Z
 document_id: 9d6d0aa6-913f-6d33-add6-12afe45277d0
 document_version_independent_id: 601c5c55-33de-df5b-31f8-2d4fbb011020
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/dns/deploy/dns-tod-azure-cloud-app-server.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/dns/deploy/dns-tod-azure-cloud-app-server
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/dns/deploy/dns-tod-azure-cloud-app-server.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: eb559e62-7f8e-2cc8-7603-9ae42d94e9c9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/dns/deploy/dns-tod-azure-cloud-app-server.md
 ---
 
-# DNS Responses Based on Time of Day with an Azure Cloud App Server | Microsoft Learn
+# DNS Responses Based on Time of Day with an Azure Cloud App Server
 
 You can use this topic to learn how to distribute application traffic across different geographically distributed instances of an application by using DNS policies that are based on the time of day.
 

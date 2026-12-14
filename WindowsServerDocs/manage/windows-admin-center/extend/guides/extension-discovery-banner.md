@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Enabling the extension discovery banner | Microsoft Learn
+description: Enabling the extension discovery banner
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/extend/guides/extension-discovery-banner
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: f2a7a690-3513-7845-a221-a735a9448d32
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-admin-center
 ms.update-cycle: 365-days
 feedback_product_url: https://aka.ms/wacfeedback
-description: Enabling the extension discovery banner
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2019-06-06T00:00:00.0000000Z
-locale: en-us
+ms.date: 2019-06-06T00:00:00Z
 document_id: 55add207-9228-7d9b-2113-33f847a403d9
 document_version_independent_id: 810f46d9-2502-3480-14b5-2d5e5b71d52c
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/manage/windows-admin-center/extend/guides/extension-discovery-banner.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage/windows-admin-center/extend/guides/extension-discovery-banner
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/manage/windows-admin-center/extend/guides/extension-discovery-banner.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8b896464-3b7d-4e1f-84b0-9bb45aeb5f64
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1d2d671-9549-46e8-918c-24349120dbf5
-platformId: f2a7a690-3513-7845-a221-a735a9448d32
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/manage/windows-admin-center/extend/guides/extension-discovery-banner.md
 ---
 
-# Enabling the extension discovery banner | Microsoft Learn
+# Enabling the extension discovery banner
 
 The extension discovery banner feature was introduced in the Windows Admin Center Preview 1903 release. This feature allows an extension to declare the server hardware manufacturer and models it supports, and when a user connects to a server or cluster for which an extension is available, a notification banner will be displayed to easily install the extension. Extension developers will be able to get more visibility for their extensions and users will be able to easily discover more management capabilities for their servers.
 

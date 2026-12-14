@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: About Hyper-V hypervisor scheduler type selection | Microsoft Learn
+description: Learn about important changes to Hyper-V's default and recommended use of hypervisor scheduler types.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/manage/about-hyper-v-scheduler-type-selection
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 0e431fc0-d678-1ee7-432b-0a2892880b6e
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: Learn about important changes to Hyper-V's default and recommended use of hypervisor scheduler types.
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2018-08-14T00:00:00.0000000Z
+ms.date: 2018-08-14T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 1d988266-c27e-ae40-e14c-4d59fb9d78b9
 document_version_independent_id: 44ff4da9-009f-f3d8-16ea-e172348e8411
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/manage/about-hyper-v-scheduler-type-selection.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/manage/about-hyper-v-scheduler-type-selection
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/manage/about-hyper-v-scheduler-type-selection.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: 0e431fc0-d678-1ee7-432b-0a2892880b6e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/manage/about-hyper-v-scheduler-type-selection.md
 ---
 
-# About Hyper-V hypervisor scheduler type selection | Microsoft Learn
+# About Hyper-V hypervisor scheduler type selection
 
 This document describes important changes to Hyper-V's default and recommended use of hypervisor scheduler types. These changes impact both system security and virtualization performance. Virtualization host administrators should review and understand the changes and implications described in this document, and carefully evaluate the impacts, suggested deployment guidance and risk factors involved to best understand how to deploy and manage Hyper-V hosts in the face of the rapidly changing security landscape.
 

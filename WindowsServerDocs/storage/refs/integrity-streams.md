@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: ReFS integrity streams | Microsoft Learn
+description: 'Learn more about: ReFS integrity streams'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/refs/integrity-streams
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 39d0a7a1-5c7f-2312-f012-47488bb517b1
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: 'Learn more about: ReFS integrity streams'
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2018-10-16T00:00:00.0000000Z
+ms.date: 2018-10-16T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: aa4f8adc-7422-04df-56a8-3b16f73a5e2d
 document_version_independent_id: a5b7899f-d1f1-3e58-01c4-858291128be7
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/refs/integrity-streams.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/refs/integrity-streams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/refs/integrity-streams.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d774b87-7dcb-40bf-a0b9-5a7a9efff0d1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/89dc5f37-0e4e-4b05-ad87-5fcd2b941a8a
-platformId: 39d0a7a1-5c7f-2312-f012-47488bb517b1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/refs/integrity-streams.md
 ---
 
-# ReFS integrity streams | Microsoft Learn
+# ReFS integrity streams
 
 Integrity streams is an optional feature in ReFS that validates and maintains data integrity using checksums. While ReFS always uses checksums for metadata, ReFS doesn't, by default, generate or validate checksums for file data. Integrity streams is an optional feature that allows users to utilize checksums for file data. When integrity streams are enabled, ReFS can clearly determine if data is valid or corrupt. Additionally, ReFS and Storage Spaces can jointly correct corrupt metadata and data automatically.
 

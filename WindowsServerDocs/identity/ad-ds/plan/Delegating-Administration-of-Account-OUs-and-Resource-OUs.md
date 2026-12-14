@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Delegating Administration of Account OUs and Resource OUs | Microsoft Learn
+description: 'Learn more about: Delegating Administration of Account OUs and Resource OUs'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/delegating-administration-of-account-ous-and-resource-ous
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 20bf1cb3-dc7c-fde3-7bc4-0374967f1521
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: 'Learn more about: Delegating Administration of Account OUs and Resource OUs'
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-05-12T00:00:00.0000000Z
+ms.date: 2025-05-12T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: f245673b-c16b-f73d-0d69-7a19935bbdaa
 document_version_independent_id: fa8c2d51-bf0e-4c18-10c0-a5dc8704eb69
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/plan/Delegating-Administration-of-Account-OUs-and-Resource-OUs.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/plan/delegating-administration-of-account-ous-and-resource-ous
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/plan/Delegating-Administration-of-Account-OUs-and-Resource-OUs.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 20bf1cb3-dc7c-fde3-7bc4-0374967f1521
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/plan/Delegating-Administration-of-Account-OUs-and-Resource-OUs.md
 ---
 
-# Delegating Administration of Account OUs and Resource OUs | Microsoft Learn
+# Delegating Administration of Account OUs and Resource OUs
 
 Account organizational units (OUs) contain user, group, and computer objects. Resource OUs contain resources and the accounts that are responsible for managing those resources. The forest owner is responsible for creating an OU structure to manage these objects and resources and for delegating control of that structure to the OU owner.
 

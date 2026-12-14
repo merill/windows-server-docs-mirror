@@ -1,47 +1,41 @@
 ---
-layout: Conceptual
 title: Deploy a cluster set for Windows Server Failover Clusters | Microsoft Learn
+description: Learn how to deploy a cluster set
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/failover-clustering/cluster-set
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: d0ab4d20-36fa-e0b3-4d75-c33d04356b85
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: failover-clustering
 ms.update-cycle: 1095-days
-description: Learn how to deploy a cluster set
 author: robinharwood
 ms.topic: how-to
-ms.date: 2022-09-08T00:00:00.0000000Z
+ms.date: 2022-09-08T00:00:00Z
 ms.author: roharwoo
 ms.reviewer: robhindman
-locale: en-us
+ai-usage: ai-assisted
 document_id: 60e6d90e-2dc3-2dee-200d-1a69fe2cc3c9
 document_version_independent_id: 60e6d90e-2dc3-2dee-200d-1a69fe2cc3c9
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/failover-clustering/cluster-set.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: failover-clustering/cluster-set
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/failover-clustering/cluster-set.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: d0ab4d20-36fa-e0b3-4d75-c33d04356b85
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/failover-clustering/cluster-set.md
 ---
 
-# Deploy a cluster set for Windows Server Failover Clusters | Microsoft Learn
+# Deploy a cluster set for Windows Server Failover Clusters
 
 This article provides information on how to deploy a cluster set for Windows Server Failover Clusters using PowerShell. A cluster set is a group of multiple failover clusters that are clustered together. By using a cluster set, you can increase the number of server nodes in a single Software Defined Data Center (SDDC) cloud by orders of magnitude.
 
@@ -205,8 +199,7 @@ The `Get-ClusterSetOptimalNodeForVM` command identifies the optimal cluster and 
 $memoryinMB=4096
 $vpcount = 1
 $targetnode = Get-ClusterSetOptimalNodeForVM -CimSession CSMASTER -VMMemory $memoryinMB -VMVirtualCoreCount $vpcount -VMCpuReservation 10
-$secure_string_pwd = convertto-securestring "<password>" -asplaintext -force
-$cred = new-object -typename System.Management.Automation.PSCredential ("<domain\account>",$secure_string_pwd)
+$cred = Get-Credential -UserName "<domain\account>" -Message "Enter credentials for the remote host"
 
 # Deploy the virtual machine on the optimal node
 Invoke-Command -ComputerName $targetnode.name -scriptblock { param([String]$storagepath); New-VM CSVM1 -MemoryStartupBytes 3072MB -path $storagepath -NewVHDPath CSVM.vhdx -NewVHDSizeBytes 4194304 } -ArgumentList @("\\SOFS-CLUSTER1\VOLUME1") -Credential $cred | Out-Null
@@ -353,8 +346,6 @@ $memoryinMB=4096
 $vpcount = 1
 $av = Get-ClusterSetAvailabilitySet -Name CSMASTER-AS -CimSession CSMASTER
 $targetnode = Get-ClusterSetOptimalNodeForVM -CimSession CSMASTER -VMMemory $memoryinMB -VMVirtualCoreCount $vpcount -VMCpuReservation 10 -AvailabilitySet $av
-$secure_string_pwd = convertto-securestring "<password>" -asplaintext -force
-$cred = new-object -typename System.Management.Automation.PSCredential ("<domain\account>",$secure_string_pwd)
 ```
 
 ## Remove a cluster from a set

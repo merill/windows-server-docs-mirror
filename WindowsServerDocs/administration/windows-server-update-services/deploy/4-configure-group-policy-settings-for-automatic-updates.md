@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Step 4 - Configure Group Policy Settings for Automatic Updates | Microsoft Learn
+description: See how to use Group Policy to specify how users and computers interact with Windows Update to get automatic updates from Windows Server Update Services (WSUS).
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-server-update-services/deploy/4-configure-group-policy-settings-for-automatic-updates
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: a5d2c88a-0d31-07df-9f70-f2f8901fa0f0
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: wsus
 ms.update-cycle: 1095-days
-description: See how to use Group Policy to specify how users and computers interact with Windows Update to get automatic updates from Windows Server Update Services (WSUS).
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-05-02T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-05-02T00:00:00Z
 document_id: 4d9a7aaf-447d-a2dd-d7f6-828f277a00ea
 document_version_independent_id: c3dd7389-454f-870d-5502-46544d6336dc
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-server-update-services/deploy/4-configure-group-policy-settings-for-automatic-updates.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-server-update-services/deploy/4-configure-group-policy-settings-for-automatic-updates
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-server-update-services/deploy/4-configure-group-policy-settings-for-automatic-updates.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: a5d2c88a-0d31-07df-9f70-f2f8901fa0f0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-server-update-services/deploy/4-configure-group-policy-settings-for-automatic-updates.md
 ---
 
-# Step 4 - Configure Group Policy Settings for Automatic Updates | Microsoft Learn
+# Step 4 - Configure Group Policy Settings for Automatic Updates
 
 In an Active Directory environment, you can use Group Policy to define how computers and users can interact with Windows Update to obtain automatic updates from Windows Server Update Services (WSUS). This article refers to these computers and users as *WSUS clients*.
 

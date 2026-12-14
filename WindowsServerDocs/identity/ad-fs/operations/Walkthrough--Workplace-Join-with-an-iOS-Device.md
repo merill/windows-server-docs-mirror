@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Walkthrough - Workplace Join with an iOS Device | Microsoft Learn
+description: 'Learn more about: Walkthrough: Workplace Join with an iOS Device'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/operations/walkthrough--workplace-join-with-an-ios-device
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 6a35bcec-0842-fee5-4b20-c948a1621836
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,36 +14,26 @@ ms.subservice: ad-fs
 ms.update-cycle: 1095-days
 ms.author: justinha
 author: Justinha
-description: 'Learn more about: Walkthrough: Workplace Join with an iOS Device'
-ms.date: 2025-04-08T00:00:00.0000000Z
+ms.date: 2025-04-08T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: c321fa45-093f-7f54-caa2-a94f0dc6d651
 document_version_independent_id: ae93143d-a141-b635-e87e-197e53030942
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-fs/operations/Walkthrough--Workplace-Join-with-an-iOS-Device.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-fs/operations/walkthrough--workplace-join-with-an-ios-device
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-fs/operations/Walkthrough--Workplace-Join-with-an-iOS-Device.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 6a35bcec-0842-fee5-4b20-c948a1621836
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-fs/operations/Walkthrough--Workplace-Join-with-an-iOS-Device.md
 ---
 
-# Walkthrough - Workplace Join with an iOS Device | Microsoft Learn
+# Walkthrough - Workplace Join with an iOS Device
 
 Important
 

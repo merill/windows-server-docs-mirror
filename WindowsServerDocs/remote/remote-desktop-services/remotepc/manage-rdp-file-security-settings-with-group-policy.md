@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: RDP file security in Group Policy on Windows and Windows Server | Microsoft Learn
+description: Learn how to configure Group Policy settings that control how Remote Desktop Connection handles signed, unsigned, and trusted-publisher RDP files.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/remotepc/manage-rdp-file-security-settings-with-group-policy
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: fb23c414-880c-cacd-fae3-8831b28f516e
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote-desktop-services
 ms.update-cycle: 1095-days
-description: Learn how to configure Group Policy settings that control how Remote Desktop Connection handles signed, unsigned, and trusted-publisher RDP files.
 ms.topic: concept-article
 ai-usage: ai-assisted
 ms.author: phfavrod
 author: PhilemonRed
-ms.date: 2026-07-14T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-07-14T00:00:00Z
 document_id: 96cce78c-59ca-b887-fe2c-19e52c6209d4
 document_version_independent_id: 96cce78c-59ca-b887-fe2c-19e52c6209d4
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-desktop-services/remotepc/manage-rdp-file-security-settings-with-group-policy.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-desktop-services/remotepc/manage-rdp-file-security-settings-with-group-policy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-desktop-services/remotepc/manage-rdp-file-security-settings-with-group-policy.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ddab3cd8-636f-4a91-896e-1c23f399a6bd
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f409bb5d-e203-40c5-9d95-0ee717231beb
-platformId: fb23c414-880c-cacd-fae3-8831b28f516e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-desktop-services/remotepc/manage-rdp-file-security-settings-with-group-policy.md
 ---
 
-# RDP file security in Group Policy on Windows and Windows Server | Microsoft Learn
+# RDP file security in Group Policy on Windows and Windows Server
 
 An RDP file is a configuration file that the Remote Desktop Connection client (`mstsc.exe`) uses to start a remote session. Group Policy RDP file security settings control which RDP files managed devices can open. Controlling this behavior helps mitigate phishing attacks that use RDP files to attack client endpoints. Starting with [the April 2026 security update](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-26151), the client includes redesigned security dialogs when users open RDP files as part of this multilayered approach.
 

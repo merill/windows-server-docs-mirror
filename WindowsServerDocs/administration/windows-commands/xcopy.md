@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: xcopy | Microsoft Learn
+description: Reference article for xcopy, which copies files and directories, including subdirectories.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/xcopy
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: c3283859-403d-942a-dbf6-6c084dcaf438
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for xcopy, which copies files and directories, including subdirectories.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2024-05-28T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-05-28T00:00:00Z
 document_id: 69a1e859-b436-290e-69c0-810dd3a5ce90
 document_version_independent_id: 10c81289-2bf7-40d9-39ea-e624cf92aa3e
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/xcopy.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/xcopy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/xcopy.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86a4b315-a9f1-4577-b985-6fb0e0e67420
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/96ac410d-d052-4707-8007-df31dd0fe041
-platformId: c3283859-403d-942a-dbf6-6c084dcaf438
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/xcopy.md
 ---
 
-# xcopy | Microsoft Learn
+# xcopy
 
 Copies files and directories, including subdirectories.
 

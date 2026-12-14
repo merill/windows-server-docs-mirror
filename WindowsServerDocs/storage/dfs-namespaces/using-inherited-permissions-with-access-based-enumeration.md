@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Using Inherited Permissions with Access-based Enumeration | Microsoft Learn
+description: This article describes how to use inherited permissions with access-based enumeration
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/dfs-namespaces/using-inherited-permissions-with-access-based-enumeration
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 90c279a0-bd9b-1ae5-892f-6ef994ea68c7
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: This article describes how to use inherited permissions with access-based enumeration
-ms.date: 2017-06-05T00:00:00.0000000Z
+ms.date: 2017-06-05T00:00:00Z
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-locale: en-us
 document_id: ed38ea21-0cfd-9b75-5f8f-53ab0db4f033
 document_version_independent_id: 921b1dc9-bdf6-0482-520d-21952370847b
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/dfs-namespaces/using-inherited-permissions-with-access-based-enumeration.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/dfs-namespaces/using-inherited-permissions-with-access-based-enumeration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/dfs-namespaces/using-inherited-permissions-with-access-based-enumeration.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 90c279a0-bd9b-1ae5-892f-6ef994ea68c7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/dfs-namespaces/using-inherited-permissions-with-access-based-enumeration.md
 ---
 
-# Using Inherited Permissions with Access-based Enumeration | Microsoft Learn
+# Using Inherited Permissions with Access-based Enumeration
 
 By default, the permissions used for a DFS folder are inherited from the local file system of the namespace server. The permissions are inherited from the root directory of the system drive and grant the DOMAIN\Users group Read permissions. As a result, even after enabling access-based enumeration, all folders in the namespace remain visible to all domain users.
 

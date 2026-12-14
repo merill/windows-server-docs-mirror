@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Deploy Work Folders with AD FS and Web Application Proxy Overview | Microsoft Learn
+description: 'Learn more about: Deploy Work Folders with AD FS and Web Application Proxy: Overview'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/work-folders/deploy-work-folders-adfs-overview
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 1c01e86b-f52e-d650-e13d-13a8b6bf9d98
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: 'Learn more about: Deploy Work Folders with AD FS and Web Application Proxy: Overview'
 ms.topic: install-set-up-deploy
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2017-04-05T00:00:00.0000000Z
+ms.date: 2017-04-05T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 4bfca68b-0f21-901b-349f-55130b4b56ba
 document_version_independent_id: 7eecd68b-1f1d-e65f-987f-a4ee13021018
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/work-folders/deploy-work-folders-adfs-overview.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/work-folders/deploy-work-folders-adfs-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/work-folders/deploy-work-folders-adfs-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 1c01e86b-f52e-d650-e13d-13a8b6bf9d98
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/work-folders/deploy-work-folders-adfs-overview.md
 ---
 
-# Deploy Work Folders with AD FS and Web Application Proxy Overview | Microsoft Learn
+# Deploy Work Folders with AD FS and Web Application Proxy Overview
 
 The topics in this section provide instructions for deploying Work Folders with Active Directory Federation Services (AD FS) and Web Application Proxy. The instructions are designed to help you create a complete functioning Work Folders setup with client machines that are ready to start using Work Folders either on-premises or over the Internet.
 

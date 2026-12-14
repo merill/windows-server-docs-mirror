@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Create a File Expiration Task | Microsoft Learn
+description: This article describes the process of creating a file management task for files about to expire
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/fsrm/create-file-expiration-task
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 207990e8-8c22-869a-c441-b161259c8a85
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: This article describes the process of creating a file management task for files about to expire
-ms.date: 2017-07-07T00:00:00.0000000Z
+ms.date: 2017-07-07T00:00:00Z
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-locale: en-us
 document_id: 05c61c2d-8734-4af9-1601-12e69d2c51a5
 document_version_independent_id: 4dca62e7-807c-a03d-ae12-a44e3557293b
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/fsrm/create-file-expiration-task.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/fsrm/create-file-expiration-task
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/fsrm/create-file-expiration-task.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/0850fefd-e402-4507-ae98-46cfdfc2e16c
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6ecf98a5-97c7-4249-b209-a9d9e42633a0
-platformId: 207990e8-8c22-869a-c441-b161259c8a85
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/fsrm/create-file-expiration-task.md
 ---
 
-# Create a File Expiration Task | Microsoft Learn
+# Create a File Expiration Task
 
 The following procedure guides you through the process of creating a file management task for expiring files. File expiration tasks are used to automatically move all files that match certain criteria to a specified expiration directory, where an administrator can then back those files up and delete them.
 

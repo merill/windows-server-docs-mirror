@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: What is DNSSEC on DNS Server in Windows Server? | Microsoft Learn
+description: Learn about how Domain Name System Security Extensions (DNSSEC) adds security to the DNS protocol for DNS Server in Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/dns/dnssec-overview
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: df48bada-18d6-9f24-a4bb-0f37e5a86dd5
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Learn about how Domain Name System Security Extensions (DNSSEC) adds security to the DNS protocol for DNS Server in Windows Server.
 ms.topic: overview
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2023-06-05T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-06-05T00:00:00Z
 document_id: c6c595f6-6ed5-df2c-7cf8-d31f13c5f70c
 document_version_independent_id: c6c595f6-6ed5-df2c-7cf8-d31f13c5f70c
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/dns/dnssec-overview.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/dns/dnssec-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/dns/dnssec-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: df48bada-18d6-9f24-a4bb-0f37e5a86dd5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/dns/dnssec-overview.md
 ---
 
-# What is DNSSEC on DNS Server in Windows Server? | Microsoft Learn
+# What is DNSSEC on DNS Server in Windows Server?
 
 Domain Name System Security Extensions (DNSSEC) is a suite of extensions that add security to the Domain Name System (DNS) protocol by enabling DNS responses to be validated. DNSSEC provides origin authority, data integrity, and authenticated denial of existence. With DNSSEC, the DNS protocol is much less susceptible to certain types of attacks, particularly DNS spoofing attacks.
 

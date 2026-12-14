@@ -1,51 +1,44 @@
 ---
-layout: Conceptual
 title: Disable weak cryptographic algorithms in certificate validation on Windows and Windows Server | Microsoft Learn
+description: Enhance Windows security by disabling weak crypto algorithms including MD5, SHA1, and RSA 1024-bit keys through comprehensive policy configuration and logging setup.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-cs/disable-weak-cryptographic-algorithms
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 2ee362e6-3900-dd3d-5e12-dd101865470f
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: Enhance Windows security by disabling weak crypto algorithms including MD5, SHA1, and RSA 1024-bit keys through comprehensive policy configuration and logging setup.
 author: robinharwood
 ms.topic: how-to
 ms.author: roharwoo
-ms.date: 2025-07-16T00:00:00.0000000Z
+ms.date: 2025-07-16T00:00:00Z
 ms.custom:
 - ai-gen-docs-bap
 - ai-gen-description
 - ai-seo-date:07/16/2025
 ai-usage: ai-assisted
-locale: en-us
 document_id: b040a42c-f36f-6b02-c888-c688fcabefd1
 document_version_independent_id: b040a42c-f36f-6b02-c888-c688fcabefd1
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-cs/disable-weak-cryptographic-algorithms.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-cs/disable-weak-cryptographic-algorithms
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-cs/disable-weak-cryptographic-algorithms.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 2ee362e6-3900-dd3d-5e12-dd101865470f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-cs/disable-weak-cryptographic-algorithms.md
 ---
 
-# Disable weak cryptographic algorithms in certificate validation on Windows and Windows Server | Microsoft Learn
+# Disable weak cryptographic algorithms in certificate validation on Windows and Windows Server
 
 This article describes how to disable weak cryptographic algorithms using policies on Windows and Windows Server. These policies only apply to X.509 certificate validation - when Windows checks digital certificates for TLS connections, code signing, and other security scenarios.
 

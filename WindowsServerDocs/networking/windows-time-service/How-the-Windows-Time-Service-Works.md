@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: How the Windows Time Service Works | Microsoft Learn
+description: 'Learn more about: How the Windows Time Service Works'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/windows-time-service/how-the-windows-time-service-works
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 95906d1b-ae44-6aae-06d4-1f70925866c4
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: 'Learn more about: How the Windows Time Service Works'
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-07-25T00:00:00.0000000Z
+ms.date: 2025-07-25T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: d4d52178-35e4-18fa-4e0d-3d983278664d
 document_version_independent_id: b2ef1ce4-2d5f-f4c9-9cd2-577866c30a4d
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/windows-time-service/How-the-Windows-Time-Service-Works.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/windows-time-service/how-the-windows-time-service-works
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/windows-time-service/How-the-Windows-Time-Service-Works.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 95906d1b-ae44-6aae-06d4-1f70925866c4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/windows-time-service/How-the-Windows-Time-Service-Works.md
 ---
 
-# How the Windows Time Service Works | Microsoft Learn
+# How the Windows Time Service Works
 
 Although the Windows Time service isn't an exact implementation of the Network Time Protocol (NTP), it uses the complex suite of algorithms that is defined in the NTP specifications to ensure that clocks on computers throughout a network are as accurate as possible. Ideally, all computer clocks in an AD DS domain are synchronized with the time of an authoritative computer. Many factors can affect time synchronization on a network. The following factors often affect the accuracy of synchronization in AD DS:
 

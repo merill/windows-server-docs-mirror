@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Certificates and Trust Management in Windows | Microsoft Learn
+description: Learn how the Microsoft Root Certificate Program distributes trusted root certificates in Windows, even in disconnected environments. Discover how to manage certificates effectively.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-cs/certificate-trust
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 5d9c4b94-c832-d468-92c1-0db5a71e30e2
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: Learn how the Microsoft Root Certificate Program distributes trusted root certificates in Windows, even in disconnected environments. Discover how to manage certificates effectively.
 author: robinharwood
 ms.author: roharwoo
 ms.topic: concept-article
-ms.date: 2025-05-21T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-05-21T00:00:00Z
 document_id: 92a17e02-b462-33b1-cea2-5482051d9fe1
 document_version_independent_id: 92a17e02-b462-33b1-cea2-5482051d9fe1
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-cs/certificate-trust.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-cs/certificate-trust
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-cs/certificate-trust.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 5d9c4b94-c832-d468-92c1-0db5a71e30e2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-cs/certificate-trust.md
 ---
 
-# Certificates and Trust Management in Windows | Microsoft Learn
+# Certificates and Trust Management in Windows
 
 The Microsoft Root Certificate Program enables distribution of trusted and untrusted root certificates within Windows operating systems. This article explains how certificates and trust lists are managed in Windows, and the benefits of automatic updates for maintaining security. For more information about the list of members in Windows Root Certificate Program, see [List of Participants - Microsoft Trusted Root Program](/en-us/security/trusted-root/participants-list).
 

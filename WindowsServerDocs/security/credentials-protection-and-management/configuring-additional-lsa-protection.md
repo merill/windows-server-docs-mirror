@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Configure added LSA protection | Microsoft Learn
+description: See how to configure added protection for the Local Security Authority (LSA) process to prevent code injection that can compromise credentials.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/security/credentials-protection-and-management/configuring-additional-lsa-protection
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 65bbd339-4666-93c3-7d86-997ac7de6d5e
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: See how to configure added protection for the Local Security Authority (LSA) process to prevent code injection that can compromise credentials.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-03-25T00:00:00.0000000Z
+ms.date: 2025-03-25T00:00:00Z
 ms.custom: identity_protection, adv_cred_protect
-locale: en-us
 document_id: 7b04bc4d-9435-cdbc-429f-2433ada7bd37
 document_version_independent_id: 5c902397-b2e7-4435-2b37-a57919434c9e
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/security/credentials-protection-and-management/configuring-additional-lsa-protection.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security/credentials-protection-and-management/configuring-additional-lsa-protection
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/security/credentials-protection-and-management/configuring-additional-lsa-protection.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19ec6774-09b8-473e-a17e-b17b518bbad7
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ade36b61-c646-4bd8-87ee-f3a843461962
-platformId: 65bbd339-4666-93c3-7d86-997ac7de6d5e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/security/credentials-protection-and-management/configuring-additional-lsa-protection.md
 ---
 
-# Configure added LSA protection | Microsoft Learn
+# Configure added LSA protection
 
 This article explains how to configure added protection for the Local Security Authority (LSA) process to prevent code injection that can compromise credentials.
 

@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Enable Remote Desktop on your PC | Microsoft Learn
+description: Learn how to use Remote Desktop to connect to and control your PC from a remote device.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/remotepc/remote-desktop-allow-access
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 632da455-6e6e-1573-f0b9-3e3b2b7f48dd
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote-desktop-services
 ms.update-cycle: 1095-days
-description: Learn how to use Remote Desktop to connect to and control your PC from a remote device.
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-06-18T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-06-18T00:00:00Z
 document_id: 05ffea18-a944-7a19-fefb-804a5a347d88
 document_version_independent_id: 05ffea18-a944-7a19-fefb-804a5a347d88
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-desktop-services/remotepc/remote-desktop-allow-access.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-desktop-services/remotepc/remote-desktop-allow-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-desktop-services/remotepc/remote-desktop-allow-access.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ddab3cd8-636f-4a91-896e-1c23f399a6bd
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f409bb5d-e203-40c5-9d95-0ee717231beb
-platformId: 632da455-6e6e-1573-f0b9-3e3b2b7f48dd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-desktop-services/remotepc/remote-desktop-allow-access.md
 ---
 
-# Enable Remote Desktop on your PC | Microsoft Learn
+# Enable Remote Desktop on your PC
 
 You can use Remote Desktop to connect to and control your PC from a remote device by using Windows App or the Microsoft Remote Desktop client. When you allow remote connections to your PC, you can use another device to connect to your PC and have access to all of your apps, files, and network resources as if you were sitting at your desk. If you only need to use your PC locally, there's no need to enable Remote Desktop. Enabling Remote Desktop opens a port on your PC, making it accessible to devices on your local network. Only enable Remote Desktop on trusted networks, such as your home network, and avoid enabling it on devices that require strict access controls. When Remote Desktop is enabled, members of the Administrators group and any users you specify can connect remotely. Make sure all accounts with remote access have strong, unique passwords to help protect your PC.
 

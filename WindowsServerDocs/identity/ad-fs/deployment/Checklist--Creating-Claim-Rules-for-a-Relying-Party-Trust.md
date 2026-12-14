@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Checklist - Creating Claim Rules for a Relying Party Trust | Microsoft Learn
+description: 'Learn more about: Checklist: Creating Claim Rules for a Relying Party Trust'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/deployment/checklist--creating-claim-rules-for-a-relying-party-trust
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: dc0b0613-87df-3783-5187-b4ff0bf8b9a4
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,38 +14,26 @@ ms.subservice: ad-fs
 ms.update-cycle: 1095-days
 ms.author: justinha
 author: Justinha
-description: 'Learn more about: Checklist: Creating Claim Rules for a Relying Party Trust'
-ms.date: 2024-02-13T00:00:00.0000000Z
+ms.date: 2024-02-13T00:00:00Z
 ms.topic: checklist
-locale: en-us
 document_id: ba040f21-dc17-b43c-9e4c-84f8f12e0634
 document_version_independent_id: d1e7ad5a-9710-6f6a-fb9f-14d6030f6993
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-fs/deployment/Checklist--Creating-Claim-Rules-for-a-Relying-Party-Trust.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-fs/deployment/checklist--creating-claim-rules-for-a-relying-party-trust
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-fs/deployment/Checklist--Creating-Claim-Rules-for-a-Relying-Party-Trust.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-platformId: dc0b0613-87df-3783-5187-b4ff0bf8b9a4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-fs/deployment/Checklist--Creating-Claim-Rules-for-a-Relying-Party-Trust.md
 ---
 
-# Checklist - Creating Claim Rules for a Relying Party Trust | Microsoft Learn
+# Checklist - Creating Claim Rules for a Relying Party Trust
 
 This checklist includes the tasks that are necessary for planning, designing, and deploying claim rules that are associated with a relying party trust in Active Directory Federation Services (AD FS).
 

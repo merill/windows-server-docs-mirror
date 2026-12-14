@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: AD FS OpenID Connect/OAuth Flows and Application Scenarios | Microsoft Learn
+description: Learn more about AD FS OpenID Connect/OAuth flows and application scenarios.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/overview/ad-fs-openid-connect-oauth-flows-scenarios
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 3034290d-9cd9-343c-3c29-f60a7b84c7dd
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,39 +14,29 @@ ms.subservice: ad-fs
 ms.update-cycle: 1095-days
 ms.author: justinha
 author: Justinha
-description: Learn more about AD FS OpenID Connect/OAuth flows and application scenarios.
-ms.date: 2025-07-01T00:00:00.0000000Z
+ms.date: 2025-07-01T00:00:00Z
 ms.topic: concept-article
 ms.custom:
 - sfi-image-nochange
 - sfi-ropc-nochange
-locale: en-us
 document_id: 5399f381-2744-9012-2575-b2d1dd110040
 document_version_independent_id: c816cb8d-b7b5-6fe7-bcca-b5d0da9efefc
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-fs/overview/ad-fs-openid-connect-oauth-flows-scenarios.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-fs/overview/ad-fs-openid-connect-oauth-flows-scenarios
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-fs/overview/ad-fs-openid-connect-oauth-flows-scenarios.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: 3034290d-9cd9-343c-3c29-f60a7b84c7dd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-fs/overview/ad-fs-openid-connect-oauth-flows-scenarios.md
 ---
 
-# AD FS OpenID Connect/OAuth Flows and Application Scenarios | Microsoft Learn
+# AD FS OpenID Connect/OAuth Flows and Application Scenarios
 
 Applies to Active Directory Federation Services (AD FS) 2019 and later
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Certificate Requirements for Federation Servers | Microsoft Learn
+description: 'Learn more about: Certificate Requirements for Federation Servers'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/design/certificate-requirements-for-federation-servers
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: c83d3bec-15ab-2962-dc5d-3a040e64579b
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,34 +14,26 @@ ms.subservice: ad-fs
 ms.update-cycle: 1095-days
 ms.author: justinha
 author: Justinha
-description: 'Learn more about: Certificate Requirements for Federation Servers'
-ms.date: 2025-04-08T00:00:00.0000000Z
+ms.date: 2025-04-08T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 40d0e7ee-a10e-6daf-32ad-d16621949c71
 document_version_independent_id: ef844ba3-6755-25c2-2ad1-73dc42f945df
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-fs/design/Certificate-Requirements-for-Federation-Servers.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-fs/design/certificate-requirements-for-federation-servers
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-fs/design/Certificate-Requirements-for-Federation-Servers.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: c83d3bec-15ab-2962-dc5d-3a040e64579b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-fs/design/Certificate-Requirements-for-Federation-Servers.md
 ---
 
-# Certificate Requirements for Federation Servers | Microsoft Learn
+# Certificate Requirements for Federation Servers
 
 In any Active Directory Federation Services (AD FS) design, various certificates must be used to secure communication and facilitate user authentications between Internet clients and federation servers. Each federation server must have a service communication certificate and a token-signing certificate before it can participate in AD FS communications. The following table describes the certificate types that are associated with federation server.
 

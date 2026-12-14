@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: GitHub Copilot CLI Local Inference Setup | Microsoft Learn
+description: Connect GitHub Copilot CLI on a Windows client to an OpenAI-compatible inference endpoint on Windows Server, and verify model access.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/ai/configure-github-copilot-cli-local-inference
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 00e4ee6d-738e-ec1f-0f3c-62693bd8c197
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.update-cycle: 1095-days
-description: Connect GitHub Copilot CLI on a Windows client to an OpenAI-compatible inference endpoint on Windows Server, and verify model access.
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2026-09-25T00:00:00.0000000Z
+ms.date: 2026-09-25T00:00:00Z
 ms.topic: install-set-up-deploy
 ms.service: windows-server
 ai-usage: ai-assisted
-locale: en-us
 document_id: 1d4d6fe7-3654-cc5e-4e84-894f393f0582
 document_version_independent_id: 1d4d6fe7-3654-cc5e-4e84-894f393f0582
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/ai/configure-github-copilot-cli-local-inference.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: ai/configure-github-copilot-cli-local-inference
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/ai/configure-github-copilot-cli-local-inference.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/341fdab2-4964-4759-8241-f5820b012a47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cc1f92bb-c0d6-4d40-99ce-dabea3161a84
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-platformId: 00e4ee6d-738e-ec1f-0f3c-62693bd8c197
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/ai/configure-github-copilot-cli-local-inference.md
 ---
 
-# GitHub Copilot CLI Local Inference Setup | Microsoft Learn
+# GitHub Copilot CLI Local Inference Setup
 
 GitHub Copilot CLI is an AI coding agent that can send model requests from a supported Windows client to an OpenAI-compatible inference endpoint hosted on Windows Server. This configuration lets you use an organization-hosted model from your terminal while Windows Server centralizes model hosting and compute.
 

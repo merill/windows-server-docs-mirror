@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: OSConfig Overview for Windows Server | Microsoft Learn
+description: OSConfig is a cross-platform scenario-based security tool to manage on-premises Windows Server and Azure Arc-connected devices.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/security/osconfig/osconfig-overview
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 84a989f6-477c-c065-5fcf-43d7cdf67f5e
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: OSConfig is a cross-platform scenario-based security tool to manage on-premises Windows Server and Azure Arc-connected devices.
 ms.topic: concept-article
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: bff54b55-9e60-0d4b-7078-b1eb907a4193
 document_version_independent_id: bff54b55-9e60-0d4b-7078-b1eb907a4193
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/security/osconfig/osconfig-overview.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security/osconfig/osconfig-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/security/osconfig/osconfig-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/eea02214-631d-404a-92d1-5a3357c32a26
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f42c31d7-eed9-43b7-9757-54caffb53cdc
-platformId: 84a989f6-477c-c065-5fcf-43d7cdf67f5e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/security/osconfig/osconfig-overview.md
 ---
 
-# OSConfig Overview for Windows Server | Microsoft Learn
+# OSConfig Overview for Windows Server
 
 OSConfig is a security configuration tool for Windows Server that applies and maintains a known good security state on your devices. It uses *scenarios*, which are predefined groups of settings, to deliver a consistent configuration to on-premises and Azure Arc-connected devices across their life cycle.
 

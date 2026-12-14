@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Using ETW to troubleshoot LDAP connections | Microsoft Learn
+description: How to turn on and use ETW to trace LDAP connections between AD DS domain controllers.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/troubleshoot/troubleshoot-ldap-using-etw
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 93dec363-c2f7-2cdf-b0c6-3b778e41232c
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: How to turn on and use ETW to trace LDAP connections between AD DS domain controllers.
 author: robinharwood
 audience: Admin
 ms.author: roharwoo
 ms.topic: troubleshooting-general
-ms.date: 2019-11-22T00:00:00.0000000Z
-locale: en-us
+ms.date: 2019-11-22T00:00:00Z
 document_id: 247423d5-a2ec-f3b3-33ca-ca4b370b6c2a
 document_version_independent_id: bbb20ad2-0df1-8d72-2834-81d0b1c6ed93
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/manage/troubleshoot/troubleshoot-ldap-using-etw.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/manage/troubleshoot/troubleshoot-ldap-using-etw
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/manage/troubleshoot/troubleshoot-ldap-using-etw.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: 93dec363-c2f7-2cdf-b0c6-3b778e41232c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/manage/troubleshoot/troubleshoot-ldap-using-etw.md
 ---
 
-# Using ETW to troubleshoot LDAP connections | Microsoft Learn
+# Using ETW to troubleshoot LDAP connections
 
 [Event Tracing for Windows (ETW)](/en-us/windows/win32/etw/event-tracing-portal) can be a valuable troubleshooting tool for Active Directory Domain Services (AD DS). You can use ETW to trace the Lightweight Directory Access Protocol ([LDAP](/en-us/previous-versions/windows/desktop/ldap/lightweight-directory-access-protocol-ldap-api)) communications between Windows clients and LDAP servers, including AD DS domain controllers.
 

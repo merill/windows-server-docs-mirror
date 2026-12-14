@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: 'Tutorial: Create Always On VPN Connection on Windows Client Devices | Microsoft Learn'
+description: Learn how to configure an Always On VPN connection for Windows client devices. Automatically connect to your VPN server without manual steps.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-access/tutorial-aovpn-deploy-configure-client
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 49bbf1b6-b8f8-b405-b79a-79982bf14b3d
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote
 ms.update-cycle: 1095-days
-description: Learn how to configure an Always On VPN connection for Windows client devices. Automatically connect to your VPN server without manual steps.
 ms.topic: tutorial
-ms.date: 2025-05-08T00:00:00.0000000Z
+ms.date: 2025-05-08T00:00:00Z
 ms.author: roharwoo
 author: robinharwood
-locale: en-us
 document_id: f745bac9-dd21-7265-6544-3cb74a0d4e37
 document_version_independent_id: f745bac9-dd21-7265-6544-3cb74a0d4e37
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-access/tutorial-aovpn-deploy-configure-client.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-access/tutorial-aovpn-deploy-configure-client
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-access/tutorial-aovpn-deploy-configure-client.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 49bbf1b6-b8f8-b405-b79a-79982bf14b3d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-access/tutorial-aovpn-deploy-configure-client.md
 ---
 
-# Tutorial: Create Always On VPN Connection on Windows Client Devices | Microsoft Learn
+# Tutorial: Create Always On VPN Connection on Windows Client Devices
 
 This tutorial shows you how to create an Always On VPN connection on Windows client devices. It continues the series to deploy Always On VPN in a sample environment. Previously in the series, you [deployed a sample infrastructure](tutorial-aovpn-deploy-setup) and [configured Certificate Authority templates](tutorial-aovpn-deploy-create-certificates).
 

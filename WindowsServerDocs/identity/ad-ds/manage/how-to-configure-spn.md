@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: How to configure SPN for Windows Server | Microsoft Learn
+description: Learn how to configure Service Principal Names (SPN) for Active Directory service accounts in Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/how-to-configure-spn
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 3b5ed2dd-f875-28bc-5a7f-bf8ad8762bfb
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: Learn how to configure Service Principal Names (SPN) for Active Directory service accounts in Windows Server.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-03-24T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-03-24T00:00:00Z
 document_id: 037570b5-53e9-e96a-8d67-20fc6403587b
 document_version_independent_id: 037570b5-53e9-e96a-8d67-20fc6403587b
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/manage/how-to-configure-spn.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/manage/how-to-configure-spn
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/manage/how-to-configure-spn.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 3b5ed2dd-f875-28bc-5a7f-bf8ad8762bfb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/manage/how-to-configure-spn.md
 ---
 
-# How to configure SPN for Windows Server | Microsoft Learn
+# How to configure SPN for Windows Server
 
 The `setspn` command-line tool is used to read, modify, and delete the Service Principal Name (SPN) directory property for an Active Directory (AD) service account. SPNs are essential for locating a target principal name associated with a service. With `setspn`, you can view existing SPNs, reset an account's default SPNs, and add or remove additional SPNs as needed.
 
@@ -93,7 +84,7 @@ setspn -S ldap/server1.contoso.com server1
 To display the SPNs registered to a computer in AD, run the following command, replacing *hostname* with the name of the computer object you want to query:
 
 ```
-setspn –L <hostname>
+setspn –L <hostname>
 ```
 
 Tip
@@ -142,7 +133,7 @@ The globally unique identifier (GUID) 70906edd-c8a5-4b7d-8198-4f970f7b9f52 ident
 If the SPNs that you see for your server displays what seems to be incorrect names, consider resetting the computer to use the default SPNs. To reset the default SPN values, run the following command where *hostname* is the actual host name of the computer object that you want to update:
 
 ```
-setspn -R <hostname>
+setspn -R <hostname>
 ```
 
 Once the SPN is successfully reset, confirmation is provided through the command prompt.

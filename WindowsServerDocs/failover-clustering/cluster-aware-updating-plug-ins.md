@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: How Cluster-Aware Updating plug-ins work | Microsoft Learn
+description: How to use plug-ins to coordinate updates when using Cluster-Aware Updating in Windows Server to install updates on a cluster.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/failover-clustering/cluster-aware-updating-plug-ins
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 15254f27-a416-5d3c-d45d-4cc00f142bb1
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: failover-clustering
 ms.update-cycle: 1095-days
-description: How to use plug-ins to coordinate updates when using Cluster-Aware Updating in Windows Server to install updates on a cluster.
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2021-10-21T00:00:00.0000000Z
-locale: en-us
+ms.date: 2021-10-21T00:00:00Z
 document_id: 25605c2e-831a-5a24-0b3e-3cf7a9279a85
 document_version_independent_id: f1af6d9d-1589-e104-2d14-0cb5d2cbade2
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/failover-clustering/cluster-aware-updating-plug-ins.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: failover-clustering/cluster-aware-updating-plug-ins
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/failover-clustering/cluster-aware-updating-plug-ins.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 15254f27-a416-5d3c-d45d-4cc00f142bb1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/failover-clustering/cluster-aware-updating-plug-ins.md
 ---
 
-# How Cluster-Aware Updating plug-ins work | Microsoft Learn
+# How Cluster-Aware Updating plug-ins work
 
 [Cluster-Aware Updating](cluster-aware-updating) (CAU) uses plug-ins to coordinate the installation of updates across nodes in a failover cluster. This topic provides information about using the built-in CAU plug-ins or other plug-ins that you install for CAU.
 

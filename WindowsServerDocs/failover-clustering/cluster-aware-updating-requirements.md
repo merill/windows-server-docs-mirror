@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Cluster-Aware Updating requirements and best practices | Microsoft Learn
+description: Requirements for using Cluster-Aware Updating to install updates on clusters running Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/failover-clustering/cluster-aware-updating-requirements
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: d03c4e5e-2420-5180-50d7-286913453fc4
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -12,33 +15,25 @@ ms.update-cycle: 1095-days
 ms.topic: best-practice
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2021-10-21T00:00:00.0000000Z
-description: Requirements for using Cluster-Aware Updating to install updates on clusters running Windows Server.
-locale: en-us
+ms.date: 2021-10-21T00:00:00Z
 document_id: 9efaecb0-e68f-32da-5617-f58bde9f8769
 document_version_independent_id: 4b3128a5-3004-b40d-6492-a13256488228
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/failover-clustering/cluster-aware-updating-requirements.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: failover-clustering/cluster-aware-updating-requirements
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/failover-clustering/cluster-aware-updating-requirements.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: d03c4e5e-2420-5180-50d7-286913453fc4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/failover-clustering/cluster-aware-updating-requirements.md
 ---
 
-# Cluster-Aware Updating requirements and best practices | Microsoft Learn
+# Cluster-Aware Updating requirements and best practices
 
 This section describes the requirements and dependencies that are needed to use [Cluster-Aware Updating](cluster-aware-updating) (CAU) to apply updates to a failover cluster running Windows Server.
 

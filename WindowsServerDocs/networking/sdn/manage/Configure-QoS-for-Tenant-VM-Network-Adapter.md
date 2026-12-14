@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Configure Quality of Service (QoS) for a VM network adapter | Microsoft Learn
+description: You can configure SDN QoS for a VM network adapter to limit bandwidth on a virtual interface to prevent a high-traffic VM from blocking other users.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/sdn/manage/configure-qos-for-tenant-vm-network-adapter
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 778b7a6c-b81d-5f3f-6025-8b7a0fe98347
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: sdn
 ms.update-cycle: 1095-days
-description: You can configure SDN QoS for a VM network adapter to limit bandwidth on a virtual interface to prevent a high-traffic VM from blocking other users.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2021-11-02T00:00:00.0000000Z
-locale: en-us
+ms.date: 2021-11-02T00:00:00Z
 document_id: 357573cd-8c68-d9ec-42ab-5c08564b86b7
 document_version_independent_id: 7579a9c8-17ef-8ce3-3183-22df3f6d94ac
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/sdn/manage/Configure-QoS-for-Tenant-VM-Network-Adapter.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/sdn/manage/configure-qos-for-tenant-vm-network-adapter
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/sdn/manage/Configure-QoS-for-Tenant-VM-Network-Adapter.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: 778b7a6c-b81d-5f3f-6025-8b7a0fe98347
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/sdn/manage/Configure-QoS-for-Tenant-VM-Network-Adapter.md
 ---
 
-# Configure Quality of Service (QoS) for a VM network adapter | Microsoft Learn
+# Configure Quality of Service (QoS) for a VM network adapter
 
 You can configure Software Defined Networking (SDN) Quality of Service (QoS) for a virtual machine (VM) network adapter to limit bandwidth on a virtual interface to prevent a high-traffic VM from contending with other VM network traffic. You can also configure SDN QoS to reserve a specific amount of bandwidth for a VM to ensure that the VM can send traffic regardless of other traffic on the network. This can be applied to VMs attached to traditional VLAN networks as well as VMs attached to SDN overlay networks.
 

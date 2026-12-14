@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: RDS - Build and deploy | Microsoft Learn
+description: Steps to build a Remote Desktop deployment
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/rds-build-and-deploy
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: c57f0a5d-5e8d-99c3-24ef-e9a0c1b39bc0
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote-desktop-services
 ms.update-cycle: 1095-days
-description: Steps to build a Remote Desktop deployment
 ms.author: roharwoo
-ms.date: 2024-07-03T00:00:00.0000000Z
+ms.date: 2024-07-03T00:00:00Z
 ms.topic: install-set-up-deploy
 author: robinharwood
-locale: en-us
 document_id: 3614e2b2-46f1-cb28-dc4e-166867f3709b
 document_version_independent_id: ddaad536-5671-b8f3-d543-69f6ab464b11
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-desktop-services/rds-build-and-deploy.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-desktop-services/rds-build-and-deploy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-desktop-services/rds-build-and-deploy.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ddab3cd8-636f-4a91-896e-1c23f399a6bd
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f409bb5d-e203-40c5-9d95-0ee717231beb
-platformId: c57f0a5d-5e8d-99c3-24ef-e9a0c1b39bc0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-desktop-services/rds-build-and-deploy.md
 ---
 
-# RDS - Build and deploy | Microsoft Learn
+# RDS - Build and deploy
 
 A Remote Desktop Services deployment is the infrastructure used to share apps and resources with your users. Depending on the experience you want to provide, you can make it as small or complex as you need. Remote Desktop deployments are easily scaled. You can increase and decrease Remote Desktop Web Access, Gateway, Connection Broker and Session Host servers at will. You can use Remote Desktop Connection Broker to distribute workloads. Active Directory based authentication provides a highly secure environment.
 

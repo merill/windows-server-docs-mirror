@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Folder Redirection and Roaming User Profiles in Windows and Windows Server | Microsoft Learn
+description: Discover how Folder Redirection and Roaming User Profiles centralize user data and synchronize profiles across devices.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/folder-redirection/folder-redirection-rup-overview
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 958888c1-d0e0-bf32-1262-eda1c2185098
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: Discover how Folder Redirection and Roaming User Profiles centralize user data and synchronize profiles across devices.
 ms.topic: concept-article
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-05-15T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-05-15T00:00:00Z
 document_id: d2961a5f-45c3-6bc9-c1a0-0b16e3b9ed62
 document_version_independent_id: f7dfd602-28c7-72ea-e88d-b78af9841844
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/folder-redirection/folder-redirection-rup-overview.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/folder-redirection/folder-redirection-rup-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/folder-redirection/folder-redirection-rup-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 958888c1-d0e0-bf32-1262-eda1c2185098
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/folder-redirection/folder-redirection-rup-overview.md
 ---
 
-# Folder Redirection and Roaming User Profiles in Windows and Windows Server | Microsoft Learn
+# Folder Redirection and Roaming User Profiles in Windows and Windows Server
 
 Managing user data and profiles is important for organizations of all sizes. This article explains Folder Redirection and Roaming User Profiles. These features help IT teams centralize data, improve the user experience, and provide easy access to files and settings on different devices.
 

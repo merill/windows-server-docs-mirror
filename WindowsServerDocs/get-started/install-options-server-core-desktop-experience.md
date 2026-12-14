@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Server Core vs Server with Desktop Experience install options | Microsoft Learn
+description: Learn the differences between the Server Core and Server with Desktop Experience install options.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/get-started/install-options-server-core-desktop-experience
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: ee9269e9-ac8a-0294-bc10-0a57cab2969e
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: getting-started
 ms.update-cycle: 365-days
-description: Learn the differences between the Server Core and Server with Desktop Experience install options.
 ms.topic: concept-article
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-04-15T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-04-15T00:00:00Z
 document_id: 9290b927-b79b-0d1f-7fab-e9a8e994b65c
 document_version_independent_id: d1beb9ba-f8c3-1ed4-8248-589a5baf8892
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/get-started/install-options-server-core-desktop-experience.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: get-started/install-options-server-core-desktop-experience
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/get-started/install-options-server-core-desktop-experience.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: ee9269e9-ac8a-0294-bc10-0a57cab2969e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/get-started/install-options-server-core-desktop-experience.md
 ---
 
-# Server Core vs Server with Desktop Experience install options | Microsoft Learn
+# Server Core vs Server with Desktop Experience install options
 
 When you install Windows Server using the setup wizard, you can choose between Server Core or Server with Desktop Experience install options. With Server Core, the standard graphical user interface (the Desktop Experience) isn't installed; you manage the server from the command line using PowerShell, the [Server Configuration tool (SConfig)](../administration/server-core/server-core-sconfig), or by remote methods. Server with Desktop Experience installs the standard graphical user interface and all tools, including client experience features.
 

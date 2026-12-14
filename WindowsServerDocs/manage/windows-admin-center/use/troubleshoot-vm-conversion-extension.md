@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Troubleshoot the VM Conversion Extension in Windows Admin Center (Preview) | Microsoft Learn
+description: Resolve VMware to Hyper-V migration problems using the VM Conversion Extension. Diagnose and fix errors, stuck migrations, and network configuration problems.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/use/troubleshoot-vm-conversion-extension
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: d664e99f-5369-51ad-d7b1-f50499659ebe
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-admin-center
 ms.update-cycle: 365-days
 feedback_product_url: https://aka.ms/wacfeedback
-description: Resolve VMware to Hyper-V migration problems using the VM Conversion Extension. Diagnose and fix errors, stuck migrations, and network configuration problems.
-ms.date: 2026-01-06T00:00:00.0000000Z
+ms.date: 2026-01-06T00:00:00Z
 ms.topic: troubleshooting
 author: pmiddha
 ms.author: pmiddha
 ms.reviewer: shsathee,pmiddha
-locale: en-us
 document_id: 9c77f573-7502-fd3a-5699-2c30322afdd0
 document_version_independent_id: 9c77f573-7502-fd3a-5699-2c30322afdd0
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/manage/windows-admin-center/use/troubleshoot-vm-conversion-extension.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage/windows-admin-center/use/troubleshoot-vm-conversion-extension
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/manage/windows-admin-center/use/troubleshoot-vm-conversion-extension.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: d664e99f-5369-51ad-d7b1-f50499659ebe
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/manage/windows-admin-center/use/troubleshoot-vm-conversion-extension.md
 ---
 
-# Troubleshoot the VM Conversion Extension in Windows Admin Center (Preview) | Microsoft Learn
+# Troubleshoot the VM Conversion Extension in Windows Admin Center (Preview)
 
 Important
 

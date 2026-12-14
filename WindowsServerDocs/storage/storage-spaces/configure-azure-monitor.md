@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Understand and Configure Azure Monitor | Microsoft Learn
+description: Detailed setup information on what Azure Monitor is and how to configure email and sms alerts for your storage spaces direct cluster in Windows Server 2016 and 2019.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/storage-spaces/configure-azure-monitor
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 1d06cd16-cdd1-0501-b5d9-d8e315c6c2cb
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage-spaces
 ms.update-cycle: 1095-days
-description: Detailed setup information on what Azure Monitor is and how to configure email and sms alerts for your storage spaces direct cluster in Windows Server 2016 and 2019.
 ms.author: roharwoo
 ms.topic: how-to
 author: robinharwood
-ms.date: 2020-01-10T00:00:00.0000000Z
-locale: en-us
+ms.date: 2020-01-10T00:00:00Z
 document_id: b5b186ba-fcf1-99da-9953-07e5ee0dfa2c
 document_version_independent_id: 9ef097c7-917e-8091-11ba-de241c3d0c42
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/storage-spaces/configure-azure-monitor.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/storage-spaces/configure-azure-monitor
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/storage-spaces/configure-azure-monitor.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: 1d06cd16-cdd1-0501-b5d9-d8e315c6c2cb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/storage-spaces/configure-azure-monitor.md
 ---
 
-# Understand and Configure Azure Monitor | Microsoft Learn
+# Understand and Configure Azure Monitor
 
 Azure Monitor maximizes the availability and performance of your applications by delivering a comprehensive solution for collecting, analyzing, and acting on telemetry from your cloud and on-premises environments. It helps you understand how your applications are performing and proactively identifies issues affecting them and the resources they depend on.
 

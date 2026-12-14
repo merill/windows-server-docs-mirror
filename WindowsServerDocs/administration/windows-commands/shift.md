@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: shift | Microsoft Learn
+description: Reference article for the shift command, which changes the position of batch parameters in a batch file.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/shift
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: ff97cf5e-5925-a115-1196-91627be1ea32
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the shift command, which changes the position of batch parameters in a batch file.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2017-10-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2017-10-16T00:00:00Z
 document_id: 25664c13-3d7f-7c92-a7d0-0fd68d89f0b4
 document_version_independent_id: 4a1b99aa-5ef6-b881-7483-16ae4bbdd577
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/shift.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/shift
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/shift.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86a4b315-a9f1-4577-b985-6fb0e0e67420
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/96ac410d-d052-4707-8007-df31dd0fe041
-platformId: ff97cf5e-5925-a115-1196-91627be1ea32
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/shift.md
 ---
 
-# shift | Microsoft Learn
+# shift
 
 Changes the position of batch parameters in a batch file.
 

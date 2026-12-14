@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Failover Clustering | Microsoft Learn
+description: Learn more about Failover Clustering in Windows Server and Azure Local.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/failover-clustering/failover-clustering-overview
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 261fb748-4f7f-3b16-df23-3038c6a51128
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: failover-clustering
 ms.update-cycle: 1095-days
-description: Learn more about Failover Clustering in Windows Server and Azure Local.
 ms.topic: overview
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-06-25T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-06-25T00:00:00Z
 document_id: aeb9f871-4529-403f-905b-f051591241d1
 document_version_independent_id: bfedcd35-6213-016a-47ac-8d0ec8173abd
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/failover-clustering/failover-clustering-overview.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: failover-clustering/failover-clustering-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/failover-clustering/failover-clustering-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/289b8734-3abd-4162-bc19-e661c3f4c940
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a94795e-9024-410d-b38e-b67941440893
-platformId: 261fb748-4f7f-3b16-df23-3038c6a51128
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/failover-clustering/failover-clustering-overview.md
 ---
 
-# Failover Clustering | Microsoft Learn
+# Failover Clustering
 
 Failover clustering is a powerful strategy to ensure high availability and uninterrupted operations in critical environments. It involves a configuration of independent computers, known as nodes, which work together to enhance the availability and scalability of applications and services, now referred to as clustered roles. These nodes are interconnected through both physical cabling and software.
 

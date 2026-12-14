@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Kerberos authentication overview in Windows Server | Microsoft Learn
+description: Explore Kerberos authentication in Windows Server, including its protocol, benefits, interoperability, and practical applications.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/security/kerberos/kerberos-authentication-overview
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: a1b3283e-1d0f-4505-097e-91111127bc2e
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: Explore Kerberos authentication in Windows Server, including its protocol, benefits, interoperability, and practical applications.
 ms.topic: concept-article
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2026-09-14T00:00:00.0000000Z
+ms.date: 2026-09-14T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 6a5145ff-059a-67db-0c24-34f8b63fda6a
 document_version_independent_id: af9468c7-e7f1-a22a-4b99-1acad8c8de62
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/security/kerberos/kerberos-authentication-overview.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security/kerberos/kerberos-authentication-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/security/kerberos/kerberos-authentication-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: a1b3283e-1d0f-4505-097e-91111127bc2e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/security/kerberos/kerberos-authentication-overview.md
 ---
 
-# Kerberos authentication overview in Windows Server | Microsoft Learn
+# Kerberos authentication overview in Windows Server
 
 Kerberos is an authentication protocol that is used to verify the identity of a user or host. This topic contains information about Kerberos authentication in Windows Server and Windows.
 

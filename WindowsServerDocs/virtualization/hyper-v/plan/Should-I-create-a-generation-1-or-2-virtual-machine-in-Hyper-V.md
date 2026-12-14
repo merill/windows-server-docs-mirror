@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Should I create a generation 1 or 2 virtual machine in Hyper-V? | Microsoft Learn
+description: Gives considerations such as supported boot methods and other feature differences to help you choose which generation meets your needs.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/plan/should-i-create-a-generation-1-or-2-virtual-machine-in-hyper-v
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: d6b7e11d-13b2-1fb1-f468-291809d7b391
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: Gives considerations such as supported boot methods and other feature differences to help you choose which generation meets your needs.
 ms.topic: concept-article
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-06-18T00:00:00.0000000Z
+ms.date: 2025-06-18T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 90b81010-acd8-231f-852b-7a9edfa4bd50
 document_version_independent_id: 871c5a14-9f83-71b6-67b8-8ca33eb91651
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/plan/Should-I-create-a-generation-1-or-2-virtual-machine-in-Hyper-V.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/plan/should-i-create-a-generation-1-or-2-virtual-machine-in-hyper-v
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/plan/Should-I-create-a-generation-1-or-2-virtual-machine-in-Hyper-V.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: d6b7e11d-13b2-1fb1-f468-291809d7b391
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/plan/Should-I-create-a-generation-1-or-2-virtual-machine-in-Hyper-V.md
 ---
 
-# Should I create a generation 1 or 2 virtual machine in Hyper-V? | Microsoft Learn
+# Should I create a generation 1 or 2 virtual machine in Hyper-V?
 
 Creating a generation 1 or generation 2 virtual machine depends on which guest operating system you want to install and the boot method you want to use to deploy the virtual machine. We recommend you create a generation 2 virtual machines to take advantage of features like Secure Boot unless one of the following statements is true:
 

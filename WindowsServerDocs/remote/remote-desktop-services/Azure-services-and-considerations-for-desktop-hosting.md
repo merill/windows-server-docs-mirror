@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Azure services and considerations for desktop hosting | Microsoft Learn
+description: Learn about considerations unique to Azure with a Remote Desktop hosting solution.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/azure-services-and-considerations-for-desktop-hosting
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: dfda50f8-c473-c8a5-3846-4a1bf093671c
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote-desktop-services
 ms.update-cycle: 1095-days
-description: Learn about considerations unique to Azure with a Remote Desktop hosting solution.
 author: robinharwood
-ms.date: 2024-07-03T00:00:00.0000000Z
+ms.date: 2024-07-03T00:00:00Z
 ms.topic: reference-architecture
 ms.author: roharwoo
-locale: en-us
 document_id: 7f84c096-8f71-39a7-71c5-3d28822aa98e
 document_version_independent_id: 57c94b1b-2cff-469b-e68f-29742e60f1c4
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-desktop-services/Azure-services-and-considerations-for-desktop-hosting.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-desktop-services/azure-services-and-considerations-for-desktop-hosting
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-desktop-services/Azure-services-and-considerations-for-desktop-hosting.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f98c9a19-e481-4f15-8047-76b641e6ed57
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f5685781-a4fd-40f1-8126-59abde4643bf
-platformId: dfda50f8-c473-c8a5-3846-4a1bf093671c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-desktop-services/Azure-services-and-considerations-for-desktop-hosting.md
 ---
 
-# Azure services and considerations for desktop hosting | Microsoft Learn
+# Azure services and considerations for desktop hosting
 
 The following sections describe Azure Infrastructure Services.
 

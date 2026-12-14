@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: servermanagercmd | Microsoft Learn
+description: Reference article for the servermanagercmd command, which installs and removes roles, role services, and features.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/servermanagercmd
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 63aada8c-8e57-84ca-6b8e-09d9bf0a6d7d
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the servermanagercmd command, which installs and removes roles, role services, and features.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2018-07-11T00:00:00.0000000Z
-locale: en-us
+ms.date: 2018-07-11T00:00:00Z
 document_id: 6062bcb6-3aa2-b8b2-4a19-83581983dbe9
 document_version_independent_id: 6e6854e3-bab7-fb4b-3a8f-9fff46e946ad
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/servermanagercmd.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/servermanagercmd
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/servermanagercmd.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/97159432-14a9-4307-a469-d2f2c75f0e33
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/50565c62-5f6b-4687-be38-323113c72c2e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 63aada8c-8e57-84ca-6b8e-09d9bf0a6d7d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/servermanagercmd.md
 ---
 
-# servermanagercmd | Microsoft Learn
+# servermanagercmd
 
 Installs and removes roles, role services, and features. Also displays the list of all roles, role services, and features available, and shows which are installed on this computer.
 

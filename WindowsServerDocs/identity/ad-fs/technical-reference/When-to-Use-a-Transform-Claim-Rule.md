@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: When to Use a Transform Claim Rule | Microsoft Learn
+description: 'Learn more about: When to Use a Transform Claim Rule'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/technical-reference/when-to-use-a-transform-claim-rule
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: ae0590df-806b-9e11-6335-197210c8c683
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,36 +14,26 @@ ms.subservice: ad-fs
 ms.update-cycle: 1095-days
 ms.author: justinha
 author: Justinha
-description: 'Learn more about: When to Use a Transform Claim Rule'
-ms.date: 2024-02-13T00:00:00.0000000Z
+ms.date: 2024-02-13T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 4a9c19e5-9ed6-87f1-4c21-79b0f0762f48
 document_version_independent_id: 08348b71-8cc7-0e37-1143-c0661f82f081
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-fs/technical-reference/When-to-Use-a-Transform-Claim-Rule.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-fs/technical-reference/when-to-use-a-transform-claim-rule
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-fs/technical-reference/When-to-Use-a-Transform-Claim-Rule.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: ae0590df-806b-9e11-6335-197210c8c683
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-fs/technical-reference/When-to-Use-a-Transform-Claim-Rule.md
 ---
 
-# When to Use a Transform Claim Rule | Microsoft Learn
+# When to Use a Transform Claim Rule
 
 You can use this rule in Active Directory Federation Services (AD FS) when you need to map an incoming claim type to an outgoing claim type and then apply an action that will determine what output should occur based on the values that originated in the incoming claim. When you use this rule, you pass through or transform claims that match the following rule logic, based on either of the options that you configure in the rule, as described in the following table.
 

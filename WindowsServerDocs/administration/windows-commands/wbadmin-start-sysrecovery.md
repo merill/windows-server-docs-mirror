@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: wbadmin start sysrecovery | Microsoft Learn
+description: Reference article for the wbadmin start sysrecovery command, which performs a system recovery (bare metal recovery) using your specified parameters.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/wbadmin-start-sysrecovery
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 1aa5a639-65d8-77a3-dfc0-e780f4d5e790
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the wbadmin start sysrecovery command, which performs a system recovery (bare metal recovery) using your specified parameters.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2017-10-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2017-10-16T00:00:00Z
 document_id: baeedb91-c62f-45ed-ef6b-029824485ffb
 document_version_independent_id: 1c54a2e0-d615-3c45-b3a9-d9a1bba12f5a
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/wbadmin-start-sysrecovery.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/wbadmin-start-sysrecovery
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/wbadmin-start-sysrecovery.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 1aa5a639-65d8-77a3-dfc0-e780f4d5e790
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/wbadmin-start-sysrecovery.md
 ---
 
-# wbadmin start sysrecovery | Microsoft Learn
+# wbadmin start sysrecovery
 
 Performs a system recovery (bare metal recovery) using your specified parameters.
 

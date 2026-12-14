@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Schema updates in Windows Server | Microsoft Learn
+description: Schema changes made by Adprep.exe listed by operating system version.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/deploy/schema-updates
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: cd0e1eaa-c09c-24a7-c3bd-c7df618f22ed
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: Schema changes made by Adprep.exe listed by operating system version.
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-02-06T00:00:00.0000000Z
+ms.date: 2025-02-06T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 16e34098-34aa-53e1-ee57-a2e55da89971
 document_version_independent_id: cc0d0e75-7f77-35ea-4271-d8e70c48edf0
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/deploy/Schema-Updates.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/deploy/schema-updates
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/deploy/Schema-Updates.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: cd0e1eaa-c09c-24a7-c3bd-c7df618f22ed
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/deploy/Schema-Updates.md
 ---
 
-# Schema updates in Windows Server | Microsoft Learn
+# Schema updates in Windows Server
 
 This article lists the LDF (Log Database File) files that include the changes that Adprep.exe makes.
 

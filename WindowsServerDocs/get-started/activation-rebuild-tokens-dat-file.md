@@ -1,74 +1,83 @@
 ---
-layout: Conceptual
-title: Rebuild the Tokens.dat file | Microsoft Learn
+title: Rebuild the Windows Activation Tokens Dat File | Microsoft Learn
+description: Learn how to resolve a generic Windows activation failure by rebuilding the Tokens.dat file and reinstalling the Windows product key.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/get-started/activation-rebuild-tokens-dat-file
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: c99af18d-0c9d-a7d6-b909-4b25487ec00e
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: getting-started
 ms.update-cycle: 365-days
-description: Provides a list of steps for how to rebuild the Tokens.dat file when troubleshooting Windows activation issues.
-ms.topic: troubleshooting
-ms.date: 2021-06-22T00:00:00.0000000Z
+ms.topic: troubleshooting-problem-resolution
+ms.date: 2021-06-22T00:00:00Z
 author: robinharwood
 ms.author: roharwoo
-locale: en-us
+ai-usage: ai-assisted
 document_id: 07bdf421-565b-5e12-141c-c80b9858df37
 document_version_independent_id: 8bad2676-c778-b9e0-bfbd-e8698bbc3c10
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/get-started/activation-rebuild-tokens-dat-file.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: get-started/activation-rebuild-tokens-dat-file
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/get-started/activation-rebuild-tokens-dat-file.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: c99af18d-0c9d-a7d6-b909-4b25487ec00e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/get-started/activation-rebuild-tokens-dat-file.md
 ---
 
-# Rebuild the Tokens.dat file | Microsoft Learn
+# Rebuild the Windows Activation Tokens Dat File
 
-When you troubleshoot Windows activation issues, you may have to rebuild the Tokens.dat file. This article describes in detail how to do this.
+The Tokens.dat file stores data that Windows uses for activation. If Windows activation fails without a specific error that directs you to another solution, rebuilding this file and reinstalling the product key can resolve the failure.
 
-## Resolution
+You'll rebuild Tokens.dat and reinstall the product key.
 
-To rebuild the Tokens.dat file, follow these steps:
+## Prerequisites
 
-1. Open an elevated Command Prompt window: **For Windows 10**
+- An account that's a member of the local Administrators group.
+- The correct product key for the installed Windows edition and activation method. For a Key Management Services (KMS) client, see [KMS client activation and product keys](kms-client-activation-keys).
+
+## Symptoms
+
+Windows activation fails, and no specific error code identifies the failure.
+
+## Cause
+
+A generic activation failure doesn't identify a single verified cause. Use this solution when your troubleshooting indicates that you should rebuild the Windows activation token data in the Tokens.dat file.
+
+## Solution
+
+To rebuild the Tokens.dat file and reinstall the product key, sign in with an account that's a member of the local Administrators group, have the correct product key available, and follow these steps:
+
+1. Open an elevated Command Prompt window:
+
+    **For Windows 10**
 
     1. Open the **Start** menu, and enter **cmd**.
-    2. In the search results, right-click **Command Prompt**, and the select **Run as administrator**.
+    2. In the search results, select and hold (or right-click) **Command Prompt**, and then select **Run as administrator**.
 
     **For Windows 8.1**
 
-    1. Swipe in from the right edge of the screen, and then tap **Search**. Or, if you are using a mouse, point to the lower-right corner of the screen, and then select **Search**.
+    1. Swipe in from the right edge of the screen, and then tap **Search**. Or, if you're using a mouse, point to the lower-right corner of the screen, and then select **Search**.
     2. In the search box, enter **cmd**.
-    3. Swipe across or right-click the displayed **Command Prompt** icon.
-    4. Tap or click **Run as administrator**.
+    3. Select and hold (or right-click) the **Command Prompt** icon.
+    4. Select **Run as administrator**.
 
     **For Windows 7**
 
     1. Open the **Start** menu, and enter **cmd**.
-    2. In the search results, right-click **cmd.exe**, and the select **Run as administrator**.
-2. Enter the list of commands that is appropriate for your operating system.
+    2. In the search results, select and hold (or right-click) **cmd.exe**, and then select **Run as administrator**.
+2. Enter the commands that apply to your operating system.
 
-    For Windows 10, Windows Server 2016 and later versions of Windows, enter the following commands in sequence:
+    For Windows 10, Windows 11, Windows Server 2016, and later versions of Windows Server, enter the following commands in sequence:
 
     ```cmd
     net stop sppsvc
@@ -78,7 +87,7 @@ To rebuild the Tokens.dat file, follow these steps:
     cscript.exe %windir%\system32\slmgr.vbs /rilc
     ```
 
-    For Windows 8.1, Windows Server 2012 and Windows Server 2012 R2, enter the following commands in sequence:
+    For Windows 8.1, Windows Server 2012, and Windows Server 2012 R2, enter the following commands in sequence:
 
     ```cmd
     net stop sppsvc
@@ -88,7 +97,7 @@ To rebuild the Tokens.dat file, follow these steps:
     cscript.exe %windir%\system32\slmgr.vbs /rilc
     ```
 
-    For Windows 7, Windows Server 2008 and Windows Server 2008 R2, enter the following commands in sequence:
+    For Windows 7, Windows Server 2008, and Windows Server 2008 R2, enter the following commands in sequence:
 
     ```cmd
     net stop sppsvc
@@ -98,20 +107,19 @@ To rebuild the Tokens.dat file, follow these steps:
     cscript.exe %windir%\system32\slmgr.vbs /rilc
     ```
 3. Restart the computer.
+4. Reinstall the product key by using one of the following methods:
 
-## More information
+    - At an elevated Command Prompt, enter the following command. Replace `<Product key>` with your product key, without the angle brackets.
 
-After you rebuild the Tokens.dat file, you must reinstall your product key by using one of the following methods:
+        ```cmd
+        cscript.exe %windir%\system32\slmgr.vbs /ipk <Product key>
+        ```
 
-- At the same elevated prompt command, type the following command, and then press Enter:
+        Important
 
-    ```cmd
-    cscript.exe %windir%\system32\slmgr.vbs /ipk <Product key>
-    ```
+        Don't use the `/upk` switch to uninstall a product key. To replace an existing product key, use the `/ipk` switch.
+    - Select and hold (or right-click) **My Computer**, select **Properties**, and then select **Change product key**.
 
-    Important
+## If rebuilding Tokens.dat doesn't resolve Windows activation
 
-    Do not use the **/upk** switch to uninstall a product key. To install a product key over an existing product key, use the **/ipk** switch.
-- Right-click **My Computer**, select **Properties**, and then select **Change product key**.
-
-For more information about KMS client setup keys, see [KMS client setup keys](kmsclientkeys).
+If activation still fails, see [Troubleshooting Windows volume activation](activation-troubleshooting-guide). If you can't resolve the issue, [contact Microsoft Support](https://support.microsoft.com/home/contact?linkquery=Activate%20windows).

@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Example of generated Go code for the top level IPAM & Subnet object | Microsoft Learn
+description: Example of generated Go code for the top level IPAM & Subnet object.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/technologies/hcn/example-go
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: e2e3b427-943c-097c-7cdd-80a9aa718985
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Example of generated Go code for the top level IPAM & Subnet object.
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2018-11-05T00:00:00.0000000Z
+ms.date: 2018-11-05T00:00:00Z
 ms.topic: reference
-locale: en-us
 document_id: 52e50ce8-a08a-8ecc-6e30-85737d17f7f8
 document_version_independent_id: d691dace-fb86-9569-4fa8-1df16d8fabe9
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/technologies/hcn/example-go.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/technologies/hcn/example-go
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/technologies/hcn/example-go.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: e2e3b427-943c-097c-7cdd-80a9aa718985
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/technologies/hcn/example-go.md
 ---
 
-# Example of generated Go code for the top level IPAM & Subnet object | Microsoft Learn
+# Example of generated Go code for the top level IPAM & Subnet object
 
 ```Go
 /*

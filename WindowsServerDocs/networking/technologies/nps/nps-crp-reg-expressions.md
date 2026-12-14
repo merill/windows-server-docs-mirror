@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Use Regular Expressions in NPS | Microsoft Learn
+description: This topic explains the use of regular expressions for pattern matching in NPS in Windows Server. You can use this syntax to specify the conditions of network policy attributes and RADIUS realms.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/technologies/nps/nps-crp-reg-expressions
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 26f6bb4f-1e67-ca4d-66a8-c274a85a80f8
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: This topic explains the use of regular expressions for pattern matching in NPS in Windows Server. You can use this syntax to specify the conditions of network policy attributes and RADIUS realms.
 ms.topic: concept-article
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2019-08-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2019-08-16T00:00:00Z
 document_id: b2191ccb-751c-fb92-0552-9aec680f04ca
 document_version_independent_id: 5b56ba6d-2b5f-84cd-5d40-0fd2390f155d
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/technologies/nps/nps-crp-reg-expressions.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/technologies/nps/nps-crp-reg-expressions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/technologies/nps/nps-crp-reg-expressions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8b896464-3b7d-4e1f-84b0-9bb45aeb5f64
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1d2d671-9549-46e8-918c-24349120dbf5
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 26f6bb4f-1e67-ca4d-66a8-c274a85a80f8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/technologies/nps/nps-crp-reg-expressions.md
 ---
 
-# Use Regular Expressions in NPS | Microsoft Learn
+# Use Regular Expressions in NPS
 
 This topic explains the use of regular expressions for pattern matching in NPS in Windows Server. You can use this syntax to specify the conditions of network policy attributes and RADIUS realms.
 

@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: call | Microsoft Learn
+description: Reference article for the call command, which calls one batch program from another without stopping the parent batch program.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/call
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 23434d09-f464-05a4-9192-bb998056e4c2
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the call command, which calls one batch program from another without stopping the parent batch program.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2022-10-28T00:00:00.0000000Z
-locale: en-us
+ms.date: 2022-10-28T00:00:00Z
 document_id: 13182672-dd73-9962-4a96-dcf7e73880b5
 document_version_independent_id: 889fa95c-7987-bfe0-f7d4-3a2570250638
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/call.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/call
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/call.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86a4b315-a9f1-4577-b985-6fb0e0e67420
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/96ac410d-d052-4707-8007-df31dd0fe041
-platformId: 23434d09-f464-05a4-9192-bb998056e4c2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/call.md
 ---
 
-# call | Microsoft Learn
+# call
 
 Calls one batch program from another without stopping the parent batch program. The **call** command accepts labels as the target of the call.
 

@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: AD Forest Recovery - Seizing an Operations Master Role | Microsoft Learn
+description: 'Learn more about: AD Forest Recovery - Seizing an operations master role'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-seizing-operations-master-role
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 8c61207d-7678-8eb4-cac5-101a25f9db25
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: 'Learn more about: AD Forest Recovery - Seizing an operations master role'
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-05-12T00:00:00.0000000Z
+ms.date: 2025-05-12T00:00:00Z
 ms.topic: how-to
 ms.custom: 7e6bb370-f840-4416-b5e2-86b0ba715f4f, inhenkel
-locale: en-us
 document_id: 4666f048-663d-dfa8-1632-e553a87c7d75
 document_version_independent_id: 4666f048-663d-dfa8-1632-e553a87c7d75
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-seizing-operations-master-role.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-seizing-operations-master-role
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-seizing-operations-master-role.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 8c61207d-7678-8eb4-cac5-101a25f9db25
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-seizing-operations-master-role.md
 ---
 
-# AD Forest Recovery - Seizing an Operations Master Role | Microsoft Learn
+# AD Forest Recovery - Seizing an Operations Master Role
 
 Use the following procedure to seize an operations master role (also known as a flexible single master operations (FSMO) role). You can use Ntdsutil.exe, a command-line tool that is installed automatically on all DCs.
 
@@ -65,7 +58,7 @@ Use the following procedure to seize an operations master role (also known as a 
 4. At the **server connections:** prompt, type the following command, and then press ENTER:
 
     ```cli
-    Connect to server ServerFQDN
+    Connect to server ServerFQDN
     ```
 
     Where *ServerFQDN* is the fully qualified domain name (FQDN) of this DC, for example: **connect to server nycdc01.example.com**.

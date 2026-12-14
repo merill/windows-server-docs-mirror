@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: msiexec | Microsoft Learn
+description: Reference article for the msiexec command, which provides the means to install, modify, and perform operations on Windows Installer from the command line.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/msiexec
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 714f852c-daec-a7bb-cf0a-d5bcc4aaa98d
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the msiexec command, which provides the means to install, modify, and perform operations on Windows Installer from the command line.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2017-10-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2017-10-16T00:00:00Z
 document_id: 2a2e3005-0d38-154e-560e-0f25d4892810
 document_version_independent_id: 11dcf68e-545e-8e9d-3df0-645a9ae9b6fc
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/msiexec.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/msiexec
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/msiexec.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 714f852c-daec-a7bb-cf0a-d5bcc4aaa98d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/msiexec.md
 ---
 
-# msiexec | Microsoft Learn
+# msiexec
 
 Provides the means to install, modify, and perform operations on Windows Installer from the command line.
 

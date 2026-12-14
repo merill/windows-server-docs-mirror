@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Network Policy Server Management with Administration Tools | Microsoft Learn
+description: You can use this topic to learn about the tools that you can use to manage Network Policy Server in Windows Server 2016.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/technologies/nps/nps-admintools
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 9da339ff-5310-3cd2-b6b3-94c915c4a5dc
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: You can use this topic to learn about the tools that you can use to manage Network Policy Server in Windows Server 2016.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2020-12-08T00:00:00.0000000Z
-locale: en-us
+ms.date: 2020-12-08T00:00:00Z
 document_id: cdcf7fcc-6c38-5d8e-15c7-c724d02b786b
 document_version_independent_id: fc4b38da-06e3-1904-bcad-9223bcce006a
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/technologies/nps/nps-admintools.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/technologies/nps/nps-admintools
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/technologies/nps/nps-admintools.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ddab3cd8-636f-4a91-896e-1c23f399a6bd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f409bb5d-e203-40c5-9d95-0ee717231beb
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 9da339ff-5310-3cd2-b6b3-94c915c4a5dc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/technologies/nps/nps-admintools.md
 ---
 
-# Network Policy Server Management with Administration Tools | Microsoft Learn
+# Network Policy Server Management with Administration Tools
 
 You can use this topic to learn about the tools that you can use to manage your NPSs.
 

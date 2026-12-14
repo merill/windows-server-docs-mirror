@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: SDN Technologies | Microsoft Learn
+description: The topics in this section provide overview and technical information about the Software Defined Networking technologies that are included in Windows Server 2019 and 2016.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/sdn/technologies/software-defined-networking-technologies
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 73fad3b8-fd90-c8e0-78e1-d7fe648f13f0
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: sdn
 ms.update-cycle: 1095-days
-description: The topics in this section provide overview and technical information about the Software Defined Networking technologies that are included in Windows Server 2019 and 2016.
 ms.topic: concept-article
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2021-10-27T00:00:00.0000000Z
-locale: en-us
+ms.date: 2021-10-27T00:00:00Z
 document_id: 811f1556-5af4-6157-dfc7-560da82b4e30
 document_version_independent_id: a93d63c1-e1c7-0203-d4e5-151418bd01e1
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/sdn/technologies/Software-Defined-Networking-Technologies.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/sdn/technologies/software-defined-networking-technologies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/sdn/technologies/Software-Defined-Networking-Technologies.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/20ed8455-bc18-4537-87a4-83784e7b2a39
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9a7f703b-30bb-4d62-9eb4-97213f571849
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 73fad3b8-fd90-c8e0-78e1-d7fe648f13f0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/sdn/technologies/Software-Defined-Networking-Technologies.md
 ---
 
-# SDN Technologies | Microsoft Learn
+# SDN Technologies
 
 The topics in this section provide overview and technical information about the Software Defined Networking technologies that are included in Windows Server.
 

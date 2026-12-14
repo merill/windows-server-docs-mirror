@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Administrative tools and logon types reference - Windows Server | Microsoft Learn
+description: Identify the risk of credential exposure associated with different administrative tools
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/securing-privileged-access/reference-tools-logon-types
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: d3911ba3-0771-06a6-b414-2d43f5b64a70
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: Identify the risk of credential exposure associated with different administrative tools
 ms.topic: reference
-ms.date: 2024-05-30T00:00:00.0000000Z
+ms.date: 2024-05-30T00:00:00Z
 ms.author: roharwoo
 author: robinharwood
 ms.reviewer: mas
-locale: en-us
 document_id: 45afe575-a51d-94ce-d81e-092768a67518
 document_version_independent_id: 13d4632e-9671-41e8-24cf-0301aa503d56
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/securing-privileged-access/reference-tools-logon-types.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/securing-privileged-access/reference-tools-logon-types
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/securing-privileged-access/reference-tools-logon-types.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ddab3cd8-636f-4a91-896e-1c23f399a6bd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f409bb5d-e203-40c5-9d95-0ee717231beb
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: d3911ba3-0771-06a6-b414-2d43f5b64a70
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/securing-privileged-access/reference-tools-logon-types.md
 ---
 
-# Administrative tools and logon types reference - Windows Server | Microsoft Learn
+# Administrative tools and logon types reference - Windows Server
 
 This reference information is provided to help identify the risk of credential exposure associated with different administrative tools for remote administration.
 

@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: winrs | Microsoft Learn
+description: Reference article for the winrs command that allows you to manage and execute programs remotely.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/winrs
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: fd7de9eb-1d98-3db3-f00a-7b917e6c408b
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the winrs command that allows you to manage and execute programs remotely.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2023-04-01T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-04-01T00:00:00Z
 document_id: 0a5939d3-d2d3-680f-5365-97d2ed3d6c58
 document_version_independent_id: 3ae77896-fb5d-bfc6-6ec5-542344c3273b
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/winrs.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/winrs
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/winrs.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: fd7de9eb-1d98-3db3-f00a-7b917e6c408b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/winrs.md
 ---
 
-# winrs | Microsoft Learn
+# winrs
 
 Windows remote Management using the winrs command enables you to manage and execute programs remotely.
 

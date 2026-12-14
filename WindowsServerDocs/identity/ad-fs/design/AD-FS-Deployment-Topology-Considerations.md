@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: AD FS Deployment Topology Considerations | Microsoft Learn
+description: 'Learn more about: AD FS Deployment Topology Considerations'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/design/ad-fs-deployment-topology-considerations
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 3146d580-0aa9-8eec-d658-3ddd02dfa2a3
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,36 +14,26 @@ ms.subservice: ad-fs
 ms.update-cycle: 1095-days
 ms.author: justinha
 author: Justinha
-description: 'Learn more about: AD FS Deployment Topology Considerations'
-ms.date: 2025-04-08T00:00:00.0000000Z
+ms.date: 2025-04-08T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 6c9dcead-8883-6e08-b630-40d676ef8f7f
 document_version_independent_id: 7307ed8f-6f58-7dbf-50d9-53e10c79c010
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-fs/design/AD-FS-Deployment-Topology-Considerations.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-fs/design/ad-fs-deployment-topology-considerations
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-fs/design/AD-FS-Deployment-Topology-Considerations.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cbe4ca68-43ac-4375-aba5-5945a6394c20
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ced846cc-6a3c-4c8f-9dfb-3de0e90e2742
-platformId: 3146d580-0aa9-8eec-d658-3ddd02dfa2a3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-fs/design/AD-FS-Deployment-Topology-Considerations.md
 ---
 
-# AD FS Deployment Topology Considerations | Microsoft Learn
+# AD FS Deployment Topology Considerations
 
 This topic describes important considerations to help you plan and design which Active Directory Federation Services (AD FS) deployment topology to use in your production environment. This topic is a starting point for reviewing and assessing considerations that affect what features or capabilities will be available to you after you deploy AD FS. For example, depending on which database type you choose to store the AD FS configuration database will ultimately determine whether you can implement certain Security Assertion Markup Language (SAML) features that require SQL Server.
 

@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Validate and secure DNS responses using DNSSEC on DNS Server in Windows Server | Microsoft Learn
+description: Learn how to use DNSSEC resource records to validate and secure DNS responses.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/dns/validate-dnssec-responses
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 3cb98902-42ee-80cc-46a6-dcd77270e41b
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Learn how to use DNSSEC resource records to validate and secure DNS responses.
 ms.topic: concept-article
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-02-17T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-02-17T00:00:00Z
 document_id: 273a29ae-6566-3329-cf24-160b90363880
 document_version_independent_id: 273a29ae-6566-3329-cf24-160b90363880
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/dns/validate-dnssec-responses.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/dns/validate-dnssec-responses
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/dns/validate-dnssec-responses.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 3cb98902-42ee-80cc-46a6-dcd77270e41b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/dns/validate-dnssec-responses.md
 ---
 
-# Validate and secure DNS responses using DNSSEC on DNS Server in Windows Server | Microsoft Learn
+# Validate and secure DNS responses using DNSSEC on DNS Server in Windows Server
 
 DNSSEC resource records are used to validate and secure DNS responses. DNS zones are secured with DNSSEC via zone signing. Signing a zone adds validation support without changing the basic mechanism of a DNS query and response. For an introduction of DNSSEC for DNS Server in Windows Server, see [Overview of DNSSEC](dnssec-overview).
 

@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Mapping Design Requirements to Forest Design Models | Microsoft Learn
+description: 'Learn more about: Mapping Design Requirements to Forest Design Models'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/mapping-design-requirements-to-forest-design-models
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: b4c4c854-125c-c269-e517-ec814037030d
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: 'Learn more about: Mapping Design Requirements to Forest Design Models'
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-05-12T00:00:00.0000000Z
+ms.date: 2025-05-12T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: ee82bee0-cdd8-34c2-6dd3-7cac822ed6c5
 document_version_independent_id: 1b56af80-b92b-98ad-9a09-d9520ad0bc36
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/plan/Mapping-Design-Requirements-to-Forest-Design-Models.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/plan/mapping-design-requirements-to-forest-design-models
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/plan/Mapping-Design-Requirements-to-Forest-Design-Models.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: b4c4c854-125c-c269-e517-ec814037030d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/plan/Mapping-Design-Requirements-to-Forest-Design-Models.md
 ---
 
-# Mapping Design Requirements to Forest Design Models | Microsoft Learn
+# Mapping Design Requirements to Forest Design Models
 
 Most groups in your organization can share a single organizational forest that is managed by a single information technology (IT) group and that contains the user accounts and resources for all of the groups that share the forest. This shared forest, called the initial organizational forest, is the foundation of the forest design model for the organization.
 

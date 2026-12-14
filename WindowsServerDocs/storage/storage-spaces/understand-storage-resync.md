@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Understand and monitor storage resync | Microsoft Learn
+description: This article provides information on when storage resync happens and how to monitor it in Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/storage-spaces/understand-storage-resync
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: c9f315ba-2d77-3f69-c3db-2f2c28849038
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage-spaces
 ms.update-cycle: 1095-days
-description: This article provides information on when storage resync happens and how to monitor it in Windows Server.
 ms.author: roharwoo
 ms.topic: concept-article
 author: robinharwood
-ms.date: 2024-02-23T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-02-23T00:00:00Z
 document_id: c8248835-6499-4b0c-5e02-b26f87c1cfb5
 document_version_independent_id: 42543a0f-564d-e571-8d61-954607dddefa
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/storage-spaces/understand-storage-resync.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/storage-spaces/understand-storage-resync
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/storage-spaces/understand-storage-resync.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: c9f315ba-2d77-3f69-c3db-2f2c28849038
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/storage-spaces/understand-storage-resync.md
 ---
 
-# Understand and monitor storage resync | Microsoft Learn
+# Understand and monitor storage resync
 
 Storage resync alert is a capability of [Storage Spaces Direct](/en-us/windows-server/storage/storage-spaces/storage-spaces-direct-overview) in Azure Local and Windows Server. It allows the Health Service to throw a fault, notifying you about the resync. This helps prevent you from accidentally taking down more servers, which could affect multiple fault domains resulting in your cluster going down.
 

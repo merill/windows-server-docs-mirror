@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Guest operating system and application supportability on Hyper-V | Microsoft Learn
+description: Understand which versions of Windows Server or Azure Local are compatible products for a guest operating system or application that has been validated for Hyper-V.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/plan/guest-operating-system-application-supportability
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: f5100f35-9c91-8351-2674-6b0d00758d1e
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: Understand which versions of Windows Server or Azure Local are compatible products for a guest operating system or application that has been validated for Hyper-V.
 ms.topic: concept-article
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2022-01-11T00:00:00.0000000Z
-locale: en-us
+ms.date: 2022-01-11T00:00:00Z
 document_id: 03603e9b-f19a-ed2e-dcbe-1c6234cc4af5
 document_version_independent_id: 03603e9b-f19a-ed2e-dcbe-1c6234cc4af5
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/plan/guest-operating-system-application-supportability.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/plan/guest-operating-system-application-supportability
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/plan/guest-operating-system-application-supportability.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/289b8734-3abd-4162-bc19-e661c3f4c940
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a94795e-9024-410d-b38e-b67941440893
-platformId: f5100f35-9c91-8351-2674-6b0d00758d1e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/plan/guest-operating-system-application-supportability.md
 ---
 
-# Guest operating system and application supportability on Hyper-V | Microsoft Learn
+# Guest operating system and application supportability on Hyper-V
 
 Hyper-V is a hypervisor that is broadly used in many Microsoft server products, including the Windows Server family (Datacenter, Standard, and Essentials editions) and Azure Local. Hyper-V provides a platform with broad ecosystem support and compatibility. This article clarifies which versions of Windows Server or Azure Local map to which Hyper-V build numbers. This helps understand supported scenarios where a guest operating system or application has been validated for Hyper-V.
 

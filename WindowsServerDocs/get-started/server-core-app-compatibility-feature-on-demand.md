@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Install Server Core Application Compatibility Feature on Demand | Microsoft Learn
+description: Learn how to install the Application Compatibility Feature on Demand to enhance the compatibility of applications with Server Core installations of Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/get-started/server-core-app-compatibility-feature-on-demand
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: d5a2be0e-70b6-eabd-e633-6352bc467134
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: getting-started
 ms.update-cycle: 365-days
-description: Learn how to install the Application Compatibility Feature on Demand to enhance the compatibility of applications with Server Core installations of Windows Server.
 ms.topic: how-to
 ai-usage: ai-assisted
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-07-01T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-07-01T00:00:00Z
 document_id: 42e7fb95-09a6-1dec-859a-08261408b289
 document_version_independent_id: 823213b4-7445-da48-fb1f-82c5e74dc1af
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/get-started/server-core-app-compatibility-feature-on-demand.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: get-started/server-core-app-compatibility-feature-on-demand
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/get-started/server-core-app-compatibility-feature-on-demand.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: d5a2be0e-70b6-eabd-e633-6352bc467134
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/get-started/server-core-app-compatibility-feature-on-demand.md
 ---
 
-# Install Server Core Application Compatibility Feature on Demand | Microsoft Learn
+# Install Server Core Application Compatibility Feature on Demand
 
 The Application Compatibility Feature on Demand (FOD) is an optional feature package designed to enhance the compatibility of Server Core installations in Windows Server. Starting with Windows Server 2019, you can install this feature at any time to improve the compatibility of applications with Server Core installations of Windows Server and provide extra tools for daily tasks. This article explains the benefits of the Application Compatibility Feature on Demand, outlines its installation process, and provides instructions for adding it to a server or a custom Windows image.
 

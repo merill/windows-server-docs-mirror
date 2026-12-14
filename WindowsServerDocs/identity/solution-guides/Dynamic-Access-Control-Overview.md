@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Dynamic Access Control Overview | Microsoft Learn
+description: 'Learn more about: Dynamic Access Control Overview'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/solution-guides/dynamic-access-control-overview
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: a36486c4-b6a3-4fd6-adaf-fe96d01c0806
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: 'Learn more about: Dynamic Access Control Overview'
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2024-02-13T00:00:00.0000000Z
+ms.date: 2024-02-13T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: e625d6bf-8e16-c0ba-21b2-c118fec03376
 document_version_independent_id: 248595a4-2a7c-418b-18aa-b822f4442830
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/solution-guides/Dynamic-Access-Control-Overview.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/solution-guides/dynamic-access-control-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/solution-guides/Dynamic-Access-Control-Overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8b896464-3b7d-4e1f-84b0-9bb45aeb5f64
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1d2d671-9549-46e8-918c-24349120dbf5
-platformId: a36486c4-b6a3-4fd6-adaf-fe96d01c0806
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/solution-guides/Dynamic-Access-Control-Overview.md
 ---
 
-# Dynamic Access Control Overview | Microsoft Learn
+# Dynamic Access Control Overview
 
 This overview topic for the IT professional describes Dynamic Access Control and its associated elements, which were introduced in Windows Server 2012 and Windows 8.
 

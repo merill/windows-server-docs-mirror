@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Guidelines for troubleshooting KMS | Microsoft Learn
+description: This guide provides information about the KMS service, and suggests tools and approaches for troubleshooting activation issues in Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/get-started/activation-troubleshoot-kms-general
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 554a0bc1-1f72-94d1-61e6-8da7f2079b5f
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: getting-started
 ms.update-cycle: 365-days
-description: This guide provides information about the KMS service, and suggests tools and approaches for troubleshooting activation issues in Windows Server.
 ms.topic: troubleshooting
-ms.date: 2025-09-15T00:00:00.0000000Z
+ms.date: 2025-09-15T00:00:00Z
 author: robinharwood
 ms.author: roharwoo
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: cc852932-b3f4-25ea-46b1-a9abb93fabac
 document_version_independent_id: 5a03c0fc-a460-678d-c2ea-e9b8aeae6a75
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/get-started/activation-troubleshoot-kms-general.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: get-started/activation-troubleshoot-kms-general
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/get-started/activation-troubleshoot-kms-general.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 554a0bc1-1f72-94d1-61e6-8da7f2079b5f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/get-started/activation-troubleshoot-kms-general.md
 ---
 
-# Guidelines for troubleshooting KMS | Microsoft Learn
+# Guidelines for troubleshooting KMS
 
 Enterprise customers set up Key Management Service (KMS) as part of their deployment process because it lets them use a simple, straightforward process to activate Windows in their environments. Usually, once you set up the KMS host, the KMS clients connect to the host automatically and activate on their own. However, sometimes the process doesn't work as expected. This article walks you through how to troubleshoot any issues you might encounter.
 
@@ -68,7 +61,7 @@ When you're examining the KMS host during troubleshooting, there are two areas y
 You can use the `slmgr.vbs` command-line tool and the Event Viewer to troubleshoot activation issues on KMS clients. To see verbose output from the Software Licensing service, open an elevated Command Prompt window, or PowerShell window, and run `slmgr.vbs /dlv`. The following screenshot shows the results of this command for the KMS client and KMS host respectively:
 
 # [KMS client](#tab/kms-client)
-![A screenshot of the output for the SLMGR command for the KMS client. There are labels explaining what each variable means.](media/ee939272.kms_client_slmgr_output(en-us,technet.10).png)
+![A screenshot of the output for the SLMGR command for the KMS client. There are labels explaining what each variable means.](media/ee939272.kms_client_slmgr_output%28en-us,technet.10%29.png)
 
 Here are some variables you should pay attention to in the output while troubleshooting:
 
@@ -95,7 +88,7 @@ We often get asked about the *cumulative requests* section of the `slmgr.vbs /dl
 The *Requests with License Status* lines describe all possible license states, both past and present. From a troubleshooting perspective, this data is relevant only if the count isn't increasing as expected. In that case, you should see the number of failed requests increasing. To resolve this issue, you should check the product key that was used to first activate the KMS host system. Also, notice that the cumulative request values reset only if you reinstall the KMS host system.
 
 # [KMS host](#tab/kms-host)
-![A screenshot of the output for the SLMGR command for the KMS host. There are labels explaining what each variable means.](media/ee939272.kms_slmgr_output(en-us,technet.10).png)
+![A screenshot of the output for the SLMGR command for the KMS host. There are labels explaining what each variable means.](media/ee939272.kms_slmgr_output%28en-us,technet.10%29.png)
 
 Here are some variables you should pay attention to in the output while troubleshooting:
 
@@ -118,7 +111,7 @@ The following sections describe client events that you should be familiar with t
 
 The following screenshot showing a segment of an event ID 12288 entry from the KMS event log:
 
-![A screenshot of the KMS event ID 12288 with labels explaining what each value in the error message means.](media/ee939272.client_12288(en-us,technet.10).png)
+![A screenshot of the KMS event ID 12288 with labels explaining what each value in the error message means.](media/ee939272.client_12288%28en-us,technet.10%29.png)
 
 If you see only event ID 12288 without a corresponding event ID 12289, either the KMS client couldn't reach the KMS host, the KMS host didn't respond, or the client didn't receive the host's response. In these cases, you must verify that the KMS host is discoverable and that the KMS clients can contact it.
 
@@ -130,7 +123,7 @@ An unsuccessful activation doesn't always mean that the client has event ID 1228
 
 The following screenshot showing a segment of an event ID 12289 entry from the KMS event log:
 
-![A screenshot of the KMS event ID 12289 with labels explaining what each value in the info section means.](media/ee939272.client_12289(en-us,technet.10).png)
+![A screenshot of the KMS event ID 12289 with labels explaining what each value in the info section means.](media/ee939272.client_12289%28en-us,technet.10%29.png)
 
 The *Info* section of event ID 12289 provides the following information:
 
@@ -142,7 +135,7 @@ The *Info* section of event ID 12289 provides the following information:
 
 The KMS host creates a log labeled *Event ID 12290* when a KMS client contacts the host when it's trying to activate. Event ID 12290 contains information you can use to figure out what kind of client contacted the host and why a failure occurred. The following screenshot shows a segment of event ID 12290:
 
-![A screenshot of the event viewer displaying the KMS event log ID 12290 with labels explaining what each value means.](media/ee939272.kms_12290_event(en-us,technet.10).png)
+![A screenshot of the event viewer displaying the KMS event log ID 12290 with labels explaining what each value means.](media/ee939272.kms_12290_event%28en-us,technet.10%29.png)
 
 The event details include the following information:
 

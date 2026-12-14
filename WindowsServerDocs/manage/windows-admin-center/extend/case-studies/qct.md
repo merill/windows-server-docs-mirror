@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Windows Admin Center SDK Case Study - QCT | Microsoft Learn
+description: Windows Admin Center SDK Case Study - QCT
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/extend/case-studies/qct
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 6c4d7f94-a1d0-8ad7-16ee-acf2820838ec
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-admin-center
 ms.update-cycle: 365-days
 feedback_product_url: https://aka.ms/wacfeedback
-description: Windows Admin Center SDK Case Study - QCT
 ms.topic: partner-tools
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2019-06-14T00:00:00.0000000Z
+ms.date: 2019-06-14T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: a12a258f-d88e-a85c-fecb-d7f9e647ad46
 document_version_independent_id: edc110ac-508e-5def-ea4f-9202b0d5891c
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/manage/windows-admin-center/extend/case-studies/qct.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage/windows-admin-center/extend/case-studies/qct
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/manage/windows-admin-center/extend/case-studies/qct.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 6c4d7f94-a1d0-8ad7-16ee-acf2820838ec
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/manage/windows-admin-center/extend/case-studies/qct.md
 ---
 
-# Windows Admin Center SDK Case Study - QCT | Microsoft Learn
+# Windows Admin Center SDK Case Study - QCT
 
 ## A simple path to server infrastructure management
 

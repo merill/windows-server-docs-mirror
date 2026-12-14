@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Use live migration without Failover Clustering to move a VM | Microsoft Learn
+description: Gives prerequisites and instructions for doing a virtual machine live migration in a standalone environment.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/manage/use-live-migration-without-failover-clustering-to-move-a-virtual-machine
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: e6ed69d8-d2a0-c7bc-04a4-676a25e20ca6
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: Gives prerequisites and instructions for doing a virtual machine live migration in a standalone environment.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-02-19T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-02-19T00:00:00Z
 document_id: 747c5ad5-0dac-eabf-2533-c0642a92b01d
 document_version_independent_id: 08d31d56-a763-b49b-a089-6979b4362f4b
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/manage/Use-live-migration-without-Failover-Clustering-to-move-a-virtual-machine.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/manage/use-live-migration-without-failover-clustering-to-move-a-virtual-machine
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/manage/Use-live-migration-without-Failover-Clustering-to-move-a-virtual-machine.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: e6ed69d8-d2a0-c7bc-04a4-676a25e20ca6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/manage/Use-live-migration-without-Failover-Clustering-to-move-a-virtual-machine.md
 ---
 
-# Use live migration without Failover Clustering to move a VM | Microsoft Learn
+# Use live migration without Failover Clustering to move a VM
 
 This article shows you how to move a virtual machine by doing a live migration without using Failover Clustering. A live migration moves running virtual machines between Hyper-V hosts without any noticeable downtime.
 

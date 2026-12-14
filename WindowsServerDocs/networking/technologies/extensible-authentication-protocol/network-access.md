@@ -1,47 +1,42 @@
 ---
-layout: Conceptual
 title: Extensible Authentication Protocol (EAP) for network access in Windows | Microsoft Learn
+description: This article presents information about the Extensible Authentication Protocol (EAP) settings and configuration in Windows-based computers.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/technologies/extensible-authentication-protocol/network-access
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 9ac29ea7-2cde-ac3a-4a8e-a62014a22dc7
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: This article presents information about the Extensible Authentication Protocol (EAP) settings and configuration in Windows-based computers.
 author: robinharwood
 ms.author: roharwoo
 ms.topic: concept-article
-ms.date: 2025-07-09T00:00:00.0000000Z
+ms.date: 2025-07-09T00:00:00Z
 ms.contributor: samyun
 ms.reviewer: samyun
 ms.custom: os_security, network_security, eap
-locale: en-us
 document_id: ac9de730-f6cf-01b1-d32a-b502283789c0
 document_version_independent_id: 2e1c9ff2-4181-f459-ad44-c010530d50be
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/technologies/extensible-authentication-protocol/network-access.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/technologies/extensible-authentication-protocol/network-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/technologies/extensible-authentication-protocol/network-access.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 9ac29ea7-2cde-ac3a-4a8e-a62014a22dc7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/technologies/extensible-authentication-protocol/network-access.md
 ---
 
-# Extensible Authentication Protocol (EAP) for network access in Windows | Microsoft Learn
+# Extensible Authentication Protocol (EAP) for network access in Windows
 
 The Extensible Authentication Protocol (EAP) is an authentication framework that allows for the use of different authentication methods for secure network access technologies. Examples of these technologies include wireless access using IEEE 802.1X, wired access using IEEE 802.1X, and Point-to-Point Protocol (PPP) connections like Virtual Private Networking (VPN). EAP isn't a specific authentication method like MS-CHAP v2, but rather a framework that enables networking vendors to develop and install new authentication methods, known as EAP methods on the access client and authentication server. The EAP framework is originally defined by [RFC 3748](https://www.ietf.org/rfc/rfc3748.txt) and extended by various other RFCs and standards.
 

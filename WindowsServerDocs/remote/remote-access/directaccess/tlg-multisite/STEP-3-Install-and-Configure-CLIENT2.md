@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: STEP 3 Install and Configure CLIENT2 | Microsoft Learn
+description: Learn how to install and configure CLIENT2.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-access/directaccess/tlg-multisite/step-3-install-and-configure-client2
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 27dbdd9b-ec80-de0c-5759-54b5d7b3aa1c
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote
 ms.update-cycle: 1095-days
-description: Learn how to install and configure CLIENT2.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2020-08-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2020-08-07T00:00:00Z
 document_id: 28558ae6-f4e8-5c86-0355-b3c3ad8bcff7
 document_version_independent_id: 338d77f6-ced0-1950-2a15-51395ad04543
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-access/directaccess/tlg-multisite/STEP-3-Install-and-Configure-CLIENT2.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-access/directaccess/tlg-multisite/step-3-install-and-configure-client2
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-access/directaccess/tlg-multisite/STEP-3-Install-and-Configure-CLIENT2.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 27dbdd9b-ec80-de0c-5759-54b5d7b3aa1c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-access/directaccess/tlg-multisite/STEP-3-Install-and-Configure-CLIENT2.md
 ---
 
-# STEP 3 Install and Configure CLIENT2 | Microsoft Learn
+# STEP 3 Install and Configure CLIENT2
 
 CLIENT2 is a Windows 7® computer that is used to demonstrate the backwards compatibility of Remote Access running on Windows Server 2016 servers.
 

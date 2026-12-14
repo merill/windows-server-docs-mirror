@@ -1,52 +1,43 @@
 ---
-layout: Conceptual
 title: Deploy host networking with Network ATC | Microsoft Learn
+description: Learn how to deploy host networking with Network ATC for Windows Server and Azure Local clusters. Simplify network configuration management using intent-based automation for compute, storage, and management networks.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/network-atc/network-atc
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 0aa6b0ec-48ff-ef78-6aed-22486c5c948f
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Learn how to deploy host networking with Network ATC for Windows Server and Azure Local clusters. Simplify network configuration management using intent-based automation for compute, storage, and management networks.
 author: robinharwood
 ms.topic: how-to
-ms.date: 2025-11-20T00:00:00.0000000Z
+ms.date: 2025-11-20T00:00:00Z
 ms.author: roharwoo
 ms.custom:
 - ai-gen-docs-bap
 - ai-gen-description
 - ai-seo-date:07/18/2025
-locale: en-us
 document_id: fa98d531-5307-82b2-f61c-db11b0cb5efd
 document_version_independent_id: fa98d531-5307-82b2-f61c-db11b0cb5efd
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/network-atc/network-atc.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/network-atc/network-atc
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/network-atc/network-atc.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/289b8734-3abd-4162-bc19-e661c3f4c940
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a94795e-9024-410d-b38e-b67941440893
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 0aa6b0ec-48ff-ef78-6aed-22486c5c948f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/network-atc/network-atc.md
 ---
 
-# Deploy host networking with Network ATC | Microsoft Learn
+# Deploy host networking with Network ATC
 
 This article guides you through the requirements, best practices, and deployment of Network ATC. Network ATC simplifies the deployment and network configuration management for Windows Server and Azure Local clusters. Network ATC provides an intent-based approach to host network deployment. By specifying one or more intents (management, compute, or storage) for a network adapter, you can automate the deployment of the intended configuration. For more information on Network ATC, including an overview and definitions, see [Network ATC overview](/en-us/azure/azure-local/concepts/network-atc-overview?pivots=windows-server).
 

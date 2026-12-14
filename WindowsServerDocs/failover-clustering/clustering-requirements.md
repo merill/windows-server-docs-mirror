@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Failover clustering hardware requirements and storage options | Microsoft Learn
+description: Hardware requirements and storage options for creating a failover cluster.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/failover-clustering/clustering-requirements
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: f3ce6460-3917-abe6-7fbc-0d5697569c1c
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: failover-clustering
 ms.update-cycle: 1095-days
-description: Hardware requirements and storage options for creating a failover cluster.
 ms.topic: concept-article
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-07-18T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-07-18T00:00:00Z
 document_id: ac308543-a750-7d38-0c84-57fbf1aecbf0
 document_version_independent_id: 01b83f56-6218-874f-0b4d-a16f209b3bb1
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/failover-clustering/clustering-requirements.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: failover-clustering/clustering-requirements
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/failover-clustering/clustering-requirements.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/289b8734-3abd-4162-bc19-e661c3f4c940
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a94795e-9024-410d-b38e-b67941440893
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: f3ce6460-3917-abe6-7fbc-0d5697569c1c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/failover-clustering/clustering-requirements.md
 ---
 
-# Failover clustering hardware requirements and storage options | Microsoft Learn
+# Failover clustering hardware requirements and storage options
 
 In order to create a failover cluster, your system must meet the following requirements:
 

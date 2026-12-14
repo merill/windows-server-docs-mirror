@@ -1,47 +1,39 @@
 ---
-layout: FAQ
 title: Storage Migration Service frequently asked questions (FAQ) | Microsoft Learn
+description: Frequently asked questions about Storage Migration Service, such as what files are excluded from transfers when migrating from one server to another.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/storage-migration-service/faq
-summary: >
-  <p>This article contains answers to frequently asked questions (FAQs) about using <a href="overview">Storage Migration Service</a> to migrate servers.</p>
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 2f4cb543-d166-c512-a6f1-b423b3570859
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: faq
+summary: <p>This article contains answers to frequently asked questions (FAQs) about using <a href="overview">Storage Migration Service</a> to migrate servers.</p>
+schema: FAQ
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: Frequently asked questions about Storage Migration Service, such as what files are excluded from transfers when migrating from one server to another.
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2024-08-14T00:00:00.0000000Z
+ms.date: 2024-08-14T00:00:00Z
 ms.topic: faq
-locale: en-us
 document_id: bfb84ea4-a463-b510-d87f-c24d625c3d58
 document_version_independent_id: 120c0010-b9a1-d60d-d56f-b57cf43d5a06
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/storage-migration-service/faq.yml
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: faq
 toc_rel: ../toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/storage-migration-service/faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/storage-migration-service/faq.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 2f4cb543-d166-c512-a6f1-b423b3570859
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/storage-migration-service/faq.yml
 ---
 
-# Storage Migration Service frequently asked questions (FAQ) | Microsoft Learn
+# Storage Migration Service frequently asked questions (FAQ)
 
 This article contains answers to frequently asked questions (FAQs) about using [Storage Migration Service](overview) to migrate servers.
 

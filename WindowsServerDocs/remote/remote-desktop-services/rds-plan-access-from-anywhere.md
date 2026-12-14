@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Remote Desktop Services - Access from anywhere | Microsoft Learn
+description: Planning information for an RD Gateway
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/rds-plan-access-from-anywhere
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 9d1c3cbb-6100-cc59-ef4d-c4d003a8a452
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote-desktop-services
 ms.update-cycle: 1095-days
-description: Planning information for an RD Gateway
 ms.topic: concept-article
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2024-07-03T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-07-03T00:00:00Z
 document_id: a11a4f0b-1c7c-5ca7-b6db-1307bfcab2a4
 document_version_independent_id: 2e4a63ce-e602-b4af-57d3-7214ad21cae1
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-desktop-services/rds-plan-access-from-anywhere.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-desktop-services/rds-plan-access-from-anywhere
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-desktop-services/rds-plan-access-from-anywhere.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ddab3cd8-636f-4a91-896e-1c23f399a6bd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f409bb5d-e203-40c5-9d95-0ee717231beb
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 9d1c3cbb-6100-cc59-ef4d-c4d003a8a452
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-desktop-services/rds-plan-access-from-anywhere.md
 ---
 
-# Remote Desktop Services - Access from anywhere | Microsoft Learn
+# Remote Desktop Services - Access from anywhere
 
 End users can connect to internal network resources securely from outside the corporate firewall through RD Gateway.
 

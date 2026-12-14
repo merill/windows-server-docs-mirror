@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Configure Secured-core server for Windows Server | Microsoft Learn
+description: Learn how to configure Secured-core server in Windows Server using the Windows Security app, Group Policy and Windows Admin Center.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/security/configure-secured-core-server
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: a62ad3ef-684b-4415-6b01-c4c8b679ec19
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: Learn how to configure Secured-core server in Windows Server using the Windows Security app, Group Policy and Windows Admin Center.
 author: robinharwood
 ms.author: roharwoo
 ms.topic: how-to
-ms.date: 2023-05-26T00:00:00.0000000Z
+ms.date: 2023-05-26T00:00:00Z
 ms.custom: template-how-to-pattern
-locale: en-us
 document_id: 3926b54a-b620-59e6-d23d-272c173087e7
 document_version_independent_id: 3926b54a-b620-59e6-d23d-272c173087e7
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/security/configure-secured-core-server.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security/configure-secured-core-server
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/security/configure-secured-core-server.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: a62ad3ef-684b-4415-6b01-c4c8b679ec19
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/security/configure-secured-core-server.md
 ---
 
-# Configure Secured-core server for Windows Server | Microsoft Learn
+# Configure Secured-core server for Windows Server
 
 Secured-core is a collection of capabilities that offers built-in hardware, firmware, driver and operating system security features. This article shows you how to configure Secured-core server by using Windows Admin Center, the Windows Server Desktop Experience, and Group Policy.
 

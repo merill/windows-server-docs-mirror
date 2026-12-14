@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: STEP 10 Install and Configure 2-EDGE1 | Microsoft Learn
+description: Learn how to install and configure 2-EDGE1.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-access/directaccess/tlg-multisite/step-10-install-and-configure-2-edge1
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 5ba8aa1e-5cf4-71ee-e785-f15a7b142dd4
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote
 ms.update-cycle: 1095-days
-description: Learn how to install and configure 2-EDGE1.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2020-08-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2020-08-07T00:00:00Z
 document_id: a51d8382-e7b7-2850-d964-f145123bf762
 document_version_independent_id: 417711aa-c75d-b808-763c-2b04501b29c9
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-access/directaccess/tlg-multisite/STEP-10-Install-and-Configure-2-EDGE1.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-access/directaccess/tlg-multisite/step-10-install-and-configure-2-edge1
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-access/directaccess/tlg-multisite/STEP-10-Install-and-Configure-2-EDGE1.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 5ba8aa1e-5cf4-71ee-e785-f15a7b142dd4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-access/directaccess/tlg-multisite/STEP-10-Install-and-Configure-2-EDGE1.md
 ---
 
-# STEP 10 Install and Configure 2-EDGE1 | Microsoft Learn
+# STEP 10 Install and Configure 2-EDGE1
 
 2-EDGE1 configuration consists of the following:
 

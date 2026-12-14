@@ -1,41 +1,36 @@
 ---
-layout: Landing
 title: Active Directory Certificate Services documentation | Microsoft Learn
+description: Learn how Active Directory Certificate Services (AD CS) provides public key infrastructure (PKI) for cryptography, digital certificates, and signature capabilities.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-cs/
-summary: Active Directory Certificate Services (AD CS) provides public key infrastructure (PKI) for cryptography, digital certificates and signature capabilities.
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 0942543e-bc25-32ea-2a9f-258906c00166
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: landing
+summary: Active Directory Certificate Services (AD CS) provides public key infrastructure (PKI) for cryptography, digital certificates and signature capabilities.
+schema: Landing
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: Learn how Active Directory Certificate Services (AD CS) provides public key infrastructure (PKI) for cryptography, digital certificates, and signature capabilities.
 ms.topic: landing-page
-ms.date: 2025-09-05T00:00:00.0000000Z
+ms.date: 2025-09-05T00:00:00Z
 author: robinharwood
 ms.author: roharwoo
-locale: en-us
 document_id: 28d302a5-a230-3730-1cf6-143ccd70a9a4
 document_version_independent_id: 28d302a5-a230-3730-1cf6-143ccd70a9a4
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-cs/index.yml
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: landing
 toc_rel: ../toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-cs/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-cs/index.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-platformId: 0942543e-bc25-32ea-2a9f-258906c00166
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-cs/index.yml
 ---
 
 # Active Directory Certificate Services documentation

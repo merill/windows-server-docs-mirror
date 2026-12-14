@@ -1,50 +1,41 @@
 ---
-layout: Conceptual
 title: AD DS Tier Model for Privileged Access Security in Windows Server | Microsoft Learn
+description: Learn how the Active Directory Domain Services (AD DS) tier model protects identity systems by preventing credential exposure and privilege escalation.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/tier-model
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 196fa13a-3448-e074-3362-b35286770c33
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: Learn how the Active Directory Domain Services (AD DS) tier model protects identity systems by preventing credential exposure and privilege escalation.
 author: robinharwood
 ms.author: roharwoo
 ms.reviewer: jplatek
-ms.date: 2026-05-21T00:00:00.0000000Z
+ms.date: 2026-05-21T00:00:00Z
 ms.topic: concept-article
 ai-usage: ai-assisted
-locale: en-us
 document_id: f3c962d5-b736-67f6-1105-ab68b832d3f7
 document_version_independent_id: f3c962d5-b736-67f6-1105-ab68b832d3f7
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/tier-model.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/tier-model
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/tier-model.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-platformId: 196fa13a-3448-e074-3362-b35286770c33
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/tier-model.md
 ---
 
-# AD DS Tier Model for Privileged Access Security in Windows Server | Microsoft Learn
+# AD DS Tier Model for Privileged Access Security in Windows Server
 
 The Active Directory Domain Services (AD DS) tier model is a security architecture that separates administrative identities, workstations, and managed assets into trust tiers. It prevents cyberattackers who compromise an end-user device from stealing higher-privilege credentials and escalating up to the identity control plane. This logical tiering approach is rooted in identity privileges, rather than physical network segmentation, though the two approaches are complementary.
 

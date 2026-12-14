@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Filter, sort, and query Data in Server Manager Tiles | Microsoft Learn
+description: Learn how to use tiles in Server Manager to filter and sort data, and create and save custom queries.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/server-manager/filter-sort-and-query-data-in-server-manager-tiles
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: c7e9e9e4-6386-6fc0-ba48-122aec35660f
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: administration
 ms.update-cycle: 1095-days
-description: Learn how to use tiles in Server Manager to filter and sort data, and create and save custom queries.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2017-10-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2017-10-16T00:00:00Z
 document_id: 7bc5a4d2-957e-1395-cb2c-bb186940e897
 document_version_independent_id: 25663bc3-54e5-640d-4b74-65c91b6b8ff5
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/server-manager/filter-sort-and-query-data-in-server-manager-tiles.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/server-manager/filter-sort-and-query-data-in-server-manager-tiles
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/server-manager/filter-sort-and-query-data-in-server-manager-tiles.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: c7e9e9e4-6386-6fc0-ba48-122aec35660f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/server-manager/filter-sort-and-query-data-in-server-manager-tiles.md
 ---
 
-# Filter, sort, and query Data in Server Manager Tiles | Microsoft Learn
+# Filter, sort, and query Data in Server Manager Tiles
 
 In Windows Server, tiles in Server Manager let you filter and sort data, and create and save custom queries. You can sort, use keyword filters, and run queries on list entries in the Events, Performance, Best Practices Analyzer, Services, and Roles and Features tiles on server role or group pages in Server Manager.
 

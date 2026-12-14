@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Troubleshoot Software Inventory Logging | Microsoft Learn
+description: Describes how to resolve common Software Inventory Logging deployment issues.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/software-inventory-logging/troubleshoot-sil
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: f468a7cd-bf64-fbb9-c860-0644950879da
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: administration
 ms.update-cycle: 1095-days
-description: Describes how to resolve common Software Inventory Logging deployment issues.
 ms.topic: troubleshooting-general
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2017-10-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2017-10-16T00:00:00Z
 document_id: 49c34942-fce7-21be-6882-add79419bd16
 document_version_independent_id: c2a652f6-d25b-71a5-a82d-781017d25e3a
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/software-inventory-logging/troubleshoot-sil.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/software-inventory-logging/troubleshoot-sil
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/software-inventory-logging/troubleshoot-sil.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cbe4ca68-43ac-4375-aba5-5945a6394c20
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ced846cc-6a3c-4c8f-9dfb-3de0e90e2742
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: f468a7cd-bf64-fbb9-c860-0644950879da
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/software-inventory-logging/troubleshoot-sil.md
 ---
 
-# Troubleshoot Software Inventory Logging | Microsoft Learn
+# Troubleshoot Software Inventory Logging
 
 ## Understanding SIL
 

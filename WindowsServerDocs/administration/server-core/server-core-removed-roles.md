@@ -1,50 +1,41 @@
 ---
-layout: Conceptual
 title: Roles, Role Services, and Features not in Windows Server - Server Core | Microsoft Learn
+description: Learn about the roles and features not included in the Server Core installation option for Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/server-core/server-core-removed-roles
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 65278aa1-c273-cb5f-3eb4-118bf58e68bc
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: administration
 ms.update-cycle: 1095-days
-description: Learn about the roles and features not included in the Server Core installation option for Windows Server.
 ms.mktglfcycl: manage
 ms.sitesec: library
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2018-02-23T00:00:00.0000000Z
+ms.date: 2018-02-23T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: c3f61d1a-2618-d087-7506-96b7e4ef9fa5
 document_version_independent_id: 2bfb97f6-7f20-f483-4e6f-c7ebac64d0fd
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/server-core/server-core-removed-roles.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/server-core/server-core-removed-roles
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/server-core/server-core-removed-roles.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ddab3cd8-636f-4a91-896e-1c23f399a6bd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f409bb5d-e203-40c5-9d95-0ee717231beb
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 65278aa1-c273-cb5f-3eb4-118bf58e68bc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/server-core/server-core-removed-roles.md
 ---
 
-# Roles, Role Services, and Features not in Windows Server - Server Core | Microsoft Learn
+# Roles, Role Services, and Features not in Windows Server - Server Core
 
 The following roles, role services, and features have been removed from the Server Core installation option of Windows Server. Use this information to help figure out if the Server Core option works for your environment.
 

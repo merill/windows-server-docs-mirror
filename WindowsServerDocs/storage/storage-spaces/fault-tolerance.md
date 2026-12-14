@@ -1,48 +1,40 @@
 ---
-layout: Conceptual
 title: Fault tolerance and storage efficiency on Azure Local and Windows Server clusters | Microsoft Learn
+description: A discussion of resiliency options in Storage Spaces Direct including mirroring and parity.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/storage-spaces/fault-tolerance
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: a463cf12-dc80-e9cf-8df9-0a7e6bba9ced
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage-spaces
 ms.update-cycle: 1095-days
-description: A discussion of resiliency options in Storage Spaces Direct including mirroring and parity.
 author: robinharwood
 ms.author: roharwoo
 ms.topic: concept-article
-ms.date: 2023-04-17T00:00:00.0000000Z
-locale: en-us
+ai-usage: ai-assisted
+ms.date: 2023-04-17T00:00:00Z
 document_id: 0bb04b6e-7fac-4e7f-b78e-b712815010d5
 document_version_independent_id: 0bb04b6e-7fac-4e7f-b78e-b712815010d5
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/storage-spaces/fault-tolerance.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/storage-spaces/fault-tolerance
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/storage-spaces/fault-tolerance.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/289b8734-3abd-4162-bc19-e661c3f4c940
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a94795e-9024-410d-b38e-b67941440893
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-platformId: a463cf12-dc80-e9cf-8df9-0a7e6bba9ced
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/storage-spaces/fault-tolerance.md
 ---
 
-# Fault tolerance and storage efficiency on Azure Local and Windows Server clusters | Microsoft Learn
+# Fault tolerance and storage efficiency on Azure Local and Windows Server clusters
 
 This article explains the resiliency options available and outlines the scale requirements, storage efficiency, and general advantages and tradeoffs of each.
 
@@ -62,7 +54,7 @@ You can choose between two flavors of mirroring – "two-way" and "three-way."
 
 Two-way mirroring writes two copies of everything. Its storage efficiency is 50 percent – to write 1 TB of data, you need at least 2 TB of physical storage capacity. Likewise, you need at least two [hardware 'fault domains'](/en-us/windows-server/failover-clustering/fault-domains) – with Storage Spaces Direct, that means two servers.
 
-![two-way-mirror](media/fault-tolerance/two-way-mirror-180px.png)
+![Diagram that shows data A beside its mirrored copy A prime.](media/fault-tolerance/two-way-mirror-180px.png)
 
 Warning
 
@@ -74,7 +66,7 @@ Three-way mirroring writes three copies of everything. Its storage efficiency is
 
 Three-way mirroring can safely tolerate at least two hardware problems (drive or server) at a time. For example, if you're rebooting one server when suddenly another drive or server fails, all data remains safe and continuously accessible.
 
-![three-way-mirror](media/fault-tolerance/three-way-mirror-180px.png)
+![Diagram that shows data A beside mirrored copies A prime and A double prime.](media/fault-tolerance/three-way-mirror-180px.png)
 
 ## Parity
 
@@ -98,11 +90,11 @@ We discourage using single parity because it can only safely tolerate one hardwa
 
 Dual parity implements Reed-Solomon error-correcting codes to keep two bitwise parity symbols, thereby providing the same fault tolerance as three-way mirroring (i.e. up to two failures at once), but with better storage efficiency. It most closely resembles RAID-6. To use dual parity, you need at least four hardware fault domains – with Storage Spaces Direct, that means four servers. At that scale, the storage efficiency is 50% – to store 2 TB of data, you need 4 TB of physical storage capacity.
 
-![dual-parity](media/fault-tolerance/dual-parity-180px.png)
+![Diagram that shows data symbols A and B beside parity symbols P1 and P2.](media/fault-tolerance/dual-parity-180px.png)
 
 The storage efficiency of dual parity increases the more hardware fault domains you have, from 50 percent up to 80 percent. For example, at seven (with Storage Spaces Direct, that means seven servers) the efficiency jumps to 66.7 percent – to store 4 TB of data, you need just 6 TB of physical storage capacity.
 
-![dual-parity-wide](media/fault-tolerance/dual-parity-wide-180px.png)
+![Diagram that shows data symbols A through D beside parity symbols P1 and P2.](media/fault-tolerance/dual-parity-wide-180px.png)
 
 See the Summary section for the efficiency of dual party and local reconstruction codes at every scale.
 
@@ -112,7 +104,7 @@ Storage Spaces introduces an advanced technique developed by Microsoft Research 
 
 With hard disk drives (HDD) the group size is four symbols; with solid-state drives (SSD), the group size is six symbols. For example, here's what the layout looks like with hard disk drives and 12 hardware fault domains (meaning 12 servers) – there are two groups of four data symbols. It achieves 72.7 percent storage efficiency.
 
-![local-reconstruction-codes](media/fault-tolerance/local-reconstruction-codes-180px.png)
+![Diagram that shows symbols A through D and P1 in group 1, E through H and P2 in group 2, and global symbol Q.](media/fault-tolerance/local-reconstruction-codes-180px.png)
 
 We recommend this in-depth yet eminently readable walk-through of [how local reconstruction codes handle various failure scenarios, and why they're appealing](https://techcommunity.microsoft.com/t5/storage-at-microsoft/bg-p/FileCAB), by [Claus Joergensen](https://twitter.com/clausjor).
 
@@ -209,17 +201,17 @@ These six examples show what three-way mirroring and/or dual parity **can** tole
 - **1.** One drive lost (includes cache drives)
 - **2.** One server lost
 
-![fault-tolerance-examples-1-and-2](media/fault-tolerance/fault-tolerance-example-12.png)
+![Diagram of supported failure examples 1 and 2, with white X symbols on red backgrounds marking one failed drive and one failed server.](media/fault-tolerance/fault-tolerance-example-12.png)
 
 - **3.** One server and one drive lost
 - **4.** Two drives lost in different servers
 
-![fault-tolerance-examples-3-and-4](media/fault-tolerance/fault-tolerance-example-34.png)
+![Diagram of supported failure examples 3 and 4, with white X symbols on red backgrounds marking a failed server and drives in different servers.](media/fault-tolerance/fault-tolerance-example-34.png)
 
 - **5.** More than two drives lost, so long as at most two servers are affected
 - **6.** Two servers lost
 
-![fault-tolerance-examples-5-and-6](media/fault-tolerance/fault-tolerance-example-56.png)
+![Diagram of supported failure examples 5 and 6, with white X symbols on red backgrounds marking multiple failed drives and two failed servers.](media/fault-tolerance/fault-tolerance-example-56.png)
 
 ...in every case, all volumes stay online. (Make sure your cluster maintains quorum.)
 
@@ -230,7 +222,7 @@ Over its lifetime, Storage Spaces can tolerate any number of failures, because i
 - **7.** Drives lost in three or more servers at once
 - **8.** Three or more servers lost at once
 
-![fault-tolerance-examples-7-and-8](media/fault-tolerance/fault-tolerance-example-78.png)
+![Diagram of unsupported failure examples 7 and 8, with failure markers on drives in at least three servers and on three failed servers.](media/fault-tolerance/fault-tolerance-example-78.png)
 
 ## Usage
 

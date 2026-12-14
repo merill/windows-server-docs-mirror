@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Server Manager | Microsoft Learn
+description: Server Manager centralizes Windows Server management. Discover how to provision, monitor, and manage servers without Remote Desktop.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/server-manager/server-manager
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: f4ac45f3-f4d0-34cc-37e0-5ca37c89a0ed
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: administration
 ms.update-cycle: 1095-days
-description: Server Manager centralizes Windows Server management. Discover how to provision, monitor, and manage servers without Remote Desktop.
 ms.topic: concept-article
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-06-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-06-16T00:00:00Z
 document_id: 69cfd0b5-7db5-cd56-7297-d59f95e5aa2a
 document_version_independent_id: 82b88538-0c11-c818-4896-dbd1b1b1a450
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/server-manager/server-manager.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/server-manager/server-manager
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/server-manager/server-manager.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: f4ac45f3-f4d0-34cc-37e0-5ca37c89a0ed
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/server-manager/server-manager.md
 ---
 
-# Server Manager | Microsoft Learn
+# Server Manager
 
 Server Manager is a centralized management console in Windows Server that enables IT professionals to provision and manage both local and remote Windows-based servers from their desktops. With Server Manager, you can efficiently administer multiple servers without needing physical access or enabling Remote Desktop Protocol (RDP) connections. Server Manager supports remote, multi-server management, and help increase the number of servers an administrator can manage.
 

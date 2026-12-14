@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Plan NPS as a RADIUS server | Microsoft Learn
+description: This article provides information about Network Policy Server RADIUS server deployment planning in Windows Server 2016.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/technologies/nps/nps-plan-server
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 9d1f5e15-25a1-9ca7-6569-a26e0ba7574f
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: This article provides information about Network Policy Server RADIUS server deployment planning in Windows Server 2016.
 ms.topic: best-practice
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-03-11T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-03-11T00:00:00Z
 document_id: 49c82bcb-c188-c1b3-953c-60f699cc5813
 document_version_independent_id: ef57a40d-0ea2-9911-bb54-0a3d0c88a591
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/technologies/nps/nps-plan-server.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/technologies/nps/nps-plan-server
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/technologies/nps/nps-plan-server.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cbe4ca68-43ac-4375-aba5-5945a6394c20
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ced846cc-6a3c-4c8f-9dfb-3de0e90e2742
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 9d1f5e15-25a1-9ca7-6569-a26e0ba7574f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/technologies/nps/nps-plan-server.md
 ---
 
-# Plan NPS as a RADIUS server | Microsoft Learn
+# Plan NPS as a RADIUS server
 
 When you deploy Network Policy Server (NPS) as a Remote Authentication Dial-In User Service (RADIUS) server, NPS performs authentication, authorization, and accounting for connection requests for the local domain and for domains that trust the local domain. You can use these planning guidelines to simplify your RADIUS deployment.
 

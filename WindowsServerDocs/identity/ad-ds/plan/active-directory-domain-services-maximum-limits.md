@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Active Directory Domain Services Maximum Limits and Scalability | Microsoft Learn
+description: Recommended limits for creating objects, entries, names, and more in your Active Directory deployment to ensure optimal performance.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/active-directory-domain-services-maximum-limits
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 6da3697b-33a0-5226-c6a4-7f2e6cbe28b9
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: Recommended limits for creating objects, entries, names, and more in your Active Directory deployment to ensure optimal performance.
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-07-08T00:00:00.0000000Z
+ms.date: 2025-07-08T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 711cca59-0a3f-5f4d-3419-bdbe4aaf7e0c
 document_version_independent_id: 711cca59-0a3f-5f4d-3419-bdbe4aaf7e0c
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/plan/active-directory-domain-services-maximum-limits.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/plan/active-directory-domain-services-maximum-limits
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/plan/active-directory-domain-services-maximum-limits.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-platformId: 6da3697b-33a0-5226-c6a4-7f2e6cbe28b9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/plan/active-directory-domain-services-maximum-limits.md
 ---
 
-# Active Directory Domain Services Maximum Limits and Scalability | Microsoft Learn
+# Active Directory Domain Services Maximum Limits and Scalability
 
 This article describes the maximum limits for certain aspects of your Active Directory environment that can affect scalability. We recommend you keep these limits in mind when you plan for your Active Directory deployment.
 

@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Replicate a virtual machine with Hyper-V Replica | Microsoft Learn
+description: Learn how to replicate a virtual machine between Hyper-V hosts using Hyper-V Replica.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/replication-virtual-machines
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: a38647c9-a478-bb7a-8e53-003a9ac0be08
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: Learn how to replicate a virtual machine between Hyper-V hosts using Hyper-V Replica.
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2026-04-28T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-04-28T00:00:00Z
 document_id: a5a2dd66-f3e0-8fba-5de3-2f36b5ab59d7
 document_version_independent_id: a5a2dd66-f3e0-8fba-5de3-2f36b5ab59d7
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/replication-virtual-machines.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/replication-virtual-machines
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/replication-virtual-machines.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: a38647c9-a478-bb7a-8e53-003a9ac0be08
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/replication-virtual-machines.md
 ---
 
-# Replicate a virtual machine with Hyper-V Replica | Microsoft Learn
+# Replicate a virtual machine with Hyper-V Replica
 
 Hyper-V Replica helps you protect your workloads by replicating virtual machines (VMs) between Hyper-V hosts running Windows Server. This article explains how to replicate a virtual machine after you enable replication on the receiving host or cluster by using Windows Admin Center - Virtualization mode, Hyper-V Manager, Failover Cluster Manager, or PowerShell.
 

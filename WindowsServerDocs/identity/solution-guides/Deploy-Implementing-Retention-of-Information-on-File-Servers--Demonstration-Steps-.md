@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Deploy Implementing Retention of Information on File Servers (Demonstration Steps) | Microsoft Learn
+description: 'Learn more about: Deploy Implementing Retention of Information on File Servers (Demonstration Steps)'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/solution-guides/deploy-implementing-retention-of-information-on-file-servers--demonstration-steps-
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 8633104e-316a-fd92-3204-eb721b716b08
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: 'Learn more about: Deploy Implementing Retention of Information on File Servers (Demonstration Steps)'
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2022-04-01T00:00:00.0000000Z
+ms.date: 2022-04-01T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 9c776fea-3122-5ed1-84d5-f81939ffbbea
 document_version_independent_id: ddabbce6-c56c-19d7-e8ed-81505771b67c
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/solution-guides/Deploy-Implementing-Retention-of-Information-on-File-Servers--Demonstration-Steps-.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/solution-guides/deploy-implementing-retention-of-information-on-file-servers--demonstration-steps-
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/solution-guides/Deploy-Implementing-Retention-of-Information-on-File-Servers--Demonstration-Steps-.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/4e834929-0ce1-4c1d-9c81-fcb14721edfb
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/75670257-a3f0-4627-9981-8046f99219e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 8633104e-316a-fd92-3204-eb721b716b08
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/solution-guides/Deploy-Implementing-Retention-of-Information-on-File-Servers--Demonstration-Steps-.md
 ---
 
-# Deploy Implementing Retention of Information on File Servers (Demonstration Steps) | Microsoft Learn
+# Deploy Implementing Retention of Information on File Servers (Demonstration Steps)
 
 You can set retention periods for folders and put files on legal hold by using File Classification Infrastructure and File Server Resource Manager.
 

@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Request Certificates Using Web Enrollment in Active Directory Certificate Services | Microsoft Learn
+description: Request certificates easily with basic or advanced options using the Certification Authority Web Enrollment Role Service. Follow this guide to get started.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-cs/request-certificate-windows-server
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 637a3be5-15b5-9098-f94c-52d543f28db5
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: Request certificates easily with basic or advanced options using the Certification Authority Web Enrollment Role Service. Follow this guide to get started.
 author: robinharwood
 ms.topic: how-to
 ms.author: roharwoo
-ms.date: 2025-04-28T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-04-28T00:00:00Z
 document_id: 4814d3c0-3b52-ef58-d1fa-9374ac6486a3
 document_version_independent_id: 4814d3c0-3b52-ef58-d1fa-9374ac6486a3
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-cs/request-certificate-windows-server.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-cs/request-certificate-windows-server
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-cs/request-certificate-windows-server.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-platformId: 637a3be5-15b5-9098-f94c-52d543f28db5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-cs/request-certificate-windows-server.md
 ---
 
-# Request Certificates Using Web Enrollment in Active Directory Certificate Services | Microsoft Learn
+# Request Certificates Using Web Enrollment in Active Directory Certificate Services
 
 This article explains how to request certificates using the Certification Authority (CA) Web Enrollment Role Service in Windows Server. The CA Web Enrollment role service provides web pages to interact with the Certification Authority role service. Learn more about the Certification Authority Web Enrollment role service in [What is the Certification Authority role service?](certification-authority-role).
 

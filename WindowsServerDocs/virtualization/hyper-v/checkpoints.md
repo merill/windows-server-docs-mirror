@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Using checkpoints | Microsoft Learn
+description: Using checkpoints
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/checkpoints
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 69119700-f802-80da-d332-f9719e7003dc
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: Using checkpoints
 keywords: windows 10, windows 11, hyper-v
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2024-07-31T00:00:00.0000000Z
+ms.date: 2024-07-31T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 77797b9e-98f9-bb64-eac7-06b878234510
 document_version_independent_id: 77797b9e-98f9-bb64-eac7-06b878234510
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/checkpoints.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/checkpoints
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/checkpoints.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: 69119700-f802-80da-d332-f9719e7003dc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/checkpoints.md
 ---
 
-# Using checkpoints | Microsoft Learn
+# Using checkpoints
 
 One of the great benefits to virtualization is the ability to easily save the state of a virtual machine. In Hyper-V this is done through the use of virtual machine checkpoints. You may want to create a virtual machine checkpoint before making software configuration changes, applying a software update, or installing new software. If a system change were to cause an issue, the virtual machine can be reverted to the state at which it was when then checkpoint was taken.
 

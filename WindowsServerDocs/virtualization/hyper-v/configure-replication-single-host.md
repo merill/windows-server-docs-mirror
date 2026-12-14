@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Enable Hyper-V Replica on a single host | Microsoft Learn
+description: Learn how to configure replication for virtual machines going to single Hyper-V hosts using Hyper-V Replica.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/configure-replication-single-host
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 2bbdd4d0-40de-e1ef-cf99-9d8cbdc7cb30
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: Learn how to configure replication for virtual machines going to single Hyper-V hosts using Hyper-V Replica.
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2026-04-28T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-04-28T00:00:00Z
 document_id: 6fa71588-ae36-fc2f-f13d-aa164757770e
 document_version_independent_id: 6fa71588-ae36-fc2f-f13d-aa164757770e
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/configure-replication-single-host.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/configure-replication-single-host
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/configure-replication-single-host.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-platformId: 2bbdd4d0-40de-e1ef-cf99-9d8cbdc7cb30
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/configure-replication-single-host.md
 ---
 
-# Enable Hyper-V Replica on a single host | Microsoft Learn
+# Enable Hyper-V Replica on a single host
 
 Hyper-V Replica helps you protect your workloads by replicating virtual machines (VMs) between Hyper-V hosts running Windows Server. This article explains how to enable Hyper-V Replica on a single host by using Windows Admin Center - Virtualization mode, Hyper-V Manager, or PowerShell.
 

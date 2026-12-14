@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: wbadmin restore catalog | Microsoft Learn
+description: Reference article for the wbadmin restore catalog command, which recovers a backup catalog for the local computer from a storage location that you specify.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/wbadmin-restore-catalog
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 1e5dcfb2-d295-091e-1a26-15ba82bb74bf
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the wbadmin restore catalog command, which recovers a backup catalog for the local computer from a storage location that you specify.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2017-10-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2017-10-16T00:00:00Z
 document_id: ac5d6f5c-9045-20c7-a3a7-59a95c9b0ea0
 document_version_independent_id: ba7dd12d-6117-ad59-a541-714252e894d7
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/wbadmin-restore-catalog.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/wbadmin-restore-catalog
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/wbadmin-restore-catalog.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-platformId: 1e5dcfb2-d295-091e-1a26-15ba82bb74bf
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/wbadmin-restore-catalog.md
 ---
 
-# wbadmin restore catalog | Microsoft Learn
+# wbadmin restore catalog
 
 Recovers a backup catalog for the local computer from a storage location that you specify.
 

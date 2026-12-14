@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Windows Admin Center SDK Case Study - DataON | Microsoft Learn
+description: Windows Admin Center SDK Case Study - DataON
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/extend/case-studies/dataon
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 51d26725-169d-2250-4206-f75e88c0b14e
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-admin-center
 ms.update-cycle: 365-days
 feedback_product_url: https://aka.ms/wacfeedback
-description: Windows Admin Center SDK Case Study - DataON
 ms.topic: partner-tools
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2019-01-11T00:00:00.0000000Z
-locale: en-us
+ms.date: 2019-01-11T00:00:00Z
 document_id: a558d858-5d5d-3dce-0a88-35ca57f31787
 document_version_independent_id: 86330d35-d7f6-4293-b055-f34782523048
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/manage/windows-admin-center/extend/case-studies/dataon.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage/windows-admin-center/extend/case-studies/dataon
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/manage/windows-admin-center/extend/case-studies/dataon.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 51d26725-169d-2250-4206-f75e88c0b14e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/manage/windows-admin-center/extend/case-studies/dataon.md
 ---
 
-# Windows Admin Center SDK Case Study - DataON | Microsoft Learn
+# Windows Admin Center SDK Case Study - DataON
 
 ## Integrated monitoring and management for Microsoft hyper-converged infrastructure
 

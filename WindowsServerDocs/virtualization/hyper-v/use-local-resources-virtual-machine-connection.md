@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Use local resources on Hyper-V with VMConnect | Microsoft Learn
+description: Describes the requirements for using local resources with Virtual Machine Connection (VMConnect) on Hyper-V.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/use-local-resources-virtual-machine-connection
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 1271a525-3d8a-7eb2-0fe2-87e51bfc9fa5
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: Describes the requirements for using local resources with Virtual Machine Connection (VMConnect) on Hyper-V.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-02-18T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-02-18T00:00:00Z
 document_id: 66ef6164-c7ec-343b-c438-20bee4147c37
 document_version_independent_id: 66ef6164-c7ec-343b-c438-20bee4147c37
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/use-local-resources-virtual-machine-connection.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/use-local-resources-virtual-machine-connection
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/use-local-resources-virtual-machine-connection.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: 1271a525-3d8a-7eb2-0fe2-87e51bfc9fa5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/use-local-resources-virtual-machine-connection.md
 ---
 
-# Use local resources on Hyper-V with VMConnect | Microsoft Learn
+# Use local resources on Hyper-V with VMConnect
 
 Virtual Machine Connection (VMConnect) lets you use a computer's local resources in a virtual machine, like a removable USB flash drive or a printer. Enhanced session mode also lets you resize the VMConnect window. This article shows you how to configure the host and then give the virtual machine access to a local resource.
 

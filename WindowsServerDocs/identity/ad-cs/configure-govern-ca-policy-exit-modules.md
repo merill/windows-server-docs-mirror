@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Configure AD CS Policy and Exit Modules - Windows Server | Microsoft Learn
+description: Safely configure and govern AD CS certification authority (CA) policy and exit modules, including a tested change and rollback process, on Windows Server 2025.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-cs/configure-govern-ca-policy-exit-modules
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 7c162752-0a2b-6835-347f-c594e72d0d01
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: Safely configure and govern AD CS certification authority (CA) policy and exit modules, including a tested change and rollback process, on Windows Server 2025.
 author: Orin-Thomas
 ms.author: orthomas
 ms.topic: how-to
-ms.date: 2026-08-17T00:00:00.0000000Z
+ms.date: 2026-08-17T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: c3a44d6b-a05e-77b0-ba01-38fb25869ae1
 document_version_independent_id: c3a44d6b-a05e-77b0-ba01-38fb25869ae1
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-cs/configure-govern-ca-policy-exit-modules.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-cs/configure-govern-ca-policy-exit-modules
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-cs/configure-govern-ca-policy-exit-modules.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a23d1459-ff4f-4288-9c98-4f3aadd3dfc9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d5608e6c-9521-4a4c-8ca0-7a000d2f4bfd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 7c162752-0a2b-6835-347f-c594e72d0d01
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-cs/configure-govern-ca-policy-exit-modules.md
 ---
 
-# Configure AD CS Policy and Exit Modules - Windows Server | Microsoft Learn
+# Configure AD CS Policy and Exit Modules - Windows Server
 
 Active Directory Certificate Services (AD CS) policy and exit modules are part of the Certification Authority service. A policy module evaluates certificate requests and determines whether the certification authority (CA) issues, denies, or holds them pending. An exit module receives CA notifications after operations such as certificate issuance. Because Certificate Services loads and calls these modules while it processes requests, a module change can affect every request that the CA handles.
 

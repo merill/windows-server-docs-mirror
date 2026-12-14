@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Checklist Deploy DFS Namespaces | Microsoft Learn
+description: This article describes how to configure and deploy DFS Namespaces.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/dfs-namespaces/checklist-deploy-dfs-namespaces
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: ad927bb8-6d9e-9708-c4f3-6e1380921f31
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: This article describes how to configure and deploy DFS Namespaces.
-ms.date: 2017-06-05T00:00:00.0000000Z
+ms.date: 2017-06-05T00:00:00Z
 ms.topic: checklist
 author: robinharwood
 ms.author: roharwoo
-locale: en-us
 document_id: 97c64b76-c53e-65a4-2bee-11a478d1a93b
 document_version_independent_id: 2b53da59-b135-bfee-43fb-4d1d90b9d7f7
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/dfs-namespaces/checklist-deploy-dfs-namespaces.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/dfs-namespaces/checklist-deploy-dfs-namespaces
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/dfs-namespaces/checklist-deploy-dfs-namespaces.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: ad927bb8-6d9e-9708-c4f3-6e1380921f31
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/dfs-namespaces/checklist-deploy-dfs-namespaces.md
 ---
 
-# Checklist Deploy DFS Namespaces | Microsoft Learn
+# Checklist Deploy DFS Namespaces
 
 Distributed File System (DFS) Namespaces and DFS Replication can be used to publish documents, software, and line-of-business data to users throughout an organization. Although DFS Replication alone is sufficient to distribute data, you can use DFS Namespaces to configure the namespace so that a folder is hosted by multiple servers, each of which holds an updated copy of the folder. This increases data availability and distributes the client load across servers.
 

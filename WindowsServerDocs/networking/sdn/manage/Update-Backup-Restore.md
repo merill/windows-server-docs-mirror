@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Upgrade, backup, and restore SDN infrastructure | Microsoft Learn
+description: In this topic, you learn how to update, backup and restore an SDN infrastructure.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/sdn/manage/update-backup-restore
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: b413468a-5410-ea4f-c214-65a36bed44ec
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: sdn
 ms.update-cycle: 1095-days
-description: In this topic, you learn how to update, backup and restore an SDN infrastructure.
 ms.topic: upgrade-and-migration-article
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2021-11-02T00:00:00.0000000Z
-locale: en-us
+ms.date: 2021-11-02T00:00:00Z
 document_id: c773902a-50ea-f1b3-edf8-46fc9db63726
 document_version_independent_id: 17bb728b-53db-3912-31ea-bc3bb2f3a66b
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/sdn/manage/Update-Backup-Restore.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/sdn/manage/update-backup-restore
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/sdn/manage/Update-Backup-Restore.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: b413468a-5410-ea4f-c214-65a36bed44ec
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/sdn/manage/Update-Backup-Restore.md
 ---
 
-# Upgrade, backup, and restore SDN infrastructure | Microsoft Learn
+# Upgrade, backup, and restore SDN infrastructure
 
 In this topic, you learn how to update, backup and restore an SDN infrastructure.
 

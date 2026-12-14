@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Configure Storage Reports | Microsoft Learn
+description: This article describes how to configure the default parameters for storage reports
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/fsrm/configure-storage-reports
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: a9a004e5-8372-732c-90b5-82ffbbb371a6
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: This article describes how to configure the default parameters for storage reports
-ms.date: 2017-07-07T00:00:00.0000000Z
+ms.date: 2017-07-07T00:00:00Z
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-locale: en-us
 document_id: 709901a2-208c-9f38-1b21-42f9f0a4e6e9
 document_version_independent_id: 4b059778-3cf1-09d9-bcfb-1acca5ca464d
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/fsrm/configure-storage-reports.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/fsrm/configure-storage-reports
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/fsrm/configure-storage-reports.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/4e834929-0ce1-4c1d-9c81-fcb14721edfb
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/75670257-a3f0-4627-9981-8046f99219e6
-platformId: a9a004e5-8372-732c-90b5-82ffbbb371a6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/fsrm/configure-storage-reports.md
 ---
 
-# Configure Storage Reports | Microsoft Learn
+# Configure Storage Reports
 
 You can configure the default parameters for storage reports. These default parameters are used for the incident reports that are generated when a quota or file screening event occurs. They are also used for scheduled and on-demand reports, and you can override the default parameters when you define the specific properties of these reports.
 

@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Add a Virtual Gateway to a Tenant Virtual Network | Microsoft Learn
+description: Learn how to use Windows PowerShell cmdlets and scripts to provide site-to-site connectivity for your tenant's virtual networks.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/sdn/manage/add-a-virtual-gateway-to-a-tenant-virtual-network
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 17999335-0f9f-b64c-69d6-2088d30f0c18
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: sdn
 ms.update-cycle: 1095-days
-description: Learn how to use Windows PowerShell cmdlets and scripts to provide site-to-site connectivity for your tenant's virtual networks.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2023-03-28T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-03-28T00:00:00Z
 document_id: 03c113c3-757c-1549-f10a-3b9f3c8cdc5b
 document_version_independent_id: 154b0310-a4bf-2689-4d1b-75891c1bd084
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/sdn/manage/Add-a-Virtual-Gateway-to-a-Tenant-Virtual-Network.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/sdn/manage/add-a-virtual-gateway-to-a-tenant-virtual-network
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/sdn/manage/Add-a-Virtual-Gateway-to-a-Tenant-Virtual-Network.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/20ed8455-bc18-4537-87a4-83784e7b2a39
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9a7f703b-30bb-4d62-9eb4-97213f571849
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 17999335-0f9f-b64c-69d6-2088d30f0c18
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/sdn/manage/Add-a-Virtual-Gateway-to-a-Tenant-Virtual-Network.md
 ---
 
-# Add a Virtual Gateway to a Tenant Virtual Network | Microsoft Learn
+# Add a Virtual Gateway to a Tenant Virtual Network
 
 Learn how to use Windows PowerShell cmdlets and scripts to provide site-to-site connectivity for your tenant's virtual networks. In this topic, you add tenant virtual gateways to instances of RAS gateway that are members of gateways pools, using Network Controller. RAS gateway supports up to one hundred tenants, depending on the bandwidth used by each tenant. Network Controller automatically determines the best RAS Gateway to use when you deploy a new virtual gateway for your tenants.
 

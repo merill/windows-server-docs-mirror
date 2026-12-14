@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Appendix L - Events to Monitor | Microsoft Learn
+description: 'Learn more about: Appendix L: Events to Monitor'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/appendix-l--events-to-monitor
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: ebb96a41-caa9-2548-739a-a3aaaa640215
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: 'Learn more about: Appendix L: Events to Monitor'
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-05-30T00:00:00.0000000Z
+ms.date: 2025-05-30T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 4342cf3c-f5e5-89f2-f67d-d895632af639
 document_version_independent_id: b28376fa-a373-ba10-6e5c-97c15fcc7981
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/plan/Appendix-L--Events-to-Monitor.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/plan/appendix-l--events-to-monitor
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/plan/Appendix-L--Events-to-Monitor.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: ebb96a41-caa9-2548-739a-a3aaaa640215
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/plan/Appendix-L--Events-to-Monitor.md
 ---
 
-# Appendix L - Events to Monitor | Microsoft Learn
+# Appendix L - Events to Monitor
 
 The following table lists events that you should monitor in your environment, according to the recommendations provided in [Monitoring Active Directory for Signs of Compromise](security-best-practices/monitoring-active-directory-for-signs-of-compromise). All organizations should test these recommendations in their environments before creating alerts that require mandatory investigative responses. Every environment is different, and some of the events ranked with a potential criticality of High might occur due to other harmless events.
 

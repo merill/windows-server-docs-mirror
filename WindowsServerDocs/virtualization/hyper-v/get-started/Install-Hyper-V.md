@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Install Hyper-V in Windows and Windows Server | Microsoft Learn
+description: Gives instructions for installing the Hyper-V role using Server Manager or Windows PowerShell. And gives instructions for enablings Hyper-V on Windows.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/get-started/install-hyper-v
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 89af49e0-91a8-336c-1e21-5f898dbd18f3
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: Gives instructions for installing the Hyper-V role using Server Manager or Windows PowerShell. And gives instructions for enablings Hyper-V on Windows.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-05-23T00:00:00.0000000Z
+ms.date: 2025-05-23T00:00:00Z
 zone_pivot_groups: windows
-locale: en-us
 document_id: 9a2ddba8-66b7-fa64-db22-a19c0a1c4955
 document_version_independent_id: 9a2ddba8-66b7-fa64-db22-a19c0a1c4955
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/get-started/Install-Hyper-V.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/get-started/install-hyper-v
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/get-started/Install-Hyper-V.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: 89af49e0-91a8-336c-1e21-5f898dbd18f3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/get-started/Install-Hyper-V.md
 ---
 
-# Install Hyper-V in Windows and Windows Server | Microsoft Learn
+# Install Hyper-V in Windows and Windows Server
 
 This article shows how to install Hyper-V in **Windows** and **Windows Server**. Follow the set of instructions that fit your needs.
 

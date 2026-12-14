@@ -1,46 +1,41 @@
 ---
-layout: Conceptual
 title: Enable DNS over HTTPS in DNS Server on Windows Server | Microsoft Learn
+description: Secure DNS traffic with DNS over HTTPS (DoH) for DNS Server on Windows Server. Learn how to configure and verify DoH in this guide.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/dns/enable-dns-over-https-server
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: e1dd83a0-06d3-3435-b5df-14c6568ef1d0
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Secure DNS traffic with DNS over HTTPS (DoH) for DNS Server on Windows Server. Learn how to configure and verify DoH in this guide.
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
 ms.reviewer: canasjorge,sruthytv
-ms.date: 2026-02-12T00:00:00.0000000Z
+ms.date: 2026-02-12T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 605b14a6-0cc9-9caa-972c-a4b6e6cccb0c
 document_version_independent_id: 605b14a6-0cc9-9caa-972c-a4b6e6cccb0c
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/dns/enable-dns-over-https-server.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/dns/enable-dns-over-https-server
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/dns/enable-dns-over-https-server.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: e1dd83a0-06d3-3435-b5df-14c6568ef1d0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/dns/enable-dns-over-https-server.md
 ---
 
-# Enable DNS over HTTPS in DNS Server on Windows Server | Microsoft Learn
+# Enable DNS over HTTPS in DNS Server on Windows Server
 
 This article explains how to enable DNS over HTTPS (DoH) in the DNS Server service running on Windows Server.
 

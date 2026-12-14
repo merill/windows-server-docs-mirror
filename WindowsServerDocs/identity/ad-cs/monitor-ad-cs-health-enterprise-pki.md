@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Monitor AD CS Health with Enterprise PKI - Windows Server | Microsoft Learn
+description: Use Enterprise PKI, also known as PKIView, to monitor and validate AD CS certificate and CRL publication health on Windows Server 2025.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-cs/monitor-ad-cs-health-enterprise-pki
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 7efcf796-522c-58a3-1e4c-c48fe6bba97f
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: Use Enterprise PKI, also known as PKIView, to monitor and validate AD CS certificate and CRL publication health on Windows Server 2025.
 author: Orin-Thomas
 ms.author: orthomas
 ms.topic: how-to
-ms.date: 2026-08-17T00:00:00.0000000Z
+ms.date: 2026-08-17T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 38d48d9b-6798-c335-fdba-7e51fbf9edfe
 document_version_independent_id: 38d48d9b-6798-c335-fdba-7e51fbf9edfe
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-cs/monitor-ad-cs-health-enterprise-pki.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-cs/monitor-ad-cs-health-enterprise-pki
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-cs/monitor-ad-cs-health-enterprise-pki.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 7efcf796-522c-58a3-1e4c-c48fe6bba97f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-cs/monitor-ad-cs-health-enterprise-pki.md
 ---
 
-# Monitor AD CS Health with Enterprise PKI - Windows Server | Microsoft Learn
+# Monitor AD CS Health with Enterprise PKI - Windows Server
 
 Enterprise PKI, also known as PKIView, is a Microsoft Management Console (MMC) snap-in that gathers certification authority (CA) certificate and certificate revocation list (CRL) information for the Windows CAs in an Active Directory forest and validates that information. It reports warnings or errors when certificates or CRLs fail validation or approach expiration.
 

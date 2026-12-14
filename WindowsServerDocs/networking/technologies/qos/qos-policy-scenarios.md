@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: QoS Policy Scenarios | Microsoft Learn
+description: This topic provides Quality of Service (QoS) Policy scenarios, which demonstrate how to use Group Policy to prioritize the network traffic of specific applications and services in Windows Server 2016.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/technologies/qos/qos-policy-scenarios
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 3852e09e-bc55-e284-89c4-885336d88ba6
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: This topic provides Quality of Service (QoS) Policy scenarios, which demonstrate how to use Group Policy to prioritize the network traffic of specific applications and services in Windows Server 2016.
 ms.topic: example-scenario
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2020-08-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2020-08-07T00:00:00Z
 document_id: 3753689b-ebe3-c7f3-573f-c72e2adc64ae
 document_version_independent_id: aafb4563-835e-fe81-534d-d442f0971bb3
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/technologies/qos/qos-policy-scenarios.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/technologies/qos/qos-policy-scenarios
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/technologies/qos/qos-policy-scenarios.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 3852e09e-bc55-e284-89c4-885336d88ba6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/technologies/qos/qos-policy-scenarios.md
 ---
 
-# QoS Policy Scenarios | Microsoft Learn
+# QoS Policy Scenarios
 
 You can use this topic to review hypothetical scenarios that demonstrate how, when, and why to use QoS Policy.
 

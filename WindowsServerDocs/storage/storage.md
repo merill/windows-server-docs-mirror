@@ -1,41 +1,36 @@
 ---
-layout: Landing
 title: Windows Server Storage documentation | Microsoft Learn
+description: Storage in Windows Server provides new and improved features for software-defined datacenter (SDDC) customers focusing on virtualized workloads.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/storage
-summary: Storage in Windows Server provides new and improved features for software-defined datacenter (SDDC) customers focusing on virtualized workloads. Windows Server also provides extensive support for enterprise customers using file servers with existing workloads.
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 7ad90ece-e07f-de3d-6756-5c150b402209
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: landing
+summary: Storage in Windows Server provides new and improved features for software-defined datacenter (SDDC) customers focusing on virtualized workloads. Windows Server also provides extensive support for enterprise customers using file servers with existing workloads.
+schema: Landing
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: Storage in Windows Server provides new and improved features for software-defined datacenter (SDDC) customers focusing on virtualized workloads.
 ms.topic: landing-page
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2020-07-15T00:00:00.0000000Z
-locale: en-us
+ms.date: 2020-07-15T00:00:00Z
 document_id: f8025c24-5089-4218-aaaa-f89d23e783b2
 document_version_independent_id: 06148fa4-bfe1-ed17-8c3c-a69937c6dd47
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/storage.yml
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: landing
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/storage
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/storage.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c783a8fb-cf36-41ad-90c6-0692a0540484
-platformId: 7ad90ece-e07f-de3d-6756-5c150b402209
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/storage.yml
 ---
 
 # Windows Server Storage documentation

@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Windows Time Service | Microsoft Learn
+description: 'Learn more about: Windows Time Service'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/windows-time-service/windows-time-service
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: f7420b42-673e-59df-b80e-027fcef2281b
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: 'Learn more about: Windows Time Service'
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2018-05-08T00:00:00.0000000Z
+ms.date: 2018-05-08T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: cd214c23-4bfc-3b49-ce29-fbfb5fdebddf
 document_version_independent_id: abbeec70-7960-18b7-6c38-f3f98a6fb05c
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/windows-time-service/Windows-Time-Service.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../identity/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/windows-time-service/windows-time-service
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/windows-time-service/Windows-Time-Service.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: f7420b42-673e-59df-b80e-027fcef2281b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/windows-time-service/Windows-Time-Service.md
 ---
 
-# Windows Time Service | Microsoft Learn
+# Windows Time Service
 
 **In this guide**
 

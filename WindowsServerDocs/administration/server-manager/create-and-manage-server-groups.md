@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Create and Manage Server Groups | Microsoft Learn
+description: Learn how to create custom, user-defined groups of servers in Server Manager in Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/server-manager/create-and-manage-server-groups
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 5884b4e4-65cb-9a3e-f9a5-1c3ce975fdfb
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: administration
 ms.update-cycle: 1095-days
-description: Learn how to create custom, user-defined groups of servers in Server Manager in Windows Server.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2017-10-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2017-10-16T00:00:00Z
 document_id: a469e427-b56a-501e-be09-4c22e4d0c0d0
 document_version_independent_id: c859985f-32f6-dddf-57eb-a344a992f7ae
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/server-manager/create-and-manage-server-groups.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/server-manager/create-and-manage-server-groups
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/server-manager/create-and-manage-server-groups.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 5884b4e4-65cb-9a3e-f9a5-1c3ce975fdfb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/server-manager/create-and-manage-server-groups.md
 ---
 
-# Create and Manage Server Groups | Microsoft Learn
+# Create and Manage Server Groups
 
 This topic describes how to create custom, user-defined groups of servers in Server Manager in Windows Server.
 

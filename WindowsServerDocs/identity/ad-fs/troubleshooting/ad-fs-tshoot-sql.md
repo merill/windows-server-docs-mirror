@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: AD FS Troubleshooting - SQL Connectivity | Microsoft Learn
+description: Learn how to troubleshoot various aspects of Active Directory Federation Services as it relates to SQL connectivity.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/troubleshooting/ad-fs-tshoot-sql
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: ad7820f0-0318-9983-0b0a-c19c1104f8fa
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,39 +14,29 @@ ms.subservice: ad-fs
 ms.update-cycle: 1095-days
 ms.author: justinha
 author: Justinha
-description: Learn how to troubleshoot various aspects of Active Directory Federation Services as it relates to SQL connectivity.
-ms.date: 2024-02-13T00:00:00.0000000Z
+ms.date: 2024-02-13T00:00:00Z
 ms.topic: troubleshooting-general
 ms.custom:
 - sfi-image-nochange
 - sfi-ropc-nochange
-locale: en-us
 document_id: 9041555c-7b22-259c-e17c-d15e89a4ae97
 document_version_independent_id: e8dac622-6c1a-4e7b-145f-91964427a07a
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-fs/troubleshooting/ad-fs-tshoot-sql.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-fs/troubleshooting/ad-fs-tshoot-sql
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-fs/troubleshooting/ad-fs-tshoot-sql.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cbe4ca68-43ac-4375-aba5-5945a6394c20
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ced846cc-6a3c-4c8f-9dfb-3de0e90e2742
-platformId: ad7820f0-0318-9983-0b0a-c19c1104f8fa
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-fs/troubleshooting/ad-fs-tshoot-sql.md
 ---
 
-# AD FS Troubleshooting - SQL Connectivity | Microsoft Learn
+# AD FS Troubleshooting - SQL Connectivity
 
 With Active Directory Federation Services (AD FS), you can use remote SQL servers for AD FS farm data. You see issues if the AD FS servers in your farm can't communicate with the back-end SQL servers. This article provides basic steps to test the communication with the back-end servers.
 

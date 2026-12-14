@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Deploy Work Folders with AD FS and Web Application Proxy - Step 3, Set Up Work Folders | Microsoft Learn
+description: 'Learn more about: Deploy Work Folders with AD FS and Web Application Proxy: Step 3, Set-up Work Folders'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/work-folders/deploy-work-folders-adfs-step3
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 2d2c420c-829b-5e6e-3ded-6610bb9ee115
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: 'Learn more about: Deploy Work Folders with AD FS and Web Application Proxy: Step 3, Set-up Work Folders'
 ms.topic: install-set-up-deploy
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2017-04-05T00:00:00.0000000Z
-locale: en-us
+ms.date: 2017-04-05T00:00:00Z
 document_id: f72ea3dd-40b4-05c2-9e60-5357b67ab5bf
 document_version_independent_id: 731ddc49-26e6-506a-0fe8-a537f17defc1
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/work-folders/deploy-work-folders-adfs-step3.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/work-folders/deploy-work-folders-adfs-step3
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/work-folders/deploy-work-folders-adfs-step3.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 2d2c420c-829b-5e6e-3ded-6610bb9ee115
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/work-folders/deploy-work-folders-adfs-step3.md
 ---
 
-# Deploy Work Folders with AD FS and Web Application Proxy - Step 3, Set Up Work Folders | Microsoft Learn
+# Deploy Work Folders with AD FS and Web Application Proxy - Step 3, Set Up Work Folders
 
 This topic describes the third step in deploying Work Folders with Active Directory Federation Services (AD FS) and Web Application Proxy. You can find the other steps in this process in these topics:
 
@@ -187,7 +180,7 @@ $subject = "workfolders.contoso.com"
 Try
 {
 #In case there are multiple certificates with the same subject, get the latest version
-$cert = Get-ChildItem CERT:\LocalMachine\My |where {$_.Subject -match $subject} | sort $_.NotAfter -Descending | select -first 1 
+$cert = Get-ChildItem CERT:\LocalMachine\My |where {$_.Subject -match $subject} | sort $_.NotAfter -Descending | select -first 1 
 $thumbprint = $cert.Thumbprint
 $guid = New-Guid
 $Command = "http add sslcert ipport=0.0.0.0:443 certhash=$thumbprint appid={$guid} certstorename=MY"

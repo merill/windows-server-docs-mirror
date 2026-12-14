@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Create a Key Management Services (KMS) Activation Host in Windows Server | Microsoft Learn
+description: See how to create a Key Management Services (KMS) activation host that you can use for volume activation on Windows Server and Windows KMS clients.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/get-started/kms-create-host
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: aca7b5c3-d663-4ed5-29d7-5141b07009a6
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: getting-started
 ms.update-cycle: 365-days
-description: See how to create a Key Management Services (KMS) activation host that you can use for volume activation on Windows Server and Windows KMS clients.
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-04-03T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-04-03T00:00:00Z
 document_id: 8a2ea70b-22cf-ff30-c601-b99096098df9
 document_version_independent_id: 760f5272-6cce-e87e-0040-9ecac86e4181
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/get-started/kms-create-host.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: get-started/kms-create-host
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/get-started/kms-create-host.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: aca7b5c3-d663-4ed5-29d7-5141b07009a6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/get-started/kms-create-host.md
 ---
 
-# Create a Key Management Services (KMS) Activation Host in Windows Server | Microsoft Learn
+# Create a Key Management Services (KMS) Activation Host in Windows Server
 
 Key Management Services (KMS) uses a client-server model to activate Windows clients. KMS is used for volume activation on your local network. KMS clients connect to a KMS server, called the KMS host, for activation. The KMS clients that a KMS host can activate are dependent on the host key used to activate the KMS host.
 

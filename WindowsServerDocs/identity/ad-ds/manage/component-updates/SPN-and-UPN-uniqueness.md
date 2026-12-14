@@ -1,49 +1,42 @@
 ---
-layout: Conceptual
 title: SPN and UPN uniqueness | Microsoft Learn
+description: 'Learn more about: SPN and UPN uniqueness'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/component-updates/spn-and-upn-uniqueness
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: f8b2a264-1467-b638-0157-356d9b7654c1
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: 'Learn more about: SPN and UPN uniqueness'
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-05-12T00:00:00.0000000Z
+ms.date: 2025-05-12T00:00:00Z
 ms.topic: concept-article
 ms.custom:
 - inhenkel
 - sfi-image-nochange
-locale: en-us
 document_id: a4936a6c-23d8-fee8-4c3c-7913419d67e9
 document_version_independent_id: 240f2bff-801c-8310-33fc-28980813fcc6
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/manage/component-updates/SPN-and-UPN-uniqueness.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/manage/component-updates/spn-and-upn-uniqueness
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/manage/component-updates/SPN-and-UPN-uniqueness.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: f8b2a264-1467-b638-0157-356d9b7654c1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/manage/component-updates/SPN-and-UPN-uniqueness.md
 ---
 
-# SPN and UPN uniqueness | Microsoft Learn
+# SPN and UPN uniqueness
 
 **Author**: Justin Turner, Senior Support Escalation Engineer with the Windows group
 

@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Deploy Work Folders with AD FS and Web Application Proxy - Step 1, Set Up AD FS | Microsoft Learn
+description: 'Learn more about: Deploy Work Folders with AD FS and Web Application Proxy: Step 1, Set-up AD FS'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/work-folders/deploy-work-folders-adfs-step1
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 142f859b-413f-0083-38ab-73bf7fc2ffc7
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: 'Learn more about: Deploy Work Folders with AD FS and Web Application Proxy: Step 1, Set-up AD FS'
 ms.topic: install-set-up-deploy
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2018-10-18T00:00:00.0000000Z
-locale: en-us
+ms.date: 2018-10-18T00:00:00Z
 document_id: 4c4cc98f-0697-730e-8fb2-ad0dcafcc836
 document_version_independent_id: a0030608-78d7-6c1a-48f0-9e9a8e6a125f
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/work-folders/deploy-work-folders-adfs-step1.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/work-folders/deploy-work-folders-adfs-step1
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/work-folders/deploy-work-folders-adfs-step1.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 142f859b-413f-0083-38ab-73bf7fc2ffc7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/work-folders/deploy-work-folders-adfs-step1.md
 ---
 
-# Deploy Work Folders with AD FS and Web Application Proxy - Step 1, Set Up AD FS | Microsoft Learn
+# Deploy Work Folders with AD FS and Web Application Proxy - Step 1, Set Up AD FS
 
 This topic describes the first step in deploying Work Folders with Active Directory Federation Services (AD FS) and Web Application Proxy. You can find the other steps in this process in these topics:
 
@@ -181,7 +176,7 @@ After you configure AD FS, you must set up an AD FS farm by using the managed se
 To set up an AD FS farm:
 
 ```powershell
-$cert = Get-ChildItem CERT:\LocalMachine\My |where {$_.Subject -match blueadfs.contoso.com} | sort $_.NotAfter -Descending | select -first 1 
+$cert = Get-ChildItem CERT:\LocalMachine\My |where {$_.Subject -match blueadfs.contoso.com} | sort $_.NotAfter -Descending | select -first 1 
 $thumbprint = $cert.Thumbprint
 Install-ADFSFarm -CertificateThumbprint $thumbprint -FederationServiceDisplayName "Contoso Corporation" –FederationServiceName blueadfs.contoso.com -GroupServiceAccountIdentifier contoso\ADFSService$ -OverwriteConfiguration -ErrorAction Stop
 ```

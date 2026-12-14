@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Upgrade the OS of a Windows Server failover cluster by performing a cluster OS rolling upgrade | Microsoft Learn
+description: Manually upgrade the operating system of a Windows Server failover cluster without stopping workloads by upgrading one node at a time in a rolling OS upgrade. This article describes the stages of the rolling upgrade process, limitations, and frequently asked questions (FAQs).
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/failover-clustering/cluster-operating-system-rolling-upgrade
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 77f646e8-1a23-e202-11bf-d01ecfce5cf6
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: failover-clustering
 ms.update-cycle: 1095-days
-description: Manually upgrade the operating system of a Windows Server failover cluster without stopping workloads by upgrading one node at a time in a rolling OS upgrade. This article describes the stages of the rolling upgrade process, limitations, and frequently asked questions (FAQs).
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-03-19T00:00:00.0000000Z
+ms.date: 2025-03-19T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 284d419d-f0b5-cfa0-8509-0dfc93fb37b6
 document_version_independent_id: d3e5b827-3071-3df7-cdb4-1b3275c3fb92
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/failover-clustering/Cluster-Operating-System-Rolling-Upgrade.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: failover-clustering/cluster-operating-system-rolling-upgrade
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/failover-clustering/Cluster-Operating-System-Rolling-Upgrade.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 77f646e8-1a23-e202-11bf-d01ecfce5cf6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/failover-clustering/Cluster-Operating-System-Rolling-Upgrade.md
 ---
 
-# Upgrade the OS of a Windows Server failover cluster by performing a cluster OS rolling upgrade | Microsoft Learn
+# Upgrade the OS of a Windows Server failover cluster by performing a cluster OS rolling upgrade
 
 This article describes how to manually install a feature update on a Windows Server failover cluster without stopping workloads. The process upgrades one node at a time in a rolling upgrade and is often called a Rolling OS Cluster Upgrade.
 

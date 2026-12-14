@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: wdsutil add-image | Microsoft Learn
+description: Reference article for the wdsutil add-image command, which adds images to a Windows Deployment Services server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/wdsutil-add-image
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 5802420e-3ab0-b3e0-6446-b014ef1cb60e
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the wdsutil add-image command, which adds images to a Windows Deployment Services server.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2022-06-30T00:00:00.0000000Z
-locale: en-us
+ms.date: 2022-06-30T00:00:00Z
 document_id: d597eca3-40f7-6c36-b683-8de4822836f6
 document_version_independent_id: 0ae91c11-1a15-3226-87eb-fe993be88a8d
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/wdsutil-add-image.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/wdsutil-add-image
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/wdsutil-add-image.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 5802420e-3ab0-b3e0-6446-b014ef1cb60e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/wdsutil-add-image.md
 ---
 
-# wdsutil add-image | Microsoft Learn
+# wdsutil add-image
 
 Adds images to a Windows Deployment Services server.
 

@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Hotpatch for Windows Server | Microsoft Learn
+description: Learn how Hotpatch for Windows Server works and how to enable it
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/get-started/hotpatch
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 2f6e4fda-5fb9-b1ad-1be1-8b7c60f2644e
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: getting-started
 ms.update-cycle: 365-days
-description: Learn how Hotpatch for Windows Server works and how to enable it
 author: robinharwood
 ms.topic: concept-article
-ms.date: 2025-07-14T00:00:00.0000000Z
+ms.date: 2025-07-14T00:00:00Z
 ms.author: roharwoo
-locale: en-us
 document_id: b34583a7-1489-bca2-3212-ddf21ac436fa
 document_version_independent_id: b34583a7-1489-bca2-3212-ddf21ac436fa
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/get-started/hotpatch.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: get-started/hotpatch
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/get-started/hotpatch.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a23d1459-ff4f-4288-9c98-4f3aadd3dfc9
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d5608e6c-9521-4a4c-8ca0-7a000d2f4bfd
-platformId: 2f6e4fda-5fb9-b1ad-1be1-8b7c60f2644e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/get-started/hotpatch.md
 ---
 
-# Hotpatch for Windows Server | Microsoft Learn
+# Hotpatch for Windows Server
 
 Hotpatching is a way to install OS security updates on Windows Server without having to restart your machine. Hotpatching patches the in-memory code of running processes without the need to restart the process. Hotpatching also provides the following benefits:
 

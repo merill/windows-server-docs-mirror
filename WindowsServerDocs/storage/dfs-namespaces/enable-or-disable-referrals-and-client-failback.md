@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Enable or Disable Referrals and Client Failback | Microsoft Learn
+description: This article describes how to enable or disable referrals and client failback.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/dfs-namespaces/enable-or-disable-referrals-and-client-failback
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 6e45fa58-2885-1240-71c7-713f7c46edfb
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: This article describes how to enable or disable referrals and client failback.
-ms.date: 2017-06-05T00:00:00.0000000Z
+ms.date: 2017-06-05T00:00:00Z
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-locale: en-us
 document_id: f4505ffb-86d8-2f30-4ff9-582d89486338
 document_version_independent_id: 623548d7-e92e-645e-9875-0f53446d8c94
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/dfs-namespaces/enable-or-disable-referrals-and-client-failback.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/dfs-namespaces/enable-or-disable-referrals-and-client-failback
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/dfs-namespaces/enable-or-disable-referrals-and-client-failback.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 6e45fa58-2885-1240-71c7-713f7c46edfb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/dfs-namespaces/enable-or-disable-referrals-and-client-failback.md
 ---
 
-# Enable or Disable Referrals and Client Failback | Microsoft Learn
+# Enable or Disable Referrals and Client Failback
 
 A referral is an ordered list of servers that a client computer receives from a domain controller or namespace server when the user accesses a namespace root or DFS folder with targets. After the computer receives the referral, the computer attempts to access the first server in the list. If the server is not available, the client computer attempts to access the next server. If a server becomes unavailable, you can configure clients to fail back to the preferred server after it becomes available.
 

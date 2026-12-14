@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Data Deduplication Overview | Microsoft Learn
+description: 'Learn more about: Data Deduplication Overview'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/data-deduplication/overview
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 4258227f-e1e0-5eee-4649-555e99095b2b
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: 'Learn more about: Data Deduplication Overview'
 ms.topic: overview
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-06-20T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-06-20T00:00:00Z
 document_id: a77853e9-1393-cf67-c5bc-ed3c4dd74980
 document_version_independent_id: a7b0344a-5803-7dbf-1b8d-e096899d86e9
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/data-deduplication/overview.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/data-deduplication/overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/data-deduplication/overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-- https://authoring-docs-microsoft.poolparty.biz/devrel/01a89bec-e73f-4ce0-a00a-ae34ad62e5fe
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-- https://authoring-docs-microsoft.poolparty.biz/devrel/50038ab9-5431-4515-9dfc-c24291ef4fce
-platformId: 4258227f-e1e0-5eee-4649-555e99095b2b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/data-deduplication/overview.md
 ---
 
-# Data Deduplication Overview | Microsoft Learn
+# Data Deduplication Overview
 
 ## What is Data Deduplication?
 

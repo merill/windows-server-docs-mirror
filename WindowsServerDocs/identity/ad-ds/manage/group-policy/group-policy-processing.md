@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Group Policy processing for Windows | Microsoft Learn
+description: Learn about how Group Policy processing works in Active Directory Domain Services on Windows Server and Windows client computers.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-processing
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: ca5f2616-460b-92be-714b-3ee2d080130f
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: Learn about how Group Policy processing works in Active Directory Domain Services on Windows Server and Windows client computers.
 author: Orin-Thomas
 ms.topic: concept-article
 ms.author: orthomas
 contributor: alalve
-ms.date: 2025-06-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-06-16T00:00:00Z
 document_id: a691a620-3dd8-afb6-18e3-72e33a9f68fd
 document_version_independent_id: a691a620-3dd8-afb6-18e3-72e33a9f68fd
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/manage/group-policy/group-policy-processing.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/manage/group-policy/group-policy-processing
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/manage/group-policy/group-policy-processing.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: ca5f2616-460b-92be-714b-3ee2d080130f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/manage/group-policy/group-policy-processing.md
 ---
 
-# Group Policy processing for Windows | Microsoft Learn
+# Group Policy processing for Windows
 
 By default, Group Policy is inherited and cumulative, and it affects all computers and users in an Active Directory (AD) container and its children. Computer-related policy settings override user-related policy settings.
 

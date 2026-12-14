@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Customize WebSocket validation for Windows Admin Center gateway | Microsoft Learn
+description: Learn how administrators can customize the WebSocket validation for their Windows Admin Center (Project Honolulu) instance.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/configure/websocket-validation
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 8b955f00-7d60-2740-0f6a-98cfae76ff7c
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-admin-center
 ms.update-cycle: 365-days
 feedback_product_url: https://aka.ms/wacfeedback
-description: Learn how administrators can customize the WebSocket validation for their Windows Admin Center (Project Honolulu) instance.
 ms.topic: concept-article
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2021-10-22T00:00:00.0000000Z
-locale: en-us
+ms.date: 2021-10-22T00:00:00Z
 document_id: 092d8e33-d5af-fd1e-31da-bc2be501e4a4
 document_version_independent_id: 092d8e33-d5af-fd1e-31da-bc2be501e4a4
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/manage/windows-admin-center/configure/websocket-validation.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage/windows-admin-center/configure/websocket-validation
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/manage/windows-admin-center/configure/websocket-validation.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 8b955f00-7d60-2740-0f6a-98cfae76ff7c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/manage/windows-admin-center/configure/websocket-validation.md
 ---
 
-# Customize WebSocket validation for Windows Admin Center gateway | Microsoft Learn
+# Customize WebSocket validation for Windows Admin Center gateway
 
 To protect WebSocket access, WebSocket connection will now validate **origin** state from the browser so not any external application could get access the WebSocket API defined on the gateway.
 

@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: iSCSI Target Server Scalability Limits | Microsoft Learn
+description: 'Learn more about: iSCSI Target Server Scalability Limits'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/iscsi/iscsi-target-server-limits
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: ed176fbd-c015-4f9d-7b92-72ead3b64ad6
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
 TOCTitle: iSCSI Target Server Scalability Limits
-description: 'Learn more about: iSCSI Target Server Scalability Limits'
 ms.topic: limits-and-quotas
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2018-09-11T00:00:00.0000000Z
-locale: en-us
+ms.date: 2018-09-11T00:00:00Z
 document_id: 0c658249-fafb-efba-295c-d153d241cd86
 document_version_independent_id: e0bc79eb-f95b-bb80-f69e-8eee6d888f66
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/iscsi/iscsi-target-server-limits.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/iscsi/iscsi-target-server-limits
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/iscsi/iscsi-target-server-limits.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: ed176fbd-c015-4f9d-7b92-72ead3b64ad6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/iscsi/iscsi-target-server-limits.md
 ---
 
-# iSCSI Target Server Scalability Limits | Microsoft Learn
+# iSCSI Target Server Scalability Limits
 
 This topic provides the supported and tested Microsoft iSCSI Target Server limits on Windows Server. The following tables display the tested support limits and, where applicable, whether the limits are enforced.
 

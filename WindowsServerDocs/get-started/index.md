@@ -1,41 +1,36 @@
 ---
-layout: Landing
 title: Windows Server Get Started | Microsoft Learn
+description: Windows Server builds connected app, network, and web service infrastructure from workgroup to data center, bridging on-premises with Azure.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/get-started/
-summary: Windows Server builds connected app, network, and web service infrastructure from workgroup to data center, bridging on-premises with Azure.
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 85bbaf2a-594c-481a-2eb2-d061d3ee0d56
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: landing
+summary: Windows Server builds connected app, network, and web service infrastructure from workgroup to data center, bridging on-premises with Azure.
+schema: Landing
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: getting-started
 ms.update-cycle: 365-days
-description: Windows Server builds connected app, network, and web service infrastructure from workgroup to data center, bridging on-premises with Azure.
 ms.topic: landing-page
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-07-24T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-07-24T00:00:00Z
 document_id: 5c72e3a9-2962-5c63-3a8b-35682b515318
 document_version_independent_id: 5c72e3a9-2962-5c63-3a8b-35682b515318
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/get-started/index.yml
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: landing
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: get-started/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/get-started/index.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 85bbaf2a-594c-481a-2eb2-d061d3ee0d56
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/get-started/index.yml
 ---
 
 # Windows Server get started documentation

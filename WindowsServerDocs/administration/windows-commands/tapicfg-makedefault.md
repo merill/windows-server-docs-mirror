@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: tapicfg makedefault | Microsoft Learn
+description: Reference article for the tapicfg makedefault command, which sets the default TAPI application directory partition for the domain.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/tapicfg-makedefault
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: f9b83787-c41d-9e1f-1b68-d29f570a9df5
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the tapicfg makedefault command, which sets the default TAPI application directory partition for the domain.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2020-09-29T00:00:00.0000000Z
-locale: en-us
+ms.date: 2020-09-29T00:00:00Z
 document_id: 937a863f-e2a1-bed0-da77-e9234dfa6d21
 document_version_independent_id: 5e7b141c-0284-edfc-4ff8-4afac65b41b1
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/tapicfg-makedefault.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/tapicfg-makedefault
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/tapicfg-makedefault.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-platformId: f9b83787-c41d-9e1f-1b68-d29f570a9df5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/tapicfg-makedefault.md
 ---
 
-# tapicfg makedefault | Microsoft Learn
+# tapicfg makedefault
 
 Sets the default TAPI application directory partition for the domain.
 

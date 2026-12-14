@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: bitsadmin examples | Microsoft Learn
+description: Examples showing how to use the bitsadmin tool to perform the most common tasks.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/bitsadmin-examples
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 28edfa33-57ee-334b-eae8-74fcdc1caabf
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Examples showing how to use the bitsadmin tool to perform the most common tasks.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2018-05-31T00:00:00.0000000Z
-locale: en-us
+ms.date: 2018-05-31T00:00:00Z
 document_id: 02aa3815-68e8-f163-38ce-0f17673b08fc
 document_version_independent_id: df054fce-6a8b-62df-c9cd-ca040da5c18b
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/bitsadmin-examples.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/bitsadmin-examples
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/bitsadmin-examples.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 28edfa33-57ee-334b-eae8-74fcdc1caabf
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/bitsadmin-examples.md
 ---
 
-# bitsadmin examples | Microsoft Learn
+# bitsadmin examples
 
 The following examples show how to use the `bitsadmin` tool to perform the most common tasks.
 

@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Migrate DHCP server to Windows Server | Microsoft Learn
+description: This article serves as a guide for how to migrate a Dynamic Host Configuration Protocol (DHCP) in Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/technologies/dhcp/migrate-dhcp-server
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 383ac23e-3028-e26d-3565-cb81d6ed6f2b
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: This article serves as a guide for how to migrate a Dynamic Host Configuration Protocol (DHCP) in Windows Server.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-03-24T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-03-24T00:00:00Z
 document_id: 6cee9ca9-8950-fa02-f92b-161523774bde
 document_version_independent_id: 6cee9ca9-8950-fa02-f92b-161523774bde
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/technologies/dhcp/migrate-dhcp-server.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/technologies/dhcp/migrate-dhcp-server
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/technologies/dhcp/migrate-dhcp-server.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 383ac23e-3028-e26d-3565-cb81d6ed6f2b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/technologies/dhcp/migrate-dhcp-server.md
 ---
 
-# Migrate DHCP server to Windows Server | Microsoft Learn
+# Migrate DHCP server to Windows Server
 
 DHCP server migration involves moving the settings for your existing DHCP server to a new DHCP server on the network. The goal of this server migration is to install the DHCP server role on the Windows Server operating system so that it provides DHCP leases on a network without any perceptible change to DHCP client computers.
 

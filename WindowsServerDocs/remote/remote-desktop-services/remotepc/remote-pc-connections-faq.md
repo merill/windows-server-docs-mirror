@@ -1,72 +1,40 @@
 ---
-layout: FAQ
 title: Remote Desktop clients FAQ | Microsoft Learn
+description: Frequently asked questions about the Remote Desktop clients
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/remotepc/remote-pc-connections-faq
-summary: >
-  <blockquote>
-
-  </blockquote>
-
-  <p>Now that you set up the Remote Desktop client on your device (Android, Mac, iOS, or Windows), you might have questions. Here are answers to the most commonly asked questions about the Remote Desktop clients.</p>
-
-  <ul>
-
-  <li><a href="/windows-server/remote/remote-desktop-services/clients/remote-desktop-client-faq#setting-up">Setting up</a></li>
-
-  <li><a href="/windows-server/remote/remote-desktop-services/clients/remote-desktop-client-faq#connection,-gateway,-and-networks">Connections, gateway, and networks</a></li>
-
-  <li><a href="/windows-server/remote/remote-desktop-services/clients/remote-desktop-client-faq#web-client">Web client</a></li>
-
-  <li><a href="/windows-server/remote/remote-desktop-services/clients/remote-desktop-client-faq#monitors,-audio,-and-mouse">Monitors, audio, and mouse</a></li>
-
-  <li><a href="/windows-server/remote/remote-desktop-services/clients/remote-desktop-client-faq#mac-client---hardware-questions">Mac hardware</a></li>
-
-  <li><a href="/windows-server/remote/remote-desktop-services/clients/remote-desktop-client-faq#specific-errors">Specific error messages</a></li>
-
-  </ul>
-
-  <p>Most these questions apply to all of the clients, but there are a few client specific items.</p>
-
-  <p>If you have more questions that you'd like us to answer, visit the <a href="https://answers.microsoft.com/">Microsoft Support Community</a> to ask your question.</p>
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: a9a969db-83ea-6fbe-8a0c-031bf050bd32
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: faq
+summary: "<blockquote>\n</blockquote>\n<p>Now that you set up the Remote Desktop client on your device (Android, Mac, iOS, or Windows), you might have questions. Here are answers to the most commonly asked questions about the Remote Desktop clients.</p>\n<ul>\n<li><a href=\"/windows-server/remote/remote-desktop-services/clients/remote-desktop-client-faq#setting-up\">Setting up</a></li>\n<li><a href=\"/windows-server/remote/remote-desktop-services/clients/remote-desktop-client-faq#connection,-gateway,-and-networks\">Connections, gateway, and networks</a></li>\n<li><a href=\"/windows-server/remote/remote-desktop-services/clients/remote-desktop-client-faq#web-client\">Web client</a></li>\n<li><a href=\"/windows-server/remote/remote-desktop-services/clients/remote-desktop-client-faq#monitors,-audio,-and-mouse\">Monitors, audio, and mouse</a></li>\n<li><a href=\"/windows-server/remote/remote-desktop-services/clients/remote-desktop-client-faq#mac-client---hardware-questions\">Mac hardware</a></li>\n<li><a href=\"/windows-server/remote/remote-desktop-services/clients/remote-desktop-client-faq#specific-errors\">Specific error messages</a></li>\n</ul>\n<p>Most these questions apply to all of the clients, but there are a few client specific items.</p>\n<p>If you have more questions that you'd like us to answer, visit the <a href=\"https://answers.microsoft.com/\">Microsoft Support Community</a> to ask your question.</p>"
+schema: FAQ
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote-desktop-services
 ms.update-cycle: 1095-days
-description: Frequently asked questions about the Remote Desktop clients
 ms.topic: faq
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-02-14T00:00:00.0000000Z
+ms.date: 2025-02-14T00:00:00Z
 ms.localizationpriority: medium
-locale: en-us
 document_id: d8a65b47-e9ed-ceab-3605-b07fd6d82551
 document_version_independent_id: 476262f4-b99e-38f5-443b-142024b8db5f
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-desktop-services/remotepc/remote-pc-connections-faq.yml
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: faq
 toc_rel: ../toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-desktop-services/remotepc/remote-pc-connections-faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-desktop-services/remotepc/remote-pc-connections-faq.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ddab3cd8-636f-4a91-896e-1c23f399a6bd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f409bb5d-e203-40c5-9d95-0ee717231beb
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: a9a969db-83ea-6fbe-8a0c-031bf050bd32
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-desktop-services/remotepc/remote-pc-connections-faq.yml
 ---
 
-# Remote Desktop clients FAQ | Microsoft Learn
+# Remote Desktop clients FAQ
 
 Now that you set up the Remote Desktop client on your device (Android, Mac, iOS, or Windows), you might have questions. Here are answers to the most commonly asked questions about the Remote Desktop clients.
 

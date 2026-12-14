@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Manage Role Based Access Control with Windows PowerShell | Microsoft Learn
+description: Learn how to use IPAM to manage role based access control with Windows PowerShell.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/technologies/ipam/manage-role-based-access-control-with-windows-powershell
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 585b174a-7a42-2cd5-87f8-5e88a85c97f8
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Learn how to use IPAM to manage role based access control with Windows PowerShell.
 ms.topic: concept-article
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2020-08-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2020-08-07T00:00:00Z
 document_id: 6e92488b-c24b-1846-51b2-687bfd1157c2
 document_version_independent_id: 32514493-265d-d902-dcca-f292eefca768
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/technologies/ipam/Manage-Role-Based-Access-Control-with-Windows-PowerShell.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/technologies/ipam/manage-role-based-access-control-with-windows-powershell
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/technologies/ipam/Manage-Role-Based-Access-Control-with-Windows-PowerShell.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 585b174a-7a42-2cd5-87f8-5e88a85c97f8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/technologies/ipam/Manage-Role-Based-Access-Control-with-Windows-PowerShell.md
 ---
 
-# Manage Role Based Access Control with Windows PowerShell | Microsoft Learn
+# Manage Role Based Access Control with Windows PowerShell
 
 You can use this topic to learn how to use IPAM to manage role based access control with Windows PowerShell.
 

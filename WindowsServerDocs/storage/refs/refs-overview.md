@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Resilient File System (ReFS) overview | Microsoft Learn
+description: 'Learn more about: Resilient File System (ReFS) overview'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/refs/refs-overview
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 2b8f8db6-88aa-b663-98c5-5389c7306968
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: 'Learn more about: Resilient File System (ReFS) overview'
 ms.author: roharwoo
 ms.topic: overview
 author: robinharwood
-ms.date: 2025-07-22T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-07-22T00:00:00Z
 document_id: 1239e469-71b9-faa2-9e4c-2999bbb06e87
 document_version_independent_id: 5461ce26-c20b-4a04-692f-1a3721bb96f5
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/refs/refs-overview.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/refs/refs-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/refs/refs-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-platformId: 2b8f8db6-88aa-b663-98c5-5389c7306968
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/refs/refs-overview.md
 ---
 
-# Resilient File System (ReFS) overview | Microsoft Learn
+# Resilient File System (ReFS) overview
 
 The Resilient File System (ReFS) is a modern file system developed by Microsoft to maximize data availability, scale efficiently to large data sets across diverse workloads, and provide data integrity with resiliency to corruption. ReFS seeks to address an expanding set of storage scenarios and establish a foundation for future innovations.
 

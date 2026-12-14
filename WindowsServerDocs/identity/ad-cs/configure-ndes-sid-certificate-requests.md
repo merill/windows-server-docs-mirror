@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Configure NDES for SID certificate requests in Windows Server | Microsoft Learn
+description: Learn how to configure Network Device Enrollment Service (NDES) to handle certificate requests that contain security identifier (SID) information.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-cs/configure-ndes-sid-certificate-requests
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 21069ff1-a367-c8b8-91f3-6ccdec88d15c
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: Learn how to configure Network Device Enrollment Service (NDES) to handle certificate requests that contain security identifier (SID) information.
 author: robinharwood
 ms.author: roharwoo
 ms.topic: how-to
-ms.date: 2026-11-05T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-11-05T00:00:00Z
 document_id: aeaa5f0f-9f07-d06c-4e09-39303dd043e9
 document_version_independent_id: aeaa5f0f-9f07-d06c-4e09-39303dd043e9
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-cs/configure-ndes-sid-certificate-requests.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-cs/configure-ndes-sid-certificate-requests
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-cs/configure-ndes-sid-certificate-requests.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 21069ff1-a367-c8b8-91f3-6ccdec88d15c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-cs/configure-ndes-sid-certificate-requests.md
 ---
 
-# Configure NDES for SID certificate requests in Windows Server | Microsoft Learn
+# Configure NDES for SID certificate requests in Windows Server
 
 **Applies to:** Windows Server 2012 and later versions
 

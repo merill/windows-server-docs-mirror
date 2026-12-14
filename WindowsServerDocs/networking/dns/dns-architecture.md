@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: DNS Architecture in Windows Server | Microsoft Learn
+description: Learn about the architecture of the Domain Name System (DNS) using Windows Server, including DNS domain names, DNS domain namespace, DNS resource records, and DNS zones.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/dns/dns-architecture
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 705efefd-d623-0cf0-c0b3-6aa636a5c828
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Learn about the architecture of the Domain Name System (DNS) using Windows Server, including DNS domain names, DNS domain namespace, DNS resource records, and DNS zones.
 ms.topic: concept-article
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-02-06T00:00:00.0000000Z
+ms.date: 2025-02-06T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 6312ec29-f536-52f3-499b-3ee27b82a92b
 document_version_independent_id: 6312ec29-f536-52f3-499b-3ee27b82a92b
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/dns/dns-architecture.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/dns/dns-architecture
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/dns/dns-architecture.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-platformId: 705efefd-d623-0cf0-c0b3-6aa636a5c828
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/dns/dns-architecture.md
 ---
 
-# DNS Architecture in Windows Server | Microsoft Learn
+# DNS Architecture in Windows Server
 
 DNS is a hierarchical distributed database and an associated set of protocols that define:
 

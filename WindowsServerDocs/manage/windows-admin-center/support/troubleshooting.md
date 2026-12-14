@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Windows Admin Center common troubleshooting steps | Microsoft Learn
+description: Windows Admin Center common troubleshooting steps
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/support/troubleshooting
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 3b3853c0-b417-4fec-7793-a0d9ba14cbbd
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-admin-center
 ms.update-cycle: 365-days
 feedback_product_url: https://aka.ms/wacfeedback
-description: Windows Admin Center common troubleshooting steps
 ms.topic: troubleshooting-general
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-06-24T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-06-24T00:00:00Z
 document_id: f168bf93-cc54-2a7e-2c1c-7c649a8458d2
 document_version_independent_id: 0edf20e5-268c-b5df-93a6-85186eb4ba86
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/manage/windows-admin-center/support/troubleshooting.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage/windows-admin-center/support/troubleshooting
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/manage/windows-admin-center/support/troubleshooting.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 3b3853c0-b417-4fec-7793-a0d9ba14cbbd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/manage/windows-admin-center/support/troubleshooting.md
 ---
 
-# Windows Admin Center common troubleshooting steps | Microsoft Learn
+# Windows Admin Center common troubleshooting steps
 
 This article describes how to diagnose and resolve issues in Windows Admin Center. If you're having an issue with a specific tool, check to see if you're experiencing a [known issue](known-issues).
 

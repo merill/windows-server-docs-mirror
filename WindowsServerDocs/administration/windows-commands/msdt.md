@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: msdt | Microsoft Learn
+description: Reference article for the msdt command, which invokes a troubleshooting pack at the command line or as part of an automated script, and enables additional options without user input.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/msdt
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 2e171814-4139-459e-383e-57d1ef1a04b9
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the msdt command, which invokes a troubleshooting pack at the command line or as part of an automated script, and enables additional options without user input.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2023-01-31T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-01-31T00:00:00Z
 document_id: 2ce69466-c898-4fd6-d51b-945b4c778ae2
 document_version_independent_id: ec3336f5-e776-852c-d743-9670d08f7962
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/msdt.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/msdt
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/msdt.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 2e171814-4139-459e-383e-57d1ef1a04b9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/msdt.md
 ---
 
-# msdt | Microsoft Learn
+# msdt
 
 Invokes a troubleshooting pack at the command line or as part of an automated script, and enables additional options without user input.
 

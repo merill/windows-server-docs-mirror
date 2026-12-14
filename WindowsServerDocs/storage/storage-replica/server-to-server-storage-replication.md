@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Server-to-Server Storage Replication | Microsoft Learn
+description: Learn how to set up and use Storage Replica for server-to-server replication in Windows Server by using Windows Admin Center or PowerShell.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/storage-replica/server-to-server-storage-replication
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: ffd64c28-2f7f-f9fd-b0b2-8b4c3a770107
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: Learn how to set up and use Storage Replica for server-to-server replication in Windows Server by using Windows Admin Center or PowerShell.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-04-16T00:00:00.0000000Z
+ms.date: 2025-04-16T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: ca48c84c-13c3-9378-fe41-1b18c182f51d
 document_version_independent_id: 4c1423fa-7cff-cf34-4e5e-052b6793124d
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/storage-replica/server-to-server-storage-replication.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/storage-replica/server-to-server-storage-replication
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/storage-replica/server-to-server-storage-replication.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: ffd64c28-2f7f-f9fd-b0b2-8b4c3a770107
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/storage-replica/server-to-server-storage-replication.md
 ---
 
-# Server-to-Server Storage Replication | Microsoft Learn
+# Server-to-Server Storage Replication
 
 You can use Storage Replica to configure two servers to sync data so that each has an identical copy of the same volume. This article describes the server-to-server replication configuration and how to set up and manage the environment.
 

@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: 'Data Exchange: Using key-value pairs to share information between the host and guest on Hyper-V | Microsoft Learn'
+description: Learn how the Hyper-V Data Exchange (KVP) integration service lets you share small bits of metadata between a virtual machine and the Hyper-V host using key-value pairs.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/integration-services-data-exchange
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 170ffe40-0e48-fe1e-6e8c-59007d3debb3
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: Learn how the Hyper-V Data Exchange (KVP) integration service lets you share small bits of metadata between a virtual machine and the Hyper-V host using key-value pairs.
 keywords: hyper-v, integration services, data exchange, kvp, key value pair
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-10-27T00:00:00.0000000Z
+ms.date: 2025-10-27T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 4563158d-ea2d-be3b-8a56-1778a8f07535
 document_version_independent_id: 4563158d-ea2d-be3b-8a56-1778a8f07535
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/integration-services-data-exchange.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/integration-services-data-exchange
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/integration-services-data-exchange.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: 170ffe40-0e48-fe1e-6e8c-59007d3debb3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/integration-services-data-exchange.md
 ---
 
-# Data Exchange: Using key-value pairs to share information between the host and guest on Hyper-V | Microsoft Learn
+# Data Exchange: Using key-value pairs to share information between the host and guest on Hyper-V
 
 Data Exchange is an integration service (also known as key-value pair exchange or KVP) that can be used to share small pieces of information between a virtual machine (guest) and its Hyper-V host. General information about the virtual machine and host is automatically created and stored as key-value pairs. You can also create your own pairs to share custom data.
 

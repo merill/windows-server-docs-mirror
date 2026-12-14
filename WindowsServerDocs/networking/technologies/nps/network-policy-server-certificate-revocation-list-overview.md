@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Network Policy Server Certificate Revocation List overview in Windows Server | Microsoft Learn
+description: This article provides information about Certificate Revocation handling by the NPS (Network Policy Server) in a Windows Server environment.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/technologies/nps/network-policy-server-certificate-revocation-list-overview
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 894af366-0060-9256-8828-1f721c0b7909
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: This article provides information about Certificate Revocation handling by the NPS (Network Policy Server) in a Windows Server environment.
 ms.topic: concept-article
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2023-10-31T00:00:00.0000000Z
+ms.date: 2023-10-31T00:00:00Z
 ms.contributor: alalve
-locale: en-us
 document_id: bdcc5784-30de-178e-2d29-b302680a7a18
 document_version_independent_id: bdcc5784-30de-178e-2d29-b302680a7a18
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/technologies/nps/network-policy-server-certificate-revocation-list-overview.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/technologies/nps/network-policy-server-certificate-revocation-list-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/technologies/nps/network-policy-server-certificate-revocation-list-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 894af366-0060-9256-8828-1f721c0b7909
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/technologies/nps/network-policy-server-certificate-revocation-list-overview.md
 ---
 
-# Network Policy Server Certificate Revocation List overview in Windows Server | Microsoft Learn
+# Network Policy Server Certificate Revocation List overview in Windows Server
 
 A CRL (Certificate Revocation List) is a list of digital certificates that have been revoked by the CA (Certificate Authority) before their scheduled expiration date. A digital certificate is used to verify the identity of a user, computer, or other entity in a networked environment.
 

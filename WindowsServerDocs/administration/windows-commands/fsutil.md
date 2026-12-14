@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: fsutil | Microsoft Learn
+description: Reference article for the fsutil command, which performs tasks that are related to file allocation table (FAT) and NTFS file systems.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/fsutil
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: a27cea0a-6a98-c0e7-8fd3-cf7ac248047b
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the fsutil command, which performs tasks that are related to file allocation table (FAT) and NTFS file systems.
 ms.author: roharwoo
 author: robinharwood
 ms.topic: reference
-ms.date: 2025-03-04T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-03-04T00:00:00Z
 document_id: 18562b49-3654-a3ff-9617-3c59d50a7d1e
 document_version_independent_id: 3e69bcb1-b1e6-f0ea-e861-5ced88fe6a24
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/fsutil.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/fsutil
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/fsutil.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: a27cea0a-6a98-c0e7-8fd3-cf7ac248047b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/fsutil.md
 ---
 
-# fsutil | Microsoft Learn
+# fsutil
 
 > 
 > Applies to: Windows Server 2022, Windows Server 2019, Windows Server 2016, Windows 10, Windows Server 2012 R2, Windows 8.1, Windows Server 2012, Windows 8, Windows Server 2008 R2, Windows 7

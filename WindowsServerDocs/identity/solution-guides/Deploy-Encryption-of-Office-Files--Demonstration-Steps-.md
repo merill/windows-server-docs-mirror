@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Deploy Encryption of Office Files (Demonstration Steps) | Microsoft Learn
+description: 'Learn more about: Deploy Encryption of Office Files (Demonstration Steps)'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/solution-guides/deploy-encryption-of-office-files--demonstration-steps-
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 01005b75-7d36-e86f-bd3d-df2304e9eb60
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: 'Learn more about: Deploy Encryption of Office Files (Demonstration Steps)'
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2024-02-13T00:00:00.0000000Z
+ms.date: 2024-02-13T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: b80006a5-9a1a-9be1-7e17-763a041f9c1c
 document_version_independent_id: d370e78e-269f-1fa1-b3f4-892a1409890b
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/solution-guides/Deploy-Encryption-of-Office-Files--Demonstration-Steps-.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/solution-guides/deploy-encryption-of-office-files--demonstration-steps-
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/solution-guides/Deploy-Encryption-of-Office-Files--Demonstration-Steps-.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/4e834929-0ce1-4c1d-9c81-fcb14721edfb
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://authoring-docs-microsoft.poolparty.biz/devrel/75670257-a3f0-4627-9981-8046f99219e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 01005b75-7d36-e86f-bd3d-df2304e9eb60
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/solution-guides/Deploy-Encryption-of-Office-Files--Demonstration-Steps-.md
 ---
 
-# Deploy Encryption of Office Files (Demonstration Steps) | Microsoft Learn
+# Deploy Encryption of Office Files (Demonstration Steps)
 
 Contoso's Finance Department has a number of file servers that store their documents. These documents can be general documentation or they can have a high-business impact (HBI). For example, any document that contains confidential information is deemed, by Contoso, to have a high-business impact. Contoso wants to ensure that all their documentation has a minimum amount of protection and that their HBI documentation is restricted to the appropriate people. To accomplish this, Contoso is exploring using the File Classification Infrastructure (FCI) and AD RMS that is available in Windows Server 2012 . By using FCI, Contoso will classify all of the documents on their file server, based on the content, and then use AD RMS to apply the appropriate rights policy.
 

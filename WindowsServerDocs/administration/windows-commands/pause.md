@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: pause | Microsoft Learn
+description: Reference article for the pause command, which suspends the processing of batch programs.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/pause
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 2330576d-02a0-05ad-9fbb-e1e4f525ceb7
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the pause command, which suspends the processing of batch programs.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2017-10-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2017-10-16T00:00:00Z
 document_id: 8131ffdf-4999-a198-912c-c3a471392893
 document_version_independent_id: 7a7b89db-e683-ecf9-13de-fa08dc6908ac
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/pause.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/pause
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/pause.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86a4b315-a9f1-4577-b985-6fb0e0e67420
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/96ac410d-d052-4707-8007-df31dd0fe041
-platformId: 2330576d-02a0-05ad-9fbb-e1e4f525ceb7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/pause.md
 ---
 
-# pause | Microsoft Learn
+# pause
 
 Suspends the processing of a batch program, displaying the prompt, `Press any key to continue . . .`
 

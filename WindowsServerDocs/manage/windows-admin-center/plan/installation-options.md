@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: 'Windows Admin Center: Choose an Installation | Microsoft Learn'
+description: Compare Windows Admin Center Administration Mode and Virtualization Mode, and choose an Administration Mode installation topology.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/plan/installation-options
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: ba28f88a-b085-32d8-147f-53dd8c6eb894
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-admin-center
 ms.update-cycle: 365-days
 feedback_product_url: https://aka.ms/wacfeedback
-description: Compare Windows Admin Center Administration Mode and Virtualization Mode, and choose an Administration Mode installation topology.
 ms.topic: concept-article
 author: davannaw-msft
 ms.author: dawhite
-ms.date: 2025-07-14T00:00:00.0000000Z
+ms.date: 2025-07-14T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 84be3ac8-1a9e-bb18-1070-ad161642890f
 document_version_independent_id: e5552651-0676-fce6-b0b5-36be6df9ae64
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/manage/windows-admin-center/plan/installation-options.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage/windows-admin-center/plan/installation-options
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/manage/windows-admin-center/plan/installation-options.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: ba28f88a-b085-32d8-147f-53dd8c6eb894
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/manage/windows-admin-center/plan/installation-options.md
 ---
 
-# Windows Admin Center: Choose an Installation | Microsoft Learn
+# Windows Admin Center: Choose an Installation
 
 Windows Admin Center is a browser-based management tool with two experiences that you install independently: Administration Mode for general server and cluster management, and Virtualization Mode for virtualization fabric management at scale. Choosing the right experience and deployment model helps you meet the management and availability needs of your environment.
 

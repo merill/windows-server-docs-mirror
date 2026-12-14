@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Shielded VMs  for tenants - Deploying a shielded VM by using Windows Azure Pack | Microsoft Learn
+description: 'Learn more about: Shielded VMs  for tenants - Deploying a shielded VM by using Windows Azure Pack'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/security/guarded-fabric-shielded-vm/guarded-fabric-shielded-vm-windows-azure-pack
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 65cb5218-8d6a-9cea-334d-dbee970b199c
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: 'Learn more about: Shielded VMs  for tenants - Deploying a shielded VM by using Windows Azure Pack'
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2018-08-29T00:00:00.0000000Z
-locale: en-us
+ms.date: 2018-08-29T00:00:00Z
 document_id: 508709a3-27f2-c74a-feb1-76e9f249a9aa
 document_version_independent_id: fee118e1-6aec-4cb9-115e-1bbc601fbe0e
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/security/guarded-fabric-shielded-vm/guarded-fabric-shielded-vm-windows-azure-pack.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security/guarded-fabric-shielded-vm/guarded-fabric-shielded-vm-windows-azure-pack
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/security/guarded-fabric-shielded-vm/guarded-fabric-shielded-vm-windows-azure-pack.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: 65cb5218-8d6a-9cea-334d-dbee970b199c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/security/guarded-fabric-shielded-vm/guarded-fabric-shielded-vm-windows-azure-pack.md
 ---
 
-# Shielded VMs  for tenants - Deploying a shielded VM by using Windows Azure Pack | Microsoft Learn
+# Shielded VMs  for tenants - Deploying a shielded VM by using Windows Azure Pack
 
 If your hosting service provider supports it, you can use Windows Azure Pack to deploy a shielded VM.
 

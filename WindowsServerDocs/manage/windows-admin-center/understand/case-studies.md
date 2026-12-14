@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Windows Admin Center Case Studies | Microsoft Learn
+description: Windows Admin Center Case Studies (Project Honolulu)
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/understand/case-studies
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: d44057c0-3db7-32c4-c1d0-c3a05344eae4
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-admin-center
 ms.update-cycle: 365-days
 feedback_product_url: https://aka.ms/wacfeedback
-description: Windows Admin Center Case Studies (Project Honolulu)
 ms.topic: example-scenario
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2018-06-18T00:00:00.0000000Z
-locale: en-us
+ms.date: 2018-06-18T00:00:00Z
 document_id: c6181afc-bccf-8840-4778-e19c1e504790
 document_version_independent_id: 4bde3dd4-5c81-2d6d-a62b-21599560b9fd
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/manage/windows-admin-center/understand/case-studies.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage/windows-admin-center/understand/case-studies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/manage/windows-admin-center/understand/case-studies.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: d44057c0-3db7-32c4-c1d0-c3a05344eae4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/manage/windows-admin-center/understand/case-studies.md
 ---
 
-# Windows Admin Center Case Studies | Microsoft Learn
+# Windows Admin Center Case Studies
 
 ## Learn about how our customers have used Windows Admin Center to improve their productivity and reduce costs.
 

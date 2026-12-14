@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: SMB Security Enhancements | Microsoft Learn
+description: Discover how to protect your data with SMB encryption, new signing algorithms, and advanced security features in Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/file-server/smb-security
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 0e6b1101-ba6d-8d6c-9b4b-045121cb47d0
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: Discover how to protect your data with SMB encryption, new signing algorithms, and advanced security features in Windows Server.
 ms.topic: concept-article
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-07-01T00:00:00.0000000Z
+ms.date: 2025-07-01T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: f93c6105-44ac-fdde-5ee4-b713312b4ee8
 document_version_independent_id: dcb1e952-6f06-f307-64ec-b46b7a32635c
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/file-server/smb-security.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/file-server/smb-security
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/file-server/smb-security.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 0e6b1101-ba6d-8d6c-9b4b-045121cb47d0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/file-server/smb-security.md
 ---
 
-# SMB Security Enhancements | Microsoft Learn
+# SMB Security Enhancements
 
 The Server Message Block (SMB) protocol is a core component for file sharing and data access in Windows environments. As security threats continue to evolve, Windows Server and Windows introduce enhanced SMB security features to help protect sensitive data from interception and unauthorized access. This article describes the latest SMB security enhancements, including SMB Encryption, new signing algorithms, and advanced configuration options. Use these features to strengthen your organization’s data protection and meet modern security requirements.
 

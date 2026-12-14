@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Current list of icons in Windows Admin Center | Microsoft Learn
+description: Current list of icons in Windows Admin Center SDK (Project Honolulu)
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/extend/guides/cssicons
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 7e76e9da-e71a-949d-d85d-295d8dfee7a3
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-admin-center
 ms.update-cycle: 365-days
 feedback_product_url: https://aka.ms/wacfeedback
-description: Current list of icons in Windows Admin Center SDK (Project Honolulu)
 ms.topic: reference
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2018-06-18T00:00:00.0000000Z
-locale: en-us
+ms.date: 2018-06-18T00:00:00Z
 document_id: 719fbbe3-d4dd-1ee6-982a-8c21a710fc72
 document_version_independent_id: 05c12e23-84aa-b7d0-68ac-23c5c30bf67b
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/manage/windows-admin-center/extend/guides/cssicons.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage/windows-admin-center/extend/guides/cssicons
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/manage/windows-admin-center/extend/guides/cssicons.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 7e76e9da-e71a-949d-d85d-295d8dfee7a3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/manage/windows-admin-center/extend/guides/cssicons.md
 ---
 
-# Current list of icons in Windows Admin Center | Microsoft Learn
+# Current list of icons in Windows Admin Center
 
 ```
 .icon-win-globalNavButton:before { content: "\E700"; }

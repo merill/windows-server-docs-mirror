@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Network Subsystem Performance Tuning | Microsoft Learn
+description: Learn about the network subsystem and for links to other topics in this guide.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/technologies/network-subsystem/net-sub-performance-top
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: e25d1cf0-28d2-0083-0538-83ca58c0c98e
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Learn about the network subsystem and for links to other topics in this guide.
 ms.topic: concept-article
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2021-10-27T00:00:00.0000000Z
-locale: en-us
+ms.date: 2021-10-27T00:00:00Z
 document_id: e6a14572-0559-d051-9881-733dea97d173
 document_version_independent_id: 78782086-b2e1-99a9-0489-0418be2ee361
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/technologies/network-subsystem/net-sub-performance-top.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/technologies/network-subsystem/net-sub-performance-top
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/technologies/network-subsystem/net-sub-performance-top.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: e25d1cf0-28d2-0083-0538-83ca58c0c98e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/technologies/network-subsystem/net-sub-performance-top.md
 ---
 
-# Network Subsystem Performance Tuning | Microsoft Learn
+# Network Subsystem Performance Tuning
 
 You can use this topic for an overview of the network subsystem and for links to other topics in this guide.
 

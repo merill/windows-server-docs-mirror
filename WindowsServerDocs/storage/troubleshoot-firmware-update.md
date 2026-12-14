@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Troubleshooting drive firmware updates | Microsoft Learn
+description: Learn more about troubleshooting drive firmware updates
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/troubleshoot-firmware-update
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: df301256-21ee-0ebe-68ad-7e80ab403cf8
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: Learn more about troubleshooting drive firmware updates
 ms.author: roharwoo
 ms.topic: troubleshooting-general
 author: robinharwood
-ms.date: 2023-04-01T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-04-01T00:00:00Z
 document_id: d71867a4-b1a5-ca67-bf7e-de52ec97b168
 document_version_independent_id: 13b966fd-ae89-7420-4658-6bd0d0a6a835
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/troubleshoot-firmware-update.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/troubleshoot-firmware-update
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/troubleshoot-firmware-update.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: df301256-21ee-0ebe-68ad-7e80ab403cf8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/troubleshoot-firmware-update.md
 ---
 
-# Troubleshooting drive firmware updates | Microsoft Learn
+# Troubleshooting drive firmware updates
 
 Windows 10, version 1703 and newer include the capability to update firmware of HDDs and SSDs that have been certified with the Firmware Upgradeable AQ (Additional Qualifier) via PowerShell.
 

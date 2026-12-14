@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage Transport Layer Security (TLS) in Windows Server | Microsoft Learn
+description: Learn how to manage the Transport Layer Security (TLS) cipher suite order in Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/security/tls/manage-tls
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 6d72d536-dcc5-f36a-e59c-7999f29aa7ef
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,38 +14,28 @@ ms.subservice: security
 ms.update-cycle: 1095-days
 ms.author: roharwoo
 author: robinharwood
-description: Learn how to manage the Transport Layer Security (TLS) cipher suite order in Windows Server.
 ms.topic: how-to
 ms.contributor: alalve
-ms.date: 2025-04-17T00:00:00.0000000Z
+ms.date: 2025-04-17T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: e40eec07-5000-8af5-37f9-c2908bea3c67
 document_version_independent_id: 4540c962-9294-e70d-de5b-8094e608768c
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/security/tls/manage-tls.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security/tls/manage-tls
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/security/tls/manage-tls.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 6d72d536-dcc5-f36a-e59c-7999f29aa7ef
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/security/tls/manage-tls.md
 ---
 
-# Manage Transport Layer Security (TLS) in Windows Server | Microsoft Learn
+# Manage Transport Layer Security (TLS) in Windows Server
 
 ## Configure TLS cipher suite order
 

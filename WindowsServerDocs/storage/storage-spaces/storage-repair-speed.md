@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Adjust storage repair speed in Azure Local and Windows Server clusters | Microsoft Learn
+description: How to adjust storage repair speed in Azure Local and Windows Server clusters by using Windows Admin Center or PowerShell.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/storage-spaces/storage-repair-speed
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 8cd774dd-fe37-5782-54a1-fb795675323d
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage-spaces
 ms.update-cycle: 1095-days
-description: How to adjust storage repair speed in Azure Local and Windows Server clusters by using Windows Admin Center or PowerShell.
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
 ms.reviewer: tinawu
-ms.date: 2023-06-05T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-06-05T00:00:00Z
 document_id: 8615dcef-9620-2f60-5438-0489d5d407e3
 document_version_independent_id: 8615dcef-9620-2f60-5438-0489d5d407e3
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/storage-spaces/storage-repair-speed.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/storage-spaces/storage-repair-speed
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/storage-spaces/storage-repair-speed.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/289b8734-3abd-4162-bc19-e661c3f4c940
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a94795e-9024-410d-b38e-b67941440893
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 8cd774dd-fe37-5782-54a1-fb795675323d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/storage-spaces/storage-repair-speed.md
 ---
 
-# Adjust storage repair speed in Azure Local and Windows Server clusters | Microsoft Learn
+# Adjust storage repair speed in Azure Local and Windows Server clusters
 
 User-adjustable storage repair speed offers more control over the data resync process by allocating resources to either repair data copies (resiliency) or run active workloads (performance). This feature helps improve availability and enables you to service your clusters more flexibly and efficiently.
 

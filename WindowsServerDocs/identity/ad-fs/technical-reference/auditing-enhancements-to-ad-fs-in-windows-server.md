@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Auditing Enhancements to AD FS in Windows Server 2016 | Microsoft Learn
+description: 'Learn more about: Auditing Enhancements to AD FS in Windows Server 2016'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/technical-reference/auditing-enhancements-to-ad-fs-in-windows-server
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 36273b5a-7c3e-ab45-0cca-ea2fb7c1aa2c
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,36 +14,26 @@ ms.subservice: ad-fs
 ms.update-cycle: 1095-days
 ms.author: justinha
 author: Justinha
-description: 'Learn more about: Auditing Enhancements to AD FS in Windows Server 2016'
-ms.date: 2024-02-13T00:00:00.0000000Z
+ms.date: 2024-02-13T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: b3914a25-9e0b-bd12-746f-5afc783e151d
 document_version_independent_id: e32609be-cbc2-c1d5-5037-bf0d0d7ac056
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-fs/technical-reference/auditing-enhancements-to-ad-fs-in-windows-server.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-fs/technical-reference/auditing-enhancements-to-ad-fs-in-windows-server
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-fs/technical-reference/auditing-enhancements-to-ad-fs-in-windows-server.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 36273b5a-7c3e-ab45-0cca-ea2fb7c1aa2c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-fs/technical-reference/auditing-enhancements-to-ad-fs-in-windows-server.md
 ---
 
-# Auditing Enhancements to AD FS in Windows Server 2016 | Microsoft Learn
+# Auditing Enhancements to AD FS in Windows Server 2016
 
 Currently, in AD FS for Windows Server 2012 R2 there are numerous audit events generated for a single request and the relevant information about a log-in or token issuance activity is either absent (in some versions of AD FS) or spread across multiple audit events. By default the AD FS audit events are turned off due to their verbose nature.
 

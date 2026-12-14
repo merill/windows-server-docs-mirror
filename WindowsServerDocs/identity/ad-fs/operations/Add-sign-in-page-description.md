@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Add sign-in page description | Microsoft Learn
+description: 'Learn more about: Add sign-in page description'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/operations/add-sign-in-page-description
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 7ae14956-508c-b668-7fc6-063db007fb3d
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,36 +14,26 @@ ms.subservice: ad-fs
 ms.update-cycle: 1095-days
 ms.author: justinha
 author: Justinha
-description: 'Learn more about: Add sign-in page description'
-ms.date: 2024-02-13T00:00:00.0000000Z
+ms.date: 2024-02-13T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: b3c565f2-5c90-0b8d-3c4b-a58e0fd3bc42
 document_version_independent_id: 69ca47f6-1342-7450-e92a-79d9a81f89a8
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-fs/operations/Add-sign-in-page-description.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-fs/operations/add-sign-in-page-description
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-fs/operations/Add-sign-in-page-description.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 7ae14956-508c-b668-7fc6-063db007fb3d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-fs/operations/Add-sign-in-page-description.md
 ---
 
-# Add sign-in page description | Microsoft Learn
+# Add sign-in page description
 
 ## To Add sign-in page description
 

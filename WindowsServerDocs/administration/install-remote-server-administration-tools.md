@@ -1,51 +1,44 @@
 ---
-layout: Conceptual
 title: Install and Manage Remote Server Administration Tools in Windows | Microsoft Learn
+description: Learn about the available Remote Server Administration Tools (RSAT) and how to install, enable, and use RSAT on Windows Server and Windows 10 or 11 clients
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/install-remote-server-administration-tools
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 09ba7900-1dcd-d5dd-80e5-37d5ffdef3a8
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: administration
 ms.update-cycle: 1095-days
-description: Learn about the available Remote Server Administration Tools (RSAT) and how to install, enable, and use RSAT on Windows Server and Windows 10 or 11 clients
 ms.topic: install-set-up-deploy
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-08-22T00:00:00.0000000Z
+ms.date: 2025-08-22T00:00:00Z
 zone_pivot_groups: windows-os-version-plus-client
 ms.custom:
 - ai-gen-docs-bap
 - ai-gen-description
 - ai-seo-date:08/20/2025
-locale: en-us
 document_id: fdcb12f6-884e-2537-795d-540421900ab1
 document_version_independent_id: 4853adc9-67c5-abf0-6c6c-178e8a4e126d
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/install-remote-server-administration-tools.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/install-remote-server-administration-tools
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/install-remote-server-administration-tools.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 09ba7900-1dcd-d5dd-80e5-37d5ffdef3a8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/install-remote-server-administration-tools.md
 ---
 
-# Install and Manage Remote Server Administration Tools in Windows | Microsoft Learn
+# Install and Manage Remote Server Administration Tools in Windows
 
 Remote Server Administration Tools (RSAT) for Windows Server are a collection of utilities that enable IT administrators to remotely manage roles and features on Windows Server systems from a Windows client computer. This article provides an overview of the Remote Server Administration Tools (RSAT) for Windows. The article also shows you how to install and use them to manage Windows Server roles and features from a Windows Server or Windows client computer.
 

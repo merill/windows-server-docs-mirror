@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Branch Office Considerations | Microsoft Learn
+description: 'Learn more about: Branch office considerations'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/security/guarded-fabric-shielded-vm/guarded-fabric-manage-branch-office
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 683abc41-b689-4629-5a27-0ddef805ca9a
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: 'Learn more about: Branch office considerations'
 ms.topic: best-practice
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2024-10-25T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-10-25T00:00:00Z
 document_id: 9b34639e-6fdb-920b-1617-21d3b582c175
 document_version_independent_id: 978c69ba-5269-9950-de1b-3a0e41514b28
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/security/guarded-fabric-shielded-vm/guarded-fabric-manage-branch-office.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security/guarded-fabric-shielded-vm/guarded-fabric-manage-branch-office
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/security/guarded-fabric-shielded-vm/guarded-fabric-manage-branch-office.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 683abc41-b689-4629-5a27-0ddef805ca9a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/security/guarded-fabric-shielded-vm/guarded-fabric-manage-branch-office.md
 ---
 
-# Branch Office Considerations | Microsoft Learn
+# Branch Office Considerations
 
 This article describes best practices for running shielded virtual machines in branch offices and other remote scenarios where Hyper-V hosts may have periods of time with limited connectivity to HGS.
 

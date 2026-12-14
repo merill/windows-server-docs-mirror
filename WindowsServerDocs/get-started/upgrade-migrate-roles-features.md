@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Upgrade and migrate roles and features in Windows Server | Microsoft Learn
+description: Upgrade Windows Server with confidence. Learn about supported upgrade paths, and migration tools for a smooth transition.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/get-started/upgrade-migrate-roles-features
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: ad813468-c0fb-809c-1cad-f61cfb75be38
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: getting-started
 ms.update-cycle: 365-days
-description: Upgrade Windows Server with confidence. Learn about supported upgrade paths, and migration tools for a smooth transition.
 ms.topic: upgrade-and-migration-article
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2026-04-27T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-04-27T00:00:00Z
 document_id: f48066ff-c9cd-a1f3-c3f8-fcea3e14f2fe
 document_version_independent_id: 8255216f-edca-aeb1-b27a-28373b8bb724
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/get-started/upgrade-migrate-roles-features.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: get-started/upgrade-migrate-roles-features
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/get-started/upgrade-migrate-roles-features.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: ad813468-c0fb-809c-1cad-f61cfb75be38
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/get-started/upgrade-migrate-roles-features.md
 ---
 
-# Upgrade and migrate roles and features in Windows Server | Microsoft Learn
+# Upgrade and migrate roles and features in Windows Server
 
 Upgrading or migrating roles and features in Windows Server is essential for maintaining security, performance, and supportability. This article provides an overview which roles and features can be upgraded in-place or migrated to a new server. It also provides links to detailed migration guides for each role and feature, as well as information about the Windows Server Migration Tools and Storage Migration Service. Use this information to plan a smooth transition to newer versions of Windows Server, minimize downtime, and ensure continued reliability for your workloads.
 

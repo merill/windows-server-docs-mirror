@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: File Server Resource Manager (FSRM) overview | Microsoft Learn
+description: Learn about File Server Resource Manager (FSRM), which is a tool that enables you to manage and classify data on a Windows Server file server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/fsrm/fsrm-overview
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 30164775-63b5-6b72-cd47-bc2aced8c065
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -12,35 +15,25 @@ ms.update-cycle: 1095-days
 ms.author: roharwoo
 ms.topic: how-to
 author: robinharwood
-ms.date: 2023-03-15T00:00:00.0000000Z
-description: Learn about File Server Resource Manager (FSRM), which is a tool that enables you to manage and classify data on a Windows Server file server.
-locale: en-us
+ms.date: 2023-03-15T00:00:00Z
 document_id: d9a74250-4247-076f-c1f6-6d00bfe3dc9a
 document_version_independent_id: b3153206-6f1f-c66f-8d42-869419b8d8b4
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/fsrm/fsrm-overview.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/fsrm/fsrm-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/fsrm/fsrm-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/4e834929-0ce1-4c1d-9c81-fcb14721edfb
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/75670257-a3f0-4627-9981-8046f99219e6
-platformId: 30164775-63b5-6b72-cd47-bc2aced8c065
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/fsrm/fsrm-overview.md
 ---
 
-# File Server Resource Manager (FSRM) overview | Microsoft Learn
+# File Server Resource Manager (FSRM) overview
 
 File Server Resource Manager (FSRM) is a role service in Windows Server that enables you to manage and classify data stored on file servers. You can use FSRM to automatically classify files, perform tasks based on these classifications, set quotas on folders, and create reports monitoring storage usage. In Windows Server version 1803, FSRM adds the ability to prevent the creation of change journals.
 

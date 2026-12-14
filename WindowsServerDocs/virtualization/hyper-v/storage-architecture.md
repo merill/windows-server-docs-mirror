@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Hyper-V storage architectures in Windows Server | Microsoft Learn
+description: Learn how to use Windows Server with SAN, NAS, fiber channel, iSCSI, SMB storage for Hyper-V. Also learn about Hyper-V with hyperconverged and disaggregated storage.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/storage-architecture
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 5eccfc29-8b2a-ac72-78bc-6a734bd1e099
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: Learn how to use Windows Server with SAN, NAS, fiber channel, iSCSI, SMB storage for Hyper-V. Also learn about Hyper-V with hyperconverged and disaggregated storage.
 keywords: Hyper-V, Windows Server, storage, SAN, NAS, fiber channel, iSCSI, SMB, hyperconverged, disaggregated
 ms.topic: concept-article
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-01-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-01-16T00:00:00Z
 document_id: 9d7622f6-d531-40c3-9bb3-6b93edfc16f2
 document_version_independent_id: 9d7622f6-d531-40c3-9bb3-6b93edfc16f2
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/storage-architecture.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/storage-architecture
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/storage-architecture.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 5eccfc29-8b2a-ac72-78bc-6a734bd1e099
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/storage-architecture.md
 ---
 
-# Hyper-V storage architectures in Windows Server | Microsoft Learn
+# Hyper-V storage architectures in Windows Server
 
 Learn how you can use Windows Server with SAN, NAS, fiber channel, iSCSI, SMB storage for Hyper-V. Windows Server Hyper-V is a mature hypervisor platform that supports a wide range of physical storage architectures, from standalone systems with no resiliency to clustered systems with complex resiliency requirements. You'll also learn about common configurations using hyperconverged and disaggregated storage architectures.
 

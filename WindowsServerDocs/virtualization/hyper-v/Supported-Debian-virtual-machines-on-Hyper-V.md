@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Supported Debian virtual machines on Hyper-V | Microsoft Learn
+description: Learn about the Debian and Linux integration services and features included in each version and known issues and workarounds for each distribution.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/supported-debian-virtual-machines-on-hyper-v
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: d3f034bf-07b3-d830-dbfd-f33f06f8be11
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: Learn about the Debian and Linux integration services and features included in each version and known issues and workarounds for each distribution.
 ms.topic: concept-article
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-06-19T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-06-19T00:00:00Z
 document_id: b46eaa07-8134-fb75-5322-d6896a8f3a1b
 document_version_independent_id: 562af23a-e5ed-33eb-c539-bd2a6a442d17
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/Supported-Debian-virtual-machines-on-Hyper-V.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/supported-debian-virtual-machines-on-hyper-v
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/Supported-Debian-virtual-machines-on-Hyper-V.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: d3f034bf-07b3-d830-dbfd-f33f06f8be11
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/Supported-Debian-virtual-machines-on-Hyper-V.md
 ---
 
-# Supported Debian virtual machines on Hyper-V | Microsoft Learn
+# Supported Debian virtual machines on Hyper-V
 
 This article outlines the support offered for Debian virtual machines (VMs) on Hyper-V.
 

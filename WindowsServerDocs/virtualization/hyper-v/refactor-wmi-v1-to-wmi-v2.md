@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Move from Hyper-V WMI v1 to WMI v2 | Microsoft Learn
+description: Learn how to move from Hyper-V WMI v1 to WMI v2.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/refactor-wmi-v1-to-wmi-v2
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 60a9c612-4405-1147-3239-16cfcae4a79d
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: Learn how to move from Hyper-V WMI v1 to WMI v2.
 keywords: windows 10, hyper-v, WMIv1, WMIv2, WMI, Msvm_VirtualSystemGlobalSettingData, root\virtualization
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2017-04-13T00:00:00.0000000Z
+ms.date: 2017-04-13T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 1863ffdf-f8b7-8601-7a43-78096896bf0e
 document_version_independent_id: 1863ffdf-f8b7-8601-7a43-78096896bf0e
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/refactor-wmi-v1-to-wmi-v2.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/refactor-wmi-v1-to-wmi-v2
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/refactor-wmi-v1-to-wmi-v2.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 60a9c612-4405-1147-3239-16cfcae4a79d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/refactor-wmi-v1-to-wmi-v2.md
 ---
 
-# Move from Hyper-V WMI v1 to WMI v2 | Microsoft Learn
+# Move from Hyper-V WMI v1 to WMI v2
 
 Windows Management Instrumentation (WMI) is the management interface underlying Hyper-V Manager and Hyper-V's PowerShell cmdlets. While most people use our PowerShell cmdlets or Hyper-V manager, sometimes developers needed WMI directly.
 

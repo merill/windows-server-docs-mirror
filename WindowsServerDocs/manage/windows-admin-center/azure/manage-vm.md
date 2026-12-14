@@ -1,50 +1,41 @@
 ---
-layout: Conceptual
 title: Manage a Windows VMs using Windows Admin Center in Azure | Microsoft Learn
+description: Learn how to use Windows Admin Center in the Azure portal to connect and manage Windows Server and Client Azure VMs
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/azure/manage-vm
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 2ff57bf8-9593-2d0d-8705-efd1ca43920d
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-admin-center
 ms.update-cycle: 365-days
 feedback_product_url: https://aka.ms/wacfeedback
-description: Learn how to use Windows Admin Center in the Azure portal to connect and manage Windows Server and Client Azure VMs
 ms.topic: overview
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-06-18T00:00:00.0000000Z
+ms.date: 2025-06-18T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 0af46722-5b7c-eb50-f6fe-ba7ce4552f85
 document_version_independent_id: b2710445-053e-14fd-1cf9-813cdc628d06
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/manage/windows-admin-center/azure/manage-vm.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 interactive_type: powershell
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage/windows-admin-center/azure/manage-vm
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/manage/windows-admin-center/azure/manage-vm.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 2ff57bf8-9593-2d0d-8705-efd1ca43920d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/manage/windows-admin-center/azure/manage-vm.md
 ---
 
-# Manage a Windows VMs using Windows Admin Center in Azure | Microsoft Learn
+# Manage a Windows VMs using Windows Admin Center in Azure
 
 You can now use Windows Admin Center in the Azure portal to manage the Windows operating system inside an Azure VM. Manage operating system functions from the Azure portal and work with files in the VM without using Remote Desktop or PowerShell.
 

@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Detecting bottlenecks in a virtualized environment | Microsoft Learn
+description: How to detect and resolve potential Hyper-v performance bottlenecks
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/performance-tuning/role/hyper-v-server/detecting-virtualized-environment-bottlenecks
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 2265bea4-0fe8-0a3b-0c64-6275e36836ed
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: administration
 ms.update-cycle: 1095-days
-description: How to detect and resolve potential Hyper-v performance bottlenecks
 ms.topic: troubleshooting-general
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2017-10-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2017-10-16T00:00:00Z
 document_id: 75f80eed-c670-16ab-4865-726781b843c8
 document_version_independent_id: 363a70fa-dc90-e59e-b549-90b2540c935b
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/performance-tuning/role/hyper-v-server/detecting-virtualized-environment-bottlenecks.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/performance-tuning/role/hyper-v-server/detecting-virtualized-environment-bottlenecks
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/performance-tuning/role/hyper-v-server/detecting-virtualized-environment-bottlenecks.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: 2265bea4-0fe8-0a3b-0c64-6275e36836ed
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/performance-tuning/role/hyper-v-server/detecting-virtualized-environment-bottlenecks.md
 ---
 
-# Detecting bottlenecks in a virtualized environment | Microsoft Learn
+# Detecting bottlenecks in a virtualized environment
 
 This section should give you some hints on what to monitor by using Performance Monitor and how to identify where the problem might be when either the host or some of the virtual machines do not perform as you would have expected.
 

@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Packet Monitor (Pktmon) | Microsoft Learn
+description: This article provides an overview of the Packet Monitor (Pktmon) network diagnostics tool and its uses.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/technologies/pktmon/pktmon
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: a167a0e7-66c4-f729-9141-2594c9748676
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: This article provides an overview of the Packet Monitor (Pktmon) network diagnostics tool and its uses.
 ms.topic: overview
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-05-05T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-05-05T00:00:00Z
 document_id: 53ec0bc8-a577-0626-23b5-5973f741fc7b
 document_version_independent_id: ed759e11-bb84-d2fb-ec60-b1ca08d9500a
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/technologies/pktmon/pktmon.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/technologies/pktmon/pktmon
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/technologies/pktmon/pktmon.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: a167a0e7-66c4-f729-9141-2594c9748676
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/technologies/pktmon/pktmon.md
 ---
 
-# Packet Monitor (Pktmon) | Microsoft Learn
+# Packet Monitor (Pktmon)
 
 Packet Monitor (Pktmon) is an in-box, cross-component network diagnostics tool for Windows. It can be used for packet capture, packet drop detection, packet filtering and counting. The tool is especially helpful in virtualization scenarios, like container networking and SDN, because it provides visibility within the networking stack. It's available in-box via the pktmon.exe command and via Windows Admin Center extensions.
 

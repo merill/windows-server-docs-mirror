@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Name Resolution Requirements for Federation Server Proxies | Microsoft Learn
+description: 'Learn more about: Name Resolution Requirements for Federation Server Proxies'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/design/name-resolution-requirements-for-federation-server-proxies
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: fe8582c4-04c5-7dea-b93d-3663b2852a76
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,37 +14,27 @@ ms.subservice: ad-fs
 ms.update-cycle: 1095-days
 ms.author: justinha
 author: Justinha
-description: 'Learn more about: Name Resolution Requirements for Federation Server Proxies'
-ms.date: 2025-04-08T00:00:00.0000000Z
+ms.date: 2025-04-08T00:00:00Z
 ms.topic: concept-article
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: ab24bb8b-b405-048b-c662-7e95f8bd8853
 document_version_independent_id: 7d46f547-332f-259f-67bc-00f2dc909d8e
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-fs/design/Name-Resolution-Requirements-for-Federation-Server-Proxies.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-fs/design/name-resolution-requirements-for-federation-server-proxies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-fs/design/Name-Resolution-Requirements-for-Federation-Server-Proxies.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2624a017-7337-44fa-9494-a407bb0e59fa
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c783a8fb-cf36-41ad-90c6-0692a0540484
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a438284e-c3c3-4c36-ab0b-aa7c244b912c
-platformId: fe8582c4-04c5-7dea-b93d-3663b2852a76
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-fs/design/Name-Resolution-Requirements-for-Federation-Server-Proxies.md
 ---
 
-# Name Resolution Requirements for Federation Server Proxies | Microsoft Learn
+# Name Resolution Requirements for Federation Server Proxies
 
 When client computers on the Internet attempt to access an application that is secured by Active Directory Federation Services (AD FS), they must first authenticate to the federation server. In most cases, the federation server is usually not directly accessible from the Internet. Therefore, Internet client computers must be redirected to the federation server proxy instead. You can accomplish successful redirection by adding the appropriate Domain Name System (DNS) records to your DNS zone or zones that face the Internet.
 

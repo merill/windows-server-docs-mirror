@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Set up a NAT network | Microsoft Learn
+description: Learn how to create a network address translation (NAT) virtual network using PowerShell, and then connect a virtual machine.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/setup-nat-network
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: b62d25fd-6d02-2e4f-1d14-12813884aa15
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: Learn how to create a network address translation (NAT) virtual network using PowerShell, and then connect a virtual machine.
 keywords: windows 10, windows 11, hyper-v
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-01-22T00:00:00.0000000Z
+ms.date: 2025-01-22T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 2de6c787-ef77-fb82-0db0-78bb8147a8a2
 document_version_independent_id: 2de6c787-ef77-fb82-0db0-78bb8147a8a2
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/setup-nat-network.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/setup-nat-network
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/setup-nat-network.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/20ed8455-bc18-4537-87a4-83784e7b2a39
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9a7f703b-30bb-4d62-9eb4-97213f571849
-platformId: b62d25fd-6d02-2e4f-1d14-12813884aa15
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/setup-nat-network.md
 ---
 
-# Set up a NAT network | Microsoft Learn
+# Set up a NAT network
 
 Windows 10 and Windows 11 Hyper-V allows native network address translation (NAT) for a virtual network.
 

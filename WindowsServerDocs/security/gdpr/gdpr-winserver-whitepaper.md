@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Beginning your General Data Protection Regulation (GDPR) journey for Windows Server 2016 | Microsoft Learn
+description: Use this article to understand what GDPR is and about the products Microsoft provides to help you get started towards compliance.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/security/gdpr/gdpr-winserver-whitepaper
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: f8e3b201-1216-8096-bd1e-3005096bfc9c
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: Use this article to understand what GDPR is and about the products Microsoft provides to help you get started towards compliance.
 ms.topic: concept-article
-ms.date: 2017-09-25T00:00:00.0000000Z
+ms.date: 2017-09-25T00:00:00Z
 ms.author: roharwoo
 author: robinharwood
-locale: en-us
 document_id: f791f7df-719f-781c-2d4c-21a9770de5e2
 document_version_independent_id: 9bb48040-94c7-7286-9e36-0a2a81973e4a
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/security/gdpr/gdpr-winserver-whitepaper.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security/gdpr/gdpr-winserver-whitepaper
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/security/gdpr/gdpr-winserver-whitepaper.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: f8e3b201-1216-8096-bd1e-3005096bfc9c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/security/gdpr/gdpr-winserver-whitepaper.md
 ---
 
-# Beginning your General Data Protection Regulation (GDPR) journey for Windows Server 2016 | Microsoft Learn
+# Beginning your General Data Protection Regulation (GDPR) journey for Windows Server 2016
 
 This article provides info about the GDPR, including what it is, and the products Microsoft provides to help you to become compliant.
 

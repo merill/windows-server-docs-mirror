@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: DHCP Subnet Selection Options | Microsoft Learn
+description: This topic provides information about DHCP subnet selection options for Dynamic Host Configuration Protocol (DHCP) in Windows Server 2016.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/technologies/dhcp/dhcp-subnet-options
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 1cc5302e-a7fa-3ac9-9814-f3769588be66
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: This topic provides information about DHCP subnet selection options for Dynamic Host Configuration Protocol (DHCP) in Windows Server 2016.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2018-08-17T00:00:00.0000000Z
-locale: en-us
+ms.date: 2018-08-17T00:00:00Z
 document_id: 58c9a735-22a3-4123-e386-407f49a19bbd
 document_version_independent_id: e1704867-4a1c-8446-52da-ecd07ddc35d7
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/technologies/dhcp/dhcp-subnet-options.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/technologies/dhcp/dhcp-subnet-options
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/technologies/dhcp/dhcp-subnet-options.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-platformId: 1cc5302e-a7fa-3ac9-9814-f3769588be66
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/technologies/dhcp/dhcp-subnet-options.md
 ---
 
-# DHCP Subnet Selection Options | Microsoft Learn
+# DHCP Subnet Selection Options
 
 You can use this topic for information about new DHCP subnet selection options.
 

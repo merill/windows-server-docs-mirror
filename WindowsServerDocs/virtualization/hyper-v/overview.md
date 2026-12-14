@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Hyper-V virtualization in Windows Server and Windows | Microsoft Learn
+description: Learn about Hyper-V virtualization technology to run virtual machines, its key features, benefits, and how to get started in Windows Server and Windows. Discover common uses and scenarios.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/overview
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: e602937e-7b2f-dd41-de83-65a0a417c82e
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: Learn about Hyper-V virtualization technology to run virtual machines, its key features, benefits, and how to get started in Windows Server and Windows. Discover common uses and scenarios.
 ms.topic: overview
 ai-usage: ai-assisted
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-07-28T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-07-28T00:00:00Z
 document_id: 708f2fbf-0fc1-dcea-f548-305edc9313a0
 document_version_independent_id: 708f2fbf-0fc1-dcea-f548-305edc9313a0
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/overview.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: e602937e-7b2f-dd41-de83-65a0a417c82e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/overview.md
 ---
 
-# Hyper-V virtualization in Windows Server and Windows | Microsoft Learn
+# Hyper-V virtualization in Windows Server and Windows
 
 Hyper-V is Microsoft's enterprise-grade hypervisor technology built into Windows Server and Windows. It provides hardware virtualization capabilities that enable organizations to create, manage, and run virtual machines at scale. As a type-1 hypervisor, Hyper-V runs directly on computing hardware, delivering near-native performance and robust isolation for virtualized workloads.
 

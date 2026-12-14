@@ -1,51 +1,39 @@
 ---
-layout: FAQ
 title: Storage Replica FAQ | Microsoft Learn
+description: Get answers to common questions for Storage Replica in Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/storage-replica/storage-replica-frequently-asked-questions
-summary: >
-  <blockquote>
-
-  </blockquote>
-
-  <p>This article contains answers to frequently asked questions for Storage Replica.</p>
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 40a66503-e5ee-6d78-8c1a-9d8f7fc67f64
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: faq
+summary: "<blockquote>\n</blockquote>\n<p>This article contains answers to frequently asked questions for Storage Replica.</p>"
+schema: FAQ
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: Get answers to common questions for Storage Replica in Windows Server.
 ms.author: roharwoo
 ms.topic: faq
 author: robinharwood
-ms.date: 2020-04-15T00:00:00.0000000Z
-locale: en-us
+ms.date: 2020-04-15T00:00:00Z
 document_id: 748e8195-8753-6ef0-7845-5d9c2ad9a5dc
 document_version_independent_id: 175922bc-7c2a-0b83-cde1-7000859ef1de
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/storage-replica/storage-replica-frequently-asked-questions.yml
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: faq
 toc_rel: ../toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/storage-replica/storage-replica-frequently-asked-questions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/storage-replica/storage-replica-frequently-asked-questions.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 40a66503-e5ee-6d78-8c1a-9d8f7fc67f64
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/storage-replica/storage-replica-frequently-asked-questions.yml
 ---
 
-# Storage Replica FAQ | Microsoft Learn
+# Storage Replica FAQ
 
 This article contains answers to frequently asked questions for Storage Replica.
 

@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: SDN gateway performance | Microsoft Learn
+description: Learn more about SDN gateway performance
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/sdn/gateway-performance
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: b9ca1709-c1b3-3e77-dc98-fb46beef1610
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: sdn
 ms.update-cycle: 1095-days
-description: Learn more about SDN gateway performance
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2023-09-18T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-09-18T00:00:00Z
 document_id: 4e665502-aa55-3f4c-b521-694190b7178b
 document_version_independent_id: 697b2a28-55a6-8397-ea71-11e8a270f9c1
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/sdn/gateway-performance.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/sdn/gateway-performance
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/sdn/gateway-performance.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: b9ca1709-c1b3-3e77-dc98-fb46beef1610
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/sdn/gateway-performance.md
 ---
 
-# SDN gateway performance | Microsoft Learn
+# SDN gateway performance
 
 In Windows Server 2016, one of the customer concerns was the inability of SDN gateway to meet the throughput requirements of modern networks. The network throughput of IPsec and GRE tunnels had limitations with the single connection throughput for IPsec connectivity being about 300 Mbps and for GRE connectivity being about 2.5 Gbps.
 

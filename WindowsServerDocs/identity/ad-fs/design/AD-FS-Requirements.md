@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: AD FS Requirements for Windows Server | Microsoft Learn
+description: 'Learn more about: AD FS Requirements for Windows Server'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/design/ad-fs-requirements
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 341cc0ec-c4a4-d1e2-6c48-d629c1a4b077
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,35 +14,26 @@ ms.subservice: ad-fs
 ms.update-cycle: 1095-days
 ms.author: justinha
 author: Justinha
-description: 'Learn more about: AD FS Requirements for Windows Server'
-ms.date: 2025-04-08T00:00:00.0000000Z
+ms.date: 2025-04-08T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 0f4f5cba-a1e0-9d03-eaa1-068e924adae8
 document_version_independent_id: 6eb3fbf4-57e2-f4ee-f697-a8f26efccd55
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-fs/design/AD-FS-Requirements.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-fs/design/ad-fs-requirements
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-fs/design/AD-FS-Requirements.md
-cmProducts: []
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e2d3fbf8-36df-4730-9ac5-e1c53887f039
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 341cc0ec-c4a4-d1e2-6c48-d629c1a4b077
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-fs/design/AD-FS-Requirements.md
 ---
 
-# AD FS Requirements for Windows Server | Microsoft Learn
+# AD FS Requirements for Windows Server
 
 The following are the various requirements that you must conform to when deploying AD FS:
 

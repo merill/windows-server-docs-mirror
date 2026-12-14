@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Slmgr.vbs Options for Obtaining Volume Activation Information | Microsoft Learn
+description: Provides a list of options available for the Slmgr.vbs script and describes usage cases.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/get-started/activation-slmgr-vbs-options
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 0dd50ac8-91e7-5ba6-94d9-6f842f122596
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: getting-started
 ms.update-cycle: 365-days
-description: Provides a list of options available for the Slmgr.vbs script and describes usage cases.
 ms.topic: best-practice
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-07-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-07-07T00:00:00Z
 document_id: dc8d11e2-15b0-9874-30b7-ad8e84c6473f
 document_version_independent_id: b1acb901-eacd-d491-10ee-2b90a47921db
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/get-started/activation-slmgr-vbs-options.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: get-started/activation-slmgr-vbs-options
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/get-started/activation-slmgr-vbs-options.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 0dd50ac8-91e7-5ba6-94d9-6f842f122596
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/get-started/activation-slmgr-vbs-options.md
 ---
 
-# Slmgr.vbs Options for Obtaining Volume Activation Information | Microsoft Learn
+# Slmgr.vbs Options for Obtaining Volume Activation Information
 
 Slmgr.vbs is a Visual Basic script included in Windows that serves as a command-line tool for managing the operating system's licensing and activation. It allows you to install and change product keys, activate Windows, and check its current activation or licensing status. It also supports tasks such as extending the activation grace period (rearming) and troubleshooting activation-related issues.
 

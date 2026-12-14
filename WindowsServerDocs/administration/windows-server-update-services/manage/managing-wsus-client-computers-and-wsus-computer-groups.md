@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Managing WSUS Client computers and WSUS computer Groups | Microsoft Learn
+description: Windows Server Update Service (WSUS) topic - How to manage client computers and groups
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-server-update-services/manage/managing-wsus-client-computers-and-wsus-computer-groups
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 7e15cf5c-4ecb-276b-28bb-0f443189f002
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: wsus
 ms.update-cycle: 1095-days
-description: Windows Server Update Service (WSUS) topic - How to manage client computers and groups
 ms.topic: concept-article
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2017-10-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2017-10-16T00:00:00Z
 document_id: 0cfb7b55-6852-69f8-5fd4-a12b42967923
 document_version_independent_id: 98ae4498-a9f1-2a09-0ac0-2c6b80d0cd9f
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-server-update-services/manage/managing-wsus-client-computers-and-wsus-computer-groups.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-server-update-services/manage/managing-wsus-client-computers-and-wsus-computer-groups
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-server-update-services/manage/managing-wsus-client-computers-and-wsus-computer-groups.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 7e15cf5c-4ecb-276b-28bb-0f443189f002
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-server-update-services/manage/managing-wsus-client-computers-and-wsus-computer-groups.md
 ---
 
-# Managing WSUS Client computers and WSUS computer Groups | Microsoft Learn
+# Managing WSUS Client computers and WSUS computer Groups
 
 The Computers node is the central access point in the WSUS administrative console for managing WSUS client computers and devices. Under this node you can find the different groups you have set up (plus the default group, Unassigned computers).
 

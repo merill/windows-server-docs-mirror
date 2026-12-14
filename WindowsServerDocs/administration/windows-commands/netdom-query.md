@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Netdom query | Microsoft Learn
+description: Netdom query is a command-line utility that retrieves information from a domain about its membership and trust relationships in Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netdom-query
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 8f13e696-7008-1268-fca0-1f7a758f29a1
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Netdom query is a command-line utility that retrieves information from a domain about its membership and trust relationships in Windows Server.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-06-09T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-06-09T00:00:00Z
 document_id: 5ccc6384-2507-9b86-3aeb-3d54a2c0b376
 document_version_independent_id: 5ccc6384-2507-9b86-3aeb-3d54a2c0b376
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/netdom-query.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/netdom-query
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/netdom-query.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 8f13e696-7008-1268-fca0-1f7a758f29a1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/netdom-query.md
 ---
 
-# Netdom query | Microsoft Learn
+# Netdom query
 
 The `netdom query` command retrieves information from a domain about its membership and trust relationships. It's available if you have the Active Directory Domain Services (AD DS) server role installed. It's also available if you install the AD DS tools that are part of the Remote Server Administration Tools (RSAT). For more information, see [How to Administer Microsoft Windows Client and Server Computers Locally and Remotely](/en-us/previous-versions/windows/it-pro/windows-server-2008-R2-and-2008/ee649281%28v=ws.10%29).
 

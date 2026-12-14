@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Performance history for servers | Microsoft Learn
+description: 'Learn more about: Performance history for servers'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/storage-spaces/performance-history-for-servers
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: c09a8f62-9778-097e-00f6-a6b8fa805daa
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage-spaces
 ms.update-cycle: 1095-days
-description: 'Learn more about: Performance history for servers'
 ms.author: roharwoo
 ms.topic: concept-article
 author: robinharwood
-ms.date: 2018-02-05T00:00:00.0000000Z
-locale: en-us
+ms.date: 2018-02-05T00:00:00Z
 document_id: 83220e3d-12ff-aea2-d4f4-1301f83f49af
 document_version_independent_id: 2b6151a1-37dd-d2b7-f14b-1ff6a033839b
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/storage-spaces/performance-history-for-servers.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/storage-spaces/performance-history-for-servers
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/storage-spaces/performance-history-for-servers.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: c09a8f62-9778-097e-00f6-a6b8fa805daa
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/storage-spaces/performance-history-for-servers.md
 ---
 
-# Performance history for servers | Microsoft Learn
+# Performance history for servers
 
 This sub-topic of [Performance history for Storage Spaces Direct](performance-history) describes in detail the performance history collected for servers. Performance history is available for every server in the cluster.
 

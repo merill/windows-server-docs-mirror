@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: findstr | Microsoft Learn
+description: Reference article for the findstr command, which searches for patterns of text in files.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/findstr
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 798c9b11-dc11-8fd1-59dd-65d80462ea7a
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the findstr command, which searches for patterns of text in files.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2017-10-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2017-10-16T00:00:00Z
 document_id: 0b90f482-f48a-7d60-7ba9-bb5a1e837989
 document_version_independent_id: 5a8e1ac5-3f4d-4da9-67c3-15a08d9a1b61
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/findstr.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/findstr
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/findstr.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: 798c9b11-dc11-8fd1-59dd-65d80462ea7a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/findstr.md
 ---
 
-# findstr | Microsoft Learn
+# findstr
 
 Searches for patterns of text in files.
 

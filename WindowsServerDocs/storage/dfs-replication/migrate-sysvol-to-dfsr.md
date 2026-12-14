@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Migrate SYSVOL replication from FRS to DFS Replication | Microsoft Learn
+description: Learn how to migrate SYSVOL replication from File Replication Service (FRS) to Distributed File System Replication (DFSR). Follow this step-by-step guide to ensure a smooth transition and improve your Active Directory reliability.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/dfs-replication/migrate-sysvol-to-dfsr
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 34cf4660-d113-006c-2baa-f1c2429919e2
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: Learn how to migrate SYSVOL replication from File Replication Service (FRS) to Distributed File System Replication (DFSR). Follow this step-by-step guide to ensure a smooth transition and improve your Active Directory reliability.
 author: robinharwood
 ms.author: roharwoo
 ms.topic: upgrade-and-migration-article
-ms.date: 2025-05-14T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-05-14T00:00:00Z
 document_id: 1999621a-92cd-28d0-88e0-c504d409afa5
 document_version_independent_id: a9c96c5f-b03d-1805-fd7d-29853d33d03c
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/dfs-replication/migrate-sysvol-to-dfsr.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/dfs-replication/migrate-sysvol-to-dfsr
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/dfs-replication/migrate-sysvol-to-dfsr.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 34cf4660-d113-006c-2baa-f1c2429919e2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/dfs-replication/migrate-sysvol-to-dfsr.md
 ---
 
-# Migrate SYSVOL replication from FRS to DFS Replication | Microsoft Learn
+# Migrate SYSVOL replication from FRS to DFS Replication
 
 Active Directory domain controllers use a special shared folder named `SYSVOL` to replicate sign-in scripts and Group Policy object files to other domain controllers. Windows 2000 Server and Windows Server 2003 used the File Replication Service (FRS) to replicate the `SYSVOL` folder and its contents. Current versions of Windows Server use the newer Distributed File System Replication (DFS Replication) service, which was introduced in Windows Server 2008, for domains that use the Windows Server 2008 domain functional level or later. Windows Server 2008 uses FRS for domains that run older domain functional levels.
 

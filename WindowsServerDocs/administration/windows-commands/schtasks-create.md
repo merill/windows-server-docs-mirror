@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: schtasks create | Microsoft Learn
+description: Reference article for the schtasks create command to automate tasks.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/schtasks-create
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: ac4c5cc1-d97f-b2db-f62a-d931369a62f7
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the schtasks create command to automate tasks.
 ms.topic: reference
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2023-10-10T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-10-10T00:00:00Z
 document_id: 0feda591-bda7-75e4-3eee-f38ec06f6f17
 document_version_independent_id: f9f5b2ca-d26f-dd8a-70d1-0c07b94a4dd6
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/schtasks-create.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/schtasks-create
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/schtasks-create.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86a4b315-a9f1-4577-b985-6fb0e0e67420
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-- https://authoring-docs-microsoft.poolparty.biz/devrel/96ac410d-d052-4707-8007-df31dd0fe041
-platformId: ac4c5cc1-d97f-b2db-f62a-d931369a62f7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/schtasks-create.md
 ---
 
-# schtasks create | Microsoft Learn
+# schtasks create
 
 Schedules a task.
 

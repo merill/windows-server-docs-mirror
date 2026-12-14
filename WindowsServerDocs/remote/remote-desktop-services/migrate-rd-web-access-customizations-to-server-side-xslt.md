@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Migrate RD Web Access XSLT Customizations | Microsoft Learn
+description: Migrate RD Web Access customizations to server-side XSLT before browser-native XSLT ends. Learn to configure, validate, and troubleshoot the migration.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/migrate-rd-web-access-customizations-to-server-side-xslt
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 48527da5-86cd-a406-b691-954b724516b5
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote-desktop-services
 ms.update-cycle: 1095-days
-description: Migrate RD Web Access customizations to server-side XSLT before browser-native XSLT ends. Learn to configure, validate, and troubleshoot the migration.
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2026-11-17T00:00:00.0000000Z
+ms.date: 2026-11-17T00:00:00Z
 ms.topic: upgrade-and-migration-article
 ai-usage: ai-generated
-locale: en-us
 document_id: abb16233-2166-7c18-1e43-5e53856eae72
 document_version_independent_id: abb16233-2166-7c18-1e43-5e53856eae72
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-desktop-services/migrate-rd-web-access-customizations-to-server-side-xslt.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-desktop-services/migrate-rd-web-access-customizations-to-server-side-xslt
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-desktop-services/migrate-rd-web-access-customizations-to-server-side-xslt.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 48527da5-86cd-a406-b691-954b724516b5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-desktop-services/migrate-rd-web-access-customizations-to-server-side-xslt.md
 ---
 
-# Migrate RD Web Access XSLT Customizations | Microsoft Learn
+# Migrate RD Web Access XSLT Customizations
 
 Use this article to migrate Remote Desktop Web Access (RD Web Access) customizations that depend on browser-native XSLT to server-side XSLT. Chromium milestone 158 (M158) disables browser-native XSLT beginning November 17, 2026, so customizations that transform XML into HTML by using `Site.xsl` might stop rendering. Deployments that use the default RD Web Access site require no action.
 

@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Step 3 - Approve and Deploy Updates in WSUS | Microsoft Learn
+description: Windows Server Update Service (WSUS) topic - Approve and Deploy Updates in WSUS is step three in a four step process for deploying WSUS
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-server-update-services/deploy/3-approve-and-deploy-updates-in-wsus
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: b740ab61-581c-883d-95e0-1977f3e945ac
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: wsus
 ms.update-cycle: 1095-days
-description: Windows Server Update Service (WSUS) topic - Approve and Deploy Updates in WSUS is step three in a four step process for deploying WSUS
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-05-03T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-05-03T00:00:00Z
 document_id: 30cf542b-ba6f-4d92-2e19-cfe97d632f7a
 document_version_independent_id: 48a4babb-cf50-35bb-7052-44d1f9b05fab
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-server-update-services/deploy/3-approve-and-deploy-updates-in-wsus.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-server-update-services/deploy/3-approve-and-deploy-updates-in-wsus
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-server-update-services/deploy/3-approve-and-deploy-updates-in-wsus.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: b740ab61-581c-883d-95e0-1977f3e945ac
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-server-update-services/deploy/3-approve-and-deploy-updates-in-wsus.md
 ---
 
-# Step 3 - Approve and Deploy Updates in WSUS | Microsoft Learn
+# Step 3 - Approve and Deploy Updates in WSUS
 
 Computers in a computer group automatically contact the WSUS server over the next 24 hours to obtain updates. You can use the WSUS reporting feature to determine whether those updates were deployed to the test computers. When the tests are successfully completed, you can approve the updates for the applicable computer groups in your organization.
 

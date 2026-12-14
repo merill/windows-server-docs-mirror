@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Configure E-Mail Notifications | Microsoft Learn
+description: This article describes how to configure e-mail notifications
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/fsrm/configure-email-notifications
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: f9a72aca-742e-665a-b28c-03c8958b9c9d
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: This article describes how to configure e-mail notifications
-ms.date: 2017-07-07T00:00:00.0000000Z
+ms.date: 2017-07-07T00:00:00Z
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-locale: en-us
 document_id: c751647e-a911-c0ce-0942-c1b59565bc16
 document_version_independent_id: abab33f6-a5d2-4534-a2d8-9902d803711d
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/fsrm/configure-email-notifications.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/fsrm/configure-email-notifications
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/fsrm/configure-email-notifications.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/4e834929-0ce1-4c1d-9c81-fcb14721edfb
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/75670257-a3f0-4627-9981-8046f99219e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: f9a72aca-742e-665a-b28c-03c8958b9c9d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/fsrm/configure-email-notifications.md
 ---
 
-# Configure E-Mail Notifications | Microsoft Learn
+# Configure E-Mail Notifications
 
 When you create quotas and file screens, you have the option of sending e-mail notifications to users when their quota limit is approaching or after they have attempted to save files that have been blocked. When you generate storage reports, you have the option of sending the reports to specific recipients by e-mail. If you want to routinely notify certain administrators about quota and file screening events, or send storage reports, you can configure one or more default recipients.
 

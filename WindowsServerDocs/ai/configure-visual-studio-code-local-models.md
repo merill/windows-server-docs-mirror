@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Connect Visual Studio Code to a Windows Server Token factory endpoint | Microsoft Learn
+description: Connect Visual Studio Code on a Windows client to an OpenAI-compatible Windows Server Token factory endpoint, and verify model access.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/ai/configure-visual-studio-code-local-models
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 23a7c818-5ec5-40cd-2fc1-8ff3479350d1
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.update-cycle: 1095-days
-description: Connect Visual Studio Code on a Windows client to an OpenAI-compatible Windows Server Token factory endpoint, and verify model access.
 ms.topic: install-set-up-deploy
 author: robinharwood
 ms.author: roharwoo
 ms.service: windows-server
-ms.date: 2026-11-16T00:00:00.0000000Z
+ms.date: 2026-11-16T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 392e69b2-e3f4-419f-60f4-c84e282d85ee
 document_version_independent_id: 392e69b2-e3f4-419f-60f4-c84e282d85ee
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/ai/configure-visual-studio-code-local-models.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: ai/configure-visual-studio-code-local-models
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/ai/configure-visual-studio-code-local-models.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/911a44a7-2f6c-477c-810f-dc8b7d425cce
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/14f2b9d5-6f06-45a8-ac5f-313eaa351153
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-platformId: 23a7c818-5ec5-40cd-2fc1-8ff3479350d1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/ai/configure-visual-studio-code-local-models.md
 ---
 
-# Connect Visual Studio Code to a Windows Server Token factory endpoint | Microsoft Learn
+# Connect Visual Studio Code to a Windows Server Token factory endpoint
 
 Visual Studio Code can connect the **Chat** view on a Windows client to an OpenAI-compatible token factory endpoint hosted on Windows Server. This configuration lets you use an organization-hosted model in Visual Studio Code while Windows Server centralizes model hosting and compute.
 

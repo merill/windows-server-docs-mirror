@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Cluster-to-Cluster Replication Cross-Region in Azure | Microsoft Learn
+description: Learn how to use cluster-to-cluster Storage Replica in Windows Server for cross-region storage replication in Azure.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/storage-replica/cluster-to-cluster-azure-cross-region
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 7c32f4aa-d0f2-1763-9f79-7c157e5c133b
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: Learn how to use cluster-to-cluster Storage Replica in Windows Server for cross-region storage replication in Azure.
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-02-18T00:00:00.0000000Z
+ms.date: 2025-02-18T00:00:00Z
 ms.topic: how-to
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: fc699dbd-41d5-906a-1164-94d078e2691c
 document_version_independent_id: 3f003ca4-58a8-4ee9-e47b-14ff29edfca4
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/storage-replica/cluster-to-cluster-azure-cross-region.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/storage-replica/cluster-to-cluster-azure-cross-region
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/storage-replica/cluster-to-cluster-azure-cross-region.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/20ed8455-bc18-4537-87a4-83784e7b2a39
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9a7f703b-30bb-4d62-9eb4-97213f571849
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 7c32f4aa-d0f2-1763-9f79-7c157e5c133b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/storage-replica/cluster-to-cluster-azure-cross-region.md
 ---
 
-# Cluster-to-Cluster Replication Cross-Region in Azure | Microsoft Learn
+# Cluster-to-Cluster Replication Cross-Region in Azure
 
 You can configure Storage Replica in Windows Server for cluster-to-cluster replication of cross-region applications in Azure. In the article example, we use a two-node cluster, but you can use Storage Replica if you have more than two nodes in your clusters.
 

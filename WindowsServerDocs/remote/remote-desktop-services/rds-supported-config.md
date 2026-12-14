@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Supported Configurations for Remote Desktop Services | Microsoft Learn
+description: Provides information about supported configurations for Remote Desktop Services (RDS) in Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/rds-supported-config
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: a4cfa983-1b54-dc1f-a833-6ca1b6587e45
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote-desktop-services
 ms.update-cycle: 1095-days
-description: Provides information about supported configurations for Remote Desktop Services (RDS) in Windows Server.
 ms.topic: concept-article
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-07-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-07-07T00:00:00Z
 document_id: 12b03f10-0639-a434-6737-b7f69f9d0473
 document_version_independent_id: d2acf26c-c9aa-04a7-92e8-bd28e46f85f6
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-desktop-services/rds-supported-config.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-desktop-services/rds-supported-config
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-desktop-services/rds-supported-config.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ddab3cd8-636f-4a91-896e-1c23f399a6bd
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f409bb5d-e203-40c5-9d95-0ee717231beb
-platformId: a4cfa983-1b54-dc1f-a833-6ca1b6587e45
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-desktop-services/rds-supported-config.md
 ---
 
-# Supported Configurations for Remote Desktop Services | Microsoft Learn
+# Supported Configurations for Remote Desktop Services
 
 When it comes to the supported configurations for Remote Desktop Services (RDS) environments, the largest concern tends to be version interoperability. Most environments include multiple versions of Windows Server. For example, you might have an existing RDS deployment running an earlier version of Windows Server but want to upgrade to a later version of Windows Server to take advantage of the new features. The question then becomes: which RDS components can work with different versions and which need to use a consistent version?
 

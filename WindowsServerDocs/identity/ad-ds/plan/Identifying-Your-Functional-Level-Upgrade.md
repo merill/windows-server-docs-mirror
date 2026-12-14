@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Learn about upgrading your domain and forest functional levels in Active Directory Domain Services. | Microsoft Learn
+description: Upgrade your domain and forest functional level in Active Director Domain Services for Windows Server
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/identifying-your-functional-level-upgrade
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 6ff2ee7f-7dcc-676e-34dc-d982811f5655
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: Upgrade your domain and forest functional level in Active Director Domain Services for Windows Server
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2024-10-25T00:00:00.0000000Z
+ms.date: 2024-10-25T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: e5ca7573-9035-1ef9-dabc-d5ca083c513c
 document_version_independent_id: dbf61e9d-9c48-2b85-f915-3877a6d3fa9e
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/plan/Identifying-Your-Functional-Level-Upgrade.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/plan/identifying-your-functional-level-upgrade
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/plan/Identifying-Your-Functional-Level-Upgrade.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 6ff2ee7f-7dcc-676e-34dc-d982811f5655
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/plan/Identifying-Your-Functional-Level-Upgrade.md
 ---
 
-# Learn about upgrading your domain and forest functional levels in Active Directory Domain Services. | Microsoft Learn
+# Learn about upgrading your domain and forest functional levels in Active Directory Domain Services.
 
 In this article learn about the process for upgrading your domain and forest functional levels in Active Directory Domain Services.
 

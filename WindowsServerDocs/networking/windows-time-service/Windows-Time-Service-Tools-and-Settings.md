@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Windows Time Service Tools and Settings | Microsoft Learn
+description: Find out about the settings in the Windows Time service (W32Time). See how to configure these settings in the registry or Group Policy Object Editor.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/windows-time-service/windows-time-service-tools-and-settings
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: d20c079d-64b1-b1e1-7967-3866ad40a191
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Find out about the settings in the Windows Time service (W32Time). See how to configure these settings in the registry or Group Policy Object Editor.
 ms.topic: concept-article
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-09-18T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-09-18T00:00:00Z
 document_id: 1d09b16e-4bbb-91fa-3d84-e7623ec4dc07
 document_version_independent_id: b6eadad5-0167-34b6-ed3a-16fa7ee83c60
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/windows-time-service/Windows-Time-Service-Tools-and-Settings.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/windows-time-service/windows-time-service-tools-and-settings
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/windows-time-service/Windows-Time-Service-Tools-and-Settings.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: d20c079d-64b1-b1e1-7967-3866ad40a191
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/windows-time-service/Windows-Time-Service-Tools-and-Settings.md
 ---
 
-# Windows Time Service Tools and Settings | Microsoft Learn
+# Windows Time Service Tools and Settings
 
 The Windows Time service (W32Time) synchronizes the date and time for all computers managed by Active Directory Domain Services (AD DS). This article covers the various tools and settings used to manage W32Time.
 

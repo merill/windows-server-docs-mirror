@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: format | Microsoft Learn
+description: Reference article for the format command that formats a drive to accept Windows files.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/format
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 0ee2fc24-8b84-bffb-58fa-bc5644f8693f
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the format command that formats a drive to accept Windows files.
 ms.author: roharwoo
 ms.topic: reference
 author: robinharwood
-ms.date: 2023-09-28T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-09-28T00:00:00Z
 document_id: c9fbdba6-cfee-e68d-e1a9-e97d09f0cfad
 document_version_independent_id: 26f12948-5d6d-41c2-21ac-538da6e25f7a
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/format.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/format
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/format.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 0ee2fc24-8b84-bffb-58fa-bc5644f8693f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/format.md
 ---
 
-# format | Microsoft Learn
+# format
 
 The **format** command formats a drive to accept Windows files. You must be a member of the Administrators group to format a hard drive.
 

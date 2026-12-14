@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Monitor the configuration distribution status of the Remote Access server | Microsoft Learn
+description: Learn how to use the monitoring dashboard to monitor the configuration distribution status of the Remote Access server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-access/ras/monitoring-and-accounting/monitor-the-configuration-distribution-status-of-the-remote-access-server
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: eaa1fda7-f404-c80e-8ffc-a20096bfb69c
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote
 ms.update-cycle: 1095-days
-description: Learn how to use the monitoring dashboard to monitor the configuration distribution status of the Remote Access server.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2020-08-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2020-08-07T00:00:00Z
 document_id: f440ce12-e3f1-2b01-cd94-b9079f365828
 document_version_independent_id: 4f05250c-ebbe-fe3d-ae76-58ecdc51724d
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-access/ras/monitoring-and-accounting/Monitor-the-configuration-distribution-status-of-the-Remote-Access-server.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-access/ras/monitoring-and-accounting/monitor-the-configuration-distribution-status-of-the-remote-access-server
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-access/ras/monitoring-and-accounting/Monitor-the-configuration-distribution-status-of-the-Remote-Access-server.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: eaa1fda7-f404-c80e-8ffc-a20096bfb69c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-access/ras/monitoring-and-accounting/Monitor-the-configuration-distribution-status-of-the-Remote-Access-server.md
 ---
 
-# Monitor the configuration distribution status of the Remote Access server | Microsoft Learn
+# Monitor the configuration distribution status of the Remote Access server
 
 **Note:** Windows Server 2012 combines DirectAccess and Remote Access Service (RAS) into a single Remote Access role.
 

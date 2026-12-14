@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Installing and enabling Data Deduplication | Microsoft Learn
+description: How to install Data Deduplication on Windows Server, determine whether a workload is a good candidate for deduplication, and enable deduplication on volumes.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/data-deduplication/install-enable
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: c3343669-d276-45cb-92e6-2b66b131375d
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -12,35 +15,25 @@ ms.update-cycle: 1095-days
 ms.topic: install-set-up-deploy
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2022-02-18T00:00:00.0000000Z
-description: How to install Data Deduplication on Windows Server, determine whether a workload is a good candidate for deduplication, and enable deduplication on volumes.
-locale: en-us
+ms.date: 2022-02-18T00:00:00Z
 document_id: 4debdf22-026b-8657-6820-c637a80c9463
 document_version_independent_id: 807df378-a761-787b-f07f-e4144de08dcd
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/data-deduplication/install-enable.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/data-deduplication/install-enable
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/data-deduplication/install-enable.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-platformId: c3343669-d276-45cb-92e6-2b66b131375d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/data-deduplication/install-enable.md
 ---
 
-# Installing and enabling Data Deduplication | Microsoft Learn
+# Installing and enabling Data Deduplication
 
 This topic explains how to install [Data Deduplication](overview), evaluate workloads for deduplication, and enable Data Deduplication on specific volumes.
 

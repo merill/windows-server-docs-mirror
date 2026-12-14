@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Windows Server Update Services (WSUS) Overview | Microsoft Learn
+description: See an overview of the Windows Server Update Service (WSUS) Server role, including its features, applications, and support for Unified Update Platform (UUP).
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-server-update-services/get-started/windows-server-update-services-wsus
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 259c4855-c1a1-9505-bdd5-8c031c9624ef
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: wsus
 ms.update-cycle: 1095-days
-description: See an overview of the Windows Server Update Service (WSUS) Server role, including its features, applications, and support for Unified Update Platform (UUP).
 ms.topic: overview
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-05-02T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-05-02T00:00:00Z
 document_id: 2b79ce4d-52b9-5193-df08-c40fa663da58
 document_version_independent_id: a5215c06-f761-3141-4eb4-71ae00b2c8aa
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-server-update-services/get-started/windows-server-update-services-wsus.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-server-update-services/get-started/windows-server-update-services-wsus
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-server-update-services/get-started/windows-server-update-services-wsus.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 259c4855-c1a1-9505-bdd5-8c031c9624ef
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-server-update-services/get-started/windows-server-update-services-wsus.md
 ---
 
-# Windows Server Update Services (WSUS) Overview | Microsoft Learn
+# Windows Server Update Services (WSUS) Overview
 
 Windows Server Update Services (WSUS) provides a way for IT administrators to deploy the latest Microsoft product updates. You can use WSUS to fully manage the distribution of updates that are released through Microsoft Update to computers on your network. This article provides an overview of this server role and more information about how to deploy and maintain WSUS.
 

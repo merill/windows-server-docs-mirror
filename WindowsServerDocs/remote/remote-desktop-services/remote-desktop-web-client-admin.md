@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Set up Remote Desktop web client for users | Microsoft Learn
+description: Learn how to configure and manage the Remote Desktop web client for user access to remote apps and desktops.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/remote-desktop-web-client-admin
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: ee11071b-7264-5c5e-6587-ad3b8d5fc8ad
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote-desktop-services
 ms.update-cycle: 1095-days
-description: Learn how to configure and manage the Remote Desktop web client for user access to remote apps and desktops.
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-04-15T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-04-15T00:00:00Z
 document_id: 71daf1a3-fdf6-de26-836e-badff4b8b869
 document_version_independent_id: 4631dad7-30cc-f162-7e4f-4d461981c45a
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-desktop-services/remote-desktop-web-client-admin.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-desktop-services/remote-desktop-web-client-admin
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-desktop-services/remote-desktop-web-client-admin.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ddab3cd8-636f-4a91-896e-1c23f399a6bd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f409bb5d-e203-40c5-9d95-0ee717231beb
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: ee11071b-7264-5c5e-6587-ad3b8d5fc8ad
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-desktop-services/remote-desktop-web-client-admin.md
 ---
 
-# Set up Remote Desktop web client for users | Microsoft Learn
+# Set up Remote Desktop web client for users
 
 The Remote Desktop web client lets users access your organization's Remote Desktop infrastructure through a compatible web browser. They'll be able to interact with remote apps or desktops like they would with a local PC no matter where they are. Once you set up your Remote Desktop web client, all your users need to get started is the URL where they can access the client, their credentials, and a supported web browser.
 

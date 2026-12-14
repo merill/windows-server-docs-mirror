@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Performance history for volumes | Microsoft Learn
+description: 'Learn more about: Performance history for volumes'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/storage-spaces/performance-history-for-volumes
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 76fa61ab-b8e8-09c0-bb10-54bb173275c3
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage-spaces
 ms.update-cycle: 1095-days
-description: 'Learn more about: Performance history for volumes'
 ms.author: roharwoo
 ms.topic: concept-article
 author: robinharwood
-ms.date: 2018-02-09T00:00:00.0000000Z
-locale: en-us
+ms.date: 2018-02-09T00:00:00Z
 document_id: dafa247b-03b5-f5ba-89ba-08f80c1cf4be
 document_version_independent_id: bda888e8-d9ab-970c-616b-ef0b2e0b4bb5
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/storage-spaces/performance-history-for-volumes.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/storage-spaces/performance-history-for-volumes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/storage-spaces/performance-history-for-volumes.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 76fa61ab-b8e8-09c0-bb10-54bb173275c3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/storage-spaces/performance-history-for-volumes.md
 ---
 
-# Performance history for volumes | Microsoft Learn
+# Performance history for volumes
 
 This sub-topic of [Performance history for Storage Spaces Direct](performance-history) describes in detail the performance history collected for volumes. Performance history is available for every Cluster Shared Volume (CSV) in the cluster. However, it is not available for OS boot volumes nor any other non-CSV storage.
 

@@ -1,48 +1,41 @@
 ---
-layout: Conceptual
 title: Enable SAM Client Event Logging in Windows | Microsoft Learn
+description: Learn how to enable Security Account Manager (SAM) client event logging and tracing to diagnose SAM client activity in Windows 11.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/enable-sam-client-logging-diagnostics
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 236bf716-23d7-cfe8-5bb4-e0bac79b4f1b
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: Learn how to enable Security Account Manager (SAM) client event logging and tracing to diagnose SAM client activity in Windows 11.
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
 ms.reviewer: sanaray
-ms.date: 2026-07-16T00:00:00.0000000Z
+ms.date: 2026-07-16T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 89351ab2-eb5f-b8c3-9cb0-088b08fe1f54
 document_version_independent_id: 89351ab2-eb5f-b8c3-9cb0-088b08fe1f54
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/enable-sam-client-logging-diagnostics.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/enable-sam-client-logging-diagnostics
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/enable-sam-client-logging-diagnostics.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19ec6774-09b8-473e-a17e-b17b518bbad7
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ade36b61-c646-4bd8-87ee-f3a843461962
-platformId: 236bf716-23d7-cfe8-5bb4-e0bac79b4f1b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/enable-sam-client-logging-diagnostics.md
 ---
 
-# Enable SAM Client Event Logging in Windows | Microsoft Learn
+# Enable SAM Client Event Logging in Windows
 
 Security Account Manager (SAM) client event logging is a diagnostic capability in Windows that helps identify sources of excessive SAM traffic that can cause domain controller high central processing unit (CPU) usage and authentication delays. It records SAM client operations, such as account lookups and domain enumeration, through a dedicated event log channel.
 

@@ -1,52 +1,44 @@
 ---
-layout: Conceptual
 title: Windows Admin Center release history | Microsoft Learn
+description: A summary of the history of Windows Admin Center releases, including links to download them.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/support/release-history
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 454eac7f-1975-ccae-9f34-4fcec63901da
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-admin-center
 ms.update-cycle: 365-days
 feedback_product_url: https://aka.ms/wacfeedback
-description: A summary of the history of Windows Admin Center releases, including links to download them.
 ms.topic: release-notes
 author: davannaw-msft
 ms.author: dawhite
-ms.date: 2020-01-06T00:00:00.0000000Z
-locale: en-us
+ms.date: 2020-01-06T00:00:00Z
 document_id: 9ffa8d96-e085-3b83-e61b-7676c86957b3
 document_version_independent_id: 55b62d0a-b129-660a-b2bd-407b72c85763
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/manage/windows-admin-center/support/release-history.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage/windows-admin-center/support/release-history
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/manage/windows-admin-center/support/release-history.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 454eac7f-1975-ccae-9f34-4fcec63901da
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/manage/windows-admin-center/support/release-history.md
 ---
 
-# Windows Admin Center release history | Microsoft Learn
+# Windows Admin Center release history
 
 Here's a list of the latest released features:
 
-- Version [2606](https://aka.ms/wac2606) is the most recent generally available (GA) release. It includes installer enhancements, numerous improvements to core tools like virtual machine management and SDN management, as well as many accessibility and security improvements.
+- Version [2611](https://aka.ms/wac2611) is the most recent generally available (GA) release. It marks the general availability of Virtualization Mode and additionally includes a redesigned Azure registration experience, a combined installer with mode selection, security improvements and bug fixes.
+- Version [2606](https://aka.ms/wac2606) includes installer enhancements, numerous improvements to core tools like virtual machine management and SDN management, as well as many accessibility and security improvements.
 - Version [2511](https://aka.ms/wac2511) includes the restoration of HA deployment, installer enhancements, improvements to core tools like virtual machine management and Remote Desktop, as well as many improvements and bug fixes. This version has been updated several times to address security improvements and critical bugs. For more information, see the announcement [blog post](https://aka.ms/wac2511).
 - Version [2410](https://aka.ms/wac2410) upgrades the backend from .NET 4.6.2 to .NET 8, and includes improvements to the virtual machines and security tools, along with many improvements and bug fixes. A minor build update released on February 25, 2025, makes quality improvements around localization, installation, and the "All Connections" page. By using this software release, you accept the updated Microsoft Software License Terms for Windows Admin Center - [here](https://aka.ms/wac-product-ga-eula).
 - Version [2311](https://aka.ms/wac2311) includes an Angular 15 upgrade, improvements to the Import VM experience, Azure Arc at-scale onboarding, and a new Azure Migrate assessment experience.

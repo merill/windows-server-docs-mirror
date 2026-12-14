@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Install Windows Admin Center | Microsoft Learn
+description: Install Windows Admin Center in Administration Mode or Virtualization Mode with the combined installer, and configure TLS, updates, and settings for signing in.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/deploy/install
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: a6f13835-b451-ae29-89de-25ffd8d3ea5e
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-admin-center
 ms.update-cycle: 365-days
 feedback_product_url: https://aka.ms/wacfeedback
-description: Install Windows Admin Center in Administration Mode or Virtualization Mode with the combined installer, and configure TLS, updates, and settings for signing in.
 ms.topic: install-set-up-deploy
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2026-10-08T00:00:00.0000000Z
+ms.date: 2026-10-08T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 49b4fd75-78b8-2a23-f908-9b048f04d831
 document_version_independent_id: ff42b689-4845-e9f0-d124-292b614fd016
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/manage/windows-admin-center/deploy/install.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage/windows-admin-center/deploy/install
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/manage/windows-admin-center/deploy/install.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: a6f13835-b451-ae29-89de-25ffd8d3ea5e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/manage/windows-admin-center/deploy/install.md
 ---
 
-# Install Windows Admin Center | Microsoft Learn
+# Install Windows Admin Center
 
 Windows Admin Center is a browser-based tool for managing Windows servers and clusters. Its combined installer supports Administration Mode and Virtualization Mode. Choose the mode that matches whether you need general server administration or stateful virtualization management at scale.
 
@@ -55,6 +48,7 @@ New to Windows Admin Center? Learn more about [Windows Admin Center](../overview
 - Admin privileges or equivalent permissions on the machine where you're installing Windows Admin Center.
 - Download the Windows Admin Center installer from the [Windows Admin Center Evaluation Center](https://www.microsoft.com/evalcenter/download-windows-admin-center) to the machine where you want to install Windows Admin Center.
 - For Virtualization Mode, a dedicated Windows Server machine with:
+    - Windows Server 2022 (version 20348.4294 or higher) or Windows Server 2025 Standard or Datacenter edition
     - At least four processor cores.
     - At least 8 GB of memory.
     - At least 10 GB of available disk space.

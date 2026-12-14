@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Performance Tuning for SMB File Servers | Microsoft Learn
+description: Performance Tuning for SMB File Servers in Windows.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/performance-tuning/role/file-server/smb-file-server
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 2c0b4632-7691-6fff-6c19-e734270b8240
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: administration
 ms.update-cycle: 1095-days
-description: Performance Tuning for SMB File Servers in Windows.
 ms.topic: best-practice
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-01-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-01-16T00:00:00Z
 document_id: 7eff7ae9-34b9-5047-b707-50bbd05dbe5a
 document_version_independent_id: 8e6ae745-afb9-89d0-77ad-3a9059aac122
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/performance-tuning/role/file-server/smb-file-server.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/performance-tuning/role/file-server/smb-file-server
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/performance-tuning/role/file-server/smb-file-server.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 2c0b4632-7691-6fff-6c19-e734270b8240
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/performance-tuning/role/file-server/smb-file-server.md
 ---
 
-# Performance Tuning for SMB File Servers | Microsoft Learn
+# Performance Tuning for SMB File Servers
 
 ## SMB configuration considerations
 

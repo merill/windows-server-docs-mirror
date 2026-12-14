@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Windows LAPS PowerShell Cmdlets Overview | Microsoft Learn
+description: Explore Windows LAPS PowerShell cmdlets to manage passwords securely. Learn key features, benefits, and usage.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/laps/laps-management-powershell
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: a8196930-4fbc-cd5c-6671-5ba16424c204
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: Explore Windows LAPS PowerShell cmdlets to manage passwords securely. Learn key features, benefits, and usage.
 author: jay98014
 ms.author: roharwoo
-ms.date: 2025-05-06T00:00:00.0000000Z
+ms.date: 2025-05-06T00:00:00Z
 ms.topic: concept-article
 ai-usage: ai-assisted
-locale: en-us
 document_id: 912c3ec9-2d4b-049d-1d87-135859658346
 document_version_independent_id: 912c3ec9-2d4b-049d-1d87-135859658346
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/laps/laps-management-powershell.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/laps/laps-management-powershell
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/laps/laps-management-powershell.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: a8196930-4fbc-cd5c-6671-5ba16424c204
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/laps/laps-management-powershell.md
 ---
 
-# Windows LAPS PowerShell Cmdlets Overview | Microsoft Learn
+# Windows LAPS PowerShell Cmdlets Overview
 
 Windows Local Administrator Password Solution (Windows LAPS) includes the LAPS PowerShell module. Learn about its cmdlets, features, and how they compare to legacy Microsoft LAPS cmdlets to help you manage passwords securely.
 

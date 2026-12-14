@@ -1,64 +1,40 @@
 ---
-layout: FAQ
 title: VM Conversion extension in Windows Admin Center Frequently Asked Questions (Preview) | Microsoft Learn
+description: Get answers to frequently asked questions about migrating VMware virtual machines to Hyper-V with Windows Admin Center (Preview).
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/use/vm-conversion-extension-faq
-summary: >
-  <div class="IMPORTANT">
-
-  <p>Important</p>
-
-  <p>The VM Conversion extension is currently in PREVIEW.
-
-  This document provides information about a prerelease product that might change substantially before its release. Microsoft makes no warranties, expressed or implied, with respect to the information provided here.</p>
-
-  <p>As a preview extension, the VM Conversion extension is governed by the <a href="/legal/windows-server/windows-admin-center/windows-pre-release-extension-eula">Windows Admin Center prerelease extension software license terms</a>.
-
-  Microsoft isn't obligated under this agreement to provide any support services for the software. Issues, questions, and feedback not covered in this documentation can be filed <a href="https://github.com/MicrosoftDocs/Windows-Admin-Center-Ideas-and-Feedback">here</a>.</p>
-
-  </div>
-
-  <p>Here are answers to the most commonly asked questions about migrating VMware virtual machines to Hyper-V using the VM Conversion extension in Windows Admin Center.</p>
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 095c6cd6-cad8-d652-3b57-71bc1b162817
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: faq
+summary: "<div class=\"IMPORTANT\">\n<p>Important</p>\n<p>The VM Conversion extension is currently in PREVIEW.\nThis document provides information about a prerelease product that might change substantially before its release. Microsoft makes no warranties, expressed or implied, with respect to the information provided here.</p>\n<p>As a preview extension, the VM Conversion extension is governed by the <a href=\"/legal/windows-server/windows-admin-center/windows-pre-release-extension-eula\">Windows Admin Center prerelease extension software license terms</a>.\nMicrosoft isn't obligated under this agreement to provide any support services for the software. Issues, questions, and feedback not covered in this documentation can be filed <a href=\"https://github.com/MicrosoftDocs/Windows-Admin-Center-Ideas-and-Feedback\">here</a>.</p>\n</div>\n<p>Here are answers to the most commonly asked questions about migrating VMware virtual machines to Hyper-V using the VM Conversion extension in Windows Admin Center.</p>"
+schema: FAQ
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-admin-center
 ms.update-cycle: 365-days
-description: Get answers to frequently asked questions about migrating VMware virtual machines to Hyper-V with Windows Admin Center (Preview).
 author: robinharwood
 ms.author: roharwoo
 ms.topic: faq
-ms.date: 2026-02-05T00:00:00.0000000Z
+ms.date: 2026-02-05T00:00:00Z
 ms.reviewer: shsathee,pmiddha
-locale: en-us
 document_id: d2dd507a-7dba-e685-6cf4-3d356ba2803b
 document_version_independent_id: d2dd507a-7dba-e685-6cf4-3d356ba2803b
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/manage/windows-admin-center/use/vm-conversion-extension-faq.yml
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: faq
 toc_rel: ../toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage/windows-admin-center/use/vm-conversion-extension-faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/manage/windows-admin-center/use/vm-conversion-extension-faq.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 095c6cd6-cad8-d652-3b57-71bc1b162817
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/manage/windows-admin-center/use/vm-conversion-extension-faq.yml
 ---
 
-# VM Conversion extension in Windows Admin Center Frequently Asked Questions (Preview) | Microsoft Learn
+# VM Conversion extension in Windows Admin Center Frequently Asked Questions (Preview)
 
 Important
 

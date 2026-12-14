@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Deploy Work Folders with AD FS and Web Application Proxy - Step 5, Set Up Clients | Microsoft Learn
+description: 'Learn more about: Deploy Work Folders with AD FS and Web Application Proxy: Step 5, Set-up Clients'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/work-folders/deploy-work-folders-adfs-step5
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 2fe95d53-371f-2def-7948-d84228e19732
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: 'Learn more about: Deploy Work Folders with AD FS and Web Application Proxy: Step 5, Set-up Clients'
 ms.topic: install-set-up-deploy
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2017-04-05T00:00:00.0000000Z
-locale: en-us
+ms.date: 2017-04-05T00:00:00Z
 document_id: 9f2ea194-435c-6258-cda1-ae08ed220d29
 document_version_independent_id: 453ef0ea-22d1-3c65-fe44-6a0a0f281642
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/work-folders/deploy-work-folders-adfs-step5.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/work-folders/deploy-work-folders-adfs-step5
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/work-folders/deploy-work-folders-adfs-step5.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 2fe95d53-371f-2def-7948-d84228e19732
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/work-folders/deploy-work-folders-adfs-step5.md
 ---
 
-# Deploy Work Folders with AD FS and Web Application Proxy - Step 5, Set Up Clients | Microsoft Learn
+# Deploy Work Folders with AD FS and Web Application Proxy - Step 5, Set Up Clients
 
 This topic describes the fifth step in deploying Work Folders with Active Directory Federation Services (AD FS) and Web Application Proxy. You can find the other steps in this process in these topics:
 

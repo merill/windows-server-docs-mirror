@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Block cloning on ReFS | Microsoft Learn
+description: 'Learn more about: Block cloning on ReFS'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/refs/block-cloning
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 8dc2b6ff-39d0-1095-ea87-7564d9e7515c
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: 'Learn more about: Block cloning on ReFS'
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2024-09-23T00:00:00.0000000Z
+ms.date: 2024-09-23T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 11820da6-d9d6-3153-c714-b464d67a2a63
 document_version_independent_id: 3c043406-aa41-6bb2-f54e-0d6f303bb82d
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/refs/block-cloning.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/refs/block-cloning
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/refs/block-cloning.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 8dc2b6ff-39d0-1095-ea87-7564d9e7515c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/refs/block-cloning.md
 ---
 
-# Block cloning on ReFS | Microsoft Learn
+# Block cloning on ReFS
 
 Block cloning instructs the file system to copy a range of file bytes on behalf of an application, where the destination file may be the same as, or different from, the source file. Traditional copy operations, unfortunately, are expensive since they trigger expensive read and writes to the underlying physical data.
 

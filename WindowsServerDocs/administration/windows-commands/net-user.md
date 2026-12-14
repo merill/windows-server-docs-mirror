@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: net user | Microsoft Learn
+description: Reference article for the net user command, which adds, deletes, modifies, and displays user account information.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/net-user
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 1713f829-eac2-4760-12a6-c7fc272fafd6
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the net user command, which adds, deletes, modifies, and displays user account information.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-08-06T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-08-06T00:00:00Z
 document_id: 6c26bb69-aa96-43ac-8aae-a7910623814e
 document_version_independent_id: 6c26bb69-aa96-43ac-8aae-a7910623814e
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/net-user.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/net-user
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/net-user.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-platformId: 1713f829-eac2-4760-12a6-c7fc272fafd6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/net-user.md
 ---
 
-# net user | Microsoft Learn
+# net user
 
 The `net user` command allows you to add, modify, or delete user accounts, and display detailed information about user accounts on a local computer or domain.
 

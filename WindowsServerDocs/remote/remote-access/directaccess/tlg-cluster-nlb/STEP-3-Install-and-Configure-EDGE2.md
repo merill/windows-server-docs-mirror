@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: STEP 3 Install and Configure EDGE2 | Microsoft Learn
+description: Learn how to install and configure EDGE2 which is the second member of a Remote Access cluster.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-access/directaccess/tlg-cluster-nlb/step-3-install-and-configure-edge2
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: dc7bcce1-53ef-56f1-debd-390ca5005b48
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote
 ms.update-cycle: 1095-days
-description: Learn how to install and configure EDGE2 which is the second member of a Remote Access cluster.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2020-08-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2020-08-07T00:00:00Z
 document_id: 9c7f3b58-2eef-d9a0-25fe-9043701833da
 document_version_independent_id: 8d2cfd6a-de1b-7a00-3746-52bc3ec59d05
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-access/directaccess/tlg-cluster-nlb/STEP-3-Install-and-Configure-EDGE2.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-access/directaccess/tlg-cluster-nlb/step-3-install-and-configure-edge2
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-access/directaccess/tlg-cluster-nlb/STEP-3-Install-and-Configure-EDGE2.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: dc7bcce1-53ef-56f1-debd-390ca5005b48
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-access/directaccess/tlg-cluster-nlb/STEP-3-Install-and-Configure-EDGE2.md
 ---
 
-# STEP 3 Install and Configure EDGE2 | Microsoft Learn
+# STEP 3 Install and Configure EDGE2
 
 EDGE2 is the second member of a Remote Access cluster. EDGE2 is installed and configured before enabling the cluster configuration.
 

@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Manage Server Core | Microsoft Learn
+description: Learn how to manage a Server Core installation of Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/server-core/server-core-manage
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 115a421d-3770-d95b-3426-96d20e898404
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: administration
 ms.update-cycle: 1095-days
-description: Learn how to manage a Server Core installation of Windows Server.
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-01-16T00:00:00.0000000Z
+ms.date: 2025-01-16T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: fcb12aed-dce1-d2e8-c5bd-da2c2fec5bc9
 document_version_independent_id: 2b215377-7c67-9012-8ad2-889483380b5d
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/server-core/server-core-manage.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/server-core/server-core-manage
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/server-core/server-core-manage.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 115a421d-3770-d95b-3426-96d20e898404
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/server-core/server-core-manage.md
 ---
 
-# Manage Server Core | Microsoft Learn
+# Manage Server Core
 
 You can manage a Server Core server in the following ways:
 

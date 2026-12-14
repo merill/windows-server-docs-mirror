@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Deploy primary computers for Folder Redirection and Roaming User Profiles | Microsoft Learn
+description: How to enable primary computer support and designate primary computers for users with Folder Redirection and Roaming User Profiles.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/folder-redirection/deploy-primary-computers
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: f95f603a-adf4-275a-084e-eb142418a47a
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: How to enable primary computer support and designate primary computers for users with Folder Redirection and Roaming User Profiles.
 ms.topic: install-set-up-deploy
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2019-06-06T00:00:00.0000000Z
-locale: en-us
+ms.date: 2019-06-06T00:00:00Z
 document_id: 5faf9b1b-09c9-88f3-3f8a-b4388c80d165
 document_version_independent_id: b5e6c04b-ddf9-1081-dc86-f7ed207388c9
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/folder-redirection/deploy-primary-computers.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/folder-redirection/deploy-primary-computers
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/folder-redirection/deploy-primary-computers.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: f95f603a-adf4-275a-084e-eb142418a47a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/folder-redirection/deploy-primary-computers.md
 ---
 
-# Deploy primary computers for Folder Redirection and Roaming User Profiles | Microsoft Learn
+# Deploy primary computers for Folder Redirection and Roaming User Profiles
 
 This topic describes how to enable primary computer support and designate primary computers for users. Doing so enables you to control which computers use Folder Redirection and Roaming User Profiles.
 

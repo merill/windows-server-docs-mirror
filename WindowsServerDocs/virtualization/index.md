@@ -1,44 +1,35 @@
 ---
-layout: Hub
 title: Virtualization documentation | Microsoft Learn
+description: Virtualization in Windows Server is a foundational technology to run virtual machines (VMs) and containers to power your workloads.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/
-summary: Virtualization in Windows Server is a foundational technology to run virtual machines (VMs) and containers to power your workloads.
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 8ccef9b9-b9f5-7a74-bca7-a037b9494a8d
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: hub
+summary: Virtualization in Windows Server is a foundational technology to run virtual machines (VMs) and containers to power your workloads.
+schema: Hub
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: Virtualization in Windows Server is a foundational technology to run virtual machines (VMs) and containers to power your workloads.
 ms.topic: hub-page
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-07-23T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-07-23T00:00:00Z
 document_id: d215cf77-9e7c-1a7a-6a7c-d964f512d8ef
 document_version_independent_id: b13e6f67-546b-8535-ddd2-30251796bdd3
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/index.yml
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: hub
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/index.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: 8ccef9b9-b9f5-7a74-bca7-a037b9494a8d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/index.yml
 ---
 
 # Virtualization documentation

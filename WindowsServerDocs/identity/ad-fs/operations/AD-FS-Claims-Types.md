@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Client access claim types in AD FS | Microsoft Learn
+description: 'Learn more about: Client access policy claim Types in AD FS'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/operations/ad-fs-claims-types
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: c5e41e4a-c8c0-0caf-1634-fcdbd4068b49
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,34 +14,26 @@ ms.subservice: ad-fs
 ms.update-cycle: 1095-days
 ms.author: justinha
 author: Justinha
-description: 'Learn more about: Client access policy claim Types in AD FS'
-ms.date: 2025-04-08T00:00:00.0000000Z
+ms.date: 2025-04-08T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: ecd05228-38b5-0e37-8eef-b2f2d801f0f3
 document_version_independent_id: 94163f6d-4010-e679-81ef-a33a8397348a
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-fs/operations/AD-FS-Claims-Types.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-fs/operations/ad-fs-claims-types
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-fs/operations/AD-FS-Claims-Types.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: c5e41e4a-c8c0-0caf-1634-fcdbd4068b49
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-fs/operations/AD-FS-Claims-Types.md
 ---
 
-# Client access claim types in AD FS | Microsoft Learn
+# Client access claim types in AD FS
 
 To provide more request context information, Client Access Policies use the following claim types, which AD FS generates from request header information for processing. For more information, see [The role of the claims engine](../technical-reference/the-role-of-the-claims-engine).
 

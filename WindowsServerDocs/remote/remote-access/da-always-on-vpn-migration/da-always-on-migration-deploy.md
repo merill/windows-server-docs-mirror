@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Migration from DirectAccess to Always On VPN | Microsoft Learn
+description: Migrating from DirectAccess to Always On VPN requires a specific process to migrate clients, which helps minimize race conditions that arise from performing migration steps out of order.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-access/da-always-on-vpn-migration/da-always-on-migration-deploy
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: d563c9d3-29ed-c701-4a9d-1d54b201d415
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote
 ms.update-cycle: 1095-days
-description: Migrating from DirectAccess to Always On VPN requires a specific process to migrate clients, which helps minimize race conditions that arise from performing migration steps out of order.
 ms.topic: upgrade-and-migration-article
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2018-06-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2018-06-07T00:00:00Z
 document_id: 27a6d70d-d281-08b2-57e8-adf3af8c9a44
 document_version_independent_id: 71849d64-e686-db7b-4fe1-d51b2308c7c4
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-access/da-always-on-vpn-migration/da-always-on-migration-deploy.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-access/da-always-on-vpn-migration/da-always-on-migration-deploy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-access/da-always-on-vpn-migration/da-always-on-migration-deploy.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e0ffb20c-01c6-407b-a9bd-29111652a1dc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3904bce4-d817-48cf-85fd-b6146fca83b7
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: d563c9d3-29ed-c701-4a9d-1d54b201d415
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-access/da-always-on-vpn-migration/da-always-on-migration-deploy.md
 ---
 
-# Migration from DirectAccess to Always On VPN | Microsoft Learn
+# Migration from DirectAccess to Always On VPN
 
 « [**Previous:** Plan the DirectAccess to Always On VPN migration](da-always-on-migration-planning)
 

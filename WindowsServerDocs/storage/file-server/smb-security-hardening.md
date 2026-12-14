@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: SMB security hardening in Windows Server and Windows Client | Microsoft Learn
+description: Learn about SMB security enhancements that help harden your Windows Server 2025 environment and Windows 11 client devices.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/file-server/smb-security-hardening
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 6840ec6f-1209-1440-1292-3ab474773cb4
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: Learn about SMB security enhancements that help harden your Windows Server 2025 environment and Windows 11 client devices.
 ms.topic: concept-article
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2024-10-25T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-10-25T00:00:00Z
 document_id: 15daebee-4879-ddad-ac71-1f1cf5334092
 document_version_independent_id: 15daebee-4879-ddad-ac71-1f1cf5334092
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/file-server/smb-security-hardening.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/file-server/smb-security-hardening
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/file-server/smb-security-hardening.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19ec6774-09b8-473e-a17e-b17b518bbad7
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a23d1459-ff4f-4288-9c98-4f3aadd3dfc9
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ade36b61-c646-4bd8-87ee-f3a843461962
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d5608e6c-9521-4a4c-8ca0-7a000d2f4bfd
-platformId: 6840ec6f-1209-1440-1292-3ab474773cb4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/file-server/smb-security-hardening.md
 ---
 
-# SMB security hardening in Windows Server and Windows Client | Microsoft Learn
+# SMB security hardening in Windows Server and Windows Client
 
 The latest SMB (Server Message Block) features introduced in Windows 11 24H2 and Windows Server 2025 are designed to enhance the security of your data, users, and organization. Most of these features are automatically enabled by default. These SMB features aim to provide a safer and more secure computing environment by reducing the risk of cyber attacks and data breaches in your environment.
 

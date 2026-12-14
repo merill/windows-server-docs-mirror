@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: AD FS Troubleshooting - Microsoft Entra Connect Health Data | Microsoft Learn
+description: Learn how to troubleshoot data freshness from the Microsoft Entra Connect Health agent for Active Directory Federation Services.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/troubleshooting/ad-fs-tshoot-connect-health
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 789f4b35-a2cb-b129-73b7-3ed9ec9a309a
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,36 +14,26 @@ ms.subservice: ad-fs
 ms.update-cycle: 1095-days
 ms.author: justinha
 author: Justinha
-description: Learn how to troubleshoot data freshness from the Microsoft Entra Connect Health agent for Active Directory Federation Services.
-ms.date: 2024-10-14T00:00:00.0000000Z
+ms.date: 2024-10-14T00:00:00Z
 ms.topic: troubleshooting-general
-locale: en-us
 document_id: e4d577f3-5ae3-27d0-abc8-44c3f8d286d6
 document_version_independent_id: e4d577f3-5ae3-27d0-abc8-44c3f8d286d6
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-fs/troubleshooting/ad-fs-tshoot-connect-health.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-fs/troubleshooting/ad-fs-tshoot-connect-health
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-fs/troubleshooting/ad-fs-tshoot-connect-health.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 789f4b35-a2cb-b129-73b7-3ed9ec9a309a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-fs/troubleshooting/ad-fs-tshoot-connect-health.md
 ---
 
-# AD FS Troubleshooting - Microsoft Entra Connect Health Data | Microsoft Learn
+# AD FS Troubleshooting - Microsoft Entra Connect Health Data
 
 This article describes troubleshooting steps for the Microsoft Entra Connect Health for Active Directory Federation Services (AD FS) data freshness alert: "Health service data is not up to date."
 

@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Time accuracy improvements for Windows Server 2016 | Microsoft Learn
+description: Windows Server 2016 has improved the algorithms it uses to correct time and condition the local clock to synchronize with UTC.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/windows-time-service/windows-server-2016-improvements
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 4fa24737-1b52-da0e-fe1d-9e58f437e52a
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Windows Server 2016 has improved the algorithms it uses to correct time and condition the local clock to synchronize with UTC.
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2018-10-17T00:00:00.0000000Z
+ms.date: 2018-10-17T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: a785ae27-b0fd-f483-1aaa-e52e825ad004
 document_version_independent_id: e76b671e-f809-fd5f-df4a-518c6c54c211
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/windows-time-service/windows-server-2016-improvements.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/windows-time-service/windows-server-2016-improvements
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/windows-time-service/windows-server-2016-improvements.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 4fa24737-1b52-da0e-fe1d-9e58f437e52a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/windows-time-service/windows-server-2016-improvements.md
 ---
 
-# Time accuracy improvements for Windows Server 2016 | Microsoft Learn
+# Time accuracy improvements for Windows Server 2016
 
 Windows Server 2016 has improved the algorithms it uses to correct time and condition the local clock to synchronize with Coordinated Universal Time (UTC). The Network Time Protocol (NTP) uses four values to calculate the time offset based on the timestamps of the client request/response and server request/response. However, networks are noisy, and there can be spikes in the data from NTP because of network congestion and other factors that affect network latency. Windows Server 2016 algorithms average out this noise by using several different techniques, which results in a stable and accurate clock. The source we use for accurate time also references an improved API, which gives us better resolution. With these improvements, we can achieve 1-ms accuracy regarding UTC across a domain.
 

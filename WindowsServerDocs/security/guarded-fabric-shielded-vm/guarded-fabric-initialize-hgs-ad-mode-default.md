@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Initialize the HGS cluster using AD mode in a new dedicated forest (default) | Microsoft Learn
+description: 'Learn more about: Initialize the HGS cluster using AD mode in a new dedicated forest (default)'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/security/guarded-fabric-shielded-vm/guarded-fabric-initialize-hgs-ad-mode-default
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: a6e6b073-6870-cb67-f81e-fe5150cc4121
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: 'Learn more about: Initialize the HGS cluster using AD mode in a new dedicated forest (default)'
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2018-08-29T00:00:00.0000000Z
-locale: en-us
+ms.date: 2018-08-29T00:00:00Z
 document_id: 10321a61-9728-d021-bb71-d2a69028567a
 document_version_independent_id: a62ba95e-32ed-644c-22e0-ff5d38a6fe86
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/security/guarded-fabric-shielded-vm/guarded-fabric-initialize-hgs-ad-mode-default.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security/guarded-fabric-shielded-vm/guarded-fabric-initialize-hgs-ad-mode-default
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/security/guarded-fabric-shielded-vm/guarded-fabric-initialize-hgs-ad-mode-default.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: a6e6b073-6870-cb67-f81e-fe5150cc4121
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/security/guarded-fabric-shielded-vm/guarded-fabric-initialize-hgs-ad-mode-default.md
 ---
 
-# Initialize the HGS cluster using AD mode in a new dedicated forest (default) | Microsoft Learn
+# Initialize the HGS cluster using AD mode in a new dedicated forest (default)
 
 Important
 

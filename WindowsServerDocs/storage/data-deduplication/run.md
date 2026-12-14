@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Running Data Deduplication | Microsoft Learn
+description: 'Learn more about: Running Data Deduplication'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/data-deduplication/run
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: f8fde79b-df4c-a2be-ecc2-ecdee7a838fa
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: 'Learn more about: Running Data Deduplication'
 ms.topic: concept-article
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2022-02-18T00:00:00.0000000Z
-locale: en-us
+ms.date: 2022-02-18T00:00:00Z
 document_id: 0329c2dd-339b-609b-f774-b45d4f797d37
 document_version_independent_id: eacf6698-a92f-7924-1344-c0b96a166e66
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/data-deduplication/run.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/data-deduplication/run
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/data-deduplication/run.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: f8fde79b-df4c-a2be-ecc2-ecdee7a838fa
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/data-deduplication/run.md
 ---
 
-# Running Data Deduplication | Microsoft Learn
+# Running Data Deduplication
 
 ## Running Data Deduplication jobs manually
 

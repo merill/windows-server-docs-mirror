@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Manage Certificate Templates in Windows Server | Microsoft Learn
+description: Create, publish, validate, and retire Active Directory Certificate Services (AD CS) certificate templates on an enterprise CA in Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-cs/manage-certificate-templates
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: c771f0ef-d1f4-ada5-8a35-f20e44742384
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: Create, publish, validate, and retire Active Directory Certificate Services (AD CS) certificate templates on an enterprise CA in Windows Server.
 author: Orin-Thomas
 ms.author: orthomas
 ms.topic: how-to
-ms.date: 2026-08-17T00:00:00.0000000Z
+ms.date: 2026-08-17T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 4b22d716-ae88-cfd8-8fa3-79ae80b9d14d
 document_version_independent_id: 4b22d716-ae88-cfd8-8fa3-79ae80b9d14d
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-cs/manage-certificate-templates.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-cs/manage-certificate-templates
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-cs/manage-certificate-templates.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: c771f0ef-d1f4-ada5-8a35-f20e44742384
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-cs/manage-certificate-templates.md
 ---
 
-# Manage Certificate Templates in Windows Server | Microsoft Learn
+# Manage Certificate Templates in Windows Server
 
 A certificate template is a reusable set of rules that defines who can enroll for a certificate and how the certification authority (CA) configures each issued certificate. By managing templates carefully, you control your organization's certificate issuance policy so that you can change it without unexpectedly expanding enrollment rights or disrupting the applications that depend on those certificates.
 

@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Protected Users Security Group in Windows Server | Microsoft Learn
+description: Learn about the Active Directory security group Protected Users feature and how it works in Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/security/credentials-protection-and-management/protected-users-security-group
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: cd5594b7-60ef-4f1e-ee81-0467884b2c8e
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: Learn about the Active Directory security group Protected Users feature and how it works in Windows Server.
 ms.topic: concept-article
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-06-27T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-06-27T00:00:00Z
 document_id: 41225ec3-2248-45ec-e4b7-d03d7338868d
 document_version_independent_id: a50f93cc-eb5a-c57a-b75d-0e689a73ddeb
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/security/credentials-protection-and-management/protected-users-security-group.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security/credentials-protection-and-management/protected-users-security-group
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/security/credentials-protection-and-management/protected-users-security-group.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: cd5594b7-60ef-4f1e-ee81-0467884b2c8e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/security/credentials-protection-and-management/protected-users-security-group.md
 ---
 
-# Protected Users Security Group in Windows Server | Microsoft Learn
+# Protected Users Security Group in Windows Server
 
 Protected Users is a global security group for Active Directory that's designed to protect against credential theft attacks. The group triggers nonconfigurable protection on devices and host computers to prevent credentials from being cached when group members sign in.
 

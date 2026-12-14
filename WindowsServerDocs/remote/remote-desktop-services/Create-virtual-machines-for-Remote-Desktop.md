@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Create virtual machines for Remote Desktop | Microsoft Learn
+description: Create VMs to host Remote Desktop components in the cloud.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/create-virtual-machines-for-remote-desktop
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 053af588-64a5-cd20-ad11-08774753db9a
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote-desktop-services
 ms.update-cycle: 1095-days
-description: Create VMs to host Remote Desktop components in the cloud.
 ms.author: roharwoo
-ms.date: 2024-07-03T00:00:00.0000000Z
+ms.date: 2024-07-03T00:00:00Z
 ms.topic: how-to
 author: robinharwood
-locale: en-us
 document_id: 936d7a6f-a9f9-1e6d-2410-6f3acbcaceb7
 document_version_independent_id: 3004c4c5-139f-1771-af9d-a8f848598e55
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-desktop-services/Create-virtual-machines-for-Remote-Desktop.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-desktop-services/create-virtual-machines-for-remote-desktop
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-desktop-services/Create-virtual-machines-for-Remote-Desktop.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ddab3cd8-636f-4a91-896e-1c23f399a6bd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f409bb5d-e203-40c5-9d95-0ee717231beb
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: 053af588-64a5-cd20-ad11-08774753db9a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-desktop-services/Create-virtual-machines-for-Remote-Desktop.md
 ---
 
-# Create virtual machines for Remote Desktop | Microsoft Learn
+# Create virtual machines for Remote Desktop
 
 Use the following steps to create the virtual machines in the tenant's environment that will be used to run the Windows Server 2016 roles, services, and features required for a desktop hosting deployment.
 

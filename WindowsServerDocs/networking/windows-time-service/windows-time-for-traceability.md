@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Windows Time for Traceability | Microsoft Learn
+description: Regulations in many sectors require systems to be traceable to UTC.  This means that a system's offset can be attested with respect to UTC.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/windows-time-service/windows-time-for-traceability
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: a4d4a095-2ae1-0395-d4a1-7840515db09e
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Regulations in many sectors require systems to be traceable to UTC.  This means that a system's offset can be attested with respect to UTC.
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2021-11-04T00:00:00.0000000Z
+ms.date: 2021-11-04T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: d29f7c43-8038-34e6-6ec4-a9e1bb328746
 document_version_independent_id: 4d398704-f67a-17bf-5f7b-d07201564eaa
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/windows-time-service/windows-time-for-traceability.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/windows-time-service/windows-time-for-traceability
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/windows-time-service/windows-time-for-traceability.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: a4d4a095-2ae1-0395-d4a1-7840515db09e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/windows-time-service/windows-time-for-traceability.md
 ---
 
-# Windows Time for Traceability | Microsoft Learn
+# Windows Time for Traceability
 
 Regulations in many sectors require systems to be traceable to UTC. This means that a system's offset can be attested with respect to UTC. To enable regulatory compliance scenarios, Windows 10 (version 1703 or higher) and Windows Server 2016 (version 1709 or higher) provides new event logs to provide a picture from the perspective of the Operating System to form an understanding of the actions taken on the system clock. These event logs are generated continuously for Windows Time service and can be examined or archived for later analysis.
 

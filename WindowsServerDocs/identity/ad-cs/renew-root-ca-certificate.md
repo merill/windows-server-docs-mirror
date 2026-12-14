@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Renew root CA certificate in Windows Server | Microsoft Learn
+description: This article describes how to renew a root CA certificate with existing key pair, and renew a CA certificate with new key pair.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-cs/renew-root-ca-certificate
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: e0517ba4-6587-a8e9-cab8-11eae2d5cb16
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: This article describes how to renew a root CA certificate with existing key pair, and renew a CA certificate with new key pair.
 author: robinharwood
 ms.author: roharwoo
 ms.topic: how-to
-ms.date: 2025-03-13T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-03-13T00:00:00Z
 document_id: 6998d55f-1837-814d-6053-186b36a15c28
 document_version_independent_id: 6998d55f-1837-814d-6053-186b36a15c28
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-cs/renew-root-ca-certificate.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-cs/renew-root-ca-certificate
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-cs/renew-root-ca-certificate.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-platformId: e0517ba4-6587-a8e9-cab8-11eae2d5cb16
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-cs/renew-root-ca-certificate.md
 ---
 
-# Renew root CA certificate in Windows Server | Microsoft Learn
+# Renew root CA certificate in Windows Server
 
 A root CA is the top of the public key infrastructure (PKI) and issues its own self-signed certificate. Renewing the root CA certificate is a critical task to ensure the continued trust and security of your PKI. In this article, learn about how-to renew a root Certification Authority (CA) certificate using either a new or existing key pair. The information is valid for both Enterprise CA and Standalone CA.
 

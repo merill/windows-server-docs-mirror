@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Supported Ubuntu virtual machines on Hyper-V | Microsoft Learn
+description: Lists the Ubuntu/Linux integration services and features included in each version of Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/supported-ubuntu-virtual-machines-on-hyper-v
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 4dc14d1e-f6a5-26d5-1ab7-3ce3cbca1c82
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: Lists the Ubuntu/Linux integration services and features included in each version of Windows Server.
 ms.topic: concept-article
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-02-19T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-02-19T00:00:00Z
 document_id: 84d52296-198d-7c8a-db99-e8cb336e355f
 document_version_independent_id: 77670399-109f-3233-0466-c13d84542039
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/Supported-Ubuntu-virtual-machines-on-Hyper-V.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/supported-ubuntu-virtual-machines-on-hyper-v
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/Supported-Ubuntu-virtual-machines-on-Hyper-V.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-platformId: 4dc14d1e-f6a5-26d5-1ab7-3ce3cbca1c82
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/Supported-Ubuntu-virtual-machines-on-Hyper-V.md
 ---
 
-# Supported Ubuntu virtual machines on Hyper-V | Microsoft Learn
+# Supported Ubuntu virtual machines on Hyper-V
 
 The following feature distribution map indicates the features in each version. The known issues and workarounds for each distribution are listed after the table.
 

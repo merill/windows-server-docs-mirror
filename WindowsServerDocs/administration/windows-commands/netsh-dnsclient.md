@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: netsh dnsclient | Microsoft Learn
+description: The netsh dnsclient command configures and manages DNS client settings in Windows.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netsh-dnsclient
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 8bbf9e53-3490-2a94-0065-22f9fc4e9628
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: The netsh dnsclient command configures and manages DNS client settings in Windows.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-07-28T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-07-28T00:00:00Z
 document_id: d8e666ea-2ea5-0a57-b64a-c3b21c57f62c
 document_version_independent_id: d8e666ea-2ea5-0a57-b64a-c3b21c57f62c
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/netsh-dnsclient.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/netsh-dnsclient
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/netsh-dnsclient.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 8bbf9e53-3490-2a94-0065-22f9fc4e9628
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/netsh-dnsclient.md
 ---
 
-# netsh dnsclient | Microsoft Learn
+# netsh dnsclient
 
 The `netsh dnsclient` command is used to configure and manage Domain Name System (DNS) client settings on a Windows computer. It allows administrators to add, delete, set, and display DNS server addresses, encryption settings, and global DNS client options. This command is useful for automating DNS configuration, troubleshooting name resolution issues, and managing advanced DNS features such as DNS-over-HTTPS (DoH) and DNS-over-TLS (DoT).
 

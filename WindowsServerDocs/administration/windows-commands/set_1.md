@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: set | Microsoft Learn
+description: Reference article for set, which displays, sets, or removes cmd.exe environment variables.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/set_1
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: fff5f1bb-6723-44c0-669a-7ae9bec90369
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for set, which displays, sets, or removes cmd.exe environment variables.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2023-09-06T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-09-06T00:00:00Z
 document_id: beaee6aa-060a-58d2-a474-b47b3ac89f9e
 document_version_independent_id: bae22319-b13a-63f8-6da4-6411fece9f91
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/set_1.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/set_1
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/set_1.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8b896464-3b7d-4e1f-84b0-9bb45aeb5f64
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86a4b315-a9f1-4577-b985-6fb0e0e67420
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1d2d671-9549-46e8-918c-24349120dbf5
-- https://authoring-docs-microsoft.poolparty.biz/devrel/96ac410d-d052-4707-8007-df31dd0fe041
-platformId: fff5f1bb-6723-44c0-669a-7ae9bec90369
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/set_1.md
 ---
 
-# set | Microsoft Learn
+# set
 
 Displays, sets, or removes cmd.exe environment variables. If used without parameters, **set** displays the current environment variable settings.
 

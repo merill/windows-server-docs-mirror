@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Supported Oracle Linux virtual machines on Hyper-V | Microsoft Learn
+description: Lists the Oracle Linux integration services and features included in each version
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/supported-oracle-linux-virtual-machines-on-hyper-v
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 896a78be-24d4-ce1f-3876-a03fca1ce2df
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: Lists the Oracle Linux integration services and features included in each version
 ms.topic: concept-article
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-06-19T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-06-19T00:00:00Z
 document_id: ac3d04c7-6a13-1985-c003-85dc3579b012
 document_version_independent_id: 82c87b00-49e8-1a48-fbe8-e99d8439fbea
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/Supported-Oracle-Linux-virtual-machines-on-Hyper-V.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/supported-oracle-linux-virtual-machines-on-hyper-v
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/Supported-Oracle-Linux-virtual-machines-on-Hyper-V.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-platformId: 896a78be-24d4-ce1f-3876-a03fca1ce2df
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/Supported-Oracle-Linux-virtual-machines-on-Hyper-V.md
 ---
 
-# Supported Oracle Linux virtual machines on Hyper-V | Microsoft Learn
+# Supported Oracle Linux virtual machines on Hyper-V
 
 The following feature distribution map indicates the features that are present in each version. The known issues and workarounds for each distribution are listed after the table.
 

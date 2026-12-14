@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Deploy a Central Access Policy (Demonstration Steps) | Microsoft Learn
+description: 'Learn more about: Deploy a Central Access Policy (Demonstration Steps)'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/solution-guides/deploy-a-central-access-policy--demonstration-steps-
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 46e0a71a-b276-464f-8783-9270fae43e19
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: 'Learn more about: Deploy a Central Access Policy (Demonstration Steps)'
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2024-02-13T00:00:00.0000000Z
+ms.date: 2024-02-13T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 3cc0a0f3-4cac-7ea6-07a0-02f7f41f262c
 document_version_independent_id: 672fc7b4-0974-558d-fbb3-3525b23b28ce
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/solution-guides/Deploy-a-Central-Access-Policy--Demonstration-Steps-.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/solution-guides/deploy-a-central-access-policy--demonstration-steps-
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/solution-guides/Deploy-a-Central-Access-Policy--Demonstration-Steps-.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 46e0a71a-b276-464f-8783-9270fae43e19
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/solution-guides/Deploy-a-Central-Access-Policy--Demonstration-Steps-.md
 ---
 
-# Deploy a Central Access Policy (Demonstration Steps) | Microsoft Learn
+# Deploy a Central Access Policy (Demonstration Steps)
 
 In this scenario, the finance department security operations is working with central information security to specify the need for a central access policy so that they can protect archived finance information stored on file servers. The archived finance information from each country can be accessed as read-only by finance employees from the same country. A central finance admin group can access the finance information from all countries.
 

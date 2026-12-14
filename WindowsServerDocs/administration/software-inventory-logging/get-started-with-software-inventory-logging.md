@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Get Started with Software Inventory Logging | Microsoft Learn
+description: Describes how to install and start using Software Inventory Logging
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/software-inventory-logging/get-started-with-software-inventory-logging
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: f913e0df-c1a0-2268-4dc2-09d9527f1513
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: administration
 ms.update-cycle: 1095-days
-description: Describes how to install and start using Software Inventory Logging
 ms.topic: get-started
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2017-10-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2017-10-16T00:00:00Z
 document_id: a66f1e60-ad90-aff4-62b1-f66bbe73f19c
 document_version_independent_id: 9f2ae9a2-0487-31ba-7ae3-68270023e6d1
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/software-inventory-logging/get-started-with-software-inventory-logging.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/software-inventory-logging/get-started-with-software-inventory-logging
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/software-inventory-logging/get-started-with-software-inventory-logging.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: f913e0df-c1a0-2268-4dc2-09d9527f1513
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/software-inventory-logging/get-started-with-software-inventory-logging.md
 ---
 
-# Get Started with Software Inventory Logging | Microsoft Learn
+# Get Started with Software Inventory Logging
 
 Software Inventory Logging collects Microsoft software inventory data on a per server basis. Before using Software Inventory Logging with Windows Server 2012 R2, make sure that Windows Update [KB 3000850](https://support.microsoft.com/kb/3000850) and [KB 3060681](https://support.microsoft.com/kb/3060681) are installed on each system that will be inventoried. No Windows Update is required for Windows Server 2016. Also, if you want to use SIL's capability to forward data to an aggregation server, be sure you have SSL certificates valid for your network.
 

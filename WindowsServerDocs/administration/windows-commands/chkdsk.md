@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: chkdsk | Microsoft Learn
+description: Reference article for the chkdsk command, which checks the file system and file system metadata of a volume for logical and physical errors.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/chkdsk
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 25a9015c-8b58-4d55-2d78-0ad619d00486
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the chkdsk command, which checks the file system and file system metadata of a volume for logical and physical errors.
 ms.topic: reference
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-05-23T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-05-23T00:00:00Z
 document_id: e39de773-2483-f94c-45aa-32b6af9775a1
 document_version_independent_id: 03ba7ec3-9c97-5572-3e41-9ffd0ce916f0
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/chkdsk.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/chkdsk
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/chkdsk.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 25a9015c-8b58-4d55-2d78-0ad619d00486
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/chkdsk.md
 ---
 
-# chkdsk | Microsoft Learn
+# chkdsk
 
 Checks the file system and file system metadata of a volume for logical and physical errors. If used without parameters, **chkdsk** displays only the status of the volume and doesn't fix any errors. If used with the **/f**, **/r**, **/x**, or **/b** parameters, it fixes errors on the volume.
 

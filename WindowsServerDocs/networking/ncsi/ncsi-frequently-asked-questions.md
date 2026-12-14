@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Network Connectivity Status Indicator FAQ for Windows | Microsoft Learn
+description: Frequently asked questions surrounding the Network Connectivity Status Indicator (NCSI) in Windows.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/ncsi/ncsi-frequently-asked-questions
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 0077bf58-8df1-b691-c89b-456ac42ec77f
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Frequently asked questions surrounding the Network Connectivity Status Indicator (NCSI) in Windows.
 ms.topic: faq
-ms.date: 2025-02-06T00:00:00.0000000Z
+ms.date: 2025-02-06T00:00:00Z
 ms.author: roharwoo
 author: robinharwood
 ms.contributors: rnitsch
-locale: en-us
 document_id: 9e2a58ef-a61c-900a-f075-63fa41373ab9
 document_version_independent_id: 9e2a58ef-a61c-900a-f075-63fa41373ab9
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/ncsi/ncsi-frequently-asked-questions.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/ncsi/ncsi-frequently-asked-questions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/ncsi/ncsi-frequently-asked-questions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 0077bf58-8df1-b691-c89b-456ac42ec77f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/ncsi/ncsi-frequently-asked-questions.md
 ---
 
-# Network Connectivity Status Indicator FAQ for Windows | Microsoft Learn
+# Network Connectivity Status Indicator FAQ for Windows
 
 The following section is to provide a quick FAQ surrounding the Network Connectivity Status Indicator (NCSI) in Windows.
 

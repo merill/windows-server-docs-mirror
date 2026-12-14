@@ -1,41 +1,40 @@
 ---
-layout: Conceptual
 title: KMS Hardware-Secured Activation in Windows Server | Microsoft Learn
+description: Learn how KMS Hardware-Secured activation strengthens Windows Server volume activation with TPM 2.0 attestation and device integrity.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/get-started/kms-hardware-secured
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 0aa64a79-e260-1404-d236-de827ca2a528
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: getting-started
 ms.update-cycle: 365-days
-description: Learn how KMS Hardware-Secured activation strengthens Windows Server volume activation with TPM 2.0 attestation and device integrity.
 ms.topic: concept-article
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2026-08-05T00:00:00.0000000Z
+ms.date: 2026-08-05T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: a77fc1cc-457f-9b98-5a7c-44fea68930fc
 document_version_independent_id: a77fc1cc-457f-9b98-5a7c-44fea68930fc
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/get-started/kms-hardware-secured.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: get-started/kms-hardware-secured
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/get-started/kms-hardware-secured.md
-platformId: 0aa64a79-e260-1404-d236-de827ca2a528
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/get-started/kms-hardware-secured.md
 ---
 
-# KMS Hardware-Secured Activation in Windows Server | Microsoft Learn
+# KMS Hardware-Secured Activation in Windows Server
 
 KMS Hardware-Secured activation is a strengthened form of Key Management Services (KMS) volume activation that uses Trusted Platform Module (TPM) 2.0 attestation to confirm that activation requests come from trusted, hardware-backed environments. It binds activation to the integrity of the device, which mitigates spoofing and helps ensure that only verified, validated hosts participate in activation.
 

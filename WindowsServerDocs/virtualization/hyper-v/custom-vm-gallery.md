@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Create a custom virtual machine gallery | Microsoft Learn
+description: Build your own entries into the virtual machine gallery in Windows 10 Creators Update and later.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/custom-vm-gallery
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: b8b037d2-e772-3f7b-bfe4-bd203ed7fb42
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: Build your own entries into the virtual machine gallery in Windows 10 Creators Update and later.
 keywords: windows 10, hyper-v, quick create, virtual machine, gallery
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2018-05-04T00:00:00.0000000Z
+ms.date: 2018-05-04T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: b555815c-962a-1142-f503-eff7e90ad5c4
 document_version_independent_id: b555815c-962a-1142-f503-eff7e90ad5c4
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/custom-vm-gallery.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/custom-vm-gallery
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/custom-vm-gallery.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: b8b037d2-e772-3f7b-bfe4-bd203ed7fb42
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/custom-vm-gallery.md
 ---
 
-# Create a custom virtual machine gallery | Microsoft Learn
+# Create a custom virtual machine gallery
 
 > 
 > Windows 10 Fall Creators Update and later.

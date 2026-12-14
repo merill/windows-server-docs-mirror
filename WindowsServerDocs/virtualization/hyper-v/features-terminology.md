@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Hyper-V Features and Terminology Overview | Microsoft Learn
+description: Discover key Hyper-V features and terminology for Windows Server and Windows. Learn about virtual machine generations, processor compatibility, memory management, security features, storage options, networking capabilities, and more.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/features-terminology
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 9c5852a6-c934-2c19-9436-90700cb3d131
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: Discover key Hyper-V features and terminology for Windows Server and Windows. Learn about virtual machine generations, processor compatibility, memory management, security features, storage options, networking capabilities, and more.
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-08-06T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-08-06T00:00:00Z
 document_id: eb35d9f6-5f01-f24c-2a53-199ab9b59e1b
 document_version_independent_id: eb35d9f6-5f01-f24c-2a53-199ab9b59e1b
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/features-terminology.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/features-terminology
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/features-terminology.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: 9c5852a6-c934-2c19-9436-90700cb3d131
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/features-terminology.md
 ---
 
-# Hyper-V Features and Terminology Overview | Microsoft Learn
+# Hyper-V Features and Terminology Overview
 
 Hyper-V has many features and terms that are specific to virtualization. This article provides an overview of the most common Hyper-V features and terminology, which can help you understand and optimize your virtualization environment and improve performance. The features and terms are grouped into categories for easier reference.
 

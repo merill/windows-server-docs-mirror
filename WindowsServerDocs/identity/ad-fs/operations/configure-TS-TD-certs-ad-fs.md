@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Obtain and configure token signing and token decryption certificates for AD FS | Microsoft Learn
+description: Learn about tasks and procedures you can perform to ensure your Azure Directory Federation Services (AD FS) token signing and token decryption certificates are up to date.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/operations/configure-ts-td-certs-ad-fs
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: d7aaf1ee-eaae-3efc-8d95-cf336eccaafb
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,37 +14,28 @@ ms.subservice: ad-fs
 ms.update-cycle: 1095-days
 ms.author: justinha
 author: Justinha
-description: Learn about tasks and procedures you can perform to ensure your Azure Directory Federation Services (AD FS) token signing and token decryption certificates are up to date.
-ms.date: 2023-06-13T00:00:00.0000000Z
+ms.date: 2023-06-13T00:00:00Z
 ms.topic: how-to
 ms.contributor: billmath
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: fc7e3a83-4bda-1d61-76af-82a5931523a8
 document_version_independent_id: 1c66d7e3-18ec-5e89-3199-e326eead89e7
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-fs/operations/configure-TS-TD-certs-ad-fs.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-fs/operations/configure-ts-td-certs-ad-fs
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-fs/operations/configure-TS-TD-certs-ad-fs.md
-cmProducts: []
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c783a8fb-cf36-41ad-90c6-0692a0540484
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: d7aaf1ee-eaae-3efc-8d95-cf336eccaafb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-fs/operations/configure-TS-TD-certs-ad-fs.md
 ---
 
-# Obtain and configure token signing and token decryption certificates for AD FS | Microsoft Learn
+# Obtain and configure token signing and token decryption certificates for AD FS
 
 This article describes tasks and procedures that ensure your AD FS token signing and token decryption certificates are up to date.
 

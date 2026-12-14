@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: NUMA and Virtual Machines in Hyper-V | Microsoft Learn
+description: Learn how NUMA in Hyper-V can optimize memory access and performance of virtual machines running on NUMA-enabled hardware.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/manage/non-uniform-memory-access
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 99b4fdbe-fce7-3c71-0fe2-40813a3db1d6
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: Learn how NUMA in Hyper-V can optimize memory access and performance of virtual machines running on NUMA-enabled hardware.
 ms.topic: concept-article
 ai-usage: ai-assisted
 author: dknappettmsft
 ms.author: daknappe
-ms.date: 2026-07-03T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-07-03T00:00:00Z
 document_id: 69026fa4-8190-4984-aabe-e6590c98fa59
 document_version_independent_id: 69026fa4-8190-4984-aabe-e6590c98fa59
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/manage/non-uniform-memory-access.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/manage/non-uniform-memory-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/manage/non-uniform-memory-access.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: 99b4fdbe-fce7-3c71-0fe2-40813a3db1d6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/manage/non-uniform-memory-access.md
 ---
 
-# NUMA and Virtual Machines in Hyper-V | Microsoft Learn
+# NUMA and Virtual Machines in Hyper-V
 
 Non-Uniform Memory Access (NUMA) is a memory architecture for multiprocessor systems in which a processor can access some regions of memory faster than others, depending on how physically close the memory is to that processor. Workloads that are sensitive to memory access latency, such as databases and high-performance computing applications, perform better when they use memory that's local to the processor running them.
 

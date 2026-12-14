@@ -1,46 +1,41 @@
 ---
-layout: Conceptual
 title: Manage VMs in Windows Admin Center Administration Mode | Microsoft Learn
+description: Learn how to manage Hyper-V hosts and virtual machines in Windows Admin Center Administration Mode, including VM creation, configuration, and migration.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/use/manage-virtual-machines
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 7679aa1c-bb27-2f50-f0d0-d52cb111d996
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-admin-center
 ms.update-cycle: 365-days
 feedback_product_url: https://aka.ms/wacfeedback
-description: Learn how to manage Hyper-V hosts and virtual machines in Windows Admin Center Administration Mode, including VM creation, configuration, and migration.
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2022-01-28T00:00:00.0000000Z
+ms.date: 2022-01-28T00:00:00Z
 ms.custom: sfi-image-nochange
 ai-usage: ai-assisted
-locale: en-us
 document_id: 9cb6f66d-7d5f-80f8-ea84-94adf4a6db89
 document_version_independent_id: 389c6a28-ec23-c311-a166-554931e91fce
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/manage/windows-admin-center/use/manage-virtual-machines.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage/windows-admin-center/use/manage-virtual-machines
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/manage/windows-admin-center/use/manage-virtual-machines.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: 7679aa1c-bb27-2f50-f0d0-d52cb111d996
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/manage/windows-admin-center/use/manage-virtual-machines.md
 ---
 
-# Manage VMs in Windows Admin Center Administration Mode | Microsoft Learn
+# Manage VMs in Windows Admin Center Administration Mode
 
 The Virtual Machines tool in Windows Admin Center Administration Mode provides a browser-based interface for managing Hyper-V hosts and virtual machines (VMs) from server, failover cluster, and hyper-converged cluster connections. It helps you monitor resources and perform common VM administration from one place instead of switching between Hyper-V Manager and Failover Cluster Manager. The tool requires an enabled Hyper-V role and supports Windows Server hosts with Desktop Experience or Server Core, plus Hyper-V Server 2016 and 2019. If you installed Windows Admin Center in Virtualization Mode, use the corresponding Virtualization Mode guidance instead.
 

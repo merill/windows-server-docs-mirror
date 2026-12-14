@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Connect to a Remote PC with Single Sign-On Using Microsoft Entra Authentication | Microsoft Learn
+description: Learn how to connect to remote PCs seamlessly with Microsoft Entra single sign-on authentication using Remote Desktop Connection (MSTSC). Follow our step-by-step guide.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/remotepc/remote-desktop-connection-single-sign-on
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 107f19f5-3367-779f-a185-66485cb70273
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote-desktop-services
 ms.update-cycle: 1095-days
-description: Learn how to connect to remote PCs seamlessly with Microsoft Entra single sign-on authentication using Remote Desktop Connection (MSTSC). Follow our step-by-step guide.
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-07-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-07-07T00:00:00Z
 document_id: 0f500e19-09ec-a998-20d7-8450991b1a56
 document_version_independent_id: 0f500e19-09ec-a998-20d7-8450991b1a56
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-desktop-services/remotepc/remote-desktop-connection-single-sign-on.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-desktop-services/remotepc/remote-desktop-connection-single-sign-on
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-desktop-services/remotepc/remote-desktop-connection-single-sign-on.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ddab3cd8-636f-4a91-896e-1c23f399a6bd
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f409bb5d-e203-40c5-9d95-0ee717231beb
-platformId: 107f19f5-3367-779f-a185-66485cb70273
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-desktop-services/remotepc/remote-desktop-connection-single-sign-on.md
 ---
 
-# Connect to a Remote PC with Single Sign-On Using Microsoft Entra Authentication | Microsoft Learn
+# Connect to a Remote PC with Single Sign-On Using Microsoft Entra Authentication
 
 The Remote Desktop Connection app (MSTSC) supports single sign-on with Microsoft Entra authentication, enabling seamless connections to remote PCs without repeated credential entry. This authentication method streamlines remote access by automatically passing through your Microsoft Entra credentials when you're signed in to your local device, improving productivity and user experience.
 

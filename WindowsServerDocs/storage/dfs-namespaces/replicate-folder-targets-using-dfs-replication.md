@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Replicate Folder Targets using DFS Replication | Microsoft Learn
+description: This article describes how to replicate folder targets using DFS Replication
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/dfs-namespaces/replicate-folder-targets-using-dfs-replication
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 9cc8bfcf-5be6-7a34-ac86-f7e4bf2139d4
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: This article describes how to replicate folder targets using DFS Replication
-ms.date: 2017-06-05T00:00:00.0000000Z
+ms.date: 2017-06-05T00:00:00Z
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-locale: en-us
 document_id: 3ca7c6e4-0681-f444-54e3-b1c85cefa474
 document_version_independent_id: 93df9f2a-c4e2-0e92-b6eb-c8cefe61c641
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/dfs-namespaces/replicate-folder-targets-using-dfs-replication.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/dfs-namespaces/replicate-folder-targets-using-dfs-replication
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/dfs-namespaces/replicate-folder-targets-using-dfs-replication.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 9cc8bfcf-5be6-7a34-ac86-f7e4bf2139d4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/dfs-namespaces/replicate-folder-targets-using-dfs-replication.md
 ---
 
-# Replicate Folder Targets using DFS Replication | Microsoft Learn
+# Replicate Folder Targets using DFS Replication
 
 You can use DFS Replication to keep the contents of folder targets in sync so that users see the same files regardless of which folder target the client computer is referred to.
 

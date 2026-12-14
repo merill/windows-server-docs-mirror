@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Geo-redundant RDS data centers in Azure | Microsoft Learn
+description: Learn how to create an RDS deployment that uses multiple data centers to provide high availability across geographic locations.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/rds-multi-datacenter-deployment
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 4302ace8-c4c6-959e-0aea-0db6cd3c36bf
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote-desktop-services
 ms.update-cycle: 1095-days
-description: Learn how to create an RDS deployment that uses multiple data centers to provide high availability across geographic locations.
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2024-07-03T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-07-03T00:00:00Z
 document_id: bd5d89e7-d67a-0e63-7706-85ff95375cba
 document_version_independent_id: 6e5eba21-4277-9b36-0ed2-7de7534c2829
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-desktop-services/rds-multi-datacenter-deployment.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-desktop-services/rds-multi-datacenter-deployment
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-desktop-services/rds-multi-datacenter-deployment.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 4302ace8-c4c6-959e-0aea-0db6cd3c36bf
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-desktop-services/rds-multi-datacenter-deployment.md
 ---
 
-# Geo-redundant RDS data centers in Azure | Microsoft Learn
+# Geo-redundant RDS data centers in Azure
 
 You can enable disaster recovery for your Remote Desktop Services deployment by leveraging multiple data centers in Azure. Unlike a standard highly available RDS deployment (as outlined in the [Remote Desktop Services architecture](desktop-hosting-logical-architecture)), which uses data centers in a single Azure region (for example, Western Europe), a multi-data center deployment uses data centers in multiple geographic locations, increasing the availability of your deployment - one Azure data center might be unavailable, but it is unlikely that multiple regions would go down at the same time. By deploying a geo-redundant RDS architecture, you can enable failover in the case of catastrophic failure of an entire region.
 

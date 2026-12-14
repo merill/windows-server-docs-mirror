@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Configure Policy Settings for Windows LAPS | Microsoft Learn
+description: Learn how to configure policy settings for Windows Local Administrator Password Solution (Windows LAPS) to enhance security and automate local administrator password management.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/laps/laps-management-policy-settings
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 102eabb4-cbf9-9da0-280a-b4a33b1cc2ed
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: Learn how to configure policy settings for Windows Local Administrator Password Solution (Windows LAPS) to enhance security and automate local administrator password management.
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-06-26T00:00:00.0000000Z
+ms.date: 2025-06-26T00:00:00Z
 ms.topic: concept-article
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: f43348e3-7da1-752c-7714-a56e6e1689e3
 document_version_independent_id: f43348e3-7da1-752c-7714-a56e6e1689e3
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/laps/laps-management-policy-settings.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/laps/laps-management-policy-settings
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/laps/laps-management-policy-settings.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 102eabb4-cbf9-9da0-280a-b4a33b1cc2ed
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/laps/laps-management-policy-settings.md
 ---
 
-# Configure Policy Settings for Windows LAPS | Microsoft Learn
+# Configure Policy Settings for Windows LAPS
 
 Windows Local Administrator Password Solution (Windows LAPS) lets you configure policy settings to manage local administrator passwords securely and automatically. This article explains each policy setting and how to administer them for improved security and compliance.
 

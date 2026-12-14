@@ -1,39 +1,34 @@
 ---
-layout: Hub
 title: Windows Server documentation | Microsoft Learn
+description: Windows Server is the platform for building an infrastructure of connected applications, networks, and web services, from the workgroup to the data center.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/
-summary: Windows Server is the platform for building an infrastructure of connected applications, networks, and web services, from the workgroup to the data center.
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: b419a03d-e358-4306-e4c2-9d08823b362d
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: hub
+summary: Windows Server is the platform for building an infrastructure of connected applications, networks, and web services, from the workgroup to the data center.
+schema: Hub
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.update-cycle: 1095-days
-description: Windows Server is the platform for building an infrastructure of connected applications, networks, and web services, from the workgroup to the data center.
 ms.service: windows-server
 ms.topic: hub-page
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2026-10-05T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-10-05T00:00:00Z
 document_id: 0a80d270-6428-d519-4d06-ecc19bda3efe
 document_version_independent_id: 14e65793-c3ae-2b18-aae3-f509f141af79
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/index.yml
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: hub
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/index.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: b419a03d-e358-4306-e4c2-9d08823b362d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/index.yml
 ---
 
 # Windows Server documentation

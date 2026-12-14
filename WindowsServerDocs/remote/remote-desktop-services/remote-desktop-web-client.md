@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Get started with the web client for Remote Desktop Services | Microsoft Learn
+description: This article describes how to sign in to the Remote Desktop web client.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/remote-desktop-web-client
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 40c06913-9e75-ebf0-ff52-848276325eda
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote-desktop-services
 ms.update-cycle: 1095-days
-description: This article describes how to sign in to the Remote Desktop web client.
 ms.topic: get-started
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-05-06T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-05-06T00:00:00Z
 document_id: 58c2644e-6037-8b15-10e6-e77392cff23a
 document_version_independent_id: 1307699a-e45f-0f84-9563-73270bae1a76
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-desktop-services/remote-desktop-web-client.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-desktop-services/remote-desktop-web-client
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-desktop-services/remote-desktop-web-client.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ddab3cd8-636f-4a91-896e-1c23f399a6bd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f409bb5d-e203-40c5-9d95-0ee717231beb
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 40c06913-9e75-ebf0-ff52-848276325eda
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-desktop-services/remote-desktop-web-client.md
 ---
 
-# Get started with the web client for Remote Desktop Services | Microsoft Learn
+# Get started with the web client for Remote Desktop Services
 
 The Remote Desktop web client lets you use a compatible web browser to access your organization's remote resources (apps and desktops) published to you by your admin. You'll be able to interact with the remote apps and desktops like you would with a local PC no matter where you are, without having to switch to a different desktop PC. Once your admin sets up your remote resources, all you need are your domain, user name, password, the URL your admin sent you, and a supported web browser, and you're good to go.
 

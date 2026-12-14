@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Configure Stretch Cluster Replication using shared storage in Windows Server | Microsoft Learn
+description: Stretch cluster replication using shared storage
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/storage-replica/stretch-cluster-replication-using-shared-storage
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 09983ae2-e7ef-6025-79ff-4ac79f5951cd
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: Stretch cluster replication using shared storage
 ms.author: roharwoo
 ms.topic: how-to
 author: robinharwood
-ms.date: 2025-04-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-04-16T00:00:00Z
 document_id: d5b8571f-1576-5c86-e257-1dad6c525ffc
 document_version_independent_id: e2b0badd-9319-d81d-9cc9-e6a7010af3d7
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/storage-replica/Stretch-Cluster-Replication-Using-Shared-Storage.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/storage-replica/stretch-cluster-replication-using-shared-storage
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/storage-replica/Stretch-Cluster-Replication-Using-Shared-Storage.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 09983ae2-e7ef-6025-79ff-4ac79f5951cd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/storage-replica/Stretch-Cluster-Replication-Using-Shared-Storage.md
 ---
 
-# Configure Stretch Cluster Replication using shared storage in Windows Server | Microsoft Learn
+# Configure Stretch Cluster Replication using shared storage in Windows Server
 
 This evaluation example allows you to configure computers and their storage in a single stretch cluster, where two nodes share one set of storage and two nodes share another set of storage, then replication keeps both sets of storage mirrored in the cluster to allow immediate failover. These nodes and their storage should be located in separate physical sites, although it isn't required. There are separate steps for creating Hyper-V and File Server clusters as sample scenarios.
 

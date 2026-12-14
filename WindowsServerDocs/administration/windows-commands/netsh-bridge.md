@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: netsh bridge | Microsoft Learn
+description: The netsh bridge command manages network adapter bridge settings to combine two or more network segments as one network in Windows.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netsh-bridge
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 0b03abcb-07b6-208e-b273-cab52805d8e0
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: The netsh bridge command manages network adapter bridge settings to combine two or more network segments as one network in Windows.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-10-10T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-10-10T00:00:00Z
 document_id: c4564dee-57bf-afa8-f116-ba1baba98066
 document_version_independent_id: c4564dee-57bf-afa8-f116-ba1baba98066
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/netsh-bridge.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/netsh-bridge
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/netsh-bridge.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 0b03abcb-07b6-208e-b273-cab52805d8e0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/netsh-bridge.md
 ---
 
-# netsh bridge | Microsoft Learn
+# netsh bridge
 
 The `netsh bridge` command configures network adapter bridge settings in Windows. By creating a network bridge, you can link two or more network segments, allowing devices on separate segments to communicate seamlessly as if they're part of a single network.
 

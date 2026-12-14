@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: AD FS MSAL Web app (server app) calling web APIs | Microsoft Learn
+description: Learn how to build a web app signing-in users authenticated by AD FS 2019.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/development/msal/adfs-msal-web-app-web-api
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 8c136d3a-c68d-5842-d5c7-2aa00e39839f
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,39 +14,27 @@ ms.subservice: ad-fs
 ms.update-cycle: 1095-days
 ms.author: justinha
 author: Justinha
-description: Learn how to build a web app signing-in users authenticated by AD FS 2019.
-ms.date: 2025-04-08T00:00:00.0000000Z
+ms.date: 2025-04-08T00:00:00Z
 ms.topic: how-to
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 1023d1b4-ba6b-32ab-7e9c-7cfb7a4b07dd
 document_version_independent_id: 876ffb88-2999-179c-aab8-a7db6e773011
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-fs/development/msal/adfs-msal-web-app-web-api.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-fs/development/msal/adfs-msal-web-app-web-api
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-fs/development/msal/adfs-msal-web-app-web-api.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7ebba99b-05c3-4387-8883-f7bbf6632cb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e31b9be-b6e9-4221-a20b-d1460dbd5dfa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5f286262-a4cb-47f4-92d3-dc24f172492b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/006ab567-b18c-4cf1-9a25-c24daa46ede1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8d63a4c4-4889-43b4-a98e-8e50dbfdb083
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90571f66-8410-4272-8117-79ce87fc2dcc
-platformId: 8c136d3a-c68d-5842-d5c7-2aa00e39839f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-fs/development/msal/adfs-msal-web-app-web-api.md
 ---
 
-# AD FS MSAL Web app (server app) calling web APIs | Microsoft Learn
+# AD FS MSAL Web app (server app) calling web APIs
 
 Learn how to build a web app signing-in users authenticated by AD FS 2019 and acquiring tokens using [MSAL library](/en-us/entra/msal/dotnet/) to call web APIs.
 

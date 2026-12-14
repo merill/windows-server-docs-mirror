@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Key Management Services (KMS) client activation and product keys | Microsoft Learn
+description: Find the Generic Volume License Keys (GVLKs) required to activate Windows and Windows Server editions using a Key Management Services (KMS) host.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/get-started/kms-client-activation-keys
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 1492fe2d-d383-d00e-1ab8-3b8b837c3a99
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: getting-started
 ms.update-cycle: 365-days
-description: Find the Generic Volume License Keys (GVLKs) required to activate Windows and Windows Server editions using a Key Management Services (KMS) host.
 ms.topic: concept-article
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-06-25T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-06-25T00:00:00Z
 document_id: 5148ebad-44a0-b14a-d65c-e51650ce4197
 document_version_independent_id: ceb3e4c3-ccc3-b75a-ccb1-235ad1a22469
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/get-started/kms-client-activation-keys.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: get-started/kms-client-activation-keys
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/get-started/kms-client-activation-keys.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19ec6774-09b8-473e-a17e-b17b518bbad7
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ade36b61-c646-4bd8-87ee-f3a843461962
-platformId: 1492fe2d-d383-d00e-1ab8-3b8b837c3a99
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/get-started/kms-client-activation-keys.md
 ---
 
-# Key Management Services (KMS) client activation and product keys | Microsoft Learn
+# Key Management Services (KMS) client activation and product keys
 
 To use Key Management Services (KMS), you need to have a KMS host available on your local network. Computers that activate with a KMS host need to have a specific product key. This key is sometimes referred to as the KMS client key, but it's formally known as a Microsoft Generic Volume License Key (GVLK). Computers that are running volume licensing editions of Windows Server and Windows client are, by default, KMS clients with no extra configuration needed as the relevant GVLK is already there.
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Export the Private Key Portion of a Server Authentication Certificate | Microsoft Learn
+description: 'Learn more about: Export the Private Key Portion of a Server Authentication Certificate'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/deployment/export-the-private-key-portion-of-a-server-authentication-certificate
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: f0966d93-29f5-4495-acf7-b6713b0c2642
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,36 +14,26 @@ ms.subservice: ad-fs
 ms.update-cycle: 1095-days
 ms.author: justinha
 author: Justinha
-description: 'Learn more about: Export the Private Key Portion of a Server Authentication Certificate'
-ms.date: 2024-02-13T00:00:00.0000000Z
+ms.date: 2024-02-13T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 54c116b9-6c1a-67a4-b2f9-f289d1255147
 document_version_independent_id: 9349bcb8-d5c3-263d-72e9-1c95548f74fa
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-fs/deployment/Export-the-Private-Key-Portion-of-a-Server-Authentication-Certificate.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-fs/deployment/export-the-private-key-portion-of-a-server-authentication-certificate
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-fs/deployment/Export-the-Private-Key-Portion-of-a-Server-Authentication-Certificate.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: f0966d93-29f5-4495-acf7-b6713b0c2642
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-fs/deployment/Export-the-Private-Key-Portion-of-a-Server-Authentication-Certificate.md
 ---
 
-# Export the Private Key Portion of a Server Authentication Certificate | Microsoft Learn
+# Export the Private Key Portion of a Server Authentication Certificate
 
 Every federation server in an Active Directory Federation Services (AD FS) farm must have access to the private key of the server authentication certificate. If you are implementing a server farm of federation servers or Web servers, you must have a single authentication certificate. This certificate must be issued by an enterprise certification authority (CA), and it must have an exportable private key. The private key of the server authentication certificate must be exportable so that it can be made available to all the servers in the farm.
 

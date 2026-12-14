@@ -1,50 +1,41 @@
 ---
-layout: Conceptual
 title: Configure RD Connection Broker for High Availability | Microsoft Learn
+description: Learn to configure the Remote Desktop Connection Broker for high availability in Remote Desktop Services.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/rds-connection-broker-cluster
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: d56d48fa-1dfa-7103-e924-588e9306a409
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote-desktop-services
 ms.update-cycle: 1095-days
-description: Learn to configure the Remote Desktop Connection Broker for high availability in Remote Desktop Services.
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-07-02T00:00:00.0000000Z
+ms.date: 2025-07-02T00:00:00Z
 ms.custom: sfi-ropc-nochange
-locale: en-us
 document_id: 1a82d598-92fc-591e-4f41-ba172fe9d305
 document_version_independent_id: 1a82d598-92fc-591e-4f41-ba172fe9d305
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-desktop-services/rds-connection-broker-cluster.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-desktop-services/rds-connection-broker-cluster
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-desktop-services/rds-connection-broker-cluster.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ddab3cd8-636f-4a91-896e-1c23f399a6bd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cbe4ca68-43ac-4375-aba5-5945a6394c20
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f409bb5d-e203-40c5-9d95-0ee717231beb
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ced846cc-6a3c-4c8f-9dfb-3de0e90e2742
-platformId: d56d48fa-1dfa-7103-e924-588e9306a409
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-desktop-services/rds-connection-broker-cluster.md
 ---
 
-# Configure RD Connection Broker for High Availability | Microsoft Learn
+# Configure RD Connection Broker for High Availability
 
 To ensure the reliability and scalability of your Remote Desktop Services infrastructure, you can configure the Remote Desktop Connection Broker for high availability. This article shows you how to set up a highly available Connection Broker cluster, including prerequisites, database configuration, load balancing, and final deployment steps. By following these instructions, you can minimize downtime and optimize performance for your remote desktop environment.
 

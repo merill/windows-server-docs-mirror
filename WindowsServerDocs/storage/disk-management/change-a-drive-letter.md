@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Change a Drive Letter | Microsoft Learn
+description: Change or assign a Windows drive letter to a drive by using the Change Drive Letter and Paths feature with the Disk Management utility in Windows.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/disk-management/change-a-drive-letter
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 436c5be1-eba1-0648-bd01-872751f6468f
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: Change or assign a Windows drive letter to a drive by using the Change Drive Letter and Paths feature with the Disk Management utility in Windows.
-ms.date: 2025-06-24T00:00:00.0000000Z
+ms.date: 2025-06-24T00:00:00Z
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-locale: en-us
 document_id: 35f8441a-d145-c5ce-36ee-49058d0c09b4
 document_version_independent_id: 49a7f4be-4d96-8b7b-537d-3a758d0a4beb
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/disk-management/change-a-drive-letter.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/disk-management/change-a-drive-letter
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/disk-management/change-a-drive-letter.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 436c5be1-eba1-0648-bd01-872751f6468f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/disk-management/change-a-drive-letter.md
 ---
 
-# Change a Drive Letter | Microsoft Learn
+# Change a Drive Letter
 
 This article describes how to manage the drive letter assigned to a drive in Windows by using the Disk Management utility. Use this procedure to complete the following tasks:
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Setup Geographic Redundancy with SQL Server Replication | Microsoft Learn
+description: 'Learn more about: Setup Geographic Redundancy with SQL Server Replication'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/deployment/set-up-geographic-redundancy-with-sql-server-replication
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 42a28fd7-81da-0410-7313-7bcc3f4f745a
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,35 +14,27 @@ ms.subservice: ad-fs
 ms.update-cycle: 1095-days
 ms.author: justinha
 author: Justinha
-description: 'Learn more about: Setup Geographic Redundancy with SQL Server Replication'
-ms.date: 2024-02-13T00:00:00.0000000Z
+ms.date: 2024-02-13T00:00:00Z
 ms.topic: how-to
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 4c216fab-a714-09d1-3703-ca7b170c2bdd
 document_version_independent_id: 582a1277-e0b8-228d-b81b-d611ff0a051f
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-fs/deployment/Set-up-Geographic-Redundancy-with-SQL-Server-Replication.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-fs/deployment/set-up-geographic-redundancy-with-sql-server-replication
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-fs/deployment/Set-up-Geographic-Redundancy-with-SQL-Server-Replication.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cbe4ca68-43ac-4375-aba5-5945a6394c20
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ced846cc-6a3c-4c8f-9dfb-3de0e90e2742
-platformId: 42a28fd7-81da-0410-7313-7bcc3f4f745a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-fs/deployment/Set-up-Geographic-Redundancy-with-SQL-Server-Replication.md
 ---
 
-# Setup Geographic Redundancy with SQL Server Replication | Microsoft Learn
+# Setup Geographic Redundancy with SQL Server Replication
 
 Important
 

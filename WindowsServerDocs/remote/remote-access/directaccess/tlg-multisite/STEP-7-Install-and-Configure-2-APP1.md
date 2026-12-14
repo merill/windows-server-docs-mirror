@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: STEP 7 Install and Configure 2-APP1 | Microsoft Learn
+description: Learn how to install and configure 2-APP1.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-access/directaccess/tlg-multisite/step-7-install-and-configure-2-app1
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 57c21347-7ae1-79ba-d3db-4ce92e80deef
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote
 ms.update-cycle: 1095-days
-description: Learn how to install and configure 2-APP1.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2020-08-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2020-08-07T00:00:00Z
 document_id: 48ebe686-49aa-516d-10e7-22339ae6acac
 document_version_independent_id: 4b478e22-c255-949d-19ff-72dd74aca0f2
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-access/directaccess/tlg-multisite/STEP-7-Install-and-Configure-2-APP1.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-access/directaccess/tlg-multisite/step-7-install-and-configure-2-app1
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-access/directaccess/tlg-multisite/STEP-7-Install-and-Configure-2-APP1.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 57c21347-7ae1-79ba-d3db-4ce92e80deef
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-access/directaccess/tlg-multisite/STEP-7-Install-and-Configure-2-APP1.md
 ---
 
-# STEP 7 Install and Configure 2-APP1 | Microsoft Learn
+# STEP 7 Install and Configure 2-APP1
 
 2-APP1 provides web and file sharing services. 2-APP1 configuration consists of the following:
 

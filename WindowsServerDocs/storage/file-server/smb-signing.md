@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Control SMB signing behavior | Microsoft Learn
+description: How to disable SMB signing on third-party servers in Windows 11 and Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/file-server/smb-signing
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: c57c86d7-a8f1-7708-fc71-9f6916258c5d
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: How to disable SMB signing on third-party servers in Windows 11 and Windows Server.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-08-13T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-08-13T00:00:00Z
 document_id: 3643163c-3f2f-61ce-e3c9-9bdc654779a9
 document_version_independent_id: 3643163c-3f2f-61ce-e3c9-9bdc654779a9
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/file-server/smb-signing.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/file-server/smb-signing
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/file-server/smb-signing.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19ec6774-09b8-473e-a17e-b17b518bbad7
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ade36b61-c646-4bd8-87ee-f3a843461962
-platformId: c57c86d7-a8f1-7708-fc71-9f6916258c5d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/file-server/smb-signing.md
 ---
 
-# Control SMB signing behavior | Microsoft Learn
+# Control SMB signing behavior
 
 ## How SMB signing works
 

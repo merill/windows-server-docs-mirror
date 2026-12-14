@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Get started with Windows LAPS in legacy Microsoft LAPS emulation mode | Microsoft Learn
+description: Learn how to get started with Windows Local Administrator Password Solution (Windows LAPS) in legacy Microsoft LAPS emulation mode.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/laps/laps-scenarios-legacy
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: b3693657-e4c6-373b-6f68-f3cdc843e339
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: Learn how to get started with Windows Local Administrator Password Solution (Windows LAPS) in legacy Microsoft LAPS emulation mode.
 author: jay98014
 ms.author: roharwoo
-ms.date: 2025-05-12T00:00:00.0000000Z
+ms.date: 2025-05-12T00:00:00Z
 ms.topic: get-started
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: bca26318-a92a-ef14-0c53-7af96733fb5a
 document_version_independent_id: bca26318-a92a-ef14-0c53-7af96733fb5a
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/laps/laps-scenarios-legacy.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/laps/laps-scenarios-legacy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/laps/laps-scenarios-legacy.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: b3693657-e4c6-373b-6f68-f3cdc843e339
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/laps/laps-scenarios-legacy.md
 ---
 
-# Get started with Windows LAPS in legacy Microsoft LAPS emulation mode | Microsoft Learn
+# Get started with Windows LAPS in legacy Microsoft LAPS emulation mode
 
 You can set up Windows Local Administrator Password Solution (Windows LAPS) to honor legacy Microsoft LAPS Group Policy settings, but with some restrictions and limitations. The feature is called *legacy Microsoft LAPS emulation mode*. You might use emulation mode if you migrate an existing deployment of legacy Microsoft LAPS to Windows LAPS.
 

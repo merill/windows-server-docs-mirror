@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Remote Desktop - Allow Access to Your PC from Outside Your Network | Microsoft Learn
+description: Learn about your options for remotely accessing your PC from outside the PC's network.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/remotepc/remote-desktop-allow-outside-access
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 205c53d6-6c5a-b8b5-5592-bdee8c9941b7
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote-desktop-services
 ms.update-cycle: 1095-days
-description: Learn about your options for remotely accessing your PC from outside the PC's network.
 ms.topic: concept-article
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-06-26T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-06-26T00:00:00Z
 document_id: 4fb3496f-9df6-8859-4569-ea033daed5ac
 document_version_independent_id: 9f762b67-575d-ea11-08d5-edbab9a21f15
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-desktop-services/remotepc/remote-desktop-allow-outside-access.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-desktop-services/remotepc/remote-desktop-allow-outside-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-desktop-services/remotepc/remote-desktop-allow-outside-access.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ddab3cd8-636f-4a91-896e-1c23f399a6bd
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f409bb5d-e203-40c5-9d95-0ee717231beb
-platformId: 205c53d6-6c5a-b8b5-5592-bdee8c9941b7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-desktop-services/remotepc/remote-desktop-allow-outside-access.md
 ---
 
-# Remote Desktop - Allow Access to Your PC from Outside Your Network | Microsoft Learn
+# Remote Desktop - Allow Access to Your PC from Outside Your Network
 
 When you connect to your PC by using a Remote Desktop client, you're creating a peer-to-peer connection. This means you need direct access to the PC (sometimes called "the host"). If you need to connect to your PC from outside of the network your PC is running on, you need to enable that access. You have a couple of options: use port forwarding or set up a VPN.
 

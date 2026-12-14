@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Optimizing Windows configuration for VDI desktops | Microsoft Learn
+description: Recommended settings and configuration to minimize overhead for Windows Virtual Desktop Infrastructure (VDI) environments.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/remote-desktop-services-vdi-optimize-configuration
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 0024ce27-c1c0-37a5-0d60-60aa22d0268f
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote-desktop-services
 ms.update-cycle: 1095-days
-description: Recommended settings and configuration to minimize overhead for Windows Virtual Desktop Infrastructure (VDI) environments.
 author: robinharwood
 ms.author: roharwoo
 ms.topic: concept-article
-ms.date: 2025-08-15T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-08-15T00:00:00Z
 document_id: 52c58ecc-b73f-0dd6-6a59-4e56a9c01ca9
 document_version_independent_id: 52c58ecc-b73f-0dd6-6a59-4e56a9c01ca9
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-desktop-services/remote-desktop-services-vdi-optimize-configuration.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-desktop-services/remote-desktop-services-vdi-optimize-configuration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-desktop-services/remote-desktop-services-vdi-optimize-configuration.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7814ca69-56be-4667-8a46-86327796c328
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f15dfcd0-2664-48ba-bb88-f1f86eadbfd1
-platformId: 0024ce27-c1c0-37a5-0d60-60aa22d0268f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-desktop-services/remote-desktop-services-vdi-optimize-configuration.md
 ---
 
-# Optimizing Windows configuration for VDI desktops | Microsoft Learn
+# Optimizing Windows configuration for VDI desktops
 
 Windows is tuned out of the box, but you can refine it for your corporate Microsoft Virtual Desktop Infrastructure (VDI) environment. In VDI, many background services and tasks are disabled by default.
 

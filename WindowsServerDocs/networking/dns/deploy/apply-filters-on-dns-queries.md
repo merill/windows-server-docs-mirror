@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Use DNS Policy for Applying Filters on DNS Queries | Microsoft Learn
+description: Learn how to configure DNS policy in Windows Server 2016 to create query filters that are based on criteria that you supply.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/dns/deploy/apply-filters-on-dns-queries
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 3f10a58d-baa5-c377-01af-03cb494c8638
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Learn how to configure DNS policy in Windows Server 2016 to create query filters that are based on criteria that you supply.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2021-01-05T00:00:00.0000000Z
-locale: en-us
+ms.date: 2021-01-05T00:00:00Z
 document_id: 275f0be8-0a48-65cb-3990-82b9a67e732a
 document_version_independent_id: 15bae0bd-01dc-32ac-2131-46c5a350f036
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/dns/deploy/apply-filters-on-dns-queries.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/dns/deploy/apply-filters-on-dns-queries
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/dns/deploy/apply-filters-on-dns-queries.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 3f10a58d-baa5-c377-01af-03cb494c8638
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/dns/deploy/apply-filters-on-dns-queries.md
 ---
 
-# Use DNS Policy for Applying Filters on DNS Queries | Microsoft Learn
+# Use DNS Policy for Applying Filters on DNS Queries
 
 You can use this topic to learn how to configure DNS policy in Windows Server® 2016 to create query filters that are based on criteria that you supply.
 

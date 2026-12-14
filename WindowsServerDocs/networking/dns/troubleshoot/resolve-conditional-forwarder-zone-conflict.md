@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Fix a DNS Forwarder Conflict in Windows Server | Microsoft Learn
+description: Resolve DNS conditional forwarder conflicts in Windows Server when the DNS server hosts a zone with the same name. Choose a delegation or replace the zone.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/dns/troubleshoot/resolve-conditional-forwarder-zone-conflict
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 374ac3c0-9db7-ca4a-d7bf-79004c979bb4
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Resolve DNS conditional forwarder conflicts in Windows Server when the DNS server hosts a zone with the same name. Choose a delegation or replace the zone.
 ms.topic: troubleshooting-problem-resolution
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2026-10-22T00:00:00.0000000Z
+ms.date: 2026-10-22T00:00:00Z
 ai-usage: ai-generated
-locale: en-us
 document_id: e8c4fec5-1c5d-f9c7-b268-8e96aa5a0e35
 document_version_independent_id: e8c4fec5-1c5d-f9c7-b268-8e96aa5a0e35
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/dns/troubleshoot/resolve-conditional-forwarder-zone-conflict.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/dns/troubleshoot/resolve-conditional-forwarder-zone-conflict
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/dns/troubleshoot/resolve-conditional-forwarder-zone-conflict.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-platformId: 374ac3c0-9db7-ca4a-d7bf-79004c979bb4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/dns/troubleshoot/resolve-conditional-forwarder-zone-conflict.md
 ---
 
-# Fix a DNS Forwarder Conflict in Windows Server | Microsoft Learn
+# Fix a DNS Forwarder Conflict in Windows Server
 
 A Domain Name System (DNS) conditional forwarder routes queries for a specific namespace to designated DNS servers. Windows Server can't create one when the DNS server already hosts a primary, secondary, or stub zone with the same name, so you must identify the existing zone's role before changing the configuration.
 

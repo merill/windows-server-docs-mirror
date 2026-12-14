@@ -1,48 +1,41 @@
 ---
-layout: Conceptual
 title: Configure certificate templates for ML-DSA in Windows Server | Microsoft Learn
+description: Learn how to configure AD CS certificate templates to use ML-DSA post-quantum cryptography for code signing, TLS, and client authentication.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-cs/configure-ml-dsa-certificate-templates
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: bf88f090-350a-9f84-bf8e-27028b19b0d9
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: Learn how to configure AD CS certificate templates to use ML-DSA post-quantum cryptography for code signing, TLS, and client authentication.
 author: robinharwood
 ms.topic: how-to
 ms.author: roharwoo
 ms.reviewer: Tjha
-ms.date: 2026-05-12T00:00:00.0000000Z
+ms.date: 2026-05-12T00:00:00Z
 ai-usage: ai-generated
-locale: en-us
 document_id: 7cc1dff0-2db4-0963-712c-5bd07536bdb1
 document_version_independent_id: 7cc1dff0-2db4-0963-712c-5bd07536bdb1
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-cs/configure-ml-dsa-certificate-templates.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-cs/configure-ml-dsa-certificate-templates
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-cs/configure-ml-dsa-certificate-templates.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: bf88f090-350a-9f84-bf8e-27028b19b0d9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-cs/configure-ml-dsa-certificate-templates.md
 ---
 
-# Configure certificate templates for ML-DSA in Windows Server | Microsoft Learn
+# Configure certificate templates for ML-DSA in Windows Server
 
 This article describes how to configure Active Directory Certificate Services (AD CS) certificate templates to use Module-Lattice-Based Digital Signature Algorithm (ML-DSA) as the public key algorithm. After configuring certificate templates, users and computers with appropriate permissions can enroll for ML-DSA certificates.
 

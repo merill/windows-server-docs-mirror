@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Drive symmetry considerations for Storage Spaces Direct in Windows Server | Microsoft Learn
+description: This article explains drive symmetry constraints in Storage Spaces Direct. It also provides examples of supported and unsupported configurations.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/storage-spaces/drive-symmetry-considerations
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: f005db39-ba70-5c1b-d854-1fb8569f992a
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage-spaces
 ms.update-cycle: 1095-days
-description: This article explains drive symmetry constraints in Storage Spaces Direct. It also provides examples of supported and unsupported configurations.
 author: robinharwood
 ms.author: roharwoo
 ms.reviewer: robhindman
 ms.topic: concept-article
-ms.date: 2025-02-10T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-02-10T00:00:00Z
 document_id: f6c166df-f27a-c9b7-bbfd-5653609df266
 document_version_independent_id: 4ce20c5b-a068-4467-b7f8-757eacf6776e
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/storage-spaces/drive-symmetry-considerations.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/storage-spaces/drive-symmetry-considerations
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/storage-spaces/drive-symmetry-considerations.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/289b8734-3abd-4162-bc19-e661c3f4c940
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a94795e-9024-410d-b38e-b67941440893
-platformId: f005db39-ba70-5c1b-d854-1fb8569f992a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/storage-spaces/drive-symmetry-considerations.md
 ---
 
-# Drive symmetry considerations for Storage Spaces Direct in Windows Server | Microsoft Learn
+# Drive symmetry considerations for Storage Spaces Direct in Windows Server
 
 Storage Spaces Direct works best when every server has exactly the same drives.
 

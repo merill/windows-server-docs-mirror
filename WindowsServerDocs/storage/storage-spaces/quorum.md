@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Understand cluster and pool quorum on Azure Local and Windows Server clusters | Microsoft Learn
+description: Understanding cluster and pool quorum in Storage Spaces Direct on Azure Local and Windows Server clusters, with specific examples to go over the intricacies.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/storage-spaces/quorum
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: de05d8cd-7e0f-d83a-4ec6-02a666ffdd14
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage-spaces
 ms.update-cycle: 1095-days
-description: Understanding cluster and pool quorum in Storage Spaces Direct on Azure Local and Windows Server clusters, with specific examples to go over the intricacies.
 author: robinharwood
 ms.author: roharwoo
 ms.topic: concept-article
-ms.date: 2024-02-22T00:00:00.0000000Z
+ms.date: 2024-02-22T00:00:00Z
 ms.contributor: alalve
-locale: en-us
 document_id: e592c2ab-2528-8b00-88ff-c5d9f63e3b7d
 document_version_independent_id: e592c2ab-2528-8b00-88ff-c5d9f63e3b7d
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/storage-spaces/quorum.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/storage-spaces/quorum
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/storage-spaces/quorum.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/289b8734-3abd-4162-bc19-e661c3f4c940
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a94795e-9024-410d-b38e-b67941440893
-platformId: de05d8cd-7e0f-d83a-4ec6-02a666ffdd14
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/storage-spaces/quorum.md
 ---
 
-# Understand cluster and pool quorum on Azure Local and Windows Server clusters | Microsoft Learn
+# Understand cluster and pool quorum on Azure Local and Windows Server clusters
 
 [Windows Server Failover Clustering](/en-us/windows-server/failover-clustering/failover-clustering-overview) provides high availability for workloads running on Azure Local and Windows Server clusters. These resources are considered highly available if the nodes that host resources are up; however, the cluster generally requires more than half the nodes to be running, which is known as having *quorum*.
 

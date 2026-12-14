@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Step 2 - Configure WSUS | Microsoft Learn
+description: See how to configure a Windows Server Update Services (WSUS) server and how to configure client computers to receive updates from the WSUS server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-server-update-services/deploy/2-configure-wsus
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 18e266c7-5fb5-3573-3ac5-529d7554499b
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: wsus
 ms.update-cycle: 1095-days
-description: See how to configure a Windows Server Update Services (WSUS) server and how to configure client computers to receive updates from the WSUS server.
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2026-07-28T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-07-28T00:00:00Z
 document_id: 85eb6a21-2659-019a-71ab-66f2e3a7f474
 document_version_independent_id: ee2ab576-3c19-15a5-8c41-29a00275614b
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-server-update-services/deploy/2-configure-wsus.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-server-update-services/deploy/2-configure-wsus
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-server-update-services/deploy/2-configure-wsus.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 18e266c7-5fb5-3573-3ac5-529d7554499b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-server-update-services/deploy/2-configure-wsus.md
 ---
 
-# Step 2 - Configure WSUS | Microsoft Learn
+# Step 2 - Configure WSUS
 
 After you install the Windows Server Update Services (WSUS) server role on your server, you need to properly configure it. You also need to configure your client computers to receive their updates from the WSUS server.
 

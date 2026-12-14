@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Performance Tuning for NFS File Servers | Microsoft Learn
+description: Performance Tuning for NFS File Servers
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/performance-tuning/role/file-server/nfs-file-server
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: c04a294d-a79b-693b-6d25-f0f4a21c40c5
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: administration
 ms.update-cycle: 1095-days
-description: Performance Tuning for NFS File Servers
 ms.topic: best-practice
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2017-10-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2017-10-16T00:00:00Z
 document_id: 6689a6d4-f6c1-d6b5-f3c8-54e77abe83a6
 document_version_independent_id: 7137993c-4daf-3fc0-713d-aa525babf14c
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/performance-tuning/role/file-server/nfs-file-server.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/performance-tuning/role/file-server/nfs-file-server
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/performance-tuning/role/file-server/nfs-file-server.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: c04a294d-a79b-693b-6d25-f0f4a21c40c5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/performance-tuning/role/file-server/nfs-file-server.md
 ---
 
-# Performance Tuning for NFS File Servers | Microsoft Learn
+# Performance Tuning for NFS File Servers
 
 ## Services for NFS model
 

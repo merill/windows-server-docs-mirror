@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Step 3 Plan a Load-Balanced Cluster Deployment | Microsoft Learn
+description: Learn how to plan the load-balancing configuration and cluster deployment.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-access/ras/cluster/plan/step-3-plan-a-load-balanced-cluster-deployment
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 9c258172-3961-a096-a08a-8980fd80743b
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote
 ms.update-cycle: 1095-days
-description: Learn how to plan the load-balancing configuration and cluster deployment.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2020-08-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2020-08-07T00:00:00Z
 document_id: 5fe516d0-e7c7-cbdd-4cb2-201d3dda8748
 document_version_independent_id: 031ee793-e803-2375-27e2-eacc80b2c84a
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-access/ras/cluster/plan/Step-3-Plan-a-Load-Balanced-Cluster-Deployment.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-access/ras/cluster/plan/step-3-plan-a-load-balanced-cluster-deployment
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-access/ras/cluster/plan/Step-3-Plan-a-Load-Balanced-Cluster-Deployment.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f98c9a19-e481-4f15-8047-76b641e6ed57
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f5685781-a4fd-40f1-8126-59abde4643bf
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 9c258172-3961-a096-a08a-8980fd80743b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-access/ras/cluster/plan/Step-3-Plan-a-Load-Balanced-Cluster-Deployment.md
 ---
 
-# Step 3 Plan a Load-Balanced Cluster Deployment | Microsoft Learn
+# Step 3 Plan a Load-Balanced Cluster Deployment
 
 The next step is to plan the load-balancing configuration and cluster deployment.
 
@@ -71,26 +64,28 @@ This section describes the configuration steps for enabling an external load bal
 
 ##### Planning information
 
-1. External VIPs (IPs that the client will use to connect to Remote Access) were decided to be 131.107.0.102, 131.107.0.103
-2. Load balancer on external network self-IPs - 131.107.0.245 (Internet), 131.107.1.245
+The IPv4 addresses in 192.0.2.0/24 and 198.51.100.0/24 and IPv6 addresses in 2001:db8::/32 are reserved for documentation. Replace the example addresses with addresses appropriate for your network before deployment.
+
+1. External VIPs (IPs that the client uses to connect to Remote Access) are 192.0.2.102 and 192.0.2.103.
+2. Self-IPs for the load balancer on the external network: 192.0.2.245 (Internet) and 198.51.100.245.
 
     The perimeter network (also known as demilitarized zone and DMZ) is between the load balancer on the external network and the Remote Access server.
-3. IP addresses for the Remote Access server on the perimeter network - 131.107.1.102, 131.107.1.103
-4. IP addresses for the Remote Access server on the ELB network (i.e. between the Remote Access server and the load balancer on the internal network) - 30.11.1.101, 2006:2005:11:1::101
-5. Load balancer on internal network self-IPs - 30.11.1.245 2006:2005:11:1::245 (ELB), 30.1.1.245 2006:2005:1:1::245 (Corpnet)
-6. Internal VIPs (IP addresses used for client web-probe and for network location server, if installed on the Remote Access servers) were decided to be 30.1.1.10, 2006:2005:1:1::10
+3. IP addresses for the Remote Access server on the perimeter network - 198.51.100.102 and 198.51.100.103.
+4. IP addresses for the Remote Access server on the ELB network (that is, between the Remote Access server and the load balancer on the internal network) - 10.11.1.101 and 2001:db8:11:1::101.
+5. Self-IPs for the load balancer on the internal network: 10.11.1.245 and 2001:db8:11:1::245 (ELB), and 10.1.1.245 and 2001:db8:1:1::245 (Corpnet).
+6. The planned internal VIPs are 10.1.1.10 and 2001:db8:1:1::10. These IP addresses are for the client web-probe and, if you install the network location server on the Remote Access servers, the network location server.
 
 ##### Steps
 
-1. Configure the Remote Access server's external network adapter (that is connected to the perimeter network) with addresses 131.107.0.102, 131.107.0.103. This step is required for the DirectAccess configuration to detect the correct IPsec tunnel endpoints.
-2. Configure the Remote Access server's internal network adapter (that is connected to the ELB network) with the web-probe/network location server IP addresses (30.1.1.10, 2006:2005:1:1::10). This step is required for allowing clients to access the web-probe IP, so the network connectivity assistant correctly indicates the connection status to DirectAccess. This step also allows access to the network location server, if it is configured on the DirectAccess server.
+1. Configure the Remote Access server's external network adapter connected to the perimeter network with the addresses 192.0.2.102 and 192.0.2.103. The DirectAccess configuration requires this step to detect the correct IPsec tunnel endpoints.
+2. Configure the Remote Access server's internal network adapter connected to the ELB network with the web-probe/network location server IP addresses 10.1.1.10 and 2001:db8:1:1::10. Clients need this configuration to access the web-probe IP so the network connectivity assistant correctly indicates the connection status to DirectAccess. The configuration also provides access to the network location server if you configure it on the DirectAccess server.
 
     Note
 
     Make sure that the domain controller is reachable from the Remote Access server with this configuration.
 3. Configure DirectAccess single server on the Remote Access server.
-4. Enable external load balancing in the DirectAccess configuration. Use 131.107.1.102 as the external dedicated IP address (DIP) (131.107.1.103 will be selected automatically), use 30.11.1.101, 2006:2005:11:1::101 as the internal DIPs.
-5. Configure the external virtual IPs (VIP) on the external load balancer with addresses 131.107.0.102 and 131.107.0.103. Also, configure the internal VIPs on the external load balancer with addresses 30.1.1.10 and 2006:2005:1:1::10.
+4. Enable external load balancing in the DirectAccess configuration. Use 198.51.100.102 as the external dedicated IP address (DIP). The address 198.51.100.103 is selected automatically. Use 10.11.1.101 and 2001:db8:11:1::101 as the internal DIPs.
+5. Configure the external virtual IPs (VIP) on the external load balancer with addresses 192.0.2.102 and 192.0.2.103. Also, configure the internal VIPs on the external load balancer with addresses 10.1.1.10 and 2001:db8:1:1::10.
 6. The Remote Access server will now be configured with the planned IP addresses, and the external and internal IP addresses for the cluster will be configured according to the planned IP addresses.
 
 ## 3.2 Plan IP-HTTPS

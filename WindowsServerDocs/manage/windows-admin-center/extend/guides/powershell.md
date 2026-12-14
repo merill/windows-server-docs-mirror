@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: Using PowerShell in your extension | Microsoft Learn
+description: Using PowerShell in your extension Windows Admin Center SDK (Project Honolulu)
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/extend/guides/powershell
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 115586d8-f8ec-83b9-3536-d7ca336ca1d4
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-admin-center
 ms.update-cycle: 365-days
 feedback_product_url: https://aka.ms/wacfeedback
-description: Using PowerShell in your extension Windows Admin Center SDK (Project Honolulu)
 ms.topic: concept-article
 author: davannaw-msft
 ms.author: dawhite
-ms.date: 2019-05-09T00:00:00.0000000Z
-locale: en-us
+ms.date: 2019-05-09T00:00:00Z
 document_id: 1118ce1a-217b-834f-cfa6-b90b5220d784
 document_version_independent_id: b0dd7acf-9830-e9f4-a6c2-4ad9e7daff28
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/manage/windows-admin-center/extend/guides/powershell.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage/windows-admin-center/extend/guides/powershell
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/manage/windows-admin-center/extend/guides/powershell.md
-cmProducts: []
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-platformId: 115586d8-f8ec-83b9-3536-d7ca336ca1d4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/manage/windows-admin-center/extend/guides/powershell.md
 ---
 
-# Using PowerShell in your extension | Microsoft Learn
+# Using PowerShell in your extension
 
 Let's go more in-depth into the Windows Admin Center Extensions SDK - let's talk about adding PowerShell commands to your extension.
 
@@ -116,7 +110,8 @@ Now we will need to subscribe to the observable function we just created. Place 
 
 ```ts
 this.getNodeName().subscribe(
-     response => {console.log(response)
+     response => {
+	console.log(response)
      }
 );
 ```
@@ -162,11 +157,31 @@ this.appContextService.powerShellStream.run(session, script);
 If you have a long running script that you would like to run in the background, a work item can be submitted. The state of the script will be tracked by the Gateway and updates to the status can be sent to a notification.
 
 ```ts
-const workItem: WorkItemSubmitRequest = {typeId: 'Long Running Script',objectName: 'My long running service',powerShellScript: script,
-//in progress notificationsinProgressTitle: 'Executing long running request',startedMessage: 'The long running request has been started',progressMessage: 'Working on long running script – {{ percent }} %',
-//success notificationsuccessTitle: 'Successfully executed a long running script!',successMessage: '{{objectName}} was successful',successLinkText: 'Bing',successLink: 'http://www.bing.com',successLinkType: NotificationLinkType.Absolute,
-//error notificationerrorTitle: 'Failed to execute long running script',errorMessage: 'Error: {{ message }}'
-nodeRequestOptions: {   logAudit: true,   logTelemetry: true}
+const workItem: WorkItemSubmitRequest = {
+	typeId: 'Long Running Script',
+	objectName: 'My long running service',
+	powerShellScript: script,
+
+	//in progress notifications
+	inProgressTitle: 'Executing long running request',
+	startedMessage: 'The long running request has been started',
+	progressMessage: 'Working on long running script – {{ percent }} %',
+
+	//success notification
+	successTitle: 'Successfully executed a long running script!',
+	successMessage: '{{objectName}} was successful',
+	successLinkText: 'Bing',
+	successLink: 'http://www.bing.com',
+	successLinkType: NotificationLinkType.Absolute,
+
+	//error notification
+	errorTitle: 'Failed to execute long running script',
+	errorMessage: 'Error: {{ message }}'
+
+	nodeRequestOptions: {
+	   logAudit: true,
+	   logTelemetry: true
+	}
 };
 
 return this.appContextService.workItem.submit('{!TargetNode}', workItem);
@@ -195,8 +210,18 @@ For progress to be shown, Write-Progress must be included in the script that you
 If you need to run the same script on multiple nodes, then a batch PowerShell session can be used. For example:
 
 ```ts
-const batchSession = this.appContextService.powerShell.createBatchSession(['{!TargetNode1}', '{!TargetNode2}', sessionKey);
-  this.appContextService.powerShell.runBatchSingleCommand(batchSession, command).subscribe((responses: PowerShellBatchResponseItem[]) => {for (const response of responses) {  if (response.error || response.errors) {    //handle error  } else {    const results = response.properties && response.properties.results;    //response.nodeName    //results[0]  }}
+const batchSession = this.appContextService.powerShell.createBatchSession(
+	['{!TargetNode1}', '{!TargetNode2}', sessionKey);
+  this.appContextService.powerShell.runBatchSingleCommand(batchSession, command).subscribe((responses: PowerShellBatchResponseItem[]) => {
+	for (const response of responses) {
+	  if (response.error || response.errors) {
+	    //handle error
+	  } else {
+	    const results = response.properties && response.properties.results;
+	    //response.nodeName
+	    //results[0]
+	  }
+	}
      },
      Error => { /* handle error */ });
 

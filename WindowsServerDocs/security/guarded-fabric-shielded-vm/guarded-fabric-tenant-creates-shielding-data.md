@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Shielded VMs for tenants - Creating shielding data to define a shielded VM | Microsoft Learn
+description: 'Learn more about: Shielded VMs for tenants - Creating shielding data to define a shielded VM'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/security/guarded-fabric-shielded-vm/guarded-fabric-tenant-creates-shielding-data
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: ecba75b4-fe41-acd8-c8e0-339ccb7a5ab4
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: 'Learn more about: Shielded VMs for tenants - Creating shielding data to define a shielded VM'
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2019-09-25T00:00:00.0000000Z
-locale: en-us
+ms.date: 2019-09-25T00:00:00Z
 document_id: a376bb49-abbd-afab-42f8-4a6d53361fda
 document_version_independent_id: 3ce1c2c8-1d50-9c2c-b636-5d57b5892ff2
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/security/guarded-fabric-shielded-vm/guarded-fabric-tenant-creates-shielding-data.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security/guarded-fabric-shielded-vm/guarded-fabric-tenant-creates-shielding-data
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/security/guarded-fabric-shielded-vm/guarded-fabric-tenant-creates-shielding-data.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/c89972e1-0a93-4ce3-b588-9c24d08ca424
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ddab3cd8-636f-4a91-896e-1c23f399a6bd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b2144970-2aee-47fb-9df2-af491ca710ec
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f409bb5d-e203-40c5-9d95-0ee717231beb
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: ecba75b4-fe41-acd8-c8e0-339ccb7a5ab4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/security/guarded-fabric-shielded-vm/guarded-fabric-tenant-creates-shielding-data.md
 ---
 
-# Shielded VMs for tenants - Creating shielding data to define a shielded VM | Microsoft Learn
+# Shielded VMs for tenants - Creating shielding data to define a shielded VM
 
 A shielding data file (also called a provisioning data file or PDK file) is an encrypted file that a tenant or VM owner creates to protect important VM configuration information, such as the administrator password, RDP and other identity-related certificates, domain-join credentials, and so on. This topic provides information about how to create a shielding data file. Before you can create the file, you must either obtain a template disk from your hosting service provider, or create a template disk as described in [Shielded VMs for tenants - Creating a template disk (optional)](guarded-fabric-tenant-creates-template-disk).
 

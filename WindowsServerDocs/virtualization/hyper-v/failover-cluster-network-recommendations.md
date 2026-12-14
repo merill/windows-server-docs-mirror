@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Network recommendations for a Hyper-V cluster | Microsoft Learn
+description: Best-practice guidance for planning, isolating, and optimizing networking for a Windows Server Hyper-V failover cluster, including QoS, NIC Teaming, VMQ, and converged networking.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/failover-cluster-network-recommendations
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 52602e9a-9744-59d4-6e19-eedb8cda5812
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: Best-practice guidance for planning, isolating, and optimizing networking for a Windows Server Hyper-V failover cluster, including QoS, NIC Teaming, VMQ, and converged networking.
 author: robinharwood
 ms.author: roharwoo
 ms.topic: best-practice
-ms.date: 2025-10-27T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-10-27T00:00:00Z
 document_id: 668592fd-29ec-e48c-5f73-487d79ff262a
 document_version_independent_id: 668592fd-29ec-e48c-5f73-487d79ff262a
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/failover-cluster-network-recommendations.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/failover-cluster-network-recommendations
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/failover-cluster-network-recommendations.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 52602e9a-9744-59d4-6e19-eedb8cda5812
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/failover-cluster-network-recommendations.md
 ---
 
-# Network recommendations for a Hyper-V cluster | Microsoft Learn
+# Network recommendations for a Hyper-V cluster
 
 When you deploy a highly available Hyper-V solution, you must consider and plan for several different types of network traffic. Design your network configuration with the following goals in mind:
 

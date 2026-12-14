@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: wbadmin start backup | Microsoft Learn
+description: Reference article for the wbadmin start backup command, which creates a backup using specified parameters.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/wbadmin-start-backup
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 705f7896-2a08-3235-75b5-55cfcb80a787
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the wbadmin start backup command, which creates a backup using specified parameters.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2017-10-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2017-10-16T00:00:00Z
 document_id: f835d168-05e4-b886-b861-1c527bbb6f69
 document_version_independent_id: ae17a68f-7860-6e27-fb08-207fdb0b752f
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/wbadmin-start-backup.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/wbadmin-start-backup
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/wbadmin-start-backup.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-platformId: 705f7896-2a08-3235-75b5-55cfcb80a787
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/wbadmin-start-backup.md
 ---
 
-# wbadmin start backup | Microsoft Learn
+# wbadmin start backup
 
 Creates a backup using specified parameters. If no parameters are specified and you have created a scheduled daily backup, this command creates the backup by using the settings for the scheduled backup. If parameters are specified, it creates a Volume Shadow Copy Service (VSS) copy backup and won't update the history of the files that are being backed up.
 

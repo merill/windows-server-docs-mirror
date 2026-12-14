@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Plan Your WSUS Deployment | Microsoft Learn
+description: Windows Server Update Service (WSUS) - An overview of the deployment planning process with links to the related articles
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-server-update-services/plan/plan-your-wsus-deployment
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 58f45bf7-a6cf-14eb-4aea-6be025c9b328
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: wsus
 ms.update-cycle: 1095-days
-description: Windows Server Update Service (WSUS) - An overview of the deployment planning process with links to the related articles
 ms.topic: concept-article
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2026-07-28T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-07-28T00:00:00Z
 document_id: 94dc8d96-147f-27ea-2ba8-9a346fa63d55
 document_version_independent_id: ac53f9d9-629b-9a95-6fd9-790b9fa9572f
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-server-update-services/plan/plan-your-wsus-deployment.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-server-update-services/plan/plan-your-wsus-deployment
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-server-update-services/plan/plan-your-wsus-deployment.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cbe4ca68-43ac-4375-aba5-5945a6394c20
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ced846cc-6a3c-4c8f-9dfb-3de0e90e2742
-platformId: 58f45bf7-a6cf-14eb-4aea-6be025c9b328
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-server-update-services/plan/plan-your-wsus-deployment.md
 ---
 
-# Plan Your WSUS Deployment | Microsoft Learn
+# Plan Your WSUS Deployment
 
 The first step in the deployment of Windows Server Update Services (WSUS) is to make important decisions, such as deciding the WSUS deployment scenario, choosing a network topology, and understanding the system requirements.
 

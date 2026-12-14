@@ -1,75 +1,39 @@
 ---
-layout: FAQ
 title: DFS Replication - FAQ | Microsoft Learn
+description: Frequently asked questions about Distributed File System Replication (DFSR) in Windows Server
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/dfs-replication/dfsr-faq
-summary: >
-  <div class="nextstepaction">
-
-  <p><a href="https://vsa.services.microsoft.com/v1.0/?partnerId=7d74cf73-5217-4008-833f-87a1a278f2cb&amp;flowId=DMC&amp;initialQuery=31806278" target='_blank'>Try our Virtual Agent</a> - It can help you quickly identify and fix common File replication issues.</p>
-
-  </div>
-
-  <p>This FAQ answers questions about Distributed File System (DFS) Replication (also known as DFSR) for Windows Server.</p>
-
-  <p>For information about DFS Namespaces, see <a href="/previous-versions/windows/it-pro/windows-server-2008-R2-and-2008/ee404780(v=ws.10)">DFS Namespaces: Frequently Asked Questions</a>.</p>
-
-  <p>For information about what's new in DFS Replication, see the following articles:</p>
-
-  <ul>
-
-  <li><p><a href="/previous-versions/windows/it-pro/windows-server-2012-R2-and-2012/jj127250(v=ws.11)">DFS Namespaces and DFS Replication Overview</a> (in Windows Server 2012)</p>
-
-  </li>
-
-  <li><p><a href="/previous-versions/windows/it-pro/windows-server-2008-R2-and-2008/ee307957(v=ws.10)">What's New in Distributed File System</a> article in <a href="/previous-versions/windows/it-pro/windows-server-2008-R2-and-2008/dd391932(v=ws.10)">Changes in Functionality from Windows Server 2008 to Windows Server 2008 R2</a></p>
-
-  </li>
-
-  <li><p><a href="/previous-versions/windows/it-pro/windows-server-2008-R2-and-2008/cc753479(v=ws.10)">Distributed File System</a> article in <a href="/previous-versions/windows/it-pro/windows-server-2008-R2-and-2008/cc753208(v=ws.10)">Changes in Functionality from Windows Server 2003 with SP1 to Windows Server 2008</a></p>
-
-  </li>
-
-  </ul>
-
-  <p>For a list of recent changes to this article, see the <a href="#change-history">Change history</a> section of this article.</p>
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: e391f50c-b8fb-936d-0675-f87482a44338
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: faq
+summary: "<div class=\"nextstepaction\">\n<p><a href=\"https://vsa.services.microsoft.com/v1.0/?partnerId=7d74cf73-5217-4008-833f-87a1a278f2cb&amp;flowId=DMC&amp;initialQuery=31806278\" target='_blank'>Try our Virtual Agent</a> - It can help you quickly identify and fix common File replication issues.</p>\n</div>\n<p>This FAQ answers questions about Distributed File System (DFS) Replication (also known as DFSR) for Windows Server.</p>\n<p>For information about DFS Namespaces, see <a href=\"/previous-versions/windows/it-pro/windows-server-2008-R2-and-2008/ee404780(v=ws.10)\">DFS Namespaces: Frequently Asked Questions</a>.</p>\n<p>For information about what's new in DFS Replication, see the following articles:</p>\n<ul>\n<li><p><a href=\"/previous-versions/windows/it-pro/windows-server-2012-R2-and-2012/jj127250(v=ws.11)\">DFS Namespaces and DFS Replication Overview</a> (in Windows Server 2012)</p>\n</li>\n<li><p><a href=\"/previous-versions/windows/it-pro/windows-server-2008-R2-and-2008/ee307957(v=ws.10)\">What's New in Distributed File System</a> article in <a href=\"/previous-versions/windows/it-pro/windows-server-2008-R2-and-2008/dd391932(v=ws.10)\">Changes in Functionality from Windows Server 2008 to Windows Server 2008 R2</a></p>\n</li>\n<li><p><a href=\"/previous-versions/windows/it-pro/windows-server-2008-R2-and-2008/cc753479(v=ws.10)\">Distributed File System</a> article in <a href=\"/previous-versions/windows/it-pro/windows-server-2008-R2-and-2008/cc753208(v=ws.10)\">Changes in Functionality from Windows Server 2003 with SP1 to Windows Server 2008</a></p>\n</li>\n</ul>\n<p>For a list of recent changes to this article, see the <a href=\"#change-history\">Change history</a> section of this article.</p>"
+schema: FAQ
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: Frequently asked questions about Distributed File System Replication (DFSR) in Windows Server
-ms.date: 2025-02-25T00:00:00.0000000Z
+ms.date: 2025-02-25T00:00:00Z
 author: robinharwood
 ms.author: roharwoo
 ms.topic: faq
-locale: en-us
 document_id: c0f9f958-556f-ab30-f266-97f6b9a2b119
 document_version_independent_id: df47ade8-f5d9-d328-5ff0-440f4ad477fd
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/dfs-replication/dfsr-faq.yml
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: faq
 toc_rel: ../toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/dfs-replication/dfsr-faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/dfs-replication/dfsr-faq.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: e391f50c-b8fb-936d-0675-f87482a44338
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/dfs-replication/dfsr-faq.yml
 ---
 
-# DFS Replication - FAQ | Microsoft Learn
+# DFS Replication - FAQ
 
 This FAQ answers questions about Distributed File System (DFS) Replication (also known as DFSR) for Windows Server.
 

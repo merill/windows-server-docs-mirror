@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Use the Active Directory Administrative Center Windows PowerShell History Viewer in Windows Server | Microsoft Learn
+description: Learn how to use the Windows PowerShell History Viewer in Active Directory Administrative Center to construct Windows PowerShell scripts.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/adac/use-active-directory-administrative-center-powershell-history
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 2a9cb5e2-e5e9-fbae-c704-4121a35c6635
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: Learn how to use the Windows PowerShell History Viewer in Active Directory Administrative Center to construct Windows PowerShell scripts.
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2024-09-05T00:00:00.0000000Z
+ms.date: 2024-09-05T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: d60f9514-323c-855f-4309-fbee497e0722
 document_version_independent_id: d60f9514-323c-855f-4309-fbee497e0722
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/get-started/adac/use-active-directory-administrative-center-powershell-history.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/get-started/adac/use-active-directory-administrative-center-powershell-history
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/get-started/adac/use-active-directory-administrative-center-powershell-history.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-platformId: 2a9cb5e2-e5e9-fbae-c704-4121a35c6635
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/get-started/adac/use-active-directory-administrative-center-powershell-history.md
 ---
 
-# Use the Active Directory Administrative Center Windows PowerShell History Viewer in Windows Server | Microsoft Learn
+# Use the Active Directory Administrative Center Windows PowerShell History Viewer in Windows Server
 
 Active Directory Administrative Center now provides a complete history of all the Windows PowerShell cmdlets it runs and their arguments and values. You can copy the cmdlet history elsewhere for learning, modification, and re-use. You can create task notes to assist with understanding what your Active Directory Administrative Center commands resulted in Windows PowerShell. You can also filter the history to find points of interest.
 

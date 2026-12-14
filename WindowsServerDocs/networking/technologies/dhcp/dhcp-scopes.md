@@ -1,50 +1,41 @@
 ---
-layout: Conceptual
 title: DHCP scopes in Windows Server | Microsoft Learn
+description: Learn about how scopes work in DHCP server and how to design IP address ranges.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/technologies/dhcp/dhcp-scopes
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 489e3637-503d-805c-03d9-5d3ea9fe5c88
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Learn about how scopes work in DHCP server and how to design IP address ranges.
 ms.topic: concept-article
 author: robinharwood
 ms.author: roharwoo
 ms.custom: template-concept, team=cloud_advocates
 ms.contributors: orthomas
-ms.date: 2023-08-11T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-08-11T00:00:00Z
 document_id: a33946c0-2df3-bada-561f-58e93d53a7eb
 document_version_independent_id: a33946c0-2df3-bada-561f-58e93d53a7eb
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/technologies/dhcp/dhcp-scopes.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/technologies/dhcp/dhcp-scopes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/technologies/dhcp/dhcp-scopes.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 489e3637-503d-805c-03d9-5d3ea9fe5c88
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/technologies/dhcp/dhcp-scopes.md
 ---
 
-# DHCP scopes in Windows Server | Microsoft Learn
+# DHCP scopes in Windows Server
 
 A Dynamic Host Configuration Protocol (DHCP) scope is an administrative grouping of IP addresses for computers on a subnet that the DHCP server can lease to clients. When you define one or more scopes on your DHCP server, the server can manage the distribution and assignment of IP addresses to DHCP clients.
 

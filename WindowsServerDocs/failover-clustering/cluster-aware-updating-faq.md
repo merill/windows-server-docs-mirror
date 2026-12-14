@@ -1,11 +1,14 @@
 ---
-layout: FAQ
 title: Cluster-Aware Updating - Frequently Asked Questions | Microsoft Learn
+description: Answers to frequently asked questions about Cluster-Aware Updating in Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/failover-clustering/cluster-aware-updating-faq
-summary: >
-  <p><a href="cluster-aware-updating">Cluster-Aware Updating</a> (CAU) is a feature that coordinates software updates on all servers in a failover cluster in a way that doesn't impact the service availability any more than a planned failover of a cluster node. For some applications with continuous availability features (such as Hyper-V with live migration, or an SMB 3.x file server with SMB Transparent Failover), CAU can coordinate automated cluster updating with no impact on service availability.</p>
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: dc5cce56-cafc-d94b-e5b8-cf2992da2849
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: faq
+summary: <p><a href="cluster-aware-updating">Cluster-Aware Updating</a> (CAU) is a feature that coordinates software updates on all servers in a failover cluster in a way that doesn't impact the service availability any more than a planned failover of a cluster node. For some applications with continuous availability features (such as Hyper-V with live migration, or an SMB 3.x file server with SMB Transparent Failover), CAU can coordinate automated cluster updating with no impact on service availability.</p>
+schema: FAQ
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -14,34 +17,23 @@ ms.update-cycle: 1095-days
 ms.topic: faq
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2021-10-21T00:00:00.0000000Z
-description: Answers to frequently asked questions about Cluster-Aware Updating in Windows Server.
-locale: en-us
+ms.date: 2021-10-21T00:00:00Z
 document_id: f3ded90e-5809-5eda-18d4-404475835a25
 document_version_independent_id: f8fe4f91-a6ee-f233-4a99-e1333a47c817
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/failover-clustering/cluster-aware-updating-faq.yml
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: faq
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: failover-clustering/cluster-aware-updating-faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/failover-clustering/cluster-aware-updating-faq.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: dc5cce56-cafc-d94b-e5b8-cf2992da2849
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/failover-clustering/cluster-aware-updating-faq.yml
 ---
 
-# Cluster-Aware Updating - Frequently Asked Questions | Microsoft Learn
+# Cluster-Aware Updating - Frequently Asked Questions
 
 [Cluster-Aware Updating](cluster-aware-updating) (CAU) is a feature that coordinates software updates on all servers in a failover cluster in a way that doesn't impact the service availability any more than a planned failover of a cluster node. For some applications with continuous availability features (such as Hyper-V with live migration, or an SMB 3.x file server with SMB Transparent Failover), CAU can coordinate automated cluster updating with no impact on service availability.
 

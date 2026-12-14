@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Use Group Policy to Configure Domain Member Client Computers | Microsoft Learn
+description: Learn how to use Group Policy to configure domain member client computers.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/branchcache/deploy/use-group-policy-to-configure-domain-member-client-computers
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: c21e4e05-32da-d0fe-1790-3a1aef9ca019
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Learn how to use Group Policy to configure domain member client computers.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2018-06-02T00:00:00.0000000Z
-locale: en-us
+ms.date: 2018-06-02T00:00:00Z
 document_id: fde97ddd-c1b8-a5bb-be13-6e5c4ce1c2df
 document_version_independent_id: fda700ee-1cda-28b8-3bf8-36fe825a8aad
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/branchcache/deploy/Use-Group-Policy-to-Configure-Domain-Member-Client-Computers.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/branchcache/deploy/use-group-policy-to-configure-domain-member-client-computers
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/branchcache/deploy/Use-Group-Policy-to-Configure-Domain-Member-Client-Computers.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: c21e4e05-32da-d0fe-1790-3a1aef9ca019
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/branchcache/deploy/Use-Group-Policy-to-Configure-Domain-Member-Client-Computers.md
 ---
 
-# Use Group Policy to Configure Domain Member Client Computers | Microsoft Learn
+# Use Group Policy to Configure Domain Member Client Computers
 
 In this section, you create a Group Policy Object for all of the computers in your organization, configure domain member client computers with distributed cache mode or hosted cache mode, and configure Windows Firewall with Advanced Security to allow BranchCache traffic.
 

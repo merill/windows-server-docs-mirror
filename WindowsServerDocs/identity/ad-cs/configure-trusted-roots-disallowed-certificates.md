@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Configure trusted roots and disallowed certificates in Windows | Microsoft Learn
+description: Guidance on how to configure individual software updates for automatic daily Root Certificate Updates, including certificate trust lists (CTLs)
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-cs/configure-trusted-roots-disallowed-certificates
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 94f6d17e-5d38-145e-7954-5d62059deb4c
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: Guidance on how to configure individual software updates for automatic daily Root Certificate Updates, including certificate trust lists (CTLs)
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-05-15T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-05-15T00:00:00Z
 document_id: 20715ac2-82ce-1e10-5f30-03ef4e12cb87
 document_version_independent_id: 20715ac2-82ce-1e10-5f30-03ef4e12cb87
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-cs/configure-trusted-roots-disallowed-certificates.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-cs/configure-trusted-roots-disallowed-certificates
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-cs/configure-trusted-roots-disallowed-certificates.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 94f6d17e-5d38-145e-7954-5d62059deb4c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-cs/configure-trusted-roots-disallowed-certificates.md
 ---
 
-# Configure trusted roots and disallowed certificates in Windows | Microsoft Learn
+# Configure trusted roots and disallowed certificates in Windows
 
 Redirect the Microsoft Automatic Update URL to a file or web server hosting Certificate Trust Lists (CTLs), untrusted CTLs, or a subset of the trusted CTL files in a disconnected environment.
 

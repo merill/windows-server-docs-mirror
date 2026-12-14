@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Activate the Remote Desktop Services license server | Microsoft Learn
+description: Install and activate the RD license server
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/rds-activate-license-server
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: e4e76171-e236-b586-6979-9d6c1754a251
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote-desktop-services
 ms.update-cycle: 1095-days
-description: Install and activate the RD license server
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-02-14T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-02-14T00:00:00Z
 document_id: 2499f6d6-b28d-d46b-ea9d-3c9dd54fee7c
 document_version_independent_id: cd210491-0f3a-1b60-c739-f74bd58daae4
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-desktop-services/rds-activate-license-server.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-desktop-services/rds-activate-license-server
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-desktop-services/rds-activate-license-server.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ddab3cd8-636f-4a91-896e-1c23f399a6bd
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f409bb5d-e203-40c5-9d95-0ee717231beb
-platformId: e4e76171-e236-b586-6979-9d6c1754a251
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-desktop-services/rds-activate-license-server.md
 ---
 
-# Activate the Remote Desktop Services license server | Microsoft Learn
+# Activate the Remote Desktop Services license server
 
 The Remote Desktop Services license server issues client access licenses (CALs) to users and devices when they access the RD Session Host. You can activate the license server by using the Remote Desktop Licensing Manager.
 

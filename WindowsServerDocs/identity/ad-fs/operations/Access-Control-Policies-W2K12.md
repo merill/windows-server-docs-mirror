@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Access Control Policies in AD FS in Windows Server 2012 R2 | Microsoft Learn
+description: 'Learn more about: Access Control Policies in Windows Server 2012 R2 and Windows Server 2012 AD FS'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/operations/access-control-policies-w2k12
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 88135a25-6c50-2451-2311-f4bcbde7ae72
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,38 +14,26 @@ ms.subservice: ad-fs
 ms.update-cycle: 1095-days
 ms.author: justinha
 author: Justinha
-description: 'Learn more about: Access Control Policies in Windows Server 2012 R2 and Windows Server 2012 AD FS'
-ms.date: 2024-02-13T00:00:00.0000000Z
+ms.date: 2024-02-13T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: fd2b36f1-21ff-3e18-6ed3-0a9e1ac3192e
 document_version_independent_id: 6ace3db6-8f8d-d080-82d1-d5c75acd79ad
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-fs/operations/Access-Control-Policies-W2K12.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-fs/operations/access-control-policies-w2k12
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-fs/operations/Access-Control-Policies-W2K12.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-platformId: 88135a25-6c50-2451-2311-f4bcbde7ae72
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-fs/operations/Access-Control-Policies-W2K12.md
 ---
 
-# Access Control Policies in AD FS in Windows Server 2012 R2 | Microsoft Learn
+# Access Control Policies in AD FS in Windows Server 2012 R2
 
 The policies described in this article make use of two kinds of claims
 

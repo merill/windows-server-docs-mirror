@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Use GPUs with Discrete Device Assignment in clustered VMs on Windows Server and Azure Local | Microsoft Learn
+description: Learn how to use GPUs with clustered virtual machines (VMs) to provide GPU acceleration to workloads in the clustered VMs on Windows Server and Azure Local.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/deploy/use-gpu-with-clustered-vm
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 9ec3a4ca-f635-d44a-0ecc-5daa247d6e53
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: Learn how to use GPUs with clustered virtual machines (VMs) to provide GPU acceleration to workloads in the clustered VMs on Windows Server and Azure Local.
 author: robinharwood
 ms.author: roharwoo
 ms.topic: how-to
-ms.date: 2026-01-30T00:00:00.0000000Z
+ms.date: 2026-01-30T00:00:00Z
 zone_pivot_groups: windows-os
-locale: en-us
 document_id: c0aedbe1-32e8-bd5e-377a-d19fc5e7c963
 document_version_independent_id: c0aedbe1-32e8-bd5e-377a-d19fc5e7c963
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/deploy/use-gpu-with-clustered-vm.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/deploy/use-gpu-with-clustered-vm
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/deploy/use-gpu-with-clustered-vm.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/289b8734-3abd-4162-bc19-e661c3f4c940
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a94795e-9024-410d-b38e-b67941440893
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 9ec3a4ca-f635-d44a-0ecc-5daa247d6e53
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/deploy/use-gpu-with-clustered-vm.md
 ---
 
-# Use GPUs with Discrete Device Assignment in clustered VMs on Windows Server and Azure Local | Microsoft Learn
+# Use GPUs with Discrete Device Assignment in clustered VMs on Windows Server and Azure Local
 
 You can include graphics processing units (GPUs) in your clusters to provide GPU acceleration to workloads running in clustered VMs. GPU acceleration can be provided via Discrete Device Assignment (DDA), which allows you to dedicate one or more physical GPUs to a VM, or through GPU Partitioning. Clustered VMs can take advantage of GPU acceleration, and clustering capabilities such as high availability via failover.
 

@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Intelligent Terminal Windows Server Endpoint | Microsoft Learn
+description: Connect Intelligent Terminal Preview on a supported Windows client to an OpenAI-compatible endpoint that your organization manages and hosts on Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/ai/configure-intelligent-terminal-local-language-model
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 9f9472a2-7e12-14cf-445e-5ddbc14e7e04
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.update-cycle: 1095-days
-description: Connect Intelligent Terminal Preview on a supported Windows client to an OpenAI-compatible endpoint that your organization manages and hosts on Windows Server.
 ms.topic: install-set-up-deploy
 ms.service: windows-server
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2026-09-25T00:00:00.0000000Z
+ms.date: 2026-09-25T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: c2332856-8ab6-df40-1225-63f7b7e7cfea
 document_version_independent_id: c2332856-8ab6-df40-1225-63f7b7e7cfea
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/ai/configure-intelligent-terminal-local-language-model.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: ai/configure-intelligent-terminal-local-language-model
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/ai/configure-intelligent-terminal-local-language-model.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/341fdab2-4964-4759-8241-f5820b012a47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cc1f92bb-c0d6-4d40-99ce-dabea3161a84
-platformId: 9f9472a2-7e12-14cf-445e-5ddbc14e7e04
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/ai/configure-intelligent-terminal-local-language-model.md
 ---
 
-# Intelligent Terminal Windows Server Endpoint | Microsoft Learn
+# Intelligent Terminal Windows Server Endpoint
 
 Intelligent Terminal Preview is an experimental terminal application based on Windows Terminal that provides an agent pane for command assistance. A distributed configuration lets you use a model that your organization manages and hosts on Windows Server while running Intelligent Terminal Preview and its agent on a supported Windows client. The client sends requests to the OpenAI-compatible inference endpoint over the network, so the model doesn't run on the client device.
 

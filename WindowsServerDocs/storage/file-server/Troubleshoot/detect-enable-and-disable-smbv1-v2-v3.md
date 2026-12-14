@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Detect, enable, and disable SMBv1, SMBv2, and SMBv3 in Windows | Microsoft Learn
+description: Manage SMBv1, SMBv2, and SMBv3 in Windows. Learn how to detect protocol status, enable or disable SMB, audit SMBv1 use, and apply Group Policy.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/file-server/troubleshoot/detect-enable-and-disable-smbv1-v2-v3
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 939b1b8c-abaa-6175-bf7f-2e5cc33d00db
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: Manage SMBv1, SMBv2, and SMBv3 in Windows. Learn how to detect protocol status, enable or disable SMB, audit SMBv1 use, and apply Group Policy.
 author: robinharwood
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.author: roharwoo
-ms.date: 2026-11-18T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-11-18T00:00:00Z
 document_id: 8a91db45-ca3c-7a2e-3f32-2f5b57837b03
 document_version_independent_id: b83cbaab-c0df-d6e7-a67f-f4c99a46e30a
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/file-server/Troubleshoot/detect-enable-and-disable-smbv1-v2-v3.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/file-server/troubleshoot/detect-enable-and-disable-smbv1-v2-v3
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/file-server/Troubleshoot/detect-enable-and-disable-smbv1-v2-v3.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 939b1b8c-abaa-6175-bf7f-2e5cc33d00db
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/file-server/Troubleshoot/detect-enable-and-disable-smbv1-v2-v3.md
 ---
 
-# Detect, enable, and disable SMBv1, SMBv2, and SMBv3 in Windows | Microsoft Learn
+# Detect, enable, and disable SMBv1, SMBv2, and SMBv3 in Windows
 
 Server Message Block (SMB) is the network file-sharing protocol that Windows uses to access shared files and printers. Managing available SMB versions helps you maintain compatibility while reducing exposure to insecure protocols.
 

@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Enable optimized moves of redirected folders | Microsoft Learn
+description: How to perform an optimized move of redirected folders to a new file share.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/folder-redirection/enable-optimized-moving
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 072c6287-28da-d943-b970-5d2bbd76c58f
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: How to perform an optimized move of redirected folders to a new file share.
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2018-09-10T00:00:00.0000000Z
-locale: en-us
+ms.date: 2018-09-10T00:00:00Z
 document_id: 2fd068cc-5339-0f58-55ab-76f194a3359d
 document_version_independent_id: 33418121-abbf-2ab9-7ebc-6a272e1bc76f
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/folder-redirection/enable-optimized-moving.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/folder-redirection/enable-optimized-moving
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/folder-redirection/enable-optimized-moving.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 072c6287-28da-d943-b970-5d2bbd76c58f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/folder-redirection/enable-optimized-moving.md
 ---
 
-# Enable optimized moves of redirected folders | Microsoft Learn
+# Enable optimized moves of redirected folders
 
 This topic describes how to perform an optimized move of redirected folders (Folder Redirection) to a new file share. If you enable this policy setting, when an administrator moves the file share hosting redirected folders and updates the target path of the redirected folders in Group Policy, the cached content is simply renamed in the local Offline Files cache without any delays or potential data loss for the user.
 

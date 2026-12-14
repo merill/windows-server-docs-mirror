@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Compound Authentication and Active Directory Domain Services claims in Active Directory Federation Services | Microsoft Learn
+description: The following document discusses compound authentication and AD DS claims in AD FS.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/operations/ad-fs-compound-authentication-and-ad-ds-claims
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: e16e8c51-6b45-5348-ac78-88989e7c4038
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,37 +14,27 @@ ms.subservice: ad-fs
 ms.update-cycle: 1095-days
 ms.author: justinha
 author: Justinha
-description: The following document discusses compound authentication and AD DS claims in AD FS.
-ms.date: 2024-02-13T00:00:00.0000000Z
+ms.date: 2024-02-13T00:00:00Z
 ms.topic: how-to
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 917e1a64-2192-30d7-ee22-b2f2fb8ac9be
 document_version_independent_id: 70f14489-a3b1-b6c5-6c70-0857a52696f5
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-fs/operations/AD-FS-Compound-Authentication-and-AD-DS-claims.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-fs/operations/ad-fs-compound-authentication-and-ad-ds-claims
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-fs/operations/AD-FS-Compound-Authentication-and-AD-DS-claims.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: e16e8c51-6b45-5348-ac78-88989e7c4038
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-fs/operations/AD-FS-Compound-Authentication-and-AD-DS-claims.md
 ---
 
-# Compound Authentication and Active Directory Domain Services claims in Active Directory Federation Services | Microsoft Learn
+# Compound Authentication and Active Directory Domain Services claims in Active Directory Federation Services
 
 Windows Server 2012 enhances Kerberos authentication by introducing compound authentication. Compound authentication enables a Kerberos Ticket-Granting Service (TGS) request to include two identities:
 

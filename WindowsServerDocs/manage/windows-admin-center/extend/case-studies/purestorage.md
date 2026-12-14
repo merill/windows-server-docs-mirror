@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Windows Admin Center SDK Case Study - Pure Storage | Microsoft Learn
+description: Windows Admin Center SDK Case Study - Pure Storage
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/extend/case-studies/purestorage
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: df47f6a5-7ec7-36f3-799e-ddd18afe572a
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-admin-center
 ms.update-cycle: 365-days
 feedback_product_url: https://aka.ms/wacfeedback
-description: Windows Admin Center SDK Case Study - Pure Storage
 ms.topic: partner-tools
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2019-01-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2019-01-07T00:00:00Z
 document_id: f2632b4d-c35c-c291-0293-57072a4e7d15
 document_version_independent_id: 079a211c-0bb5-4185-d0ec-9cc867b9a0d5
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/manage/windows-admin-center/extend/case-studies/purestorage.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage/windows-admin-center/extend/case-studies/purestorage
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/manage/windows-admin-center/extend/case-studies/purestorage.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: df47f6a5-7ec7-36f3-799e-ddd18afe572a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/manage/windows-admin-center/extend/case-studies/purestorage.md
 ---
 
-# Windows Admin Center SDK Case Study - Pure Storage | Microsoft Learn
+# Windows Admin Center SDK Case Study - Pure Storage
 
 ## Providing End-to-End Array Management for Windows Admin Center
 

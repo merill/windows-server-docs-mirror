@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Finding Additional Resources for Logical Structure Design | Microsoft Learn
+description: 'Learn more about: Finding Additional Resources for Logical Structure Design'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/finding-additional-resources-for-logical-structure-design
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 7d34e582-a79a-d1ad-7847-98f34fc144f7
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: 'Learn more about: Finding Additional Resources for Logical Structure Design'
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-05-12T00:00:00.0000000Z
+ms.date: 2025-05-12T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 74cc3b72-06f5-0688-0f26-d9f0e0bed4aa
 document_version_independent_id: 2ad4bb69-0ddc-beb9-9c4f-376aa54b6c53
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/plan/Finding-Additional-Resources-for-Logical-Structure-Design.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/plan/finding-additional-resources-for-logical-structure-design
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/plan/Finding-Additional-Resources-for-Logical-Structure-Design.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-platformId: 7d34e582-a79a-d1ad-7847-98f34fc144f7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/plan/Finding-Additional-Resources-for-Logical-Structure-Design.md
 ---
 
-# Finding Additional Resources for Logical Structure Design | Microsoft Learn
+# Finding Additional Resources for Logical Structure Design
 
 You can find Additional Resources for Logical Structure Design in the following documentation about Active Directory Domain Services (AD DS):
 

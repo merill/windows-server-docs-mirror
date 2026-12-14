@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: wbadmin delete catalog | Microsoft Learn
+description: Reference article for the wbadmin delete catalog command, which deletes the backup catalog that is stored on the local computer.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/wbadmin-delete-catalog
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: d0d7e43c-c483-efbe-fcc5-c32a43024d20
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the wbadmin delete catalog command, which deletes the backup catalog that is stored on the local computer.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2017-10-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2017-10-16T00:00:00Z
 document_id: 3ae88966-8ea3-898b-1282-504a6fc672fc
 document_version_independent_id: fced70fb-ad37-8621-8911-524dd6faee3d
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/wbadmin-delete-catalog.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/wbadmin-delete-catalog
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/wbadmin-delete-catalog.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-platformId: d0d7e43c-c483-efbe-fcc5-c32a43024d20
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/wbadmin-delete-catalog.md
 ---
 
-# wbadmin delete catalog | Microsoft Learn
+# wbadmin delete catalog
 
 Deletes the backup catalog that is stored on the local computer. Use this command when the backup catalog has been corrupted and you can't restore it using the [wbadmin restore catalog](wbadmin-restore-catalog) command.
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage Risk with Additional Multi-Factor Authentication for Sensitive Applications | Microsoft Learn
+description: 'Learn more about: Manage Risk with Additional Multi-Factor Authentication for Sensitive Applications'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/operations/manage-risk-with-additional-multi-factor-authentication-for-sensitive-applications
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: a5d098d4-b190-1257-a37d-a26a4b9c00cb
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,34 +14,26 @@ ms.subservice: ad-fs
 ms.update-cycle: 1095-days
 ms.author: justinha
 author: Justinha
-description: 'Learn more about: Manage Risk with Additional Multi-Factor Authentication for Sensitive Applications'
-ms.date: 2024-02-13T00:00:00.0000000Z
+ms.date: 2024-02-13T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: df8c9a6c-3784-3cff-aefa-dc474e2213a2
 document_version_independent_id: e314e1e0-eedc-b4ee-2896-c45e7b60c8ae
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-fs/operations/Manage-Risk-with-Additional-Multi-Factor-Authentication-for-Sensitive-Applications.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-fs/operations/manage-risk-with-additional-multi-factor-authentication-for-sensitive-applications
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-fs/operations/Manage-Risk-with-Additional-Multi-Factor-Authentication-for-Sensitive-Applications.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6c57776-ab71-4356-880c-c5ff411d7fe1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e2d3fbf8-36df-4730-9ac5-e1c53887f039
-platformId: a5d098d4-b190-1257-a37d-a26a4b9c00cb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-fs/operations/Manage-Risk-with-Additional-Multi-Factor-Authentication-for-Sensitive-Applications.md
 ---
 
-# Manage Risk with Additional Multi-Factor Authentication for Sensitive Applications | Microsoft Learn
+# Manage Risk with Additional Multi-Factor Authentication for Sensitive Applications
 
 - [Set up the lab environment for AD FS in Windows Server 2012 R2](../deployment/set-up-the-lab-environment-for-ad-fs-in-windows-server-2012-r2)
 - [Walkthrough Guide: Manage Risk with Additional Multi-Factor Authentication for Sensitive Applications](walkthrough-guide--manage-risk-with-additional-multi-factor-authentication-for-sensitive-applications)

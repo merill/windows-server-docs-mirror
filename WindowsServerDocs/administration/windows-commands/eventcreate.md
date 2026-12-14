@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: eventcreate | Microsoft Learn
+description: Reference article for the eventcreate command, which enables an administrator to create a custom event in a specified event log.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/eventcreate
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 44870e8e-5a56-1f53-be20-c21c0aaa4808
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the eventcreate command, which enables an administrator to create a custom event in a specified event log.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2017-10-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2017-10-16T00:00:00Z
 document_id: b6ca4c13-d0f1-560d-9b23-13001949b78f
 document_version_independent_id: edc21998-3980-2518-8725-21b0dd54a345
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/eventcreate.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/eventcreate
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/eventcreate.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 44870e8e-5a56-1f53-be20-c21c0aaa4808
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/eventcreate.md
 ---
 
-# eventcreate | Microsoft Learn
+# eventcreate
 
 Enables an administrator to create a custom event in a specified event log.
 

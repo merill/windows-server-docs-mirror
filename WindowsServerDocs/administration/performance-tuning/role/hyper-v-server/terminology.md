@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Hyper-V terminology | Microsoft Learn
+description: Hyper-v terminology useful in Hyper-V performance tuning
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/performance-tuning/role/hyper-v-server/terminology
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 553bd95e-e605-5a8b-a6af-0dd21fe0b011
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: administration
 ms.update-cycle: 1095-days
-description: Hyper-v terminology useful in Hyper-V performance tuning
 ms.topic: glossary
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2017-10-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2017-10-16T00:00:00Z
 document_id: e443d56d-c9f3-f75a-c79a-5886ff0a38c4
 document_version_independent_id: 1071f1f3-4f8c-0237-8af1-560ba5eabf21
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/performance-tuning/role/hyper-v-server/terminology.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/performance-tuning/role/hyper-v-server/terminology
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/performance-tuning/role/hyper-v-server/terminology.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: 553bd95e-e605-5a8b-a6af-0dd21fe0b011
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/performance-tuning/role/hyper-v-server/terminology.md
 ---
 
-# Hyper-V terminology | Microsoft Learn
+# Hyper-V terminology
 
 This section summarizes key terminology specific to virtual machine technology that is used throughout this performance tuning topic:
 

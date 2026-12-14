@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: STEP 6 Test DirectAccess Client Connectivity from Behind a NAT Device | Microsoft Learn
+description: Learn how to test DirectAccess Teredo connectivity and IP-HTTPS connectivity from behind a NAT device.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-access/directaccess/tlg-cluster-nlb/step-6-test-directaccess-client-connectivity-from-behind-a-nat-device
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 5d3f6e1f-bbf0-4f20-b8d3-24bc4ecad612
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote
 ms.update-cycle: 1095-days
-description: Learn how to test DirectAccess Teredo connectivity and IP-HTTPS connectivity from behind a NAT device.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2020-08-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2020-08-07T00:00:00Z
 document_id: 0b88a5fe-7a71-67df-bd59-e0c32f436ca7
 document_version_independent_id: 64b8690a-8ed9-3445-74dc-9ba78214a347
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-access/directaccess/tlg-cluster-nlb/STEP-6-Test-DirectAccess-Client-Connectivity-from-Behind-a-NAT-Device.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-access/directaccess/tlg-cluster-nlb/step-6-test-directaccess-client-connectivity-from-behind-a-nat-device
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-access/directaccess/tlg-cluster-nlb/STEP-6-Test-DirectAccess-Client-Connectivity-from-Behind-a-NAT-Device.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 5d3f6e1f-bbf0-4f20-b8d3-24bc4ecad612
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-access/directaccess/tlg-cluster-nlb/STEP-6-Test-DirectAccess-Client-Connectivity-from-Behind-a-NAT-Device.md
 ---
 
-# STEP 6 Test DirectAccess Client Connectivity from Behind a NAT Device | Microsoft Learn
+# STEP 6 Test DirectAccess Client Connectivity from Behind a NAT Device
 
 When a DirectAccess client is connected to the Internet from behind a NAT device or a web proxy server, the DirectAccess client uses either Teredo or IP-HTTPS to connect to the Remote Access server.
 

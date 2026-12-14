@@ -1,46 +1,41 @@
 ---
-layout: Conceptual
 title: What is ML-DSA support in AD CS? - Windows Server | Microsoft Learn
+description: Learn about ML-DSA support in Active Directory Certificate Services (AD CS), including supported parameter sets, scenarios, and configuration guidance.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-cs/ml-dsa-overview
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 5e96eeb6-75c3-f4fd-6b1b-447ab36e627c
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: Learn about ML-DSA support in Active Directory Certificate Services (AD CS), including supported parameter sets, scenarios, and configuration guidance.
 author: robinharwood
 ms.author: roharwoo
 ms.reviewer: Tjha
 ms.topic: overview
-ms.date: 2026-05-12T00:00:00.0000000Z
+ms.date: 2026-05-12T00:00:00Z
 ai-usage: ai-generated
-locale: en-us
 document_id: 8cbe5cd3-e164-55c7-7a01-a623430c5bfb
 document_version_independent_id: 8cbe5cd3-e164-55c7-7a01-a623430c5bfb
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-cs/ml-dsa-overview.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-cs/ml-dsa-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-cs/ml-dsa-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 5e96eeb6-75c3-f4fd-6b1b-447ab36e627c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-cs/ml-dsa-overview.md
 ---
 
-# What is ML-DSA support in AD CS? - Windows Server | Microsoft Learn
+# What is ML-DSA support in AD CS? - Windows Server
 
 Active Directory Certificate Services (AD CS) supports Module-Lattice-Based Digital Signature Algorithm (ML-DSA), a National Institute of Standards and Technology (NIST)-standardized post-quantum digital signature algorithm designed to resist quantum computing attacks. ML-DSA is a signature-only algorithm and doesn't support encryption or key exchange. You can configure certification authorities (CAs), certificate templates, and Online Responders (OCSP) to use ML-DSA for signing operations.
 

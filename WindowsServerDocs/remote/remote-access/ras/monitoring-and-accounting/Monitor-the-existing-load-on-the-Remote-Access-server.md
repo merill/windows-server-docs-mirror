@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Monitor the existing load on the Remote Access server | Microsoft Learn
+description: Learn how to use the monitoring dashboard to view the load statistics for the server, or you can use Performance Monitor counters to track the statistics.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-access/ras/monitoring-and-accounting/monitor-the-existing-load-on-the-remote-access-server
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: ffe759bd-e511-a61d-205f-805ef98b8495
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote
 ms.update-cycle: 1095-days
-description: Learn how to use the monitoring dashboard to view the load statistics for the server, or you can use Performance Monitor counters to track the statistics.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2020-08-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2020-08-07T00:00:00Z
 document_id: 3f851265-252b-3c8f-80cf-f2393d5903ec
 document_version_independent_id: a555658c-fb02-42d7-39e3-ebd4aa49991c
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-access/ras/monitoring-and-accounting/Monitor-the-existing-load-on-the-Remote-Access-server.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-access/ras/monitoring-and-accounting/monitor-the-existing-load-on-the-remote-access-server
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-access/ras/monitoring-and-accounting/Monitor-the-existing-load-on-the-Remote-Access-server.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: ffe759bd-e511-a61d-205f-805ef98b8495
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-access/ras/monitoring-and-accounting/Monitor-the-existing-load-on-the-Remote-Access-server.md
 ---
 
-# Monitor the existing load on the Remote Access server | Microsoft Learn
+# Monitor the existing load on the Remote Access server
 
 **Note:** Windows Server 2012 combines DirectAccess and Routing and Remote Access Service (RRAS) into a single Remote Access role.
 

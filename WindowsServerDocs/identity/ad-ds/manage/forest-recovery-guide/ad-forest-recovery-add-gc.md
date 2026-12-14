@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: AD Forest Recovery - Adding the GC | Microsoft Learn
+description: 'Learn more about: AD Forest Recovery - Adding the GC'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-add-gc
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 6d58e700-80f7-0a5b-cd2f-19bf8798f885
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: 'Learn more about: AD Forest Recovery - Adding the GC'
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-05-12T00:00:00.0000000Z
+ms.date: 2025-05-12T00:00:00Z
 ms.topic: how-to
 ms.custom: 5a291f65-794e-4fc3-996e-094c5845a383, inhenkel
-locale: en-us
 document_id: abc0c1b3-6cb2-91a7-6e62-88c754b493bd
 document_version_independent_id: abc0c1b3-6cb2-91a7-6e62-88c754b493bd
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-add-gc.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-add-gc
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-add-gc.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 6d58e700-80f7-0a5b-cd2f-19bf8798f885
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-add-gc.md
 ---
 
-# AD Forest Recovery - Adding the GC | Microsoft Learn
+# AD Forest Recovery - Adding the GC
 
 Use the following procedure to add the global catalog to a DC.
 
@@ -73,7 +66,7 @@ The following are ways to speed up the process of adding the global catalog to t
     ```
 
     ```cli
-    repadmin /options DSA -Disable_NTDSCONN_XLATE
+    repadmin /options DSA -Disable_NTDSCONN_XLATE
     ```
 
     The format for the *SourceDomainControllerCNAME* is:

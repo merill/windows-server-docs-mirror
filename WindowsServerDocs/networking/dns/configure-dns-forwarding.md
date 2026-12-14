@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Set Up DNS Forwarding in Windows Server | Microsoft Learn
+description: 'DNS forwarding in Windows Server: Configure and validate server-level and conditional forwarders with DNS Manager or PowerShell.'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/dns/configure-dns-forwarding
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 180bcbd4-e1b6-c184-d2b4-ac7ee342286c
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: 'DNS forwarding in Windows Server: Configure and validate server-level and conditional forwarders with DNS Manager or PowerShell.'
 author: robinharwood
 ms.author: roharwoo
 ms.topic: how-to
-ms.date: 2026-10-22T00:00:00.0000000Z
+ms.date: 2026-10-22T00:00:00Z
 ai-usage: ai-generated
-locale: en-us
 document_id: 77412d61-811a-e198-04ed-c457bce847cc
 document_version_independent_id: 77412d61-811a-e198-04ed-c457bce847cc
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/dns/configure-dns-forwarding.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/dns/configure-dns-forwarding
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/dns/configure-dns-forwarding.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-platformId: 180bcbd4-e1b6-c184-d2b4-ac7ee342286c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/dns/configure-dns-forwarding.md
 ---
 
-# Set Up DNS Forwarding in Windows Server | Microsoft Learn
+# Set Up DNS Forwarding in Windows Server
 
 DNS forwarding sends queries that a DNS server can't resolve locally to other DNS servers. Server-level forwarders handle general unresolved queries, while conditional forwarders handle queries for specific DNS namespaces. Choosing the appropriate forwarding path helps ensure that queries reach the intended DNS servers and follow your required fallback policy.
 

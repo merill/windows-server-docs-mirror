@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Configure Network Device Enrollment Service to use a domain user account for Active Directory Certificate Services | Microsoft Learn
+description: Learn how to configure a service account for the Network Device Enrollment Service (NDES) as a role service with certificates based on Simple Certificate Enrollment Protocol (SCEP)
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-cs/create-domain-user-account-ndes-service-account
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: e95636cc-47a2-89a0-ad55-734ca8d0e33b
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: Learn how to configure a service account for the Network Device Enrollment Service (NDES) as a role service with certificates based on Simple Certificate Enrollment Protocol (SCEP)
 author: robinharwood
 ms.author: roharwoo
 ms.topic: how-to
-ms.date: 2023-04-03T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-04-03T00:00:00Z
 document_id: 6ea9a684-ba48-86db-2df4-1a5cf765d0ce
 document_version_independent_id: 6ea9a684-ba48-86db-2df4-1a5cf765d0ce
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-cs/create-domain-user-account-ndes-service-account.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-cs/create-domain-user-account-ndes-service-account
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-cs/create-domain-user-account-ndes-service-account.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-platformId: e95636cc-47a2-89a0-ad55-734ca8d0e33b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-cs/create-domain-user-account-ndes-service-account.md
 ---
 
-# Configure Network Device Enrollment Service to use a domain user account for Active Directory Certificate Services | Microsoft Learn
+# Configure Network Device Enrollment Service to use a domain user account for Active Directory Certificate Services
 
 It's recommended that you configure NDES to specify a user account, which requires extra steps. If you select the built-in application pool identity, no other configuration is required.
 

@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Step 2 Plan the Multisite Infrastructure | Microsoft Learn
+description: Learn how to complete the multisite infrastructure planning; including, Active Directory, security groups, and Group Policy Objects.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-access/ras/multisite/plan/step-2-plan-the-multisite-infrastructure
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 65367132-e2d0-b7e7-e133-65ec627593ef
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote
 ms.update-cycle: 1095-days
-description: Learn how to complete the multisite infrastructure planning; including, Active Directory, security groups, and Group Policy Objects.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2020-08-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2020-08-07T00:00:00Z
 document_id: 6b842e76-e7fe-7c51-fb97-a9938ff4bae0
 document_version_independent_id: 5fdbc21e-ff3c-1ae4-1846-c59aadaa60b5
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-access/ras/multisite/plan/Step-2-Plan-the-Multisite-Infrastructure.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-access/ras/multisite/plan/step-2-plan-the-multisite-infrastructure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-access/ras/multisite/plan/Step-2-Plan-the-Multisite-Infrastructure.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 65367132-e2d0-b7e7-e133-65ec627593ef
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-access/ras/multisite/plan/Step-2-Plan-the-Multisite-Infrastructure.md
 ---
 
-# Step 2 Plan the Multisite Infrastructure | Microsoft Learn
+# Step 2 Plan the Multisite Infrastructure
 
 The next step in deploying Remote Access in a multisite topology is to complete the multisite infrastructure planning; including, Active Directory, security groups, and Group Policy Objects.
 

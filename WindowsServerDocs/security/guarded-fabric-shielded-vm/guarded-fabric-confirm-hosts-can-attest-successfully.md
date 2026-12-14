@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Confirm guarded hosts can attest | Microsoft Learn
+description: 'Learn more about: Confirm guarded hosts can attest'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/security/guarded-fabric-shielded-vm/guarded-fabric-confirm-hosts-can-attest-successfully
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: e51ec398-5969-d422-c8f2-42081bf5521d
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: 'Learn more about: Confirm guarded hosts can attest'
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2019-09-25T00:00:00.0000000Z
-locale: en-us
+ms.date: 2019-09-25T00:00:00Z
 document_id: f3c04358-57c4-6bbe-f961-b81a9090c981
 document_version_independent_id: a4ee92fb-a77e-221d-4eab-6bb59d89c510
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/security/guarded-fabric-shielded-vm/guarded-fabric-confirm-hosts-can-attest-successfully.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security/guarded-fabric-shielded-vm/guarded-fabric-confirm-hosts-can-attest-successfully
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/security/guarded-fabric-shielded-vm/guarded-fabric-confirm-hosts-can-attest-successfully.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/c89972e1-0a93-4ce3-b588-9c24d08ca424
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b2144970-2aee-47fb-9df2-af491ca710ec
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: e51ec398-5969-d422-c8f2-42081bf5521d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/security/guarded-fabric-shielded-vm/guarded-fabric-confirm-hosts-can-attest-successfully.md
 ---
 
-# Confirm guarded hosts can attest | Microsoft Learn
+# Confirm guarded hosts can attest
 
 A fabric administrator needs to confirm that Hyper-V hosts can run as guarded hosts. Complete the following steps on at least one guarded host:
 

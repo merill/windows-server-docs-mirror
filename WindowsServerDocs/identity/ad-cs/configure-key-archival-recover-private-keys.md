@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Configure AD CS key archival and key recovery - Windows Server | Microsoft Learn
+description: Configure AD CS key archival for recoverable encryption keys and use a separated recovery process on Windows Server 2025.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-cs/configure-key-archival-recover-private-keys
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 4bcb3350-5c99-bbbf-8943-2a2c9e609743
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: Configure AD CS key archival for recoverable encryption keys and use a separated recovery process on Windows Server 2025.
 author: Orin-Thomas
 ms.author: orthomas
 ms.topic: how-to
-ms.date: 2026-08-17T00:00:00.0000000Z
+ms.date: 2026-08-17T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: a5ef4b81-ce47-faca-0a23-3226957bc076
 document_version_independent_id: a5ef4b81-ce47-faca-0a23-3226957bc076
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-cs/configure-key-archival-recover-private-keys.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-cs/configure-key-archival-recover-private-keys
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-cs/configure-key-archival-recover-private-keys.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a23d1459-ff4f-4288-9c98-4f3aadd3dfc9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d5608e6c-9521-4a4c-8ca0-7a000d2f4bfd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 4bcb3350-5c99-bbbf-8943-2a2c9e609743
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-cs/configure-key-archival-recover-private-keys.md
 ---
 
-# Configure AD CS key archival and key recovery - Windows Server | Microsoft Learn
+# Configure AD CS key archival and key recovery - Windows Server
 
 Key archival is an escrow capability in Active Directory Certificate Services (AD CS) that stores a protected copy of a private encryption key on the certification authority (CA) so you can recover it later. Use key archival when loss of a private encryption key would make protected organizational data unrecoverable. By default, only encryption keys are eligible for archival.
 

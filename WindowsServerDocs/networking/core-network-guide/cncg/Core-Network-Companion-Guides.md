@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Core Network Companion Guides | Microsoft Learn
+description: This topic provides an overview of the companion guides to the Windows Server 2016 Core Network Guide
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/core-network-guide/cncg/core-network-companion-guides
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: aa30132a-ebf5-0c47-d8d3-e2e56fb525a5
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: This topic provides an overview of the companion guides to the Windows Server 2016 Core Network Guide
 ms.topic: concept-article
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2020-08-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2020-08-07T00:00:00Z
 document_id: d126c82a-c001-c947-d7c3-a9fa72bb2484
 document_version_independent_id: edbb8ef1-a580-a769-f767-44acecde237c
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/core-network-guide/cncg/Core-Network-Companion-Guides.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/core-network-guide/cncg/core-network-companion-guides
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/core-network-guide/cncg/Core-Network-Companion-Guides.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-platformId: aa30132a-ebf5-0c47-d8d3-e2e56fb525a5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/core-network-guide/cncg/Core-Network-Companion-Guides.md
 ---
 
-# Core Network Companion Guides | Microsoft Learn
+# Core Network Companion Guides
 
 While the Windows Server 2016 [Core Network Guide](../core-network-guide) provides instructions on how to deploy a new Active Directory® forest with a new root domain and the supporting networking infrastructure, Companion Guides provide you with the ability to add features to your network.
 

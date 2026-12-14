@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: winsat mfmedia | Microsoft Learn
+description: Reference for winsat mfmedia, which measures the performance of video decoding (playback) using the Media Foundation framework.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/winsat-mfmedia
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 9cf5232c-b5b1-c677-e790-d460f6c1b15b
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference for winsat mfmedia, which measures the performance of video decoding (playback) using the Media Foundation framework.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2017-10-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2017-10-16T00:00:00Z
 document_id: 96cd2c7b-fbc1-3b73-2b4a-a670cac90957
 document_version_independent_id: d8b02a89-a475-4bec-60cb-2703464792bc
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/winsat-mfmedia.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/winsat-mfmedia
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/winsat-mfmedia.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 9cf5232c-b5b1-c677-e790-d460f6c1b15b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/winsat-mfmedia.md
 ---
 
-# winsat mfmedia | Microsoft Learn
+# winsat mfmedia
 
 Measures the performance of video decoding (playback) using the Media Foundation framework.
 

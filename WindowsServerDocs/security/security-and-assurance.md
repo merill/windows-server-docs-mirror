@@ -1,43 +1,36 @@
 ---
-layout: Landing
 title: Windows Server Security documentation | Microsoft Learn
+description: An overview of Security in Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/security/security-and-assurance
-summary: Windows Server Security provides layers of protection built into the operating system to safeguard against security breaches, help block malicious attacks, and enhance the security of your virtual machines, applications, and data.
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 16e480a2-f2b0-e918-fbff-7b142b54acbb
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: landing
+summary: Windows Server Security provides layers of protection built into the operating system to safeguard against security breaches, help block malicious attacks, and enhance the security of your virtual machines, applications, and data.
+schema: Landing
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: An overview of Security in Windows Server.
 ms.topic: landing-page
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2020-05-19T00:00:00.0000000Z
-locale: en-us
+ms.date: 2020-05-19T00:00:00Z
 document_id: a1523ea7-4e49-5bba-a3b2-707da10c33d2
 document_version_independent_id: c7b99d6c-118c-c4f8-ba51-10415cfa1f72
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/security/security-and-assurance.yml
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: landing
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security/security-and-assurance
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/security/security-and-assurance.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-platformId: 16e480a2-f2b0-e918-fbff-7b142b54acbb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/security/security-and-assurance.yml
 ---
 
 # Windows Server Security documentation

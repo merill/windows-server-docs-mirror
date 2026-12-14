@@ -1,50 +1,41 @@
 ---
-layout: Conceptual
 title: Network HUD Overview for Windows Server 2025 | Microsoft Learn
+description: Network HUD detects networking issues in physical Windows Server 2025 Datacenter clusters. Learn about requirements, health faults, and detection scenarios.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/network-hud-overview
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 1aaf063e-8e59-45cb-8b54-e987886de026
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Network HUD detects networking issues in physical Windows Server 2025 Datacenter clusters. Learn about requirements, health faults, and detection scenarios.
 author: robinharwood
 ms.author: roharwoo
 ms.reviewer: baselkablawi
-ms.date: 2026-11-17T00:00:00.0000000Z
+ms.date: 2026-11-17T00:00:00Z
 ms.topic: concept-article
 ai-usage: ai-assisted
-locale: en-us
 document_id: 6ec93b68-9ef9-67d0-c8cb-1da79ca1271e
 document_version_independent_id: 6ec93b68-9ef9-67d0-c8cb-1da79ca1271e
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/network-hud-overview.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/network-hud-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/network-hud-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a23d1459-ff4f-4288-9c98-4f3aadd3dfc9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d5608e6c-9521-4a4c-8ca0-7a000d2f4bfd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
-platformId: 1aaf063e-8e59-45cb-8b54-e987886de026
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/network-hud-overview.md
 ---
 
-# Network HUD Overview for Windows Server 2025 | Microsoft Learn
+# Network HUD Overview for Windows Server 2025
 
 Network HUD is a host networking diagnostics tool for physical Windows Server 2025 Datacenter failover clusters. It uses Network ATC intent data and signals from cluster nodes, network adapters, and physical switches to detect configuration and operational conditions and report them as cluster health faults.
 

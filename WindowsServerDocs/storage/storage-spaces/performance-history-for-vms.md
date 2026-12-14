@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Performance history for virtual machines | Microsoft Learn
+description: 'Learn more about: Performance history for virtual machines'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/storage-spaces/performance-history-for-vms
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: a9bc82e6-5447-d427-2c1a-fc560bab5066
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage-spaces
 ms.update-cycle: 1095-days
-description: 'Learn more about: Performance history for virtual machines'
 ms.author: roharwoo
 ms.topic: concept-article
 author: robinharwood
-ms.date: 2018-09-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2018-09-07T00:00:00Z
 document_id: a116df5a-5fea-c7b5-71af-bdd86ed710a0
 document_version_independent_id: 04f1caa6-d2d7-e06c-7bb2-05e687b306a3
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/storage-spaces/performance-history-for-vms.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/storage-spaces/performance-history-for-vms
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/storage-spaces/performance-history-for-vms.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: a9bc82e6-5447-d427-2c1a-fc560bab5066
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/storage-spaces/performance-history-for-vms.md
 ---
 
-# Performance history for virtual machines | Microsoft Learn
+# Performance history for virtual machines
 
 This sub-topic of [Performance history for Storage Spaces Direct](performance-history) describes in detail the performance history collected for virtual machines (VM). Performance history is available for every running, clustered VM.
 

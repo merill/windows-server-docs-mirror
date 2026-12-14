@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Credential Guard protected machine accounts in Windows Server 2025 | Microsoft Learn
+description: Learn how to enhance machine accounts security in Windows Server 2025 through Credential Guard machine protected identity isolation group policy settings.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/delegated-managed-service-accounts/credential-guard-protected-machine-accounts
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: ac78be4e-f3ff-f4dc-ac47-5633cc421cdd
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: Learn how to enhance machine accounts security in Windows Server 2025 through Credential Guard machine protected identity isolation group policy settings.
 ms.topic: concept-article
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-04-11T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-04-11T00:00:00Z
 document_id: 1db0a3ac-35c1-0765-eb7a-99c5862e8b2a
 document_version_independent_id: 1db0a3ac-35c1-0765-eb7a-99c5862e8b2a
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/manage/delegated-managed-service-accounts/credential-guard-protected-machine-accounts.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/manage/delegated-managed-service-accounts/credential-guard-protected-machine-accounts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/manage/delegated-managed-service-accounts/credential-guard-protected-machine-accounts.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a23d1459-ff4f-4288-9c98-4f3aadd3dfc9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d5608e6c-9521-4a4c-8ca0-7a000d2f4bfd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: ac78be4e-f3ff-f4dc-ac47-5633cc421cdd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/manage/delegated-managed-service-accounts/credential-guard-protected-machine-accounts.md
 ---
 
-# Credential Guard protected machine accounts in Windows Server 2025 | Microsoft Learn
+# Credential Guard protected machine accounts in Windows Server 2025
 
 Important
 

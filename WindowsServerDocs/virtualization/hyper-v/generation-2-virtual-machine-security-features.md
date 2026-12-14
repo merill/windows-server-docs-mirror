@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Hyper-V Generation 2 Virtual Machine Security Features | Microsoft Learn
+description: Discover Hyper-V generation 2 VM security features to protect data and prevent tampering. Learn about secure booting, encryption, and shielding options.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/generation-2-virtual-machine-security-features
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: cd08500b-a678-9f3e-05bf-d1f05c023a3d
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: Discover Hyper-V generation 2 VM security features to protect data and prevent tampering. Learn about secure booting, encryption, and shielding options.
 ms.topic: concept-article
 ai-usage: ai-assisted
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-07-01T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-07-01T00:00:00Z
 document_id: 7ba5ed2e-664b-6f89-699e-cb05900b9b8f
 document_version_independent_id: 7ba5ed2e-664b-6f89-699e-cb05900b9b8f
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/generation-2-virtual-machine-security-features.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/generation-2-virtual-machine-security-features
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/generation-2-virtual-machine-security-features.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: cd08500b-a678-9f3e-05bf-d1f05c023a3d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/generation-2-virtual-machine-security-features.md
 ---
 
-# Hyper-V Generation 2 Virtual Machine Security Features | Microsoft Learn
+# Hyper-V Generation 2 Virtual Machine Security Features
 
 Hyper-V generation 2 virtual machines (VMs) provide robust security features designed to safeguard sensitive data and prevent unauthorized access or tampering. This article explores the security settings available in Hyper-V Manager for generation 2 VMs and shows you how to configure them. Learn how these features can help protect your VMs from threats and ensure compliance with security best practices.
 

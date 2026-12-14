@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: goto | Microsoft Learn
+description: Reference article for the goto command, which directs cmd.exe to a labeled line in a batch program.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/goto
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: ed9e14b4-c0e2-8dd4-9d1b-c0ae191e96ac
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the goto command, which directs cmd.exe to a labeled line in a batch program.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2017-10-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2017-10-16T00:00:00Z
 document_id: dd43ce44-5d30-7425-336b-58a7fc731c3f
 document_version_independent_id: 68adad7a-0a26-2fad-d7c1-d9df45311ebd
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/goto.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/goto
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/goto.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86a4b315-a9f1-4577-b985-6fb0e0e67420
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/96ac410d-d052-4707-8007-df31dd0fe041
-platformId: ed9e14b4-c0e2-8dd4-9d1b-c0ae191e96ac
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/goto.md
 ---
 
-# goto | Microsoft Learn
+# goto
 
 Directs cmd.exe to a labeled line in a batch program. Within a batch program, this command directs command processing to a line that is identified by a label. When the label is found, processing continues starting with the commands that begin on the next line.
 

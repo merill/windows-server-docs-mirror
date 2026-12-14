@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Block VPN clients that use revoked certificates on Windows Server | Microsoft Learn
+description: This article shows you how to configure RRAS server to block VPN clients that use a revoked IKEv2 certificate for authentication after installing any Windows update.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-access/how-to-always-on-vpn-block-clients-revoked-certificates
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: bba511cd-8ed3-8d22-47cd-40b93d9c8287
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote
 ms.update-cycle: 1095-days
-description: This article shows you how to configure RRAS server to block VPN clients that use a revoked IKEv2 certificate for authentication after installing any Windows update.
 ms.topic: how-to
-ms.date: 2023-05-04T00:00:00.0000000Z
+ms.date: 2023-05-04T00:00:00Z
 ms.author: roharwoo
 author: robinharwood
-locale: en-us
 document_id: 1eba4d35-3a8c-dbb1-9696-a569e89c97ad
 document_version_independent_id: 1eba4d35-3a8c-dbb1-9696-a569e89c97ad
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-access/how-to-always-on-vpn-block-clients-revoked-certificates.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-access/how-to-always-on-vpn-block-clients-revoked-certificates
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-access/how-to-always-on-vpn-block-clients-revoked-certificates.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c783a8fb-cf36-41ad-90c6-0692a0540484
-platformId: bba511cd-8ed3-8d22-47cd-40b93d9c8287
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-access/how-to-always-on-vpn-block-clients-revoked-certificates.md
 ---
 
-# Block VPN clients that use revoked certificates on Windows Server | Microsoft Learn
+# Block VPN clients that use revoked certificates on Windows Server
 
 This article shows you how to configure RRAS server to block VPN clients that use a revoked IKEv2 certificate for authentication after installing any Windows update.
 

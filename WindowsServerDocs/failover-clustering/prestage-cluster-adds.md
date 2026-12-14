@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Prestage cluster computer objects in Active Directory Domain Services | Microsoft Learn
+description: Learn how to prestage cluster computer objects in AD DS, grant permissions, and manage cluster roles for secure and efficient failover clustering.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/failover-clustering/prestage-cluster-adds
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: e9ba90ee-6263-101a-e06c-02f84fe9f5a5
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: failover-clustering
 ms.update-cycle: 1095-days
-description: Learn how to prestage cluster computer objects in AD DS, grant permissions, and manage cluster roles for secure and efficient failover clustering.
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-07-29T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-07-29T00:00:00Z
 document_id: d25fe999-a323-b4d1-4490-fca0e26e4125
 document_version_independent_id: e8727cc3-6555-b43d-ac48-16a53f7fb736
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/failover-clustering/prestage-cluster-adds.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: failover-clustering/prestage-cluster-adds
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/failover-clustering/prestage-cluster-adds.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-platformId: e9ba90ee-6263-101a-e06c-02f84fe9f5a5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/failover-clustering/prestage-cluster-adds.md
 ---
 
-# Prestage cluster computer objects in Active Directory Domain Services | Microsoft Learn
+# Prestage cluster computer objects in Active Directory Domain Services
 
 This topic shows how to prestage cluster computer objects in Active Directory Domain Services (AD DS). You can use this procedure to enable a user or group to create a failover cluster when they do not have permissions to create computer objects in AD DS.
 

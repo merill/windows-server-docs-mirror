@@ -1,50 +1,41 @@
 ---
-layout: Conceptual
 title: Install Network HUD on Windows Server clusters | Microsoft Learn
+description: Install Network HUD on Azure Arc-enabled Windows Server 2025 Datacenter cluster nodes, verify initialization, and view active health faults.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/install-network-hud
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 5f442511-d6b0-044f-7e8e-33a2a6b1f925
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Install Network HUD on Azure Arc-enabled Windows Server 2025 Datacenter cluster nodes, verify initialization, and view active health faults.
 author: robinharwood
 ms.author: roharwoo
 ms.reviewer: baselkablawi
-ms.date: 2026-11-17T00:00:00.0000000Z
+ms.date: 2026-11-17T00:00:00Z
 ms.topic: install-set-up-deploy
 ai-usage: ai-assisted
-locale: en-us
 document_id: 87372270-53da-8100-c8d5-7eed3092876a
 document_version_independent_id: 87372270-53da-8100-c8d5-7eed3092876a
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/install-network-hud.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/install-network-hud
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/install-network-hud.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a23d1459-ff4f-4288-9c98-4f3aadd3dfc9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d5608e6c-9521-4a4c-8ca0-7a000d2f4bfd
-platformId: 5f442511-d6b0-044f-7e8e-33a2a6b1f925
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/install-network-hud.md
 ---
 
-# Install Network HUD on Windows Server clusters | Microsoft Learn
+# Install Network HUD on Windows Server clusters
 
 Network HUD is a host networking diagnostics tool that identifies configuration and operational conditions in physical Windows Server clusters. It helps cluster administrators investigate network reliability issues by correlating host and physical network information that they otherwise need to gather separately.
 

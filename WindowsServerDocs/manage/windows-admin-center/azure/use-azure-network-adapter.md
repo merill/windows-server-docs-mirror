@@ -1,52 +1,43 @@
 ---
-layout: Conceptual
 title: Connect server to Azure Virtual Network - Azure Network Adapter | Microsoft Learn
+description: This article provides requirements and steps on how to use Azure Network Adapter to connect a server to an Azure Virtual Network.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/azure/use-azure-network-adapter
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: b80e2359-d576-88f8-9201-fb08403ead26
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-admin-center
 ms.update-cycle: 365-days
 feedback_product_url: https://aka.ms/wacfeedback
-description: This article provides requirements and steps on how to use Azure Network Adapter to connect a server to an Azure Virtual Network.
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2020-07-14T00:00:00.0000000Z
+ms.date: 2020-07-14T00:00:00Z
 ms.contributors: thmaure-08202021
 ms.custom:
 - team=cloud_advocates
 - sfi-image-nochange
-locale: en-us
 document_id: 2f200af5-2b04-a0f4-51c2-863028acc0be
 document_version_independent_id: e54ed97b-c453-fbbe-cc03-b306a88065f6
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/manage/windows-admin-center/azure/use-azure-network-adapter.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage/windows-admin-center/azure/use-azure-network-adapter
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/manage/windows-admin-center/azure/use-azure-network-adapter.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/20ed8455-bc18-4537-87a4-83784e7b2a39
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9a7f703b-30bb-4d62-9eb4-97213f571849
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: b80e2359-d576-88f8-9201-fb08403ead26
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/manage/windows-admin-center/azure/use-azure-network-adapter.md
 ---
 
-# Connect server to Azure Virtual Network - Azure Network Adapter | Microsoft Learn
+# Connect server to Azure Virtual Network - Azure Network Adapter
 
 A lot of workloads running on-premises and in multi-cloud environments require connections to virtual machines (VMs) running in Microsoft Azure. To connect a server to an Azure Virtual Network, you have several options, including Site-to-Site VPN, Azure Express Route, and Point-to-Site VPN.
 

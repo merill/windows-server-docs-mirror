@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Step 1 Plan the Remote Access Infrastructure | Microsoft Learn
+description: Learn about the steps for planning an infrastructure that you can use to set up a single Remote Access server for remote management of DirectAccess clients.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-access/ras/manage-remote-clients/plan/step-1-plan-the-remote-access-infrastructure
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 55c4b24e-6fff-b320-b10f-f1ee01d62321
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote
 ms.update-cycle: 1095-days
-description: Learn about the steps for planning an infrastructure that you can use to set up a single Remote Access server for remote management of DirectAccess clients.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2020-08-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2020-08-07T00:00:00Z
 document_id: 00074597-a173-c153-8cb8-ed75fd5c3e44
 document_version_independent_id: 0a538277-0d6a-3286-db16-3155b9a2110c
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-access/ras/manage-remote-clients/plan/Step-1-Plan-the-Remote-Access-Infrastructure.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-access/ras/manage-remote-clients/plan/step-1-plan-the-remote-access-infrastructure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-access/ras/manage-remote-clients/plan/Step-1-Plan-the-Remote-Access-Infrastructure.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 55c4b24e-6fff-b320-b10f-f1ee01d62321
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-access/ras/manage-remote-clients/plan/Step-1-Plan-the-Remote-Access-Infrastructure.md
 ---
 
-# Step 1 Plan the Remote Access Infrastructure | Microsoft Learn
+# Step 1 Plan the Remote Access Infrastructure
 
 Note
 

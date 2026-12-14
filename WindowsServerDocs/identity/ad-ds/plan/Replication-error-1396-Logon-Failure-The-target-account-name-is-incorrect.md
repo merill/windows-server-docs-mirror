@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Replication error 1396 Logon Failure The target account name is incorrect | Microsoft Learn
+description: 'Learn more about: Replication error 1396 Logon Failure The target account name is incorrect'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/replication-error-1396-logon-failure-the-target-account-name-is-incorrect
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 6bb6621f-91a6-4d14-eb9b-6e677cf99ba2
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: 'Learn more about: Replication error 1396 Logon Failure The target account name is incorrect'
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-05-12T00:00:00.0000000Z
+ms.date: 2025-05-12T00:00:00Z
 ms.topic: troubleshooting-error-codes
-locale: en-us
 document_id: 887ebccc-6588-efa7-622a-a9077ddf00f1
 document_version_independent_id: 8f89c5e5-a774-beac-39c0-f36f93806527
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/plan/Replication-error-1396-Logon-Failure-The-target-account-name-is-incorrect.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/plan/replication-error-1396-logon-failure-the-target-account-name-is-incorrect
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/plan/Replication-error-1396-Logon-Failure-The-target-account-name-is-incorrect.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 6bb6621f-91a6-4d14-eb9b-6e677cf99ba2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/plan/Replication-error-1396-Logon-Failure-The-target-account-name-is-incorrect.md
 ---
 
-# Replication error 1396 Logon Failure The target account name is incorrect | Microsoft Learn
+# Replication error 1396 Logon Failure The target account name is incorrect
 
 ```
 <developerConceptualDocument xmlns="https://ddue.schemas.microsoft.com/authoring/2003/5" xmlns:xlink="https://www.w3.org/1999/xlink" xmlns:xsi="https://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://ddue.schemas.microsoft.com/authoring/2003/5 http://clixdevr3.blob.core.windows.net/ddueschema/developer.xsd">

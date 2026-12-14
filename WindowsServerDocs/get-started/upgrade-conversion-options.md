@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Convert Windows Server editions and license types | Microsoft Learn
+description: Learn how to convert Windows Server evaluation versions to retail, upgrade Standard to Datacenter edition, and switch between retail, volume-licensed, and OEM licenses using DISM and slmgr commands.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/get-started/upgrade-conversion-options
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 1c8ccf9d-1576-0c47-f3d0-597e0baba677
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: getting-started
 ms.update-cycle: 365-days
-description: Learn how to convert Windows Server evaluation versions to retail, upgrade Standard to Datacenter edition, and switch between retail, volume-licensed, and OEM licenses using DISM and slmgr commands.
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2026-03-23T00:00:00.0000000Z
+ms.date: 2026-03-23T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: b1b19ef8-a273-c1c8-18ff-7d29664bb9d2
 document_version_independent_id: 8cf37a43-cff4-78de-0d66-2f482c022dc7
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/get-started/upgrade-conversion-options.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: get-started/upgrade-conversion-options
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/get-started/upgrade-conversion-options.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 1c8ccf9d-1576-0c47-f3d0-597e0baba677
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/get-started/upgrade-conversion-options.md
 ---
 
-# Convert Windows Server editions and license types | Microsoft Learn
+# Convert Windows Server editions and license types
 
 After you install Windows Server, you can convert between editions (for example, evaluation to retail, or Standard to Datacenter) and switch between licensing types (retail, volume-licensed, and OEM). This article provides step-by-step procedures for each conversion scenario.
 

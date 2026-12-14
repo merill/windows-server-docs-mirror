@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Assign a mount point folder path to a drive in Windows and Windows Server | Microsoft Learn
+description: Mount point folder path lets you use a drive as a folder. Follow these steps to set up or remove a mounted drive in Windows.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/disk-management/assign-a-mount-point-folder-path-to-a-drive
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 6b2f3ee0-c445-62c8-e30e-8e2887851e37
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: Mount point folder path lets you use a drive as a folder. Follow these steps to set up or remove a mounted drive in Windows.
-ms.date: 2025-06-10T00:00:00.0000000Z
+ms.date: 2025-06-10T00:00:00Z
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-locale: en-us
 document_id: d6ac6c7b-22cb-1094-ceca-8be11bfc9558
 document_version_independent_id: 6f7aa81a-8cc7-2a5b-0e89-059c8fbb14a5
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/disk-management/assign-a-mount-point-folder-path-to-a-drive.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/disk-management/assign-a-mount-point-folder-path-to-a-drive
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/disk-management/assign-a-mount-point-folder-path-to-a-drive.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 6b2f3ee0-c445-62c8-e30e-8e2887851e37
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/disk-management/assign-a-mount-point-folder-path-to-a-drive.md
 ---
 
-# Assign a mount point folder path to a drive in Windows and Windows Server | Microsoft Learn
+# Assign a mount point folder path to a drive in Windows and Windows Server
 
 Mount point folder paths let you use a drive as if it were a regular folder, making storage management more flexible. This article shows you how to assign a mount point folder path to a drive in Windows and Windows Server, using either Disk Management, the command line, or PowerShell. Also learn how to remove a mount point and review important considerations before you start.
 

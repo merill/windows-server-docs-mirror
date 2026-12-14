@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Fault domain awareness | Microsoft Learn
+description: 'Learn more about: Fault domain awareness'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/failover-clustering/fault-domains
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 175a7cf2-51ed-dc3f-0b1d-3e9bed1fbeb5
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: failover-clustering
 ms.update-cycle: 1095-days
-description: 'Learn more about: Fault domain awareness'
 author: robinharwood
 ms.author: roharwoo
 ms.topic: how-to
-ms.date: 2023-02-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-02-16T00:00:00Z
 document_id: a03180ce-ce5e-a242-534e-a6d2a71fddc3
 document_version_independent_id: 009bf11f-5419-1da4-36eb-89f16bf82ca2
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/failover-clustering/fault-domains.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: failover-clustering/fault-domains
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/failover-clustering/fault-domains.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 175a7cf2-51ed-dc3f-0b1d-3e9bed1fbeb5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/failover-clustering/fault-domains.md
 ---
 
-# Fault domain awareness | Microsoft Learn
+# Fault domain awareness
 
 Failover Clustering enables multiple servers to work together to provide high availability – or put another way, to provide node fault tolerance. But today's businesses demand ever-greater availability from their infrastructure. To achieve cloud-like uptime, even highly unlikely occurrences such as chassis failures, rack outages, or natural disasters must be protected against. That's why Failover Clustering in Windows Server 2016 introduced chassis, rack, and site fault tolerance as well.
 

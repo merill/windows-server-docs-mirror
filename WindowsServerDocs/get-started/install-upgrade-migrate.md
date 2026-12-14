@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Plan Your Windows Server Upgrade Path | Microsoft Learn
+description: Explore Windows Server upgrade options including in-place upgrade, clean install, migration, and cluster rolling upgrade. Find supported upgrade paths.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/get-started/install-upgrade-migrate
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: bf9d6d21-d286-a1ff-ea61-bb2c036593eb
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: getting-started
 ms.update-cycle: 365-days
-description: Explore Windows Server upgrade options including in-place upgrade, clean install, migration, and cluster rolling upgrade. Find supported upgrade paths.
 ms.topic: concept-article
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2026-04-14T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-04-14T00:00:00Z
 document_id: 505fe07b-6fdd-4887-3c8b-15405c5d8308
 document_version_independent_id: 25645df2-0ffb-4cc3-a8d2-5466edd309fb
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/get-started/install-upgrade-migrate.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: get-started/install-upgrade-migrate
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/get-started/install-upgrade-migrate.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: bf9d6d21-d286-a1ff-ea61-bb2c036593eb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/get-started/install-upgrade-migrate.md
 ---
 
-# Plan Your Windows Server Upgrade Path | Microsoft Learn
+# Plan Your Windows Server Upgrade Path
 
 Windows Server supports several methods for moving to a newer version, including in-place upgrade, clean install, migration, cluster rolling upgrade, and edition conversion. Each method has different trade-offs for downtime, complexity, and hardware requirements. Upgrading keeps your servers secure, supported, and able to use the latest features and performance improvements.
 

@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Hybrid Intelligence on Windows Server | Microsoft Learn
+description: Learn how Hybrid Intelligence on Windows Server supports distributed, embedded, and on-device inference, and compare the infrastructure and operational considerations.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/ai/local-ai-inference
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: b2603631-2f7c-6ede-d7eb-8738d3bad1a6
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.update-cycle: 1095-days
-description: Learn how Hybrid Intelligence on Windows Server supports distributed, embedded, and on-device inference, and compare the infrastructure and operational considerations.
 author: robinharwood
 ms.author: roharwoo
 ms.topic: concept-article
 ms.service: windows-server
-ms.date: 2026-11-16T00:00:00.0000000Z
+ms.date: 2026-11-16T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 8a251709-892b-a308-f7d6-6ee0edd4a0be
 document_version_independent_id: 8a251709-892b-a308-f7d6-6ee0edd4a0be
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/ai/local-ai-inference.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: ai/local-ai-inference
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/ai/local-ai-inference.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: b2603631-2f7c-6ede-d7eb-8738d3bad1a6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/ai/local-ai-inference.md
 ---
 
-# Hybrid Intelligence on Windows Server | Microsoft Learn
+# Hybrid Intelligence on Windows Server
 
 Hybrid Intelligence on Windows Server is an approach to running AI models on infrastructure that your organization controls and connecting applications and tools to those models. It can provide shared model compute through a Windows Server Token factory endpoint or run inference within an application or on a single device. These options help organizations place model execution near their applications and data while controlling where requests and outputs travel.
 

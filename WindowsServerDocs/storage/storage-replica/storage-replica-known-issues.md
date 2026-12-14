@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Storage Replica Known Issues | Microsoft Learn
+description: Review known issues with Storage Replica in Windows Server and how to resolve them.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/storage-replica/storage-replica-known-issues
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 8e4e1ee4-5c93-0228-b0b6-fd060a55cca8
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: Review known issues with Storage Replica in Windows Server and how to resolve them.
 ms.author: roharwoo
 ms.topic: troubleshooting
 author: robinharwood
-ms.date: 2023-05-31T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-05-31T00:00:00Z
 document_id: ad22e4dc-afd3-cf25-275b-dd8cebd38bca
 document_version_independent_id: 18979d08-4b69-2f93-7fec-13793f5d56cf
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/storage-replica/storage-replica-known-issues.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/storage-replica/storage-replica-known-issues
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/storage-replica/storage-replica-known-issues.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: 8e4e1ee4-5c93-0228-b0b6-fd060a55cca8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/storage-replica/storage-replica-known-issues.md
 ---
 
-# Storage Replica Known Issues | Microsoft Learn
+# Storage Replica Known Issues
 
 This article describes some of the known issues with Storage Replica in Windows Server.
 

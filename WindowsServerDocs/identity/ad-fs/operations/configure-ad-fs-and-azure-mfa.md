@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Configure AD FS and Microsoft Entra multifactor authentication | Microsoft Learn
+description: Learn more about configuring Microsoft Entra multifactor authentication as authentication provider using AD FS.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/operations/configure-ad-fs-and-azure-mfa
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 704e7938-e0c7-aaa6-5c6a-d8bdc91436fc
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,41 +14,29 @@ ms.subservice: ad-fs
 ms.update-cycle: 1095-days
 ms.author: justinha
 author: Justinha
-description: Learn more about configuring Microsoft Entra multifactor authentication as authentication provider using AD FS.
-ms.date: 2024-03-13T00:00:00.0000000Z
+ms.date: 2024-03-13T00:00:00Z
 ms.topic: how-to
 ms.custom:
 - has-azure-ad-ps-ref
 - sfi-image-nochange
-locale: en-us
 document_id: f333e8cb-c046-ee06-d33d-d7dc8e8af695
 document_version_independent_id: 10838695-f60e-42a7-b0e8-eed7820fd333
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-fs/operations/configure-ad-fs-and-azure-mfa.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-fs/operations/configure-ad-fs-and-azure-mfa
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-fs/operations/configure-ad-fs-and-azure-mfa.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 704e7938-e0c7-aaa6-5c6a-d8bdc91436fc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-fs/operations/configure-ad-fs-and-azure-mfa.md
 ---
 
-# Configure AD FS and Microsoft Entra multifactor authentication | Microsoft Learn
+# Configure AD FS and Microsoft Entra multifactor authentication
 
 The information in this article applies to Windows 2016 and later.
 
@@ -111,6 +102,10 @@ Microsoft Entra ID and Microsoft Entra multifactor authentication are included i
 - [Microsoft Azure Active Directory module for Windows PowerShell](/en-us/powershell/module/azuread/).
 - Enterprise administrator credentials to configure the AD FS farm for Microsoft Entra multifactor authentication.
 - You'll need either an account that has the [Application Administrator](/en-us/entra/identity/role-based-access-control/permissions-reference#cloud-application-administrator) role on your instance of Microsoft Entra ID to configure it by using PowerShell.
+
+Important
+
+Use dedicated administrative accounts with only the permissions you need for this procedure. Grant or activate the listed administrative access only when you need it and remove or deactivate it after configuration is complete.
 
 Note
 
@@ -306,7 +301,7 @@ First, AD FS returns a couple of different error messages when the user lacks ve
 When Microsoft Entra ID as extra authentication is being attempted, the unproofed user sees an AD FS error page containing the following messages:
 
 ```html
-<div id='mfaGreetingDescription' class='groupMargin'>For security reasons, we require additional information to verify your account (mahesh@jenfield.net)</div>
+<div id='mfaGreetingDescription' class='groupMargin'>For security reasons, we require additional information to verify your account (user@contoso.com)</div>
     <div id="errorArea">
         <div id="openingMessage" class="groupMargin bigText">
             An error occurred

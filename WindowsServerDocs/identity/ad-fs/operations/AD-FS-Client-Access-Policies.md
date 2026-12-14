@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Client Access Control policies in AD FS | Microsoft Learn
+description: 'Learn more about: Controlling Access to Organizational Data with Active Directory Federation Services'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/operations/ad-fs-client-access-policies
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 0f44982a-f77f-4c08-3a00-886dc90f4e9a
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,34 +14,26 @@ ms.subservice: ad-fs
 ms.update-cycle: 1095-days
 ms.author: justinha
 author: Justinha
-description: 'Learn more about: Controlling Access to Organizational Data with Active Directory Federation Services'
-ms.date: 2024-02-13T00:00:00.0000000Z
+ms.date: 2024-02-13T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 45f32706-7368-04bb-bed3-025f716fffc3
 document_version_independent_id: 537b3bb6-9c19-f09a-3fe9-e8aaa70386a2
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-fs/operations/AD-FS-Client-Access-Policies.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-fs/operations/ad-fs-client-access-policies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-fs/operations/AD-FS-Client-Access-Policies.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 0f44982a-f77f-4c08-3a00-886dc90f4e9a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-fs/operations/AD-FS-Client-Access-Policies.md
 ---
 
-# Client Access Control policies in AD FS | Microsoft Learn
+# Client Access Control policies in AD FS
 
 This document provides an overview of access control with AD FS across on premises, hybrid and cloud scenarios.
 

@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Deploy Remote Desktop Gateway role for Remote Desktop Services | Microsoft Learn
+description: Learn how to deploy the Remote Desktop Gateway role for Remote Desktop Services.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/remote-desktop-gateway-role
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 868c2024-03dd-d542-f416-c162c8367085
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote-desktop-services
 ms.update-cycle: 1095-days
-description: Learn how to deploy the Remote Desktop Gateway role for Remote Desktop Services.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-06-24T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-06-24T00:00:00Z
 document_id: 33676c07-7132-c660-0f4b-f4e3c8c664bb
 document_version_independent_id: 48dc2696-ebd0-2933-9531-c79ca28b8837
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-desktop-services/remote-desktop-gateway-role.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-desktop-services/remote-desktop-gateway-role
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-desktop-services/remote-desktop-gateway-role.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ddab3cd8-636f-4a91-896e-1c23f399a6bd
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f409bb5d-e203-40c5-9d95-0ee717231beb
-platformId: 868c2024-03dd-d542-f416-c162c8367085
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-desktop-services/remote-desktop-gateway-role.md
 ---
 
-# Deploy Remote Desktop Gateway role for Remote Desktop Services | Microsoft Learn
+# Deploy Remote Desktop Gateway role for Remote Desktop Services
 
 The Remote Desktop Gateway (RD Gateway) role enables secure, encrypted connections to Remote Desktop Services (RDS) resources over the internet. With RD Gateway, users can access internal network resources from remote locations without the need for a VPN. You can deploy RD Gateway servers on either physical or virtual machines, supporting on-premises, cloud, or hybrid environments. This article guides you through installing and configuring the RD Gateway role to enhance the security and accessibility of your Remote Desktop environment.
 

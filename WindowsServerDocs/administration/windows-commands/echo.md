@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: echo | Microsoft Learn
+description: Reference article for the echo command, which displays messages or turns on or off the command echoing feature.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/echo
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: e57d4cb9-1144-75a9-8934-dd94498978a5
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the echo command, which displays messages or turns on or off the command echoing feature.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2023-10-02T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-10-02T00:00:00Z
 document_id: b73a4605-c4b3-46a8-ec4e-493751fff82b
 document_version_independent_id: 2bcfea05-35c7-49cb-0570-a0d5a4957ca1
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/echo.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/echo
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/echo.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86a4b315-a9f1-4577-b985-6fb0e0e67420
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/96ac410d-d052-4707-8007-df31dd0fe041
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: e57d4cb9-1144-75a9-8934-dd94498978a5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/echo.md
 ---
 
-# echo | Microsoft Learn
+# echo
 
 Displays messages or turns on or off the command echoing feature. If used without parameters, **echo** displays the current echo setting.
 

@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: DHCP failover events in Windows Server | Microsoft Learn
+description: View a summary of DHCP failover server events for operational, administrative, system, filter, and audit events.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/technologies/dhcp/dhcp-failover-events
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 28c7a4bc-bce9-8af8-915d-b630be299d7d
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: View a summary of DHCP failover server events for operational, administrative, system, filter, and audit events.
 ms.topic: troubleshooting-general
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-04-22T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-04-22T00:00:00Z
 document_id: dc7e2b66-96f5-0589-fe32-c865fd3641dc
 document_version_independent_id: dc7e2b66-96f5-0589-fe32-c865fd3641dc
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/technologies/dhcp/dhcp-failover-events.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/technologies/dhcp/dhcp-failover-events
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/technologies/dhcp/dhcp-failover-events.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 28c7a4bc-bce9-8af8-915d-b630be299d7d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/technologies/dhcp/dhcp-failover-events.md
 ---
 
-# DHCP failover events in Windows Server | Microsoft Learn
+# DHCP failover events in Windows Server
 
 Windows Server has event logging and performance counters to support monitoring and troubleshooting for DHCP failover. DHCP failover-related events are also logged to the DHCP Audit Log.
 

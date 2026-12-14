@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Passwords Overview | Microsoft Learn
+description: Learn about passwords as they are used in the Windows operating systems, and find links to documentation and discussions about the use of passwords in a credential management strategy.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/security/kerberos/passwords-overview
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 92c2a0e9-79af-3be7-40d3-57c2744271dd
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: Learn about passwords as they are used in the Windows operating systems, and find links to documentation and discussions about the use of passwords in a credential management strategy.
 ms.topic: concept-article
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2016-10-12T00:00:00.0000000Z
-locale: en-us
+ms.date: 2016-10-12T00:00:00Z
 document_id: 50803f68-14fb-cebc-a36d-2018cd4ad9fa
 document_version_independent_id: 1dbc1e00-ffeb-619a-6c28-01ca2953fa50
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/security/kerberos/passwords-overview.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security/kerberos/passwords-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/security/kerberos/passwords-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 92c2a0e9-79af-3be7-40d3-57c2744271dd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/security/kerberos/passwords-overview.md
 ---
 
-# Passwords Overview | Microsoft Learn
+# Passwords Overview
 
 This topic for the IT professional describes passwords as used in the Windows operating systems, and links to documentation and discussions about the use of passwords in a credential management strategy.
 

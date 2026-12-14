@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: DirectAccess | Microsoft Learn
+description: You can use this topic for a brief overview of DirectAccess in Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-access/directaccess/directaccess
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: f689f5f1-38d0-6af5-cc4e-29994ce92b15
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote
 ms.update-cycle: 1095-days
-description: You can use this topic for a brief overview of DirectAccess in Windows Server.
 ms.topic: overview
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2022-11-16T00:00:00.0000000Z
+ms.date: 2022-11-16T00:00:00Z
 ms.custom: os_security, network_security
-locale: en-us
 document_id: fa82e6ef-7f35-9672-2ca3-9006de31b2cf
 document_version_independent_id: 1dca040b-d5ba-8449-627b-b3069bd9be0e
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-access/directaccess/DirectAccess.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-access/directaccess/directaccess
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-access/directaccess/DirectAccess.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: f689f5f1-38d0-6af5-cc4e-29994ce92b15
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-access/directaccess/DirectAccess.md
 ---
 
-# DirectAccess | Microsoft Learn
+# DirectAccess
 
 Important
 

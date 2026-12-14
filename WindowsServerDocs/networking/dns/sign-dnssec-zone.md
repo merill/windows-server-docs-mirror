@@ -1,19 +1,21 @@
 ---
-layout: Conceptual
 title: Sign DNS Zones with DNSSEC on Windows Server | Microsoft Learn
+description: Protect DNS zones from tampering with DNSSEC signing. Learn to configure signing keys, set validity periods, and manage key rollover using DNS Manager and PowerShell commands.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/dns/sign-dnssec-zone
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: f8939dc0-632a-654f-bea0-f841e652a554
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Protect DNS zones from tampering with DNSSEC signing. Learn to configure signing keys, set validity periods, and manage key rollover using DNS Manager and PowerShell commands.
 author: Orin-Thomas
 ms.author: roharwoo
 ms.topic: how-to
-ms.date: 2025-08-01T00:00:00.0000000Z
+ms.date: 2025-08-01T00:00:00Z
 ai-usage: ai-assisted
 ms.custom:
 - template-how-to, team=cloud_advocates
@@ -21,33 +23,24 @@ ms.custom:
 - ai-gen-title
 - ai-seo-date:07/04/2025
 - ai-gen-description
-locale: en-us
 document_id: f6f8aa7e-6a40-c400-838a-626d7f317fce
 document_version_independent_id: f6f8aa7e-6a40-c400-838a-626d7f317fce
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/dns/sign-dnssec-zone.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/dns/sign-dnssec-zone
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/dns/sign-dnssec-zone.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: f8939dc0-632a-654f-bea0-f841e652a554
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/dns/sign-dnssec-zone.md
 ---
 
-# Sign DNS Zones with DNSSEC on Windows Server | Microsoft Learn
+# Sign DNS Zones with DNSSEC on Windows Server
 
 DNSSEC (Domain Name System Security Extensions) protects DNS zones from tampering and ensures data integrity by adding cryptographic signatures to DNS records. This article guides DNS administrators through the process of signing DNS zones with DNSSEC on Windows Server.
 

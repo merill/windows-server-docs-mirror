@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: DNS Queries and Lookups in Windows and Windows Server | Microsoft Learn
+description: Learn about DNS queries and lookups in Windows and Windows Server, including recursion, iteration, and the DNS query process.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/dns/queries-lookups
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 81e05370-b4ea-82da-6d23-9f69e582b2c3
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Learn about DNS queries and lookups in Windows and Windows Server, including recursion, iteration, and the DNS query process.
 ms.topic: concept-article
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-02-13T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-02-13T00:00:00Z
 document_id: e5c189d5-5a21-a7da-0997-daa303be7e8a
 document_version_independent_id: e5c189d5-5a21-a7da-0997-daa303be7e8a
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/dns/queries-lookups.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/dns/queries-lookups
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/dns/queries-lookups.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 81e05370-b4ea-82da-6d23-9f69e582b2c3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/dns/queries-lookups.md
 ---
 
-# DNS Queries and Lookups in Windows and Windows Server | Microsoft Learn
+# DNS Queries and Lookups in Windows and Windows Server
 
 This article provides an overview of the Domain Name System (DNS) query process and how DNS servers resolve queries. It also explains how DNS servers use recursion and iteration to resolve queries.
 

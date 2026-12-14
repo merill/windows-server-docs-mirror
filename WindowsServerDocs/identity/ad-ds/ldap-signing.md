@@ -1,50 +1,41 @@
 ---
-layout: Conceptual
 title: LDAP Signing Overview for Active Directory | Microsoft Learn
+description: Learn how LDAP signing protects Active Directory LDAP sessions from tampering and replay attacks. Explore defaults by Windows Server version and event monitoring.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/ldap-signing
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 73deab97-bf20-0df6-834d-f481362292c9
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: Learn how LDAP signing protects Active Directory LDAP sessions from tampering and replay attacks. Explore defaults by Windows Server version and event monitoring.
 ms.topic: concept-article
-ms.date: 2026-10-02T00:00:00.0000000Z
+ms.date: 2026-10-02T00:00:00Z
 author: robinharwood
 ms.author: roharwoo
 ms.reviewer: roharwoo
 ai-usage: ai-assisted
-locale: en-us
 document_id: a4c5c12d-b00a-ca8d-2ca8-3decdb876916
 document_version_independent_id: a4c5c12d-b00a-ca8d-2ca8-3decdb876916
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/ldap-signing.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/ldap-signing
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/ldap-signing.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-platformId: 73deab97-bf20-0df6-834d-f481362292c9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/ldap-signing.md
 ---
 
-# LDAP Signing Overview for Active Directory | Microsoft Learn
+# LDAP Signing Overview for Active Directory
 
 *LDAP signing* is a security feature that cryptographically signs Lightweight Directory Access Protocol (LDAP) messages to verify their authenticity and integrity during Simple Authentication and Security Layer (SASL) sessions that don't use Transport Layer Security (TLS) in Active Directory Domain Services (AD DS) and Active Directory Lightweight Directory Services (AD LDS).
 

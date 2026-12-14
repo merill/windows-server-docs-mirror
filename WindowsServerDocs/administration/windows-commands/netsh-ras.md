@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: netsh ras | Microsoft Learn
+description: The netsh ras command manages Remote Access Service (RAS) settings to configure, monitor, and troubleshoot remote access features in Windows.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netsh-ras
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 0739b11e-d691-581e-2f61-e0cc585eba1e
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: The netsh ras command manages Remote Access Service (RAS) settings to configure, monitor, and troubleshoot remote access features in Windows.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-10-03T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-10-03T00:00:00Z
 document_id: 522fbe77-7981-ca6e-b12a-ed94f1be6dfc
 document_version_independent_id: 522fbe77-7981-ca6e-b12a-ed94f1be6dfc
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/netsh-ras.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/netsh-ras
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/netsh-ras.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 0739b11e-d691-581e-2f61-e0cc585eba1e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/netsh-ras.md
 ---
 
-# netsh ras | Microsoft Learn
+# netsh ras
 
 The `netsh ras` command manages Remote Access Service (RAS) settings. RAS provides network connectivity for remote users, such as VPN or dial-up connections. By using this command, admins can configure, monitor, and troubleshoot remote access features, including user authentication, connection profiles, and server settings.
 

@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: delete volume | Microsoft Learn
+description: Reference article for the delete volume command, which deletes the selected volume.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/delete-volume
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 0e2ed5c9-784d-6b7c-4e1a-56bdc002fa6c
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the delete volume command, which deletes the selected volume.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2017-10-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2017-10-16T00:00:00Z
 document_id: 43bcce66-0bb6-b0e0-3175-3965daed9da6
 document_version_independent_id: 0305c1b6-bdb1-6716-bd10-3da543f65834
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/delete-volume.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/delete-volume
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/delete-volume.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 0e2ed5c9-784d-6b7c-4e1a-56bdc002fa6c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/delete-volume.md
 ---
 
-# delete volume | Microsoft Learn
+# delete volume
 
 Deletes the selected volume. Before you begin, you must select a volume for this operation to succeed. Use the [select volume](select-volume) command to select a volume and shift the focus to it.
 

@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Network Ports Used by DNS | Microsoft Learn
+description: Learn about network ports used by DNS in Windows Server
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/dns/network-ports
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 0069848e-1141-89f2-f5ca-155796e4e7c2
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Learn about network ports used by DNS in Windows Server
 ms.topic: concept-article
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-01-27T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-01-27T00:00:00Z
 document_id: 80df9c88-7494-cece-d586-ebc094321516
 document_version_independent_id: 80df9c88-7494-cece-d586-ebc094321516
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/dns/network-ports.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/dns/network-ports
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/dns/network-ports.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 0069848e-1141-89f2-f5ca-155796e4e7c2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/dns/network-ports.md
 ---
 
-# Network Ports Used by DNS | Microsoft Learn
+# Network Ports Used by DNS
 
 During DNS resolution, DNS messages are sent from DNS clients to DNS servers or between DNS servers. Messages are sent over UDP and DNS servers bind to UDP port 53. When the message length exceeds the default message size for a User Datagram Protocol (UDP) datagram (512 octets), the first response to the message is sent with as much data as the UDP datagram allows. When the message size is exceeded, the DNS server sets a flag indicating a truncated response. The DNS client (message sender) can then choose to reissue the request to the DNS server using TCP (over TCP port 53). This approach takes advantage of the performance of UDP but also has a backup failover solution for longer queries.
 

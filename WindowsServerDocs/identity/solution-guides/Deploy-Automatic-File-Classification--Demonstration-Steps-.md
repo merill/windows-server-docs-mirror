@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Deploy Automatic File Classification (Demonstration Steps) | Microsoft Learn
+description: 'Learn more about: Deploy Automatic File Classification (Demonstration Steps)'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/solution-guides/deploy-automatic-file-classification--demonstration-steps-
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: b0b62745-400a-37f8-42b4-ec9708e2c765
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: 'Learn more about: Deploy Automatic File Classification (Demonstration Steps)'
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2024-02-13T00:00:00.0000000Z
+ms.date: 2024-02-13T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 9ca89276-3c2d-09b4-cf60-2f0c195d0def
 document_version_independent_id: cf3dc4f8-eba1-cab4-c738-9d8790c1adea
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/solution-guides/Deploy-Automatic-File-Classification--Demonstration-Steps-.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/solution-guides/deploy-automatic-file-classification--demonstration-steps-
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/solution-guides/Deploy-Automatic-File-Classification--Demonstration-Steps-.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8b896464-3b7d-4e1f-84b0-9bb45aeb5f64
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1d2d671-9549-46e8-918c-24349120dbf5
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-platformId: b0b62745-400a-37f8-42b4-ec9708e2c765
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/solution-guides/Deploy-Automatic-File-Classification--Demonstration-Steps-.md
 ---
 
-# Deploy Automatic File Classification (Demonstration Steps) | Microsoft Learn
+# Deploy Automatic File Classification (Demonstration Steps)
 
 This topic explains how to enable resource properties in Active Directory, create classification rules on the file server, and then assign values to the resource properties for files on the file server. For this example, the following classification rules are created:
 

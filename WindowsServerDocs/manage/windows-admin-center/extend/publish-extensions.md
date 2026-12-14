@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Publishing extensions for Windows Admin Center | Microsoft Learn
+description: Publishing extensions for Windows Admin Center (Project Honolulu)
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/extend/publish-extensions
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 561eab9e-5d07-1d36-841b-bf1d7e6601c5
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-admin-center
 ms.update-cycle: 365-days
 feedback_product_url: https://aka.ms/wacfeedback
-description: Publishing extensions for Windows Admin Center (Project Honolulu)
 ms.topic: how-to
 author: davannaw-msft
 ms.author: dawhite
-ms.date: 2023-04-01T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-04-01T00:00:00Z
 document_id: 14e10aaa-9f34-19fd-4d3a-a9715ec28818
 document_version_independent_id: 6646f4cd-7f80-0332-18de-58cae3d31fa1
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/manage/windows-admin-center/extend/publish-extensions.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage/windows-admin-center/extend/publish-extensions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/manage/windows-admin-center/extend/publish-extensions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 561eab9e-5d07-1d36-841b-bf1d7e6601c5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/manage/windows-admin-center/extend/publish-extensions.md
 ---
 
-# Publishing extensions for Windows Admin Center | Microsoft Learn
+# Publishing extensions for Windows Admin Center
 
 After you've developed your extension, you'll want to publish it and make it available to others to test or use. In this article, we introduce a few publishing options along with the steps and requirements depending on your audience and purpose of publishing.
 

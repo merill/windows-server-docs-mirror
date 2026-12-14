@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Plan a Remote Access Cluster Deployment | Microsoft Learn
+description: Learn about the planning steps required in order to deploy a cluster of Windows Server 2016 or Windows Server 2012 Remote Access servers.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-access/ras/cluster/plan/plan-a-remote-access-cluster-deployment
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 21dc7abe-2c1f-40ab-c383-68008916c4de
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote
 ms.update-cycle: 1095-days
-description: Learn about the planning steps required in order to deploy a cluster of Windows Server 2016 or Windows Server 2012 Remote Access servers.
 ms.topic: concept-article
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2020-08-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2020-08-07T00:00:00Z
 document_id: c7588744-e1a1-7038-d9e1-da15da049176
 document_version_independent_id: 41df6ff7-603e-3b37-e05a-fc79e9565a03
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-access/ras/cluster/plan/Plan-a-Remote-Access-Cluster-Deployment.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-access/ras/cluster/plan/plan-a-remote-access-cluster-deployment
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-access/ras/cluster/plan/Plan-a-Remote-Access-Cluster-Deployment.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 21dc7abe-2c1f-40ab-c383-68008916c4de
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-access/ras/cluster/plan/Plan-a-Remote-Access-Cluster-Deployment.md
 ---
 
-# Plan a Remote Access Cluster Deployment | Microsoft Learn
+# Plan a Remote Access Cluster Deployment
 
 Windows Server 2016 and Windows Server 2012 combine DirectAccess and Remote Access Service (RAS) VPN into a single Remote Access role. This overview provides an introduction to the planning steps required in order to deploy a cluster of Windows Server 2016 or Windows Server 2012 Remote Access servers.
 

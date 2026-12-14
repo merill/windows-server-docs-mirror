@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: gpupdate | Microsoft Learn
+description: Reference article for the gpupdate command, which updates Group Policy settings.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/gpupdate
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 21310b5d-a572-8327-dbb7-04b4697ac72d
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the gpupdate command, which updates Group Policy settings.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2017-10-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2017-10-16T00:00:00Z
 document_id: 445e59d6-dd15-e77c-982e-10d60d58ffaf
 document_version_independent_id: 4e62e436-0be2-7d32-db02-67e4480f2fc7
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/gpupdate.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/gpupdate
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/gpupdate.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 21310b5d-a572-8327-dbb7-04b4697ac72d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/gpupdate.md
 ---
 
-# gpupdate | Microsoft Learn
+# gpupdate
 
 Updates Group Policy settings.
 

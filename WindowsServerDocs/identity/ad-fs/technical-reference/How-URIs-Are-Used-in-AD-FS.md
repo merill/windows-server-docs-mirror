@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: How URIs Are Used in AD FS | Microsoft Learn
+description: 'Learn more about: How URIs Are Used in AD FS'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/technical-reference/how-uris-are-used-in-ad-fs
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 75abd434-7d68-7c3f-7ff8-320f57405f4e
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,34 +14,26 @@ ms.subservice: ad-fs
 ms.update-cycle: 1095-days
 ms.author: justinha
 author: Justinha
-description: 'Learn more about: How URIs Are Used in AD FS'
-ms.date: 2024-02-13T00:00:00.0000000Z
+ms.date: 2024-02-13T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 82992476-4dc0-f5d6-f032-628e81c9d453
 document_version_independent_id: 88068096-3473-f8b0-e2d5-e1685164c098
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-fs/technical-reference/How-URIs-Are-Used-in-AD-FS.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-fs/technical-reference/how-uris-are-used-in-ad-fs
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-fs/technical-reference/How-URIs-Are-Used-in-AD-FS.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 75abd434-7d68-7c3f-7ff8-320f57405f4e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-fs/technical-reference/How-URIs-Are-Used-in-AD-FS.md
 ---
 
-# How URIs Are Used in AD FS | Microsoft Learn
+# How URIs Are Used in AD FS
 
 A Uniform Resource Identifier (URI) is a string of characters that is used as a unique identifier. In AD FS, URIs are used to identify both partner network addresses and configuration objects. When used to identify partner network addresses, the URI is always a URL. When used to identify configuration objects, the URI may be a URN or a URL. For more general information about URIs, see [RFC 2396](https://go.microsoft.com/fwlink/?LinkId=48289) and [RFC 3986](https://go.microsoft.com/fwlink/?LinkId=90453).
 

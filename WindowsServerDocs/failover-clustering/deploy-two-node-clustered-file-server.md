@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Deploy a two-node clustered file server | Microsoft Learn
+description: Deploy a highly available file server with a two-node failover cluster. Step-by-step instructions help you configure, validate, and manage your cluster.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/failover-clustering/deploy-two-node-clustered-file-server
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: c6f582f8-45f4-a908-e99b-7ac0e33b3543
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: failover-clustering
 ms.update-cycle: 1095-days
-description: Deploy a highly available file server with a two-node failover cluster. Step-by-step instructions help you configure, validate, and manage your cluster.
 ms.topic: install-set-up-deploy
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-07-29T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-07-29T00:00:00Z
 document_id: 1b425c2f-4f88-fc4a-15ff-4b63c82df0aa
 document_version_independent_id: 2ab1abb5-ce20-de5c-bca7-3dfa36174a9a
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/failover-clustering/deploy-two-node-clustered-file-server.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: failover-clustering/deploy-two-node-clustered-file-server
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/failover-clustering/deploy-two-node-clustered-file-server.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: c6f582f8-45f4-a908-e99b-7ac0e33b3543
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/failover-clustering/deploy-two-node-clustered-file-server.md
 ---
 
-# Deploy a two-node clustered file server | Microsoft Learn
+# Deploy a two-node clustered file server
 
 A failover cluster is a group of independent computers that work together to increase the availability of applications and services. The clustered servers, called *nodes*, are connected by both physical cables and software. If one of the cluster nodes fails, another node begins to provide service, which is a process known as *failover*. Because of this process, users experience minimal disruptions in service. For more information about how to use failover clusters in Azure Local, see [Create an Azure Local cluster using Windows Admin Center](/en-us/azure/azure-local/deploy/create-cluster?context=/windows-server/context/windows-server-failover-clustering).
 

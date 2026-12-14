@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Enable insecure guest logons in SMB2 and SMB3 for Windows client and Windows Server | Microsoft Learn
+description: This article describes how to enable guest logons policy in SMB2 and SMB3 for Windows client and Windows Server devices using Group Policy and PowerShell.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/file-server/enable-insecure-guest-logons-smb2-and-smb3
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 98258d45-9296-90b7-a4bf-89c18c4fb9bf
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: This article describes how to enable guest logons policy in SMB2 and SMB3 for Windows client and Windows Server devices using Group Policy and PowerShell.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-08-13T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-08-13T00:00:00Z
 document_id: cc878db6-4d29-8a59-e537-f23651ecec2e
 document_version_independent_id: cc878db6-4d29-8a59-e537-f23651ecec2e
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/file-server/enable-insecure-guest-logons-smb2-and-smb3.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/file-server/enable-insecure-guest-logons-smb2-and-smb3
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/file-server/enable-insecure-guest-logons-smb2-and-smb3.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e0ffb20c-01c6-407b-a9bd-29111652a1dc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3904bce4-d817-48cf-85fd-b6146fca83b7
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c783a8fb-cf36-41ad-90c6-0692a0540484
-platformId: 98258d45-9296-90b7-a4bf-89c18c4fb9bf
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/file-server/enable-insecure-guest-logons-smb2-and-smb3.md
 ---
 
-# Enable insecure guest logons in SMB2 and SMB3 for Windows client and Windows Server | Microsoft Learn
+# Enable insecure guest logons in SMB2 and SMB3 for Windows client and Windows Server
 
 This article describes Server Message Block (SMB) insecure guest logon default behaviors, why you might enable guest access, and how to enable it for the SMB client using Group Policy and PowerShell.
 

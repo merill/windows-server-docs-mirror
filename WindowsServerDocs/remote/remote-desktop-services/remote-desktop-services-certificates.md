@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Use certificates in Remote Desktop Services | Microsoft Learn
+description: How to create and use authentication certificates for Remote Desktop Services.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/remote-desktop-services-certificates
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: c1dc9480-69cd-70c1-7347-7fa2980c09ae
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote-desktop-services
 ms.update-cycle: 1095-days
-description: How to create and use authentication certificates for Remote Desktop Services.
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-07-14T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-07-14T00:00:00Z
 document_id: 01c97c17-ae19-a7ff-c30c-aead7b90c4a0
 document_version_independent_id: 01c97c17-ae19-a7ff-c30c-aead7b90c4a0
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-desktop-services/remote-desktop-services-certificates.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-desktop-services/remote-desktop-services-certificates
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-desktop-services/remote-desktop-services-certificates.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ddab3cd8-636f-4a91-896e-1c23f399a6bd
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f409bb5d-e203-40c5-9d95-0ee717231beb
-platformId: c1dc9480-69cd-70c1-7347-7fa2980c09ae
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-desktop-services/remote-desktop-services-certificates.md
 ---
 
-# Use certificates in Remote Desktop Services | Microsoft Learn
+# Use certificates in Remote Desktop Services
 
 You can use certificates to secure connections to your Remote Desktop Services (RDS) deployment and between RDS server roles. RDS uses Secure Socket Layer (SSL) or Transport Layer Security (TLS) to encrypt connections to the RDS Web, Connection Broker, and Gateway role services.
 

@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Configure Network Policy Server Certificate Revocation List registry settings for Windows Server | Microsoft Learn
+description: This article provides information about configuring Certificate Revocation List registry settings for EAP-TLS authentication on a Network Policy Server in a Windows Server environment.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/technologies/nps/network-policy-server-certificate-revocation-list-check-registry-settings
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 510cdea1-e2ef-654c-4479-a085d20f9510
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: This article provides information about configuring Certificate Revocation List registry settings for EAP-TLS authentication on a Network Policy Server in a Windows Server environment.
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2023-10-31T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-10-31T00:00:00Z
 document_id: b07b66d5-e343-a72b-6a36-b0f755fa2a04
 document_version_independent_id: b07b66d5-e343-a72b-6a36-b0f755fa2a04
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/technologies/nps/network-policy-server-certificate-revocation-list-check-registry-settings.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/technologies/nps/network-policy-server-certificate-revocation-list-check-registry-settings
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/technologies/nps/network-policy-server-certificate-revocation-list-check-registry-settings.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 510cdea1-e2ef-654c-4479-a085d20f9510
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/technologies/nps/network-policy-server-certificate-revocation-list-check-registry-settings.md
 ---
 
-# Configure Network Policy Server Certificate Revocation List registry settings for Windows Server | Microsoft Learn
+# Configure Network Policy Server Certificate Revocation List registry settings for Windows Server
 
 When using a Network Policy Server (NPS) to enforce certificate-based authentication for network access, it's important to configure Certificate Revocation Lists (CRLs) to ensure that only valid certificates are accepted. CRLs are used to check whether a digital certificate has been revoked by the Certificate Authority (CA) before its scheduled expiration date. In an NPS, CRLs can be configured to be checked during the authentication process to ensure that only valid certificates are used for network access. Configuring NPS CRLs is an important step in implementing a secure network access infrastructure.
 

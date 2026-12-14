@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: relog | Microsoft Learn
+description: Reference article for the relog command, which extracts performance counter information from the performance counter log files.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/relog
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 4121276a-2f88-62a6-a9e1-99d9678db53d
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the relog command, which extracts performance counter information from the performance counter log files.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2018-07-11T00:00:00.0000000Z
-locale: en-us
+ms.date: 2018-07-11T00:00:00Z
 document_id: e9bfbea7-e9de-280e-9a67-61c0de854501
 document_version_independent_id: bb532407-714c-fea0-e885-fe9c23669a6b
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/relog.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/relog
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/relog.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cbe4ca68-43ac-4375-aba5-5945a6394c20
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab7faaf-d791-4a26-96a2-3b11738538e7
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ced846cc-6a3c-4c8f-9dfb-3de0e90e2742
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/302e28b0-1f09-4811-9a9b-2a72e0770581
-platformId: 4121276a-2f88-62a6-a9e1-99d9678db53d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/relog.md
 ---
 
-# relog | Microsoft Learn
+# relog
 
 Extracts performance counters from performance counter logs into other formats, such as text-TSV (for tab-delimited text), text-CSV (for comma-delimited text), binary-BIN, or SQL.
 

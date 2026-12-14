@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Network QoS Minimum Bandwidth Best Practices for Hyper-V | Microsoft Learn
+description: Guidance and best practices for configuring Hyper-V Quality of Service (QoS) minimum bandwidth on Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/network-quality-of-service-bandwidth-limits
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 25c77151-1d71-9aef-b6bb-8083cdcbd9e3
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: Guidance and best practices for configuring Hyper-V Quality of Service (QoS) minimum bandwidth on Windows Server.
 author: robinharwood
 ms.author: roharwoo
 ms.topic: best-practice
-ms.date: 2025-10-28T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-10-28T00:00:00Z
 document_id: 519a80b1-0a8d-3491-de1b-c0963b5394d5
 document_version_independent_id: 519a80b1-0a8d-3491-de1b-c0963b5394d5
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/network-quality-of-service-bandwidth-limits.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/network-quality-of-service-bandwidth-limits
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/network-quality-of-service-bandwidth-limits.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: 25c77151-1d71-9aef-b6bb-8083cdcbd9e3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/network-quality-of-service-bandwidth-limits.md
 ---
 
-# Network QoS Minimum Bandwidth Best Practices for Hyper-V | Microsoft Learn
+# Network QoS Minimum Bandwidth Best Practices for Hyper-V
 
 Use these best practices to configure Hyper‑V network Quality of Service (QoS) Minimum Bandwidth on Windows Server. The guidance helps you choose the appropriate mode (weight or bits per second), assign effective weights, and avoid configuration pitfalls with NIC Teaming and Data Center Bridging (DCB).
 

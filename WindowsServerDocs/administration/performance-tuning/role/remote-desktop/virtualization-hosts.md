@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Performance Tuning Remote Desktop Virtualization Hosts | Microsoft Learn
+description: Performance Tuning for Remote Desktop Virtualization Hosts
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/performance-tuning/role/remote-desktop/virtualization-hosts
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 58bc77c6-7389-a44a-f929-5ce6866ca0e2
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: administration
 ms.update-cycle: 1095-days
-description: Performance Tuning for Remote Desktop Virtualization Hosts
 ms.topic: best-practice
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2019-10-22T00:00:00.0000000Z
-locale: en-us
+ms.date: 2019-10-22T00:00:00Z
 document_id: 7108c26a-c12c-6cf7-6cd9-b84141c4b7bc
 document_version_independent_id: 0dad2618-1fd0-f588-e70c-a592c9e0c73a
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/performance-tuning/role/remote-desktop/virtualization-hosts.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/performance-tuning/role/remote-desktop/virtualization-hosts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/performance-tuning/role/remote-desktop/virtualization-hosts.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7814ca69-56be-4667-8a46-86327796c328
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ddab3cd8-636f-4a91-896e-1c23f399a6bd
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f15dfcd0-2664-48ba-bb88-f1f86eadbfd1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f409bb5d-e203-40c5-9d95-0ee717231beb
-platformId: 58bc77c6-7389-a44a-f929-5ce6866ca0e2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/performance-tuning/role/remote-desktop/virtualization-hosts.md
 ---
 
-# Performance Tuning Remote Desktop Virtualization Hosts | Microsoft Learn
+# Performance Tuning Remote Desktop Virtualization Hosts
 
 Remote Desktop Virtualization Host (RD Virtualization Host) is a role service that supports Virtual Desktop Infrastructure (VDI) scenarios and lets multiple users run Windows-based applications in virtual machines hosted on a server running Windows Server and Hyper-V.
 

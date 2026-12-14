@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: rundll32 printui.dll,PrintUIEntry | Microsoft Learn
+description: Reference article for the rundll32 printui.dll,PrintUIEntry command, which automates many printer configuration tasks.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/rundll32-printui
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 7526d823-bc97-ae31-7ac0-082fb1814aeb
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the rundll32 printui.dll,PrintUIEntry command, which automates many printer configuration tasks.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2018-05-25T00:00:00.0000000Z
-locale: en-us
+ms.date: 2018-05-25T00:00:00Z
 document_id: d54fe360-2048-e164-75dd-647979679b80
 document_version_independent_id: d55477bf-f3c3-0d02-a7ab-c1db032b0a10
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/rundll32-printui.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/rundll32-printui
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/rundll32-printui.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 7526d823-bc97-ae31-7ac0-082fb1814aeb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/rundll32-printui.md
 ---
 
-# rundll32 printui.dll,PrintUIEntry | Microsoft Learn
+# rundll32 printui.dll,PrintUIEntry
 
 Automates many printer configuration tasks. printui.dll is the executable file that contains the functions used by the printer configuration dialog boxes. These functions can also be called from within a script or a command-line batch file, or they can be run interactively from the command prompt.
 

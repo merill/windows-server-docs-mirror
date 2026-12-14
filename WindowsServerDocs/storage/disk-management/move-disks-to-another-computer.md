@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Move disks to another computer | Microsoft Learn
+description: This article describes how to move disks to another computer
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/disk-management/move-disks-to-another-computer
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 95ddb9a9-9817-ca43-4227-a869c3f530d9
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: This article describes how to move disks to another computer
-ms.date: 2017-10-12T00:00:00.0000000Z
+ms.date: 2017-10-12T00:00:00Z
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-locale: en-us
 document_id: d50fc049-8fad-f318-1d3a-f5a50ad2a5ac
 document_version_independent_id: 742902d7-d4be-d211-ee78-293101d06f02
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/disk-management/move-disks-to-another-computer.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/disk-management/move-disks-to-another-computer
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/disk-management/move-disks-to-another-computer.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-platformId: 95ddb9a9-9817-ca43-4227-a869c3f530d9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/disk-management/move-disks-to-another-computer.md
 ---
 
-# Move disks to another computer | Microsoft Learn
+# Move disks to another computer
 
 > 
 > \*\*

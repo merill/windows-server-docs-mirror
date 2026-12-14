@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Host Compute Network (HCN) JSON document schemas | Microsoft Learn
+description: Information about HCN JSON document schemas.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/technologies/hcn/hcn-json-document-schemas
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 7d65dc3c-f87d-e3ca-9ddb-b853b15d02ed
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Information about HCN JSON document schemas.
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2018-11-05T00:00:00.0000000Z
+ms.date: 2018-11-05T00:00:00Z
 ms.topic: reference
-locale: en-us
 document_id: 36861328-8ea6-80b4-a920-06df0ca9a50c
 document_version_independent_id: daee5798-877a-e8ed-f4a9-d779ec5249b9
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/technologies/hcn/hcn-json-document-schemas.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/technologies/hcn/hcn-json-document-schemas
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/technologies/hcn/hcn-json-document-schemas.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f98c9a19-e481-4f15-8047-76b641e6ed57
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f5685781-a4fd-40f1-8126-59abde4643bf
-platformId: 7d65dc3c-f87d-e3ca-9ddb-b853b15d02ed
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/technologies/hcn/hcn-json-document-schemas.md
 ---
 
-# Host Compute Network (HCN) JSON document schemas | Microsoft Learn
+# Host Compute Network (HCN) JSON document schemas
 
 ## HCN schema
 

@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Understanding Windows Admin Center Extensions | Microsoft Learn
+description: Understanding Windows Admin Center SDK Extensions (Project Honolulu)
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/extend/understand-extensions
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 2e394b38-1699-edc5-6d9d-1f5531819c9e
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-admin-center
 ms.update-cycle: 365-days
 feedback_product_url: https://aka.ms/wacfeedback
-description: Understanding Windows Admin Center SDK Extensions (Project Honolulu)
 ms.topic: concept-article
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2018-06-18T00:00:00.0000000Z
+ms.date: 2018-06-18T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 2a2afe1e-b896-2863-48a8-8cadf97247d9
 document_version_independent_id: 64dc0897-4910-8ee7-018f-f0f432736ef6
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/manage/windows-admin-center/extend/understand-extensions.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage/windows-admin-center/extend/understand-extensions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/manage/windows-admin-center/extend/understand-extensions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 2e394b38-1699-edc5-6d9d-1f5531819c9e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/manage/windows-admin-center/extend/understand-extensions.md
 ---
 
-# Understanding Windows Admin Center Extensions | Microsoft Learn
+# Understanding Windows Admin Center Extensions
 
 In case you're not yet familiar with how Windows Admin Center works, let's start with the high-level architecture. Windows Admin Center is composed of two main components:
 

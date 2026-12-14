@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Minroot | Microsoft Learn
+description: Configuring Host CPU Resource Controls
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/manage/manage-hyper-v-minroot-2016
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 2af3b454-545f-89c4-6b3f-e9dcfdb56258
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: Configuring Host CPU Resource Controls
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2017-12-15T00:00:00.0000000Z
+ms.date: 2017-12-15T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 320e95dc-3a2d-f45f-beb7-66e508be7be4
 document_version_independent_id: a4f901e2-0461-7b6c-f6f3-9ce143abc178
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/manage/manage-hyper-v-minroot-2016.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/manage/manage-hyper-v-minroot-2016
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/manage/manage-hyper-v-minroot-2016.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 2af3b454-545f-89c4-6b3f-e9dcfdb56258
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/manage/manage-hyper-v-minroot-2016.md
 ---
 
-# Minroot | Microsoft Learn
+# Minroot
 
 Hyper-V host CPU resource controls introduced in Windows Server 2016 or later allow Hyper-V administrators to better manage and allocate host server CPU resources between the "root", or management partition, and guest VMs. Using these controls, administrators can dedicate a subset of the processors of a host system to the root partition. This can segregate the work done in a Hyper-V host from the workloads running in guest virtual machines by running them on separate subsets of the system processors.
 

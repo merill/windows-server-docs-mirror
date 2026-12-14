@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Use DNS Policy for Geo-Location Based Traffic Management with Primary-Secondary Deployments | Microsoft Learn
+description: Learn how to create DNS policy for geo-location based traffic management when your DNS deployment includes both primary and secondary DNS servers.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/dns/deploy/primary-secondary-geo-location
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: ac7b109f-8de3-6d7f-3d59-a65dbf6db83b
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Learn how to create DNS policy for geo-location based traffic management when your DNS deployment includes both primary and secondary DNS servers.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2021-01-05T00:00:00.0000000Z
-locale: en-us
+ms.date: 2021-01-05T00:00:00Z
 document_id: 3143d44c-37f8-6c22-790f-542748727328
 document_version_independent_id: 01c8626f-5396-dbd9-b466-4417d58a4529
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/dns/deploy/primary-secondary-geo-location.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/dns/deploy/primary-secondary-geo-location
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/dns/deploy/primary-secondary-geo-location.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/486161dc-fa28-4625-9b1c-1a21d690bc8d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5dd28c86-729c-4723-ab5a-57e26fcec2a8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c783a8fb-cf36-41ad-90c6-0692a0540484
-platformId: ac7b109f-8de3-6d7f-3d59-a65dbf6db83b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/dns/deploy/primary-secondary-geo-location.md
 ---
 
-# Use DNS Policy for Geo-Location Based Traffic Management with Primary-Secondary Deployments | Microsoft Learn
+# Use DNS Policy for Geo-Location Based Traffic Management with Primary-Secondary Deployments
 
 You can use this topic to learn how to create DNS policy for geo-location based traffic management when your DNS deployment includes both primary and secondary DNS servers.
 

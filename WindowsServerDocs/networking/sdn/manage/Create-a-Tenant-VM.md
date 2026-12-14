@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Create a VM and connect to a tenant virtual network or VLAN | Microsoft Learn
+description: In this topic, we show you how to create a tenant VM and connect it to either a virtual network that you created with Hyper-V Network Virtualization or to a virtual Local Area Network (VLAN).
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/sdn/manage/create-a-tenant-vm
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: bed9051c-3f5e-cafc-8dce-0d499f7debc5
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: sdn
 ms.update-cycle: 1095-days
-description: In this topic, we show you how to create a tenant VM and connect it to either a virtual network that you created with Hyper-V Network Virtualization or to a virtual Local Area Network (VLAN).
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2021-11-02T00:00:00.0000000Z
-locale: en-us
+ms.date: 2021-11-02T00:00:00Z
 document_id: a0dd73bf-1bfd-57dc-117d-fe885daf10ec
 document_version_independent_id: 1d5b4ccd-07b5-21c5-937b-eeff00c57449
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/sdn/manage/Create-a-Tenant-VM.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/sdn/manage/create-a-tenant-vm
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/sdn/manage/Create-a-Tenant-VM.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/20ed8455-bc18-4537-87a4-83784e7b2a39
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9a7f703b-30bb-4d62-9eb4-97213f571849
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: bed9051c-3f5e-cafc-8dce-0d499f7debc5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/sdn/manage/Create-a-Tenant-VM.md
 ---
 
-# Create a VM and connect to a tenant virtual network or VLAN | Microsoft Learn
+# Create a VM and connect to a tenant virtual network or VLAN
 
 In this topic, you create a tenant VM and connect it to either a virtual network that you created with Hyper-V Network Virtualization or to a virtual Local Area Network (VLAN). You can use Windows PowerShell Network Controller cmdlets to connect to a virtual network or NetworkControllerRESTWrappers to connect to a VLAN.
 

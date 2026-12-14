@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: LSA Lookup performance counters in Windows and Windows Server | Microsoft Learn
+description: Learn about Local Security Authority (LSA) Lookups performance counters
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/lsa-lookup-performance-counters
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 1725862d-a684-4913-0c3d-986c36c6135c
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: Learn about Local Security Authority (LSA) Lookups performance counters
 ms.topic: concept-article
 author: lindakup
 ms.author: roharwoo
-ms.date: 2024-10-25T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-10-25T00:00:00Z
 document_id: 0163e640-ad32-3570-d911-954b3d7fb33c
 document_version_independent_id: 0163e640-ad32-3570-d911-954b3d7fb33c
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/lsa-lookup-performance-counters.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/lsa-lookup-performance-counters
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/lsa-lookup-performance-counters.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 1725862d-a684-4913-0c3d-986c36c6135c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/lsa-lookup-performance-counters.md
 ---
 
-# LSA Lookup performance counters in Windows and Windows Server | Microsoft Learn
+# LSA Lookup performance counters in Windows and Windows Server
 
 Excessive Local Security Authority (LSA) Account Name and Account security identifiers (SID) lookups can contribute to Active Directory performance degradation. Active Directory performance problems can result in a wide variety of symptoms. Symptoms such as user authentication prompts, Outlook, or Exchange problems, slow sign in, Lightweight Directory Access Protocol (LDAP) application timeouts and more.
 

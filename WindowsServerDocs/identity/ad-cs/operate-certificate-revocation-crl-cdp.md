@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Revoke Certificates and Publish CRLs in AD CS - Windows Server | Microsoft Learn
+description: Revoke certificates, publish certificate revocation lists (CRLs), and safely change CRL distribution points (CDPs) for AD CS on Windows Server 2025.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-cs/operate-certificate-revocation-crl-cdp
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: b03ae608-4b33-1ca3-def8-204e4bd9345f
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: Revoke certificates, publish certificate revocation lists (CRLs), and safely change CRL distribution points (CDPs) for AD CS on Windows Server 2025.
 author: Orin-Thomas
 ms.author: orthomas
 ms.topic: how-to
-ms.date: 2026-08-17T00:00:00.0000000Z
+ms.date: 2026-08-17T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: f0567a2c-3b1c-3487-9716-4ae196214302
 document_version_independent_id: f0567a2c-3b1c-3487-9716-4ae196214302
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-cs/operate-certificate-revocation-crl-cdp.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-cs/operate-certificate-revocation-crl-cdp
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-cs/operate-certificate-revocation-crl-cdp.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: b03ae608-4b33-1ca3-def8-204e4bd9345f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-cs/operate-certificate-revocation-crl-cdp.md
 ---
 
-# Revoke Certificates and Publish CRLs in AD CS - Windows Server | Microsoft Learn
+# Revoke Certificates and Publish CRLs in AD CS - Windows Server
 
 Certificate revocation is how a certification authority (CA) withdraws trust from a certificate before it expires, such as when a private key is compromised or you no longer need a certificate. The CA records that decision and publishes it in a certificate revocation list (CRL) that relying parties retrieve from a CRL distribution point (CDP). But revocation doesn't take effect everywhere at once: relying parties keep trusting a certificate until they retrieve an updated CRL from a location they can reach. If publication or distribution breaks, a revoked certificate can stay usable.
 

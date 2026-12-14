@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Migrate a Certification Authority in Windows Server | Microsoft Learn
+description: Learn how to migrate your Certification Authority with step-by-step instructions and best practices.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-cs/migrate-certification-authority
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 9729e80a-97e5-21e2-543b-f89ec0b34e65
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: Learn how to migrate your Certification Authority with step-by-step instructions and best practices.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-04-22T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-04-22T00:00:00Z
 document_id: 500785a4-9308-284c-891c-0f4a45d62966
 document_version_independent_id: 500785a4-9308-284c-891c-0f4a45d62966
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-cs/migrate-certification-authority.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-cs/migrate-certification-authority
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-cs/migrate-certification-authority.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 9729e80a-97e5-21e2-543b-f89ec0b34e65
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-cs/migrate-certification-authority.md
 ---
 
-# Migrate a Certification Authority in Windows Server | Microsoft Learn
+# Migrate a Certification Authority in Windows Server
 
 Migrating a Certification Authority (CA) ensures the continuity of your organization's certificate services. This guide provides step-by-step instructions and best practices for successfully migrating a CA. It covers essential tasks such as backing up the CA database and private key, removing the CA role service from the source server, and restoring the CA on the destination server. Whether you're using the Certification Authority snap-in, Windows PowerShell, or command-line tools like Certutil, this guide offers detailed steps tailored to various migration scenarios. Follow these instructions to ensure a smooth and secure migration process.
 
@@ -416,7 +409,7 @@ To restore the CA database by using Certutil.exe, follow these steps:
 1. Log on to the destination server by using an account that is a CA administrator.
 2. Open a Command Prompt window.
 3. Type the following command to stop the CA service and press ENTER: `net stop certsvc`
-4. Type `certutil.exe -f -restoredb "CA Database Backup Directory"` and press ENTER.
+4. Type `certutil.exe -f -restoredb "CA Database Backup Directory"` and press ENTER.
 5. Type the following command to restart the CA service and press ENTER: `net start certsvc`
 
 ---

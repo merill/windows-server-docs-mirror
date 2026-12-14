@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Set up disaster recovery for RDS using Azure Disaster Recovery | Microsoft Learn
+description: Learn how to use Azure Disaster Recovery for disaster recovery for an RDS deployment
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/rds-disaster-recovery-with-azure
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 7d1e1de2-06a8-bed1-dc34-938e2eb599f3
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote-desktop-services
 ms.update-cycle: 1095-days
-description: Learn how to use Azure Disaster Recovery for disaster recovery for an RDS deployment
 ms.author: roharwoo
-ms.date: 2024-07-03T00:00:00.0000000Z
+ms.date: 2024-07-03T00:00:00Z
 ms.topic: how-to
 author: robinharwood
-locale: en-us
 document_id: 7cd97de4-1318-804c-8dc9-0809945b9e73
 document_version_independent_id: 41b66ba1-2639-7371-862f-f5e1d9d44e29
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-desktop-services/rds-disaster-recovery-with-azure.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-desktop-services/rds-disaster-recovery-with-azure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-desktop-services/rds-disaster-recovery-with-azure.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bba62c59-6b53-4be4-8b9d-6624f9184c22
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f3a81ffb-ee36-4ec7-b54a-01b6681aff65
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: 7d1e1de2-06a8-bed1-dc34-938e2eb599f3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-desktop-services/rds-disaster-recovery-with-azure.md
 ---
 
-# Set up disaster recovery for RDS using Azure Disaster Recovery | Microsoft Learn
+# Set up disaster recovery for RDS using Azure Disaster Recovery
 
 You can use Azure Site Recovery to create a disaster recovery solution for your Remote Desktop Services deployment.
 

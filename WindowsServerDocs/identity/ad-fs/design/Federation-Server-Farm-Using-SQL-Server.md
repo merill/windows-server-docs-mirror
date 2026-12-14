@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Federation Server Farm Using SQL Server | Microsoft Learn
+description: 'Learn more about: Legacy AD FS Federation Server Farm Using SQL Server'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/design/federation-server-farm-using-sql-server
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 3d8272e3-cf5e-836f-375d-f50204484bf0
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,39 +14,29 @@ ms.subservice: ad-fs
 ms.update-cycle: 1095-days
 ms.author: justinha
 author: Justinha
-description: 'Learn more about: Legacy AD FS Federation Server Farm Using SQL Server'
-ms.date: 2025-04-08T00:00:00.0000000Z
+ms.date: 2025-04-08T00:00:00Z
 ms.topic: concept-article
 ms.custom:
 - sfi-image-nochange
 - sfi-ropc-nochange
-locale: en-us
 document_id: bebebebb-10ea-95b4-bc69-54d7f7697284
 document_version_independent_id: 9680430d-dd45-ffbe-44f1-81808ee79c27
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-fs/design/Federation-Server-Farm-Using-SQL-Server.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-fs/design/federation-server-farm-using-sql-server
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-fs/design/Federation-Server-Farm-Using-SQL-Server.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cbe4ca68-43ac-4375-aba5-5945a6394c20
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ced846cc-6a3c-4c8f-9dfb-3de0e90e2742
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 3d8272e3-cf5e-836f-375d-f50204484bf0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-fs/design/Federation-Server-Farm-Using-SQL-Server.md
 ---
 
-# Federation Server Farm Using SQL Server | Microsoft Learn
+# Federation Server Farm Using SQL Server
 
 This topology for Active Directory Federation Services (AD FS) differs from the federation server farm using Windows Internal Database (WID) deployment topology in that it does not replicate the data to each federation server in the farm. Instead, all federation servers in the farm can read and write data into a common database that is stored on a server running Microsoft SQL Server that is located in the corporate network.
 
@@ -90,7 +83,7 @@ Similar to the federation server farm with WID topology, all of the federation s
 
 The following illustration shows how the fictional Contoso Pharmaceuticals company deployed its federation server farm with SQL Server topology in the corporate network. It also shows how that company configured the perimeter network with access to a DNS server, an additional NLB host that uses the same cluster DNS name (fs.contoso.com) that is used on the corporate network NLB cluster, and with two web application proxies (wap1 and wap2).
 
-![Illustration that shows how the fictional Contoso Pharmaceuticals company deployed its federation server farm with SQL Server topology in the corporate network.](media/sqlfarmadfsblue.gif)
+![Illustration that shows how the fictional Contoso Pharmaceuticals company deployed its federation server farm with SQL Server topology in the corporate network.](media/sqlfarmadfsblue.gif)
 
 For more information about how to configure your networking environment for use with federation servers or web application proxies, see "Name Resolution Requirements" section in [AD FS Requirements](ad-fs-requirements) and [Plan the Web Application Proxy Infrastructure (WAP)](/en-us/previous-versions/orphan-topics/ws.11/dn383648%28v=ws.11%29).
 

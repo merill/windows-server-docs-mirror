@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: ksetup setenctypeattr | Microsoft Learn
+description: Reference article for the ksetup setenctypeattr command, which sets the encryption type attribute for the domain.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ksetup-setenctypeattr
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: c098b1b6-2686-5295-d014-cc33c69ea7f7
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the ksetup setenctypeattr command, which sets the encryption type attribute for the domain.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2017-10-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2017-10-16T00:00:00Z
 document_id: 79a15d2b-08b6-c468-45f6-1cfcf12af35d
 document_version_independent_id: e713f06a-6443-5396-6fc7-f8c62b254dfd
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/ksetup-setenctypeattr.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/ksetup-setenctypeattr
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/ksetup-setenctypeattr.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/97159432-14a9-4307-a469-d2f2c75f0e33
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/50565c62-5f6b-4687-be38-323113c72c2e
-platformId: c098b1b6-2686-5295-d014-cc33c69ea7f7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/ksetup-setenctypeattr.md
 ---
 
-# ksetup setenctypeattr | Microsoft Learn
+# ksetup setenctypeattr
 
 Sets the encryption type attribute for the domain. A status message is displayed upon successful or failed completion.
 

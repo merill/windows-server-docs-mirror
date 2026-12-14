@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: CentOS and Red Hat Enterprise Linux VMs on Hyper-V | Microsoft Learn
+description: Lists the versions of Linux integration services for supported CentOS and Red Hat Enterprise distributions
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/supported-centos-and-red-hat-enterprise-linux-virtual-machines-on-hyper-v
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 710d0d7f-42e7-a969-86bf-f7d91438247c
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: Lists the versions of Linux integration services for supported CentOS and Red Hat Enterprise distributions
 ms.topic: concept-article
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-06-19T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-06-19T00:00:00Z
 document_id: 988640af-813f-0ca3-8844-b09cf359f9cf
 document_version_independent_id: 8be01cd9-2034-f44d-1016-3af62b7f0e15
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/Supported-CentOS-and-Red-Hat-Enterprise-Linux-virtual-machines-on-Hyper-V.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/supported-centos-and-red-hat-enterprise-linux-virtual-machines-on-hyper-v
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/Supported-CentOS-and-Red-Hat-Enterprise-Linux-virtual-machines-on-Hyper-V.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a23d1459-ff4f-4288-9c98-4f3aadd3dfc9
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d5608e6c-9521-4a4c-8ca0-7a000d2f4bfd
-platformId: 710d0d7f-42e7-a969-86bf-f7d91438247c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/Supported-CentOS-and-Red-Hat-Enterprise-Linux-virtual-machines-on-Hyper-V.md
 ---
 
-# CentOS and Red Hat Enterprise Linux VMs on Hyper-V | Microsoft Learn
+# CentOS and Red Hat Enterprise Linux VMs on Hyper-V
 
 The following feature distribution maps indicate the features that are present in built-in and downloadable versions of Linux Integration Services. The known issues and workarounds for each distribution are listed after the tables.
 

@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Export and import virtual machines | Microsoft Learn
+description: This article shows you how to export and import virtual machines using Hyper-V Manager or Windows PowerShell.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/deploy/export-and-import-virtual-machines
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 9c2c2e74-3531-98fb-cf44-dafc66a2a340
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: This article shows you how to export and import virtual machines using Hyper-V Manager or Windows PowerShell.
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2015-05-14T00:00:00.0000000Z
+ms.date: 2015-05-14T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: acc00093-1f29-7e3b-ab30-9e6966598390
 document_version_independent_id: bd281aaf-4e09-73a4-95a0-873ab4cc5de2
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/deploy/Export-and-import-virtual-machines.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/deploy/export-and-import-virtual-machines
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/deploy/Export-and-import-virtual-machines.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: 9c2c2e74-3531-98fb-cf44-dafc66a2a340
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/deploy/Export-and-import-virtual-machines.md
 ---
 
-# Export and import virtual machines | Microsoft Learn
+# Export and import virtual machines
 
 This article shows you how to export and import a virtual machine, which is a quick way to move or copy them. This article also discusses some of the choices to make when doing an export or import.
 

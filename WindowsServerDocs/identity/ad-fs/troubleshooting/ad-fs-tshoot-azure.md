@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: AD FS Troubleshooting - Microsoft Entra ID | Microsoft Learn
+description: This article describes how to troubleshoot various aspects of Active Directory Federation Services (AD FS) and Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/troubleshooting/ad-fs-tshoot-azure
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: f0fc7853-665f-1330-836d-a971620b5f01
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,40 +14,30 @@ ms.subservice: ad-fs
 ms.update-cycle: 1095-days
 ms.author: justinha
 author: Justinha
-description: This article describes how to troubleshoot various aspects of Active Directory Federation Services (AD FS) and Microsoft Entra ID.
-ms.date: 2024-02-13T00:00:00.0000000Z
+ms.date: 2024-02-13T00:00:00Z
 ms.topic: troubleshooting-general
 ms.custom:
 - has-azure-ad-ps-ref
 - azure-ad-ref-level-one-done
 - sfi-image-nochange
-locale: en-us
 document_id: ede9f40a-4287-0ae0-f182-7ac7b108a46e
 document_version_independent_id: 7c20dcb0-1570-ab2b-b117-318dc0bb794d
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-fs/troubleshooting/ad-fs-tshoot-azure.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-fs/troubleshooting/ad-fs-tshoot-azure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-fs/troubleshooting/ad-fs-tshoot-azure.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: f0fc7853-665f-1330-836d-a971620b5f01
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-fs/troubleshooting/ad-fs-tshoot-azure.md
 ---
 
-# AD FS Troubleshooting - Microsoft Entra ID | Microsoft Learn
+# AD FS Troubleshooting - Microsoft Entra ID
 
 With the growth of the cloud, many companies moved to use Microsoft Entra ID for their various apps and services. Federating with Microsoft Entra ID is now a standard practice with many organizations. This article covers some of the aspects of troubleshooting issues that arise with this federation. Several of the topics in the general troubleshooting article still pertain to federating with Azure, so this article describes specifics with Microsoft Entra ID and Active Directory Federation Services (AD FS) interaction.
 

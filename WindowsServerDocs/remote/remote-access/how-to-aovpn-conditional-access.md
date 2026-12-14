@@ -1,17 +1,19 @@
 ---
-layout: Conceptual
 title: Configure Conditional Access for VPN connectivity using Microsoft Entra ID | Microsoft Learn
+description: Learn how to configure Conditional Access for VPN connectivity using Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-access/how-to-aovpn-conditional-access
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 67cf7c15-249a-636e-7200-134e645a2fa8
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote
 ms.update-cycle: 1095-days
-description: Learn how to configure Conditional Access for VPN connectivity using Microsoft Entra ID.
 ms.topic: how-to
-ms.date: 2026-04-28T00:00:00.0000000Z
+ms.date: 2026-04-28T00:00:00Z
 ms.author: roharwoo
 ms.reviewer: reshb05
 author: robinharwood
@@ -19,33 +21,24 @@ ms.custom:
 - sfi-image-nochange
 - sfi-ga-nochange
 - msecd-doc-authoring-1012
-locale: en-us
 document_id: 9c54ec64-15b2-ba84-ea00-27dde4334911
 document_version_independent_id: 9c54ec64-15b2-ba84-ea00-27dde4334911
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-access/how-to-aovpn-conditional-access.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-access/how-to-aovpn-conditional-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-access/how-to-aovpn-conditional-access.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 67cf7c15-249a-636e-7200-134e645a2fa8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-access/how-to-aovpn-conditional-access.md
 ---
 
-# Configure Conditional Access for VPN connectivity using Microsoft Entra ID | Microsoft Learn
+# Configure Conditional Access for VPN connectivity using Microsoft Entra ID
 
 This guide shows how to grant VPN users access to your resources by using [Microsoft Entra Conditional Access](/en-us/azure/active-directory/active-directory-conditional-access-azure-portal). By using Microsoft Entra Conditional Access for virtual private network (VPN) connectivity, you can help protect the VPN connections. Conditional Access is a policy-based evaluation engine that you can use to create access rules for any Microsoft Entra connected application.
 

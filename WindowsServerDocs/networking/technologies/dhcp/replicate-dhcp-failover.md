@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Replicate DHCP failover in Windows Server | Microsoft Learn
+description: Follow the steps to replicate DHCP failover, using either the DHCP Console, or Windows PowerShell.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/technologies/dhcp/replicate-dhcp-failover
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: a0cdc631-a2ef-ae02-d5c6-b534d8215631
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Follow the steps to replicate DHCP failover, using either the DHCP Console, or Windows PowerShell.
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-04-25T00:00:00.0000000Z
+ms.date: 2025-04-25T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 58b80e9c-5a4d-bf38-965f-37ca628df602
 document_version_independent_id: 58b80e9c-5a4d-bf38-965f-37ca628df602
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/technologies/dhcp/replicate-dhcp-failover.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/technologies/dhcp/replicate-dhcp-failover
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/technologies/dhcp/replicate-dhcp-failover.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: a0cdc631-a2ef-ae02-d5c6-b534d8215631
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/technologies/dhcp/replicate-dhcp-failover.md
 ---
 
-# Replicate DHCP failover in Windows Server | Microsoft Learn
+# Replicate DHCP failover in Windows Server
 
 Replication is the process of copying settings from one or more failover-enabled DHCP scopes to on a DHCP server to the server’s failover partner.
 

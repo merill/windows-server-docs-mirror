@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Session Host Virtual Machine Sizing Guidelines for Remote Desktop | Microsoft Learn
+description: Learn about sizing for session host virtual machines based on different workload types when used with Azure Virtual Desktop or Remote Desktop Services.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/session-host-virtual-machine-sizing-guidelines
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 33147a0f-f440-d70c-b360-c3c63818618b
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote-desktop-services
 ms.update-cycle: 1095-days
-description: Learn about sizing for session host virtual machines based on different workload types when used with Azure Virtual Desktop or Remote Desktop Services.
 ms.topic: best-practice
 ai-usage: ai-assisted
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-07-23T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-07-23T00:00:00Z
 document_id: 60717bb9-bd0c-f1e2-49d4-363a17a11642
 document_version_independent_id: 4dbd5c0f-a449-d42a-8876-7e25426e4daa
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-desktop-services/session-host-virtual-machine-sizing-guidelines.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-desktop-services/session-host-virtual-machine-sizing-guidelines
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-desktop-services/session-host-virtual-machine-sizing-guidelines.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ddab3cd8-636f-4a91-896e-1c23f399a6bd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7814ca69-56be-4667-8a46-86327796c328
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f409bb5d-e203-40c5-9d95-0ee717231beb
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f15dfcd0-2664-48ba-bb88-f1f86eadbfd1
-platformId: 33147a0f-f440-d70c-b360-c3c63818618b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-desktop-services/session-host-virtual-machine-sizing-guidelines.md
 ---
 
-# Session Host Virtual Machine Sizing Guidelines for Remote Desktop | Microsoft Learn
+# Session Host Virtual Machine Sizing Guidelines for Remote Desktop
 
 Session host sizing for Azure Virtual Desktop and Remote Desktop Services requires careful consideration of workload types and hardware configurations. Different types of workloads require different hardware configurations to ensure optimal performance.
 

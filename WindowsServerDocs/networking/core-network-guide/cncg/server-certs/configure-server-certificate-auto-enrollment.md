@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Configure Certificate Auto-Enrollment for Network Policy Server | Microsoft Learn
+description: Learn how to configure server and user certificate auto-enrollment for NPS using Group Policy. Ensure secure, automated certificate management.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/core-network-guide/cncg/server-certs/configure-server-certificate-auto-enrollment
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 7e6f3f1d-de32-a14b-a6cc-13d2601a3ba2
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Learn how to configure server and user certificate auto-enrollment for NPS using Group Policy. Ensure secure, automated certificate management.
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-05-30T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-05-30T00:00:00Z
 document_id: 78441b98-1d48-8726-226c-31f4558ba513
 document_version_independent_id: 7aa9daf3-cbf0-db33-5aab-9c948197ca71
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/core-network-guide/cncg/server-certs/configure-server-certificate-auto-enrollment.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/core-network-guide/cncg/server-certs/configure-server-certificate-auto-enrollment
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/core-network-guide/cncg/server-certs/configure-server-certificate-auto-enrollment.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 7e6f3f1d-de32-a14b-a6cc-13d2601a3ba2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/core-network-guide/cncg/server-certs/configure-server-certificate-auto-enrollment.md
 ---
 
-# Configure Certificate Auto-Enrollment for Network Policy Server | Microsoft Learn
+# Configure Certificate Auto-Enrollment for Network Policy Server
 
 Certificate auto-enrollment simplifies the process of deploying and managing certificates to servers that are running Network Policy Server (NPS) in an Active Directory environment. This article describes how to configure auto-enrollment for both server and user certificates using Group Policy. By following these steps, you can help ensure that certificates are automatically issued, renewed, and managed for your organization's servers and users.
 

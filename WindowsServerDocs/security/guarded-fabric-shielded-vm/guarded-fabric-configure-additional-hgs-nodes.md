@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Configure additional HGS nodes | Microsoft Learn
+description: 'Learn more about: Configure additional HGS nodes'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/security/guarded-fabric-shielded-vm/guarded-fabric-configure-additional-hgs-nodes
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 1e467277-61ac-ee64-ef97-b6206b0dfdd4
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: 'Learn more about: Configure additional HGS nodes'
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2020-01-14T00:00:00.0000000Z
-locale: en-us
+ms.date: 2020-01-14T00:00:00Z
 document_id: 8f8b7519-7a6f-b4fd-b510-392f027a6540
 document_version_independent_id: e2dda892-19eb-54eb-07e0-7de152349d85
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/security/guarded-fabric-shielded-vm/guarded-fabric-configure-additional-hgs-nodes.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security/guarded-fabric-shielded-vm/guarded-fabric-configure-additional-hgs-nodes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/security/guarded-fabric-shielded-vm/guarded-fabric-configure-additional-hgs-nodes.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7c01134-b8f3-438c-822d-13471e513908
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/82fff6b2-939d-4e9a-8f9c-d1c41a59749b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 1e467277-61ac-ee64-ef97-b6206b0dfdd4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/security/guarded-fabric-shielded-vm/guarded-fabric-configure-additional-hgs-nodes.md
 ---
 
-# Configure additional HGS nodes | Microsoft Learn
+# Configure additional HGS nodes
 
 In production environments, HGS should be set up in a high availability cluster to ensure that shielded VMs can be powered on even if an HGS node goes down. For test environments, secondary HGS nodes are not required.
 

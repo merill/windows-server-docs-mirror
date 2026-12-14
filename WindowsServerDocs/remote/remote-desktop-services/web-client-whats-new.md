@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: What's New in the Remote Desktop Web Client | Microsoft Learn
+description: Learn about recent changes to the Remote Desktop web client, including new features, improvements, and fixes. Discover what's new and stay updated.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/web-client-whats-new
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 82090ad9-d1e2-caf9-48c7-f391498b0de1
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote-desktop-services
 ms.update-cycle: 1095-days
-description: Learn about recent changes to the Remote Desktop web client, including new features, improvements, and fixes. Discover what's new and stay updated.
 ms.topic: release-notes
 ai-usage: ai-assisted
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2026-08-20T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-08-20T00:00:00Z
 document_id: d692cf46-e5df-6425-8655-0e75a5c1fe83
 document_version_independent_id: b6f6934e-a515-83e2-59f8-748ac0b472b9
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-desktop-services/web-client-whats-new.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-desktop-services/web-client-whats-new
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-desktop-services/web-client-whats-new.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ddab3cd8-636f-4a91-896e-1c23f399a6bd
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f409bb5d-e203-40c5-9d95-0ee717231beb
-platformId: 82090ad9-d1e2-caf9-48c7-f391498b0de1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-desktop-services/web-client-whats-new.md
 ---
 
-# What's New in the Remote Desktop Web Client | Microsoft Learn
+# What's New in the Remote Desktop Web Client
 
 This article describes the latest updates for the [Remote Desktop web client](remote-desktop-web-client). Updates include new features, improvements, bug fixes, and security enhancements to help you stay productive.
 

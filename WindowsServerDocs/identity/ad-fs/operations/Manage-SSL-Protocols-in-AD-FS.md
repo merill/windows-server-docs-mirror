@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage SSL/TLS protocols and cipher suites for AD FS | Microsoft Learn
+description: Learn how to disable and enable certain TLS/SSL protocols and cipher suites that Active Directory Federation Services (AD FS) uses.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/operations/manage-ssl-protocols-in-ad-fs
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 58d5caa9-146f-8c98-fc2e-4b4a5c1ea3d9
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,35 +14,26 @@ ms.subservice: ad-fs
 ms.update-cycle: 1095-days
 ms.author: justinha
 author: Justinha
-description: Learn how to disable and enable certain TLS/SSL protocols and cipher suites that Active Directory Federation Services (AD FS) uses.
-ms.date: 2023-05-31T00:00:00.0000000Z
+ms.date: 2023-05-31T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 8f505619-9097-e736-4c6a-8ec57c631f7d
 document_version_independent_id: 12dc28e7-d8bf-4cca-95e5-0547b4f46b08
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-fs/operations/Manage-SSL-Protocols-in-AD-FS.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-fs/operations/manage-ssl-protocols-in-ad-fs
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-fs/operations/Manage-SSL-Protocols-in-AD-FS.md
-cmProducts: []
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5ded0999-0722-4dea-b10b-2fd7335cce6a
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 58d5caa9-146f-8c98-fc2e-4b4a5c1ea3d9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-fs/operations/Manage-SSL-Protocols-in-AD-FS.md
 ---
 
-# Manage SSL/TLS protocols and cipher suites for AD FS | Microsoft Learn
+# Manage SSL/TLS protocols and cipher suites for AD FS
 
 The following documentation provides information on how to disable and enable certain TLS/SSL protocols and cipher suites that Active Directory Federation Services (AD FS) uses.
 

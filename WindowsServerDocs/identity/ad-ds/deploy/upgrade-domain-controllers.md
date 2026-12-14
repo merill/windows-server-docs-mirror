@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Upgrade domain controllers to a newer version of Windows Server | Microsoft Learn
+description: This article describes how to upgrade from an earlier version of Windows Server to a later version.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/deploy/upgrade-domain-controllers
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: e458c068-dacf-4d30-d9ed-7eb6b26f8372
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: This article describes how to upgrade from an earlier version of Windows Server to a later version.
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2026-04-27T00:00:00.0000000Z
+ms.date: 2026-04-27T00:00:00Z
 ms.topic: upgrade-and-migration-article
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 666fb8cb-b1e5-c7b6-6326-cd172a2bf4b2
 document_version_independent_id: 3d899ddb-c33f-28e6-3154-af039e28521a
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/deploy/upgrade-domain-controllers.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/deploy/upgrade-domain-controllers
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/deploy/upgrade-domain-controllers.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: e458c068-dacf-4d30-d9ed-7eb6b26f8372
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/deploy/upgrade-domain-controllers.md
 ---
 
-# Upgrade domain controllers to a newer version of Windows Server | Microsoft Learn
+# Upgrade domain controllers to a newer version of Windows Server
 
 This article provides background information about Active Directory Domain Services in Windows Server and explains the process for upgrading domain controllers (DCs) from an earlier version of Windows Server.
 

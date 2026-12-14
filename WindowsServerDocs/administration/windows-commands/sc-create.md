@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: sc.exe create | Microsoft Learn
+description: Reference article for the sc.exe create command, which creates a subkey and entries for a service in the registry and in the Service Control Manager database.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/sc-create
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: c7ce441d-51d9-7642-29b5-6e83f0c81363
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the sc.exe create command, which creates a subkey and entries for a service in the registry and in the Service Control Manager database.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2023-09-29T00:00:00.0000000Z
+ms.date: 2023-09-29T00:00:00Z
 ms.custom: sfi-ropc-nochange
-locale: en-us
 document_id: 582a188c-bf96-b9c5-50fc-2dacade5fba0
 document_version_independent_id: 2f25595f-9d0e-a533-2dac-7c6495c94511
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/sc-create.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/sc-create
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/sc-create.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: c7ce441d-51d9-7642-29b5-6e83f0c81363
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/sc-create.md
 ---
 
-# sc.exe create | Microsoft Learn
+# sc.exe create
 
 Creates a subkey and entries for a service in the registry and in the Service Control Manager database.
 

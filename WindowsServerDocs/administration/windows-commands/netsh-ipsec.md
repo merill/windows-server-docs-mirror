@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: netsh ipsec | Microsoft Learn
+description: The netsh ipsec command is a suite of commands that configures and manages Internet Protocol Security (IPsec) policies and settings in Windows.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netsh-ipsec
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 8f03b51e-c7ab-0a80-c12e-0a905b718ea1
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: The netsh ipsec command is a suite of commands that configures and manages Internet Protocol Security (IPsec) policies and settings in Windows.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-08-04T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-08-04T00:00:00Z
 document_id: 039614e4-5851-b3d2-e278-a42ddefea7fd
 document_version_independent_id: 039614e4-5851-b3d2-e278-a42ddefea7fd
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/netsh-ipsec.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/netsh-ipsec
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/netsh-ipsec.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86a4b315-a9f1-4577-b985-6fb0e0e67420
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/96ac410d-d052-4707-8007-df31dd0fe041
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 8f03b51e-c7ab-0a80-c12e-0a905b718ea1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/netsh-ipsec.md
 ---
 
-# netsh ipsec | Microsoft Learn
+# netsh ipsec
 
 The `netsh ipsec` command is used to configure and manage Internet Protocol Security (IPsec) policies and settings. IPsec is a comprehensive protocol suite that secures network communications by authenticating and encrypting each IP packet within a communication session, ensuring the confidentiality, integrity, and authenticity of the data being transmitted.
 

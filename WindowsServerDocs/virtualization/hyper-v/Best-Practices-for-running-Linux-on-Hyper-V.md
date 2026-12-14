@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Best Practices for running Linux on Hyper-V | Microsoft Learn
+description: Provides recommendations and best practices for running Linux on a virtual machine on Hyper-V in Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/best-practices-for-running-linux-on-hyper-v
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 7f7c6b3d-cc2d-d9e5-ab10-fe834327c4d3
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: Provides recommendations and best practices for running Linux on a virtual machine on Hyper-V in Windows Server.
 ms.topic: best-practice
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-02-19T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-02-19T00:00:00Z
 document_id: 6113578c-3a3d-0725-a1a3-a121dcf0f521
 document_version_independent_id: 6fa59be7-308b-c8f8-3b26-a9efc92c0167
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/Best-Practices-for-running-Linux-on-Hyper-V.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/best-practices-for-running-linux-on-hyper-v
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/Best-Practices-for-running-Linux-on-Hyper-V.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 7f7c6b3d-cc2d-d9e5-ab10-fe834327c4d3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/Best-Practices-for-running-Linux-on-Hyper-V.md
 ---
 
-# Best Practices for running Linux on Hyper-V | Microsoft Learn
+# Best Practices for running Linux on Hyper-V
 
 This article has a list of recommendations for running Linux virtual machine on Hyper-V.
 

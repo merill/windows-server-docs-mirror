@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: for | Microsoft Learn
+description: Reference article for the for command, which runs a specified command for each file, within a set of files.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/for
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: eefe4b21-93f6-ea2c-35da-d33fe58c8f06
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the for command, which runs a specified command for each file, within a set of files.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2023-10-04T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-10-04T00:00:00Z
 document_id: 362d60c8-8d69-6016-10bd-0f81114ec228
 document_version_independent_id: 76d9a719-f621-f716-4987-68acb1501c63
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/for.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/for
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/for.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86a4b315-a9f1-4577-b985-6fb0e0e67420
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/0850fefd-e402-4507-ae98-46cfdfc2e16c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/96ac410d-d052-4707-8007-df31dd0fe041
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6ecf98a5-97c7-4249-b209-a9d9e42633a0
-platformId: eefe4b21-93f6-ea2c-35da-d33fe58c8f06
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/for.md
 ---
 
-# for | Microsoft Learn
+# for
 
 Runs a specified command for each file, within a set of files.
 

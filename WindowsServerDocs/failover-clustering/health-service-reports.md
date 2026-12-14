@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Health Service reports | Microsoft Learn
+description: 'Learn more about: Health Service reports'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/failover-clustering/health-service-reports
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: e69b9133-b251-e6a6-78b1-c8c517532b6b
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: failover-clustering
 ms.update-cycle: 1095-days
-description: 'Learn more about: Health Service reports'
 ms.author: roharwoo
 ms.topic: how-to
 author: robinharwood
-ms.date: 2017-10-05T00:00:00.0000000Z
-locale: en-us
+ms.date: 2017-10-05T00:00:00Z
 document_id: 8666cb5a-25e9-5ad9-3c05-a939bd7a5893
 document_version_independent_id: 579b6932-8c33-1aa6-0ac4-1eb3f39b5803
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/failover-clustering/health-service-reports.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: failover-clustering/health-service-reports
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/failover-clustering/health-service-reports.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d774b87-7dcb-40bf-a0b9-5a7a9efff0d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7696cda6-0510-47f6-8302-71bb5d2e28cf
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/89dc5f37-0e4e-4b05-ad87-5fcd2b941a8a
-- https://authoring-docs-microsoft.poolparty.biz/devrel/69c76c32-967e-4c65-b89a-74cc527db725
-platformId: e69b9133-b251-e6a6-78b1-c8c517532b6b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/failover-clustering/health-service-reports.md
 ---
 
-# Health Service reports | Microsoft Learn
+# Health Service reports
 
 > 
 > Applies to: Windows Server 2016

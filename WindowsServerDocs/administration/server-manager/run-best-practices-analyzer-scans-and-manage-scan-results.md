@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Run Best Practices Analyzer Scans and Manage Scan Results_1 | Microsoft Learn
+description: Learn how to run Best Practices Analyzer (BPA) scans either from Server Manager, by using the BPA GUI, or by using cmdlets in Windows PowerShell and learn how to manage the scan results.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/server-manager/run-best-practices-analyzer-scans-and-manage-scan-results
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: c237aaf5-a8c6-b3f4-314b-4f8b60e79f91
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: administration
 ms.update-cycle: 1095-days
-description: Learn how to run Best Practices Analyzer (BPA) scans either from Server Manager, by using the BPA GUI, or by using cmdlets in Windows PowerShell and learn how to manage the scan results.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2023-01-25T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-01-25T00:00:00Z
 document_id: 60f64dda-00e0-473d-31ee-019dfde9770a
 document_version_independent_id: 163b79d0-138a-7d42-ccf9-eeae66879d6d
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/server-manager/run-best-practices-analyzer-scans-and-manage-scan-results.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/server-manager/run-best-practices-analyzer-scans-and-manage-scan-results
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/server-manager/run-best-practices-analyzer-scans-and-manage-scan-results.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: c237aaf5-a8c6-b3f4-314b-4f8b60e79f91
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/server-manager/run-best-practices-analyzer-scans-and-manage-scan-results.md
 ---
 
-# Run Best Practices Analyzer Scans and Manage Scan Results_1 | Microsoft Learn
+# Run Best Practices Analyzer Scans and Manage Scan Results_1
 
 In Windows management, *best practices* are guidelines that are considered the ideal way, under typical circumstances, to configure a server as defined by experts. For example, it is considered a best practice for most server applications to keep open only those ports required for the applications to communicate with other networked computers, and block unused ports. Although best practice violations, even crucial ones, are not necessarily problematic, they indicate server configurations that can result in poor performance, poor reliability, unexpected conflicts, increased security risks, or other potential problems.
 

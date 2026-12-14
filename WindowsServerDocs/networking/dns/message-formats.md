@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: DNS Message Formats in Windows and Windows Server | Microsoft Learn
+description: Learn DNS message formats in Windows environments. Understand query, response, and update message structures to troubleshoot name resolution and optimize DNS performance.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/dns/message-formats
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 7af0b4e0-53a0-ca06-ee70-49e110e8defe
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Learn DNS message formats in Windows environments. Understand query, response, and update message structures to troubleshoot name resolution and optimize DNS performance.
 ms.topic: concept-article
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-07-01T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-07-01T00:00:00Z
 document_id: 19bff549-3663-4900-d13a-96152ad2e8e9
 document_version_independent_id: 19bff549-3663-4900-d13a-96152ad2e8e9
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/dns/message-formats.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/dns/message-formats
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/dns/message-formats.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 7af0b4e0-53a0-ca06-ee70-49e110e8defe
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/dns/message-formats.md
 ---
 
-# DNS Message Formats in Windows and Windows Server | Microsoft Learn
+# DNS Message Formats in Windows and Windows Server
 
 This article explains the structure and format of DNS (Domain Name System) messages in Windows and Windows Server environments. Understanding DNS message formats is essential for DNS server administrators who need to analyze DNS traffic, troubleshoot name resolution issues, and optimize DNS performance.
 

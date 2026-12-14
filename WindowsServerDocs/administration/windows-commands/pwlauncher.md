@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: pwlauncher | Microsoft Learn
+description: Reference article for the pwlauncher command, which enables or disables the Windows To Go Startup Options (pwlauncher).
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/pwlauncher
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 9e61a3b3-0959-f17f-e83d-6a659fb438ee
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the pwlauncher command, which enables or disables the Windows To Go Startup Options (pwlauncher).
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2017-10-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2017-10-16T00:00:00Z
 document_id: c006e02f-ead1-53ff-2e78-e9157751e08f
 document_version_independent_id: b4b62dbe-0b79-ac2e-2eac-335481ab63ca
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/pwlauncher.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/pwlauncher
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/pwlauncher.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 9e61a3b3-0959-f17f-e83d-6a659fb438ee
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/pwlauncher.md
 ---
 
-# pwlauncher | Microsoft Learn
+# pwlauncher
 
 Enables or disables the Windows To Go Startup Options (pwlauncher). The **pwlauncher** command-line tool allows you to configure the computer to boot into a Windows To Go workspace automatically (assuming one is present), without requiring you to enter your firmware or change your startup options.
 

@@ -1,48 +1,41 @@
 ---
-layout: Conceptual
 title: ReFS Boot Volume Setup for Windows Server (preview) | Microsoft Learn
+description: Deploy Windows Server Insider Preview on a ReFS boot volume by using a Setup unattend answer file, and learn how to pre-create the required NTFS WinRE partition.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/refs/refs-boot-windows-server-unattend
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 4c64dec5-88bf-7049-cf96-444761c529a2
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: Deploy Windows Server Insider Preview on a ReFS boot volume by using a Setup unattend answer file, and learn how to pre-create the required NTFS WinRE partition.
 author: robinharwood
 ai-usage: ai-assisted
 ms.author: roharwoo
 ms.topic: how-to
-ms.date: 2026-09-28T00:00:00.0000000Z
+ms.date: 2026-09-28T00:00:00Z
 ms.reviewer: chcurlet
-locale: en-us
 document_id: 45331051-5fe4-a52b-b08c-1a22b0842698
 document_version_independent_id: 45331051-5fe4-a52b-b08c-1a22b0842698
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/refs/refs-boot-windows-server-unattend.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/refs/refs-boot-windows-server-unattend
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/refs/refs-boot-windows-server-unattend.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 4c64dec5-88bf-7049-cf96-444761c529a2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/refs/refs-boot-windows-server-unattend.md
 ---
 
-# ReFS Boot Volume Setup for Windows Server (preview) | Microsoft Learn
+# ReFS Boot Volume Setup for Windows Server (preview)
 
 Important
 

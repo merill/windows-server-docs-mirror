@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Set Up a token factory on Windows Server | Microsoft Learn
+description: Deploy and validate a token factory on Windows Server 2025 by using WSL 2, Ubuntu 24.04, vLLM, Qwen3-Coder 30B, and one NVIDIA RTX PRO 6000 GPU.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/ai/deploy-token-factory
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: d7d21b01-a399-9d7c-4341-94e461ce253b
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.update-cycle: 1095-days
-description: Deploy and validate a token factory on Windows Server 2025 by using WSL 2, Ubuntu 24.04, vLLM, Qwen3-Coder 30B, and one NVIDIA RTX PRO 6000 GPU.
 author: robinharwood
 ms.author: roharwoo
 ms.topic: install-set-up-deploy
 ms.service: windows-server
-ms.date: 2026-11-13T00:00:00.0000000Z
+ms.date: 2026-11-13T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: ad5b2e3e-f6bc-8356-7ad0-d799f5438cbd
 document_version_independent_id: ad5b2e3e-f6bc-8356-7ad0-d799f5438cbd
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/ai/deploy-token-factory.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: ai/deploy-token-factory
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/ai/deploy-token-factory.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a23d1459-ff4f-4288-9c98-4f3aadd3dfc9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d5608e6c-9521-4a4c-8ca0-7a000d2f4bfd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: d7d21b01-a399-9d7c-4341-94e461ce253b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/ai/deploy-token-factory.md
 ---
 
-# Set Up a token factory on Windows Server | Microsoft Learn
+# Set Up a token factory on Windows Server
 
 A *token factory* is an artificial intelligence (AI) model-serving system that generates text or code in response to application requests. When you run one locally, you can evaluate AI-assisted application scenarios without sending prompts to a hosted model service.
 

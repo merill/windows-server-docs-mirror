@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: ping | Microsoft Learn
+description: Reference article for the ping command, which verifies network connectivity.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ping
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 205f322c-dff6-1c0a-3f59-25cd9093a7bd
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the ping command, which verifies network connectivity.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2023-09-15T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-09-15T00:00:00Z
 document_id: ecb04dc8-7ab3-71e9-9773-41c080b40109
 document_version_independent_id: 435a4517-0c3f-6af6-d75d-faed7282c86a
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/ping.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/ping
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/ping.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 205f322c-dff6-1c0a-3f59-25cd9093a7bd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/ping.md
 ---
 
-# ping | Microsoft Learn
+# ping
 
 Verifies IP-level connectivity to another TCP/IP computer by sending Internet Control Message Protocol (ICMP) echo Request messages. The receipt of the corresponding echo Reply messages is displayed, along with round-trip times. ping is the primary TCP/IP command used to troubleshoot connectivity, reachability, and name resolution. Used without parameters, this command displays Help content.
 

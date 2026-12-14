@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: System Requirements for Hyper-V on Windows and Windows Server | Microsoft Learn
+description: Learn about the hardware and firmware requirements for Hyper-V in Windows and Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/host-hardware-requirements
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 4940b6a7-0f68-4bf2-b7c4-dc2ed4ae50b6
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: Learn about the hardware and firmware requirements for Hyper-V in Windows and Windows Server.
 ms.topic: concept-article
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-06-26T00:00:00.0000000Z
+ms.date: 2025-06-26T00:00:00Z
 zone_pivot_groups: windows
-locale: en-us
 document_id: cc449535-fd5b-7093-1948-4f77785751c5
 document_version_independent_id: cc449535-fd5b-7093-1948-4f77785751c5
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/host-hardware-requirements.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/host-hardware-requirements
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/host-hardware-requirements.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: 4940b6a7-0f68-4bf2-b7c4-dc2ed4ae50b6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/host-hardware-requirements.md
 ---
 
-# System Requirements for Hyper-V on Windows and Windows Server | Microsoft Learn
+# System Requirements for Hyper-V on Windows and Windows Server
 
 Hyper-V has specific hardware requirements, and some Hyper-V features have other requirements. Use the details in this article to decide what requirements your system must meet so you can use Hyper-V the way you plan to.
 

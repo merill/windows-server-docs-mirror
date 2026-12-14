@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Configure failover cluster accounts in Active Directory | Microsoft Learn
+description: Learn how to configure cluster accounts in Active Directory for Windows Server failover clusters.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/failover-clustering/configure-failover-cluster-accounts
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 16939650-a039-a088-bdfb-f7140a167347
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: failover-clustering
 ms.update-cycle: 1095-days
-description: Learn how to configure cluster accounts in Active Directory for Windows Server failover clusters.
 author: robinharwood
 ms.author: roharwoo
 ms.topic: how-to
-ms.date: 2025-07-17T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-07-17T00:00:00Z
 document_id: 4fa80e51-1cef-3dfd-807e-f0150c801b70
 document_version_independent_id: ee403411-e81d-67af-d04d-00064ea045f0
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/failover-clustering/configure-failover-cluster-accounts.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: failover-clustering/configure-failover-cluster-accounts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/failover-clustering/configure-failover-cluster-accounts.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 16939650-a039-a088-bdfb-f7140a167347
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/failover-clustering/configure-failover-cluster-accounts.md
 ---
 
-# Configure failover cluster accounts in Active Directory | Microsoft Learn
+# Configure failover cluster accounts in Active Directory
 
 Cluster accounts in Active Directory (AD) are essential for the secure and reliable operation of Windows Server failover clusters. These accounts, which include the cluster name account and accounts for clustered services or applications, enable clusters to interact with domain resources, authenticate actions, and manage permissions. Proper configuration of these accounts ensures that clusters can be created, managed, and maintained in accordance with organizational security policies and best practices.
 

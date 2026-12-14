@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Back Up and Restore Group Policy in Windows | Microsoft Learn
+description: Learn how to back up, restore, migrate, and copy Group Policy Objects by using the Group Policy Management Console in Windows.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-backup-restore
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 626cb8cd-891f-8791-255f-260a55c5bb83
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: Learn how to back up, restore, migrate, and copy Group Policy Objects by using the Group Policy Management Console in Windows.
 author: Orin-Thomas
 ms.topic: how-to
 ms.author: orthomas
 contributor: orthomas
-ms.date: 2025-07-10T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-07-10T00:00:00Z
 document_id: e95ed047-b35d-d5cd-fc9d-6222d1e92640
 document_version_independent_id: e95ed047-b35d-d5cd-fc9d-6222d1e92640
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/manage/group-policy/group-policy-backup-restore.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/manage/group-policy/group-policy-backup-restore
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/manage/group-policy/group-policy-backup-restore.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 626cb8cd-891f-8791-255f-260a55c5bb83
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/manage/group-policy/group-policy-backup-restore.md
 ---
 
-# Back Up and Restore Group Policy in Windows | Microsoft Learn
+# Back Up and Restore Group Policy in Windows
 
 This article describes how to back up, restore, migrate, and copy existing Group Policy Objects (GPOs) by using the Group Policy Management Console (GPMC). These capabilities are important for protecting your Group Policy deployments against errors or disasters. They help you avoid having to manually recreate lost or damaged GPOs and repeat the planning, testing, and deployment phases. Part of your ongoing Group Policy operations plan should include regular backups of all GPOs.
 

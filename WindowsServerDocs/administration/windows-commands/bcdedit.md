@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: bcdedit | Microsoft Learn
+description: Reference article for the bcdedit command, which creates new stores, modify existing stores, and add boot menu parameters.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/bcdedit
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 4ddc93dc-f214-7aff-8985-aca62d15c2f4
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the bcdedit command, which creates new stores, modify existing stores, and add boot menu parameters.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2021-05-27T00:00:00.0000000Z
-locale: en-us
+ms.date: 2021-05-27T00:00:00Z
 document_id: 5cb98e1d-8a4e-b087-b9f0-3f98862f3347
 document_version_independent_id: 2e8ca9f3-b293-8677-b379-0d2f3b204857
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/bcdedit.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/bcdedit
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/bcdedit.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 4ddc93dc-f214-7aff-8985-aca62d15c2f4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/bcdedit.md
 ---
 
-# bcdedit | Microsoft Learn
+# bcdedit
 
 Boot Configuration Data (BCD) files provide a store that is used to describe boot applications and boot application settings. The objects and elements in the store effectively replace Boot.ini.
 

@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Storage Replica Overview | Microsoft Learn
+description: Get an overview of Storage Replica in Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/storage-replica/storage-replica-overview
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: e4f82770-f62f-8593-df96-53ba630af97f
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: Get an overview of Storage Replica in Windows Server.
 ms.author: roharwoo
 ms.topic: overview
 author: robinharwood
-ms.date: 2025-08-22T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-08-22T00:00:00Z
 document_id: 5ef673a2-9066-a390-17bb-72fd897ad7bb
 document_version_independent_id: 9abaa662-432a-f57e-b657-0f3ecccb4c50
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/storage-replica/storage-replica-overview.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/storage-replica/storage-replica-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/storage-replica/storage-replica-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: e4f82770-f62f-8593-df96-53ba630af97f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/storage-replica/storage-replica-overview.md
 ---
 
-# Storage Replica Overview | Microsoft Learn
+# Storage Replica Overview
 
 Storage Replica in Windows Server protects your critical data by replicating volumes between servers or clusters for disaster recovery. Whether you're safeguarding against hardware failures, natural disasters, or planned maintenance, Storage Replica ensures zero data loss with the ability to create stretch failover clusters that span multiple sites while keeping all nodes synchronized.
 

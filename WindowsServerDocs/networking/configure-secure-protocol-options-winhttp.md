@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Configure secure protocol options for Windows HTTP Services (WinHTTP) | Microsoft Learn
+description: This article provides information about how to configure secure protocol options for Windows HTTP Services (WinHTTP).
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/configure-secure-protocol-options-winhttp
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 85afe696-f052-5d5b-dd1c-b1673515e895
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: This article provides information about how to configure secure protocol options for Windows HTTP Services (WinHTTP).
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2024-03-27T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-03-27T00:00:00Z
 document_id: 18ef291d-9d40-a9e7-72b4-310f61eb50ed
 document_version_independent_id: 18ef291d-9d40-a9e7-72b4-310f61eb50ed
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/configure-secure-protocol-options-winhttp.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/configure-secure-protocol-options-winhttp
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/configure-secure-protocol-options-winhttp.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-platformId: 85afe696-f052-5d5b-dd1c-b1673515e895
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/configure-secure-protocol-options-winhttp.md
 ---
 
-# Configure secure protocol options for Windows HTTP Services (WinHTTP) | Microsoft Learn
+# Configure secure protocol options for Windows HTTP Services (WinHTTP)
 
 This how-to guide shows you how to use the `DefaultSecureProtocols` registry entry to choose which protocols for the Windows HTTP Services (WinHTTP).
 

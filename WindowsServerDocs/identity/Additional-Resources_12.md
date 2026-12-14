@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Additional Resources | Microsoft Learn
+description: 'Learn more about: Additional Resources'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/additional-resources_12
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 0128e966-594a-cee8-57d5-f1ba630d5cb3
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: 'Learn more about: Additional Resources'
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2024-05-30T00:00:00.0000000Z
+ms.date: 2024-05-30T00:00:00Z
 ms.topic: reference
-locale: en-us
 document_id: 57c42279-8e69-818e-49e5-1d3743d82470
 document_version_independent_id: 973afb8f-8998-b165-8df3-b03b53906c04
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/Additional-Resources_12.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/additional-resources_12
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/Additional-Resources_12.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 0128e966-594a-cee8-57d5-f1ba630d5cb3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/Additional-Resources_12.md
 ---
 
-# Additional Resources | Microsoft Learn
+# Additional Resources
 
 For detailed information about using Repadmin.exe to manage Active Directory replication, see the following resource:
 

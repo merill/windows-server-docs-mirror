@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Deploy Storage Spaces on a stand-alone server | Microsoft Learn
+description: Learn the necessary prerequisites and processes for deploying Storage Spaces on a stand-alone Windows Server-based server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/storage-spaces/deploy-standalone-storage-spaces
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 264abc1f-5469-c01b-714c-7294be1adc48
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage-spaces
 ms.update-cycle: 1095-days
-description: Learn the necessary prerequisites and processes for deploying Storage Spaces on a stand-alone Windows Server-based server.
 ms.topic: install-set-up-deploy
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2023-03-27T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-03-27T00:00:00Z
 document_id: b5eff1fc-f935-23b3-6165-914061f81334
 document_version_independent_id: 6689ae37-f31e-ec5d-f964-5695a5a6dc14
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/storage-spaces/deploy-standalone-storage-spaces.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/storage-spaces/deploy-standalone-storage-spaces
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/storage-spaces/deploy-standalone-storage-spaces.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 264abc1f-5469-c01b-714c-7294be1adc48
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/storage-spaces/deploy-standalone-storage-spaces.md
 ---
 
-# Deploy Storage Spaces on a stand-alone server | Microsoft Learn
+# Deploy Storage Spaces on a stand-alone server
 
 This article describes how to deploy Storage Spaces on a stand-alone server. For information about how to create a clustered storage space, see [Deploy a Storage Spaces cluster on Windows Server 2012 R2](/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/mt270997%28v%3dws.11%29).
 

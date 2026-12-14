@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Add Servers to Server Manager | Microsoft Learn
+description: Learn how to add servers to the Server Manager server pool.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/server-manager/add-servers-to-server-manager
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: b74bbf14-6bdf-e8f9-931e-2c4e8e431d52
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: administration
 ms.update-cycle: 1095-days
-description: Learn how to add servers to the Server Manager server pool.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2018-02-01T00:00:00.0000000Z
-locale: en-us
+ms.date: 2018-02-01T00:00:00Z
 document_id: 537e4992-8050-b0d2-23fb-e3fdd7883645
 document_version_independent_id: 689bdbff-079c-b241-03e9-174916602871
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/server-manager/add-servers-to-server-manager.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/server-manager/add-servers-to-server-manager
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/server-manager/add-servers-to-server-manager.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: b74bbf14-6bdf-e8f9-931e-2c4e8e431d52
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/server-manager/add-servers-to-server-manager.md
 ---
 
-# Add Servers to Server Manager | Microsoft Learn
+# Add Servers to Server Manager
 
 In Windows Server you can manage multiple remote servers by using a single Server Manager console. Servers that you want to manage by using Server Manager can be running Windows Server 2016, Windows Server 2012 R2, Windows Server 2012, Windows Server 2008 R2, or Windows Server 2008. Note that you cannot manage a newer release of Windows Server with an older release of Server Manager.
 

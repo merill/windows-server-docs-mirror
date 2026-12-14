@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Configure SMB Policy Controller (preview) | Microsoft Learn
+description: SMB Policy Controller (preview) lets you configure, verify, troubleshoot, and remove server-wide and share-level SMB intents in Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/file-server/configure-smb-policy-controller
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: ef8307bc-c905-fd68-54bc-38927b77edce
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: SMB Policy Controller (preview) lets you configure, verify, troubleshoot, and remove server-wide and share-level SMB intents in Windows Server.
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2026-11-11T00:00:00.0000000Z
+ms.date: 2026-11-11T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 229edbe2-3ecd-9e5d-9472-6c1bd09b8753
 document_version_independent_id: 229edbe2-3ecd-9e5d-9472-6c1bd09b8753
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/file-server/configure-smb-policy-controller.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/file-server/configure-smb-policy-controller
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/file-server/configure-smb-policy-controller.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: ef8307bc-c905-fd68-54bc-38927b77edce
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/file-server/configure-smb-policy-controller.md
 ---
 
-# Configure SMB Policy Controller (preview) | Microsoft Learn
+# Configure SMB Policy Controller (preview)
 
 SMB Policy Controller (preview) stores the Server Message Block (SMB) settings you want for a device or an existing file share and corrects managed settings when they drift. Use it when you need server-wide and share-level configuration to stay aligned with a defined security or performance outcome.
 

@@ -1,40 +1,39 @@
 ---
-layout: Conceptual
 title: Enable Background File Synchronization on Metered Networks in Windows and Windows Server | Microsoft Learn
+description: Step-by-step guide to configured file synchronization on costed networks and optimize synchronization while roaming or near bandwidth limits.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/folder-redirection/enable-background-synchronization
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 8ef795c4-7811-a750-71c8-25c67c326206
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: Step-by-step guide to configured file synchronization on costed networks and optimize synchronization while roaming or near bandwidth limits.
-ms.date: 2025-05-15T00:00:00.0000000Z
+ms.date: 2025-05-15T00:00:00Z
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-locale: en-us
 document_id: 503e020f-08cd-343d-4ad1-bb1f6f12ba63
 document_version_independent_id: 503e020f-08cd-343d-4ad1-bb1f6f12ba63
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/folder-redirection/enable-background-synchronization.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/folder-redirection/enable-background-synchronization
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/folder-redirection/enable-background-synchronization.md
-platformId: 8ef795c4-7811-a750-71c8-25c67c326206
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/folder-redirection/enable-background-synchronization.md
 ---
 
-# Enable Background File Synchronization on Metered Networks in Windows and Windows Server | Microsoft Learn
+# Enable Background File Synchronization on Metered Networks in Windows and Windows Server
 
 In this article, learn how to configure background file synchronization for Offline Files on costed (metered) networks. Windows and Windows Server support background file synchronization by automatically tracking roaming and bandwidth usage limits while on metered connections. Users can still manually initiate synchronization, and administrators can optimize synchronization settings for users who rely on metered connections or frequently roam between networks.
 

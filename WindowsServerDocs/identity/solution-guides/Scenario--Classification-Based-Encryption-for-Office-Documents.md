@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Scenario Classification-Based Encryption for Office Documents | Microsoft Learn
+description: 'Learn more about: Scenario: Classification-Based Encryption for Office Documents'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/solution-guides/scenario--classification-based-encryption-for-office-documents
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 4a45660d-1dff-9db0-62ac-3ca065dc02e9
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: 'Learn more about: Scenario: Classification-Based Encryption for Office Documents'
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2024-02-13T00:00:00.0000000Z
+ms.date: 2024-02-13T00:00:00Z
 ms.topic: example-scenario
-locale: en-us
 document_id: b79a1ebe-efc2-574b-73f6-fb524aab25bd
 document_version_independent_id: cc702da9-1a95-f6d2-d693-39f92c744b73
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/solution-guides/Scenario--Classification-Based-Encryption-for-Office-Documents.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/solution-guides/scenario--classification-based-encryption-for-office-documents
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/solution-guides/Scenario--Classification-Based-Encryption-for-Office-Documents.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 4a45660d-1dff-9db0-62ac-3ca065dc02e9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/solution-guides/Scenario--Classification-Based-Encryption-for-Office-Documents.md
 ---
 
-# Scenario Classification-Based Encryption for Office Documents | Microsoft Learn
+# Scenario Classification-Based Encryption for Office Documents
 
 Protection of sensitive information is mainly about mitigating risk for the organization. Various compliance regulations, such as the Health Insurance Portability and Accountability Act (HIPAA) and Payment Card Industry Data Security Standard (PCI-DSS), dictate encryption of information, and there are numerous business reasons to encrypt sensitive business information. However, encrypting information is expensive, and it might impair business productivity. Thus, organizations tend to have different approaches and priorities for encrypting their information.
 

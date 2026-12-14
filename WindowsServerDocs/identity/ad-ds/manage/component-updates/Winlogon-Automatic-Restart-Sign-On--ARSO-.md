@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Winlogon automatic restart sign-on (ARSO) | Microsoft Learn
+description: How Windows automatic restart sign-on can help make your users more productive.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/component-updates/winlogon-automatic-restart-sign-on--arso-
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 6ff5d977-c265-59f3-113b-aa6cccadaef0
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: How Windows automatic restart sign-on can help make your users more productive.
 author: robinharwood
 ms.author: roharwoo
 ms.reviewer: cahick
-ms.date: 2025-05-12T00:00:00.0000000Z
+ms.date: 2025-05-12T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: e8068577-6ae5-917e-d708-2ad5a162c6e9
 document_version_independent_id: 48b7ac00-fb50-e7a5-52b0-7c4b063e8652
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/manage/component-updates/Winlogon-Automatic-Restart-Sign-On--ARSO-.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/manage/component-updates/winlogon-automatic-restart-sign-on--arso-
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/manage/component-updates/Winlogon-Automatic-Restart-Sign-On--ARSO-.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 6ff5d977-c265-59f3-113b-aa6cccadaef0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/manage/component-updates/Winlogon-Automatic-Restart-Sign-On--ARSO-.md
 ---
 
-# Winlogon automatic restart sign-on (ARSO) | Microsoft Learn
+# Winlogon automatic restart sign-on (ARSO)
 
 During a Windows Update, there are user specific processes that must happen for the update to be complete. These processes require the user to be logged in to their device. On the first sign in after an update has been initiated, users must wait until these user specific processes are complete before they can start using their device.
 

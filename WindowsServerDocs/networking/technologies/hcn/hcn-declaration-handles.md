@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: RPC context handles for HCN | Microsoft Learn
+description: Information about HCN Network entities, represented using HCN_NETWORK RPC context handles.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/technologies/hcn/hcn-declaration-handles
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: ecc9725b-468f-5e5b-3faa-f9ed9ac6a038
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Information about HCN Network entities, represented using HCN_NETWORK RPC context handles.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2023-04-01T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-04-01T00:00:00Z
 document_id: b71568f0-9250-0cbc-526a-0cb7988e5f49
 document_version_independent_id: 9f94baf6-a121-c3ae-143a-761cbac0bde5
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/technologies/hcn/hcn-declaration-handles.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/technologies/hcn/hcn-declaration-handles
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/technologies/hcn/hcn-declaration-handles.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/20ed8455-bc18-4537-87a4-83784e7b2a39
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9a7f703b-30bb-4d62-9eb4-97213f571849
-platformId: ecc9725b-468f-5e5b-3faa-f9ed9ac6a038
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/technologies/hcn/hcn-declaration-handles.md
 ---
 
-# RPC context handles for HCN | Microsoft Learn
+# RPC context handles for HCN
 
 ## HCN\_Network
 

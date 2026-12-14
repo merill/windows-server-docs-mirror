@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Processor compatibility for Hyper-V virtual machines | Microsoft Learn
+description: Learn about processor compatibility mode in Hyper-V, which limits processor features in a virtual machine to enable VM migration between hosts with different processors.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/processor-compatibility-mode
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: ab1c37a7-f0f3-cc5a-a8f2-379d23638c1d
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: Learn about processor compatibility mode in Hyper-V, which limits processor features in a virtual machine to enable VM migration between hosts with different processors.
 ms.topic: concept-article
 ai-usage: ai-assisted
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-08-06T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-08-06T00:00:00Z
 document_id: 312794e7-5f1c-3e28-897f-d648e534a90a
 document_version_independent_id: 312794e7-5f1c-3e28-897f-d648e534a90a
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/processor-compatibility-mode.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/processor-compatibility-mode
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/processor-compatibility-mode.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-platformId: ab1c37a7-f0f3-cc5a-a8f2-379d23638c1d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/processor-compatibility-mode.md
 ---
 
-# Processor compatibility for Hyper-V virtual machines | Microsoft Learn
+# Processor compatibility for Hyper-V virtual machines
 
 Hyper-V processor compatibility mode enables virtual machine migration between hosts with different processor capabilities. A Hyper-V host passes through its processor capabilities to the virtual machines running on it, enabling the guest operating system and applications to take advantage of the same processor features as the host.
 

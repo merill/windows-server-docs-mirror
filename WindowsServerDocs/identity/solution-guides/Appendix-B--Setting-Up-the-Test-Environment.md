@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Appendix B Setting Up the Test Environment | Microsoft Learn
+description: 'Learn more about: Appendix B: Setting Up the Test Environment'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/solution-guides/appendix-b--setting-up-the-test-environment
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 88cf3949-0029-1885-4e64-8704f41a4878
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: 'Learn more about: Appendix B: Setting Up the Test Environment'
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2024-02-13T00:00:00.0000000Z
+ms.date: 2024-02-13T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 2aebc099-c606-4c6a-1d8b-c109726ccf6d
 document_version_independent_id: d05a1a81-0302-df78-0e52-cda924ffc9ac
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/solution-guides/Appendix-B--Setting-Up-the-Test-Environment.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/solution-guides/appendix-b--setting-up-the-test-environment
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/solution-guides/Appendix-B--Setting-Up-the-Test-Environment.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-platformId: 88cf3949-0029-1885-4e64-8704f41a4878
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/solution-guides/Appendix-B--Setting-Up-the-Test-Environment.md
 ---
 
-# Appendix B Setting Up the Test Environment | Microsoft Learn
+# Appendix B Setting Up the Test Environment
 
 This topic outlines the steps to build a hands-on lab to test Dynamic Access Control. The instructions are meant to be followed sequentially because there are many components that have dependencies.
 

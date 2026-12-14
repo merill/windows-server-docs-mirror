@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Active Directory Federation Services and certificate Key Specification property Information | Microsoft Learn
+description: Learn more about AD FS and certificate KeySpec property information
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/technical-reference/ad-fs-and-keyspec-property
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 3e2e8dca-afdb-f2a2-ad5a-617d63be253e
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,34 +14,26 @@ ms.subservice: ad-fs
 ms.update-cycle: 1095-days
 ms.author: justinha
 author: Justinha
-description: Learn more about AD FS and certificate KeySpec property information
-ms.date: 2025-04-08T00:00:00.0000000Z
+ms.date: 2025-04-08T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: baa68932-10aa-bd18-c7ef-f698418c5018
 document_version_independent_id: ffecf746-954d-b2b2-3f4f-2b62409995c4
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-fs/technical-reference/AD-FS-and-KeySpec-Property.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-fs/technical-reference/ad-fs-and-keyspec-property
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-fs/technical-reference/AD-FS-and-KeySpec-Property.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 3e2e8dca-afdb-f2a2-ad5a-617d63be253e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-fs/technical-reference/AD-FS-and-KeySpec-Property.md
 ---
 
-# Active Directory Federation Services and certificate Key Specification property Information | Microsoft Learn
+# Active Directory Federation Services and certificate Key Specification property Information
 
 Key Specification (“KeySpec”) is a property associated with a certificate and key. It specifies whether a private key associated with a certificate can be used for signing, encryption, or both.
 

@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Manage SMB Multichannel | Microsoft Learn
+description: Use this topic to use SMB Multichannel for increased throughput and network fault tolerance.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/storage-spaces/manage-smb-multichannel
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 38684560-be6b-e97d-ecf4-7ee8ec5c8d9e
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage-spaces
 ms.update-cycle: 1095-days
-description: Use this topic to use SMB Multichannel for increased throughput and network fault tolerance.
 author: robinharwood
 ms.author: roharwoo
 ms.topic: how-to
-ms.date: 2023-04-17T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-04-17T00:00:00Z
 document_id: 7bc8a1a4-81e0-c1bb-547b-839fa167a6da
 document_version_independent_id: 7bc8a1a4-81e0-c1bb-547b-839fa167a6da
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/storage-spaces/manage-smb-multichannel.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/storage-spaces/manage-smb-multichannel
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/storage-spaces/manage-smb-multichannel.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 38684560-be6b-e97d-ecf4-7ee8ec5c8d9e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/storage-spaces/manage-smb-multichannel.md
 ---
 
-# Manage SMB Multichannel | Microsoft Learn
+# Manage SMB Multichannel
 
 SMB Multichannel is part of the Server Message Block (SMB) 3.0 protocol, which increases network performance and the availability of file servers.
 

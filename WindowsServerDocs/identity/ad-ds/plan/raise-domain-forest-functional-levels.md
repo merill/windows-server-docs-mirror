@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Raise Domain and Forest Functional Levels in AD DS on Windows Server | Microsoft Learn
+description: Learn how to raise domain and forest functional levels in Active Directory Domain Services on Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/raise-domain-forest-functional-levels
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 58ec73d5-5726-ea12-fd00-31df4a845a50
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: Learn how to raise domain and forest functional levels in Active Directory Domain Services on Windows Server.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-07-10T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-07-10T00:00:00Z
 document_id: 3dae3933-0e3a-3bcb-3cb4-da359588dc99
 document_version_independent_id: 3dae3933-0e3a-3bcb-3cb4-da359588dc99
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/plan/raise-domain-forest-functional-levels.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/plan/raise-domain-forest-functional-levels
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/plan/raise-domain-forest-functional-levels.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 58ec73d5-5726-ea12-fd00-31df4a845a50
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/plan/raise-domain-forest-functional-levels.md
 ---
 
-# Raise Domain and Forest Functional Levels in AD DS on Windows Server | Microsoft Learn
+# Raise Domain and Forest Functional Levels in AD DS on Windows Server
 
 Functional levels determine the available Active Directory Domain Services (AD DS) domain or forest capabilities. Functional levels also determine which Windows Server operating systems you can run on domain controllers in the domain or forest. Level changes happen when you use later versions of your domain controller operating system, the domain, or your forest functional level. This article describes how to raise Active Directory domain and forest functional levels. We recommend that you upgrade Active Directory Domain Service servers to the latest release.
 

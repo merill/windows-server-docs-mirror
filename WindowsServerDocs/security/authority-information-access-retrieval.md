@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Authority Information Access in Windows | Microsoft Learn
+description: Learn how to manage Authority Information Access (AIA) URL retrieval in Windows, ensuring certificate trust chains are built safely.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/security/authority-information-access-retrieval
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 5195bd68-2a6d-aba1-f894-435f5c0d174d
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: Learn how to manage Authority Information Access (AIA) URL retrieval in Windows, ensuring certificate trust chains are built safely.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-07-22T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-07-22T00:00:00Z
 document_id: ce8f6679-794b-833d-12ce-9cd4a3fac4fa
 document_version_independent_id: ce8f6679-794b-833d-12ce-9cd4a3fac4fa
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/security/authority-information-access-retrieval.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security/authority-information-access-retrieval
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/security/authority-information-access-retrieval.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 5195bd68-2a6d-aba1-f894-435f5c0d174d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/security/authority-information-access-retrieval.md
 ---
 
-# Authority Information Access in Windows | Microsoft Learn
+# Authority Information Access in Windows
 
 The Authority Information Access (AIA) extension in X.509 certificates specifies a URL where the issuing Certificate Authority (CA) certificate can be obtained. If a system is unable to build a complete certificate trust chain using only the certificates in its local store, it might attempt to download missing intermediate certificates from the network using the AIA URL. AIA automates the retrieval of missing certificates and minimizes the manual effort required to update local certificate stores.
 

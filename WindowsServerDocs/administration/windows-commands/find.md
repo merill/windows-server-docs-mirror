@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: find | Microsoft Learn
+description: Reference article for the find command, which searches for a string of text in files, displaying the specified text string in the file.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/find
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: c3d69f27-a7d2-96ae-cbdd-cb2fa7123031
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the find command, which searches for a string of text in files, displaying the specified text string in the file.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2017-10-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2017-10-16T00:00:00Z
 document_id: 53026067-c2f4-c930-ecf8-f483a0aecf54
 document_version_independent_id: 4fff263a-28b2-7896-0712-0ef70a713629
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/find.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/find
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/find.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: c3d69f27-a7d2-96ae-cbdd-cb2fa7123031
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/find.md
 ---
 
-# find | Microsoft Learn
+# find
 
 Searches for a string of text in a file or files, and displays lines of text that contain the specified string.
 

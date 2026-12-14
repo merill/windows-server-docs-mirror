@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Keyboard Shortcuts for Server Manager | Microsoft Learn
+description: Learn about the new keyboard shortcuts and access keys for Server Manager in Windows Server 2012 and newer releases of Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/server-manager/keyboard-shortcuts-for-server-manager
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: e5b051b4-ec54-9d89-d1f2-87f3feb0e9bc
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: administration
 ms.update-cycle: 1095-days
-description: Learn about the new keyboard shortcuts and access keys for Server Manager in Windows Server 2012 and newer releases of Windows Server.
 ms.topic: feature-guide
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2017-10-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2017-10-16T00:00:00Z
 document_id: bdbbb001-ead5-200f-236c-54c2e0bd158f
 document_version_independent_id: 1eaed647-14a7-e7e8-f9e7-1050de483380
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/server-manager/keyboard-shortcuts-for-server-manager.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/server-manager/keyboard-shortcuts-for-server-manager
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/server-manager/keyboard-shortcuts-for-server-manager.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: e5b051b4-ec54-9d89-d1f2-87f3feb0e9bc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/server-manager/keyboard-shortcuts-for-server-manager.md
 ---
 
-# Keyboard Shortcuts for Server Manager | Microsoft Learn
+# Keyboard Shortcuts for Server Manager
 
 Because Server Manager was fully redesigned starting in Windows Server 2012, keyboard shortcuts that worked in the Server Manager console in Windows Server 2008 R2 or Windows Server 2008 are not necessarily the same commands. This topic describes the new keyboard shortcuts and access keys for Server Manager in Windows Server 2012 and newer releases of Windows Server.
 

@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Network Controller with Failover Clustering on Windows Server and Azure Local | Microsoft Learn
+description: Learn about Network Controller high availability using Failover Clustering for Software Defined Networking (SDN) in Windows Server and Azure Local.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/sdn/technologies/network-controller/network-controller-failover-clustering
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: b4e5450a-88d5-8c5a-40c6-363e68d94a9b
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: sdn
 ms.update-cycle: 1095-days
-description: Learn about Network Controller high availability using Failover Clustering for Software Defined Networking (SDN) in Windows Server and Azure Local.
 author: robinharwood
 ms.author: roharwoo
 ms.topic: concept-article
-ms.date: 2024-12-06T00:00:00.0000000Z
+ms.date: 2024-12-06T00:00:00Z
 zone_pivot_groups: windows-os
-locale: en-us
 document_id: dd0d7c19-83a8-2619-627f-049481dfc9ce
 document_version_independent_id: dd0d7c19-83a8-2619-627f-049481dfc9ce
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/sdn/technologies/network-controller/network-controller-failover-clustering.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/sdn/technologies/network-controller/network-controller-failover-clustering
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/sdn/technologies/network-controller/network-controller-failover-clustering.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/289b8734-3abd-4162-bc19-e661c3f4c940
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e23899b2-c37a-45de-abc2-b8ae68bc8d1b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a94795e-9024-410d-b38e-b67941440893
-- https://authoring-docs-microsoft.poolparty.biz/devrel/240a460b-6952-41c5-8dde-f348a35b5727
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: b4e5450a-88d5-8c5a-40c6-363e68d94a9b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/sdn/technologies/network-controller/network-controller-failover-clustering.md
 ---
 
-# Network Controller with Failover Clustering on Windows Server and Azure Local | Microsoft Learn
+# Network Controller with Failover Clustering on Windows Server and Azure Local
 
 ::: zone pivot="windows-server"
 

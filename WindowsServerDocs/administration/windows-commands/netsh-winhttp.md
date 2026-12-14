@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: netsh winhttp | Microsoft Learn
+description: The netsh winhttp command configures and manages WinHTTP settings for network communications for applications that use WinHTTP in Windows.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netsh-winhttp
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: b95d69a9-25b9-ff85-f267-ace14da5fb83
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: The netsh winhttp command configures and manages WinHTTP settings for network communications for applications that use WinHTTP in Windows.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-08-19T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-08-19T00:00:00Z
 document_id: 6dfb53fd-b418-9bae-01cf-08021439b2c8
 document_version_independent_id: 6dfb53fd-b418-9bae-01cf-08021439b2c8
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/netsh-winhttp.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/netsh-winhttp
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/netsh-winhttp.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: b95d69a9-25b9-ff85-f267-ace14da5fb83
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/netsh-winhttp.md
 ---
 
-# netsh winhttp | Microsoft Learn
+# netsh winhttp
 
 The `netsh winhttp` command configures and manages the WinHTTP (Windows HTTP Services) settings. WinHTTP is a Microsoft API used by applications to make HTTP requests which allows administrators to manage network communications for applications that use WinHTTP.
 

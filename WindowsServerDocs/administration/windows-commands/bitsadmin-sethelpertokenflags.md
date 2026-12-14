@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: bitsadmin sethelpertokenflags | Microsoft Learn
+description: Reference article for the bitsadmin sethelpertokenflags command, which sets the usage flags for a helper token that is associated with a BITS transfer job.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/bitsadmin-sethelpertokenflags
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 780ddbad-7239-968f-1131-a170dcf66848
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the bitsadmin sethelpertokenflags command, which sets the usage flags for a helper token that is associated with a BITS transfer job.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2019-03-01T00:00:00.0000000Z
-locale: en-us
+ms.date: 2019-03-01T00:00:00Z
 document_id: 8aea95f4-5e57-6f6e-5f3c-4f3c5fcd39b0
 document_version_independent_id: c62ca477-1a22-a6e1-6d67-df085aa4af0b
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/bitsadmin-sethelpertokenflags.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/bitsadmin-sethelpertokenflags
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/bitsadmin-sethelpertokenflags.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 780ddbad-7239-968f-1131-a170dcf66848
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/bitsadmin-sethelpertokenflags.md
 ---
 
-# bitsadmin sethelpertokenflags | Microsoft Learn
+# bitsadmin sethelpertokenflags
 
 Sets the usage flags for a [helper token](/en-us/windows/win32/bits/helper-tokens-for-bits-transfer-jobs) that is associated with a BITS transfer job.
 

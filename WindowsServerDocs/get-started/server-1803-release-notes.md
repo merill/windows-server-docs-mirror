@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Release Notes - Important Issues in Windows Server, version 1803 | Microsoft Learn
+description: Learn about any known issues, limitations, or other information you need before you install Windows Server, version 1803
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/get-started/server-1803-release-notes
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 94755930-ba02-04df-b031-db7d6bb8d319
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: getting-started
 ms.update-cycle: 365-days
-description: Learn about any known issues, limitations, or other information you need before you install Windows Server, version 1803
-ms.date: 2018-05-07T00:00:00.0000000Z
+ms.date: 2018-05-07T00:00:00Z
 ms.topic: release-notes
 author: robinharwood
 ms.author: roharwoo
-locale: en-us
 document_id: cfaa1497-7893-889a-7cd4-a88a8b11c005
 document_version_independent_id: 46ff40e0-a9f4-fbe1-434e-afa94e757b94
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/get-started/server-1803-release-notes.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: get-started/server-1803-release-notes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/get-started/server-1803-release-notes.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c783a8fb-cf36-41ad-90c6-0692a0540484
-platformId: 94755930-ba02-04df-b031-db7d6bb8d319
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/get-started/server-1803-release-notes.md
 ---
 
-# Release Notes - Important Issues in Windows Server, version 1803 | Microsoft Learn
+# Release Notes - Important Issues in Windows Server, version 1803
 
 > 
 > Applies to: Windows Server Semi-Annual Channel

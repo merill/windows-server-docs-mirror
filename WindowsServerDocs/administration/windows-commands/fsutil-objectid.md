@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: fsutil objectid | Microsoft Learn
+description: Reference article for the fsutil objectid command, which manages object identifiers to track other objects such as files, directories, and links.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/fsutil-objectid
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 703896dc-ba31-cec5-9b50-3aa160187656
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the fsutil objectid command, which manages object identifiers to track other objects such as files, directories, and links.
 ms.author: roharwoo
 author: robinharwood
 ms.topic: reference
-ms.date: 2017-10-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2017-10-16T00:00:00Z
 document_id: 622db606-f58d-31c5-7793-a927c2763a8e
 document_version_independent_id: 4b1e3672-3960-fb02-ef2f-a273b868b9c8
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/fsutil-objectid.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/fsutil-objectid
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/fsutil-objectid.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ebf7daae-50be-4c4b-8d47-af6e3e530441
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b27bd7c0-0b2b-49fc-805f-6a916bb0e18e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 703896dc-ba31-cec5-9b50-3aa160187656
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/fsutil-objectid.md
 ---
 
-# fsutil objectid | Microsoft Learn
+# fsutil objectid
 
 Manages object identifiers (OIDs), which are internal objects used by the Distributed Link Tracking (DLT) Client service and File Replication Service (FRS), to track other objects such as files, directories, and links. Object identifiers are invisible to most programs and should never be modified.
 

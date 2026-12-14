@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: TLS (Schannel SSP) | Microsoft Learn
+description: 'Learn more about: TLS (Schannel SSP) changes in Windows 10 and Windows Server 2016'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/security/tls/tls-schannel-ssp-changes-in-windows-10-and-windows-server
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: bfaf3cee-a714-d352-a183-55a7c5f004f5
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,36 +14,26 @@ ms.subservice: security
 ms.update-cycle: 1095-days
 ms.author: roharwoo
 author: Andrei-Popov
-description: 'Learn more about: TLS (Schannel SSP) changes in Windows 10 and Windows Server 2016'
 ms.topic: how-to
-ms.date: 2018-05-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2018-05-16T00:00:00Z
 document_id: 2b0c9c29-dda2-c057-e86e-4f4f138f8b3a
 document_version_independent_id: 922203c0-ae2c-6f51-15da-1958455563de
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/security/tls/tls-schannel-ssp-changes-in-windows-10-and-windows-server.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security/tls/tls-schannel-ssp-changes-in-windows-10-and-windows-server
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/security/tls/tls-schannel-ssp-changes-in-windows-10-and-windows-server.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e0ffb20c-01c6-407b-a9bd-29111652a1dc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3904bce4-d817-48cf-85fd-b6146fca83b7
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: bfaf3cee-a714-d352-a183-55a7c5f004f5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/security/tls/tls-schannel-ssp-changes-in-windows-10-and-windows-server.md
 ---
 
-# TLS (Schannel SSP) | Microsoft Learn
+# TLS (Schannel SSP)
 
 ## Cipher Suite Changes
 

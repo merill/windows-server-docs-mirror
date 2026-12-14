@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Manage a personal desktop session collection in RDS | Microsoft Learn
+description: Learn how to manage a personal desktop session collection in Remote Desktop Services.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/rds-manage-personal-collection
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: d6943462-7c11-44db-d796-0bf3bb6307da
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote-desktop-services
 ms.update-cycle: 1095-days
-description: Learn how to manage a personal desktop session collection in Remote Desktop Services.
 ms.author: roharwoo
-ms.date: 2024-07-03T00:00:00.0000000Z
+ms.date: 2024-07-03T00:00:00Z
 ms.topic: how-to
 author: robinharwood
-locale: en-us
 document_id: e337a730-16ce-f801-423c-bcf1b6812032
 document_version_independent_id: 91ca0f1d-00ad-188a-b76a-ad69f4211d41
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-desktop-services/rds-manage-personal-collection.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-desktop-services/rds-manage-personal-collection
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-desktop-services/rds-manage-personal-collection.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ddab3cd8-636f-4a91-896e-1c23f399a6bd
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f409bb5d-e203-40c5-9d95-0ee717231beb
-platformId: d6943462-7c11-44db-d796-0bf3bb6307da
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-desktop-services/rds-manage-personal-collection.md
 ---
 
-# Manage a personal desktop session collection in RDS | Microsoft Learn
+# Manage a personal desktop session collection in RDS
 
 Use the following information to manage a personal desktop session collection in Remote Desktop Services.
 

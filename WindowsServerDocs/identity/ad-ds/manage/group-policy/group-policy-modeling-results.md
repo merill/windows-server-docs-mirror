@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Group Policy Modeling and Results in Windows | Microsoft Learn
+description: Learn how to model group policy results and evaluate group policy settings using the Group Policy Management Console in Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-modeling-results
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 0f249dd6-a302-8f86-5eb6-1157d6d69234
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: Learn how to model group policy results and evaluate group policy settings using the Group Policy Management Console in Windows Server.
 author: Orin-Thomas
 ms.topic: how-to
 ms.author: orthomas
 contributor: orthomas
-ms.date: 2024-04-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-04-16T00:00:00Z
 document_id: 6fe470ed-0be9-1385-1317-f12c930bada2
 document_version_independent_id: 6fe470ed-0be9-1385-1317-f12c930bada2
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/manage/group-policy/group-policy-modeling-results.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/manage/group-policy/group-policy-modeling-results
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/manage/group-policy/group-policy-modeling-results.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 0f249dd6-a302-8f86-5eb6-1157d6d69234
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/manage/group-policy/group-policy-modeling-results.md
 ---
 
-# Group Policy Modeling and Results in Windows | Microsoft Learn
+# Group Policy Modeling and Results in Windows
 
 In Active Directory Domain Services environments, use Group Policy Modeling in the Group Policy Management Console (GPMC) to simulate the deployment of Group Policy Objects (GPOs) to any destination computer. The primary tool for viewing the actual application of GPOs is by using Group Policy Results in the GPMC.
 

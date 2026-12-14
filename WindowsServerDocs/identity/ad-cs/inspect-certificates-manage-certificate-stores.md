@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Manage Certificate Stores in Windows Server | Microsoft Learn
+description: Inspect certificate stores and safely import or export public certificates on Windows Server 2025, including user, computer, service, logical, and physical stores.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-cs/inspect-certificates-manage-certificate-stores
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: d79cb62f-d88d-87c1-77b7-af36f1d66728
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: Inspect certificate stores and safely import or export public certificates on Windows Server 2025, including user, computer, service, logical, and physical stores.
 author: Orin-Thomas
 ms.author: orthomas
 ms.topic: how-to
-ms.date: 2026-08-17T00:00:00.0000000Z
+ms.date: 2026-08-17T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 033fff68-61f9-fb0b-4cdf-a40d06204341
 document_version_independent_id: 033fff68-61f9-fb0b-4cdf-a40d06204341
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-cs/inspect-certificates-manage-certificate-stores.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-cs/inspect-certificates-manage-certificate-stores
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-cs/inspect-certificates-manage-certificate-stores.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a23d1459-ff4f-4288-9c98-4f3aadd3dfc9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d5608e6c-9521-4a4c-8ca0-7a000d2f4bfd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: d79cb62f-d88d-87c1-77b7-af36f1d66728
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-cs/inspect-certificates-manage-certificate-stores.md
 ---
 
-# Manage Certificate Stores in Windows Server | Microsoft Learn
+# Manage Certificate Stores in Windows Server
 
 Certificate stores are the system locations where Windows keeps the certificates that users, the computer, and services rely on to authenticate identities and encrypt communication. A certificate that's in the wrong store, expired, or missing a trusted chain can cause applications to fail, and an incorrect change to a trusted root store can weaken security for the entire computer.
 

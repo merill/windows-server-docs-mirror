@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Troubleshooting a Failover Cluster using Windows Error Reporting | Microsoft Learn
+description: Troubleshooting a Failover Cluster using WER Reports, with specific details on how to gather reports and diagnose common issues.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/failover-clustering/troubleshooting-using-wer-reports
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 1f9d54bc-8024-417a-26cb-abaecae23114
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: failover-clustering
 ms.update-cycle: 1095-days
-description: Troubleshooting a Failover Cluster using WER Reports, with specific details on how to gather reports and diagnose common issues.
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2021-10-21T00:00:00.0000000Z
+ms.date: 2021-10-21T00:00:00Z
 ms.topic: troubleshooting
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 69242460-9916-0cca-0858-a36f7f427991
 document_version_independent_id: c154f1d7-ec73-2d8d-5fd8-7adf18b668a5
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/failover-clustering/troubleshooting-using-WER-reports.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: failover-clustering/troubleshooting-using-wer-reports
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/failover-clustering/troubleshooting-using-WER-reports.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 1f9d54bc-8024-417a-26cb-abaecae23114
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/failover-clustering/troubleshooting-using-WER-reports.md
 ---
 
-# Troubleshooting a Failover Cluster using Windows Error Reporting | Microsoft Learn
+# Troubleshooting a Failover Cluster using Windows Error Reporting
 
 Windows Error Reporting (WER) is a flexible event-based feedback infrastructure designed to help advanced administrators or Tier 3 support gather information about the hardware and software problems that Windows can detect, report the information to Microsoft, and provide users with any available solutions. This [reference](/en-us/powershell/module/windowserrorreporting/) provides descriptions and syntax for all WindowsErrorReporting cmdlets.
 

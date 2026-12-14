@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Deploy Network Controller with Failover Clustering on Windows Server and Azure Local | Microsoft Learn
+description: Learn how to deploy Network Controller with Failover Clustering using SDN Express on Windows Server and Azure Local.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/sdn/deploy/deploy-network-controller-failover-clustering
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: ec7e9c28-cb01-f5ba-a447-eb8d7f638cea
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: sdn
 ms.update-cycle: 1095-days
-description: Learn how to deploy Network Controller with Failover Clustering using SDN Express on Windows Server and Azure Local.
 author: robinharwood
 ms.author: roharwoo
 ms.topic: how-to
-ms.date: 2024-12-06T00:00:00.0000000Z
+ms.date: 2024-12-06T00:00:00Z
 zone_pivot_groups: windows-os
-locale: en-us
 document_id: 16c47d38-4663-e30e-72cc-fcd2c7f3007f
 document_version_independent_id: 16c47d38-4663-e30e-72cc-fcd2c7f3007f
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/sdn/deploy/deploy-network-controller-failover-clustering.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/sdn/deploy/deploy-network-controller-failover-clustering
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/sdn/deploy/deploy-network-controller-failover-clustering.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/289b8734-3abd-4162-bc19-e661c3f4c940
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a94795e-9024-410d-b38e-b67941440893
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: ec7e9c28-cb01-f5ba-a447-eb8d7f638cea
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/sdn/deploy/deploy-network-controller-failover-clustering.md
 ---
 
-# Deploy Network Controller with Failover Clustering on Windows Server and Azure Local | Microsoft Learn
+# Deploy Network Controller with Failover Clustering on Windows Server and Azure Local
 
 Beginning with Windows Server 2025 and Azure Local 2311.2, Network Controller (NC) can now be deployed directly as a Failover Clustering service. In this article you learn about the prerequisites required, installing the SDN Express PowerShell module, and how to deploy Network Controller with Failover Clustering. To learn more about how it works with Software Load Balancer and Gateways, and how it differs from Network Controller on Service Fabric, see [Network Controller with Failover Clustering](../technologies/network-controller/network-controller-failover-clustering).
 

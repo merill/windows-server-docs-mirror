@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Develop a gateway plugin | Microsoft Learn
+description: Develop a gateway plugin Windows Admin Center SDK (Project Honolulu)
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/extend/develop-gateway-plugin
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: f3aee15e-4bbb-d42c-ab0e-216955c7ea22
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-admin-center
 ms.update-cycle: 365-days
 feedback_product_url: https://aka.ms/wacfeedback
-description: Develop a gateway plugin Windows Admin Center SDK (Project Honolulu)
 ms.topic: how-to
 author: davannaw-msft
 ms.author: dawhite
-ms.date: 2018-09-18T00:00:00.0000000Z
-locale: en-us
+ms.date: 2018-09-18T00:00:00Z
 document_id: 88afce9b-1d18-8717-cb21-badbf4b805a0
 document_version_independent_id: 960d2997-127e-4e3a-c09d-44d9692f1ee2
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/manage/windows-admin-center/extend/develop-gateway-plugin.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage/windows-admin-center/extend/develop-gateway-plugin
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/manage/windows-admin-center/extend/develop-gateway-plugin.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: f3aee15e-4bbb-d42c-ab0e-216955c7ea22
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/manage/windows-admin-center/extend/develop-gateway-plugin.md
 ---
 
-# Develop a gateway plugin | Microsoft Learn
+# Develop a gateway plugin
 
 A Windows Admin Center gateway plugin enables API communication from the UI of your tool or solution to a target node. Windows Admin Center hosts a gateway service that relays commands and scripts from gateway plugins to be executed on target nodes. The gateway service can be extended to include custom gateway plugins that support protocols other than the default ones.
 

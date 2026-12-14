@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Troubleshooting Windows volume activation | Microsoft Learn
+description: Lists resources that provide information about best practices for volume activation, and information about troubleshooting activation issues
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/get-started/activation-troubleshooting-guide
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 85a67ca7-037c-0c80-1eac-cfed7f19559a
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: getting-started
 ms.update-cycle: 365-days
-description: Lists resources that provide information about best practices for volume activation, and information about troubleshooting activation issues
 ms.topic: troubleshooting
-ms.date: 2019-09-24T00:00:00.0000000Z
+ms.date: 2019-09-24T00:00:00Z
 author: robinharwood
 ms.author: roharwoo
-locale: en-us
 document_id: 394bc2ad-a15e-6963-17f9-efee2b2b0518
 document_version_independent_id: 67f14fb2-16be-3f1e-0f83-72362361d089
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/get-started/activation-troubleshooting-guide.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: get-started/activation-troubleshooting-guide
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/get-started/activation-troubleshooting-guide.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 85a67ca7-037c-0c80-1eac-cfed7f19559a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/get-started/activation-troubleshooting-guide.md
 ---
 
-# Troubleshooting Windows volume activation | Microsoft Learn
+# Troubleshooting Windows volume activation
 
 Product activation is the process of validating software after it's installed on a specific computer. Activation confirms that the product is genuine (not a fraudulent copy) and that the product key or serial number is valid and has not been compromised or revoked. Activation also establishes a link or relationship between the product key and the installation.
 

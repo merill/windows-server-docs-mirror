@@ -1,50 +1,41 @@
 ---
-layout: Conceptual
 title: Share devices with Hyper-V Windows virtual machines | Microsoft Learn
+description: See how to share devices with Hyper-V virtual machines. Find out how to give a virtual machine access to USB devices, audio, microphones, and mounted drives.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/enhanced-session-mode
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 76299e71-129b-4612-9285-5b1d0c3d946b
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: See how to share devices with Hyper-V virtual machines. Find out how to give a virtual machine access to USB devices, audio, microphones, and mounted drives.
 keywords: windows 10, windows 11, hyper-v
 ms.custom: sfi-image-nochange
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2026-01-21T00:00:00.0000000Z
+ms.date: 2026-01-21T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 7c01a464-5ccc-a421-2d87-69eb04e8fac1
 document_version_independent_id: 7c01a464-5ccc-a421-2d87-69eb04e8fac1
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/enhanced-session-mode.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/enhanced-session-mode
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/enhanced-session-mode.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ddab3cd8-636f-4a91-896e-1c23f399a6bd
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f409bb5d-e203-40c5-9d95-0ee717231beb
-platformId: 76299e71-129b-4612-9285-5b1d0c3d946b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/enhanced-session-mode.md
 ---
 
-# Share devices with Hyper-V Windows virtual machines | Microsoft Learn
+# Share devices with Hyper-V Windows virtual machines
 
 When you use Enhanced Session Mode in the Virtual Machine Connection (VMConnect) tool, you can connect to Hyper-V virtual machines (VMs) by using Remote Desktop Protocol (RDP). Not only does this capability improve your general VM viewing experience, using RDP also provides a way for the VM and your computer to share devices. This functionality is only available for Windows VMs.
 

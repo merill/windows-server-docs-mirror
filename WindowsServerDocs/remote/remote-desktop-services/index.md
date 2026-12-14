@@ -1,41 +1,36 @@
 ---
-layout: Landing
 title: Remote Desktop Services | Microsoft Learn
+description: This topic provides an overview of Remote Desktop Services and its assorted features in Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/
-summary: Remote Desktop Services let you deliver virtualized applications and provide secure remote and mobile desktop access through remote desktop sessions.
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 3279df0a-7785-5feb-be4d-a1da7b4a596f
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: landing
+summary: Remote Desktop Services let you deliver virtualized applications and provide secure remote and mobile desktop access through remote desktop sessions.
+schema: Landing
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote-desktop-services
 ms.update-cycle: 1095-days
-description: This topic provides an overview of Remote Desktop Services and its assorted features in Windows Server.
 ms.topic: landing-page
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-11-25T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-11-25T00:00:00Z
 document_id: ebe0332b-7d3d-7911-16d9-c7c50752bbe9
 document_version_independent_id: ebe0332b-7d3d-7911-16d9-c7c50752bbe9
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-desktop-services/index.yml
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: landing
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-desktop-services/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-desktop-services/index.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ddab3cd8-636f-4a91-896e-1c23f399a6bd
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f409bb5d-e203-40c5-9d95-0ee717231beb
-platformId: 3279df0a-7785-5feb-be4d-a1da7b4a596f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-desktop-services/index.yml
 ---
 
 # Remote Desktop Services

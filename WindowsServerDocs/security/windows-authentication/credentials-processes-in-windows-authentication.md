@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Credentials Processes in Windows Authentication | Microsoft Learn
+description: Discover how Windows authentication processes credentials to secure user access and safeguard sensitive information.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/security/windows-authentication/credentials-processes-in-windows-authentication
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 36fed5f0-e9d8-aa25-dba5-823bf6345ebf
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: Discover how Windows authentication processes credentials to secure user access and safeguard sensitive information.
 ms.topic: concept-article
 ai-usage: ai-assisted
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-06-30T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-06-30T00:00:00Z
 document_id: 1ebfccb0-3ec2-67f2-5566-68815e97b884
 document_version_independent_id: 96e7a317-573e-3d79-f08d-10cf76dcb3de
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/security/windows-authentication/credentials-processes-in-windows-authentication.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security/windows-authentication/credentials-processes-in-windows-authentication
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/security/windows-authentication/credentials-processes-in-windows-authentication.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 36fed5f0-e9d8-aa25-dba5-823bf6345ebf
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/security/windows-authentication/credentials-processes-in-windows-authentication.md
 ---
 
-# Credentials Processes in Windows Authentication | Microsoft Learn
+# Credentials Processes in Windows Authentication
 
 Windows authentication is a cornerstone of secure access in enterprise environments, enabling users and services to interact with systems while safeguarding sensitive information. This article provides IT professionals with a comprehensive overview of how Windows processes credentials during authentication. It covers key components, mechanisms, and architectures involved in credential management, validation, and storage, ensuring a clear understanding of the authentication process across various Windows operating systems.
 

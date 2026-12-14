@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: RPC Interface Restriction for Windows Server | Microsoft Learn
+description: RPC Interface Restriction helps to prevent unauthorized access to system resources and data when enabled in group policy object editor or in the registry.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/security/rpc-interface-restrict
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 0fdf44d5-3b85-8994-8a29-4833927854f4
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: RPC Interface Restriction helps to prevent unauthorized access to system resources and data when enabled in group policy object editor or in the registry.
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-02-25T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-02-25T00:00:00Z
 document_id: 9d31ad2b-177a-1e0a-8179-7e6596bdf392
 document_version_independent_id: 9d31ad2b-177a-1e0a-8179-7e6596bdf392
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/security/rpc-interface-restrict.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security/rpc-interface-restrict
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/security/rpc-interface-restrict.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 0fdf44d5-3b85-8994-8a29-4833927854f4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/security/rpc-interface-restrict.md
 ---
 
-# RPC Interface Restriction for Windows Server | Microsoft Learn
+# RPC Interface Restriction for Windows Server
 
 The Remote Procedure Call (RPC) service makes RPC interfaces secure by default to reduce attacks. The `RestrictRemoteClients` registry key enables you to modify the behavior of all RPC interfaces on the system and can be used to eliminate remote anonymous access to RPC interfaces on the system, with some exceptions. You can apply other interface controls using the `EnableAuthEpResolution` registry key covered in this article. Both RPC application developers and system administrators can configure RPC Interface Restrictions.
 

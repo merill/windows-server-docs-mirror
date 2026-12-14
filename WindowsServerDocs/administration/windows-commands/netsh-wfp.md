@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: netsh wfp | Microsoft Learn
+description: The netsh wfp command manages the Windows Filtering Platform (WFP) to capture, display, and analyze network traffic in Windows.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netsh-wfp
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 5ac1e7a0-48ea-1245-a2d6-89704bf27603
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: The netsh wfp command manages the Windows Filtering Platform (WFP) to capture, display, and analyze network traffic in Windows.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-08-11T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-08-11T00:00:00Z
 document_id: a70e4eb8-547b-0bd3-3ceb-0186bb49aeb6
 document_version_independent_id: a70e4eb8-547b-0bd3-3ceb-0186bb49aeb6
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/netsh-wfp.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/netsh-wfp
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/netsh-wfp.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 5ac1e7a0-48ea-1245-a2d6-89704bf27603
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/netsh-wfp.md
 ---
 
-# netsh wfp | Microsoft Learn
+# netsh wfp
 
 The `netsh wfp` command is used to manage and troubleshoot the Windows Filtering Platform (WFP). It enables you to capture, display, and analyze filtering rules, network events, and diagnostics related to network traffic filtering. This tool is useful for administrators who need to investigate network policies, monitor traffic, and resolve issues with WFP configuration.
 

@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Enable Hotpatch for Azure Arc-enabled servers | Microsoft Learn
+description: Learn how to enable Hotpatch for Windows Server 2025 installations on Azure Arc-enabled servers.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/get-started/enable-hotpatch-azure-arc-enabled-servers
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: c04d8b8e-38c5-4057-2b69-3b787443357b
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: getting-started
 ms.update-cycle: 365-days
-description: Learn how to enable Hotpatch for Windows Server 2025 installations on Azure Arc-enabled servers.
 ms.author: roharwoo
 ms.topic: how-to
 author: robinharwood
-ms.date: 2025-10-30T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-10-30T00:00:00Z
 document_id: 86ad82e6-e8ec-3796-a1e5-2dced0e42a86
 document_version_independent_id: 86ad82e6-e8ec-3796-a1e5-2dced0e42a86
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/get-started/enable-hotpatch-azure-arc-enabled-servers.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: get-started/enable-hotpatch-azure-arc-enabled-servers
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/get-started/enable-hotpatch-azure-arc-enabled-servers.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a23d1459-ff4f-4288-9c98-4f3aadd3dfc9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d5608e6c-9521-4a4c-8ca0-7a000d2f4bfd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: c04d8b8e-38c5-4057-2b69-3b787443357b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/get-started/enable-hotpatch-azure-arc-enabled-servers.md
 ---
 
-# Enable Hotpatch for Azure Arc-enabled servers | Microsoft Learn
+# Enable Hotpatch for Azure Arc-enabled servers
 
 Important
 

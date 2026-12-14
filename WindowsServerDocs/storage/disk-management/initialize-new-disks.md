@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Initialize New Disks | Microsoft Learn
+description: Initialize new disks with the Disk Management utility in Windows and prepare them for use or get help with troubleshooting.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/disk-management/initialize-new-disks
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 01787ea2-080d-9983-8193-7d6beff649dd
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: Initialize new disks with the Disk Management utility in Windows and prepare them for use or get help with troubleshooting.
-ms.date: 2025-06-24T00:00:00.0000000Z
+ms.date: 2025-06-24T00:00:00Z
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-locale: en-us
 document_id: 34cb12dc-0216-e29d-bd60-32baa89eac39
 document_version_independent_id: c1f66e26-0632-ba4c-c2d6-09251075ce98
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/disk-management/initialize-new-disks.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/disk-management/initialize-new-disks
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/disk-management/initialize-new-disks.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-platformId: 01787ea2-080d-9983-8193-7d6beff649dd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/disk-management/initialize-new-disks.md
 ---
 
-# Initialize New Disks | Microsoft Learn
+# Initialize New Disks
 
 When you add a new disk to your computer, the disk isn't immediately available in Windows File Explorer. First, you need to initialize the disk so it's ready for use by Windows. You might also need to [assign a drive letter](change-a-drive-letter) to the disk. After you initialize the disk, you can format it and store files on the disk.
 

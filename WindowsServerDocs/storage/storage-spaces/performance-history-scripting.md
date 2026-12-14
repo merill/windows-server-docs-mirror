@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Scripting with Storage Spaces Direct performance history | Microsoft Learn
+description: 'Learn more about: Scripting with PowerShell and Storage Spaces Direct performance history'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/storage-spaces/performance-history-scripting
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 3662ff83-1481-b0ca-8a1c-0f6005e64998
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage-spaces
 ms.update-cycle: 1095-days
-description: 'Learn more about: Scripting with PowerShell and Storage Spaces Direct performance history'
 ms.author: roharwoo
 ms.topic: how-to
 author: robinharwood
-ms.date: 2018-05-15T00:00:00.0000000Z
-locale: en-us
+ms.date: 2018-05-15T00:00:00Z
 document_id: fddc3bb1-c473-300c-9826-7aaa61e257ef
 document_version_independent_id: 1cb03710-5f57-dade-0e74-a19c3aeabc54
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/storage-spaces/performance-history-scripting.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/storage-spaces/performance-history-scripting
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/storage-spaces/performance-history-scripting.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 3662ff83-1481-b0ca-8a1c-0f6005e64998
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/storage-spaces/performance-history-scripting.md
 ---
 
-# Scripting with Storage Spaces Direct performance history | Microsoft Learn
+# Scripting with Storage Spaces Direct performance history
 
 In Windows Server 2019, [Storage Spaces Direct](storage-spaces-direct-overview) records and stores extensive [performance history](performance-history) for virtual machines, servers, drives, volumes, network adapters, and more. Performance history is easy to query and process in PowerShell so you can quickly go from *raw data* to *actual answers* to questions like:
 

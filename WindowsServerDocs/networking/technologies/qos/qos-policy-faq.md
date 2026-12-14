@@ -1,49 +1,39 @@
 ---
-layout: FAQ
 title: QoS frequently asked questions | Microsoft Learn
+description: This topic provides answers to questions about Quality of Service (QoS) Policy in Windows Server 2016.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/technologies/qos/qos-policy-faq
-summary: >
-  <blockquote>
-
-  </blockquote>
-
-  <p>Following are frequently asked questions – and answers to those questions – for QoS Policy.</p>
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 7c72543b-a551-38bf-b5f3-b674a9f94800
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: faq
+summary: "<blockquote>\n</blockquote>\n<p>Following are frequently asked questions – and answers to those questions – for QoS Policy.</p>"
+schema: FAQ
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: This topic provides answers to questions about Quality of Service (QoS) Policy in Windows Server 2016.
 ms.topic: faq
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2020-08-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2020-08-07T00:00:00Z
 document_id: 0dd8d0b3-db73-4b3e-92e3-6e8223e4c27d
 document_version_independent_id: afd3f8e6-7a63-0bde-9c7a-616a7256ffb8
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/technologies/qos/qos-policy-faq.yml
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: faq
 toc_rel: ../../toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/technologies/qos/qos-policy-faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/technologies/qos/qos-policy-faq.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 7c72543b-a551-38bf-b5f3-b674a9f94800
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/technologies/qos/qos-policy-faq.yml
 ---
 
-# QoS frequently asked questions | Microsoft Learn
+# QoS frequently asked questions
 
 Following are frequently asked questions – and answers to those questions – for QoS Policy.
 

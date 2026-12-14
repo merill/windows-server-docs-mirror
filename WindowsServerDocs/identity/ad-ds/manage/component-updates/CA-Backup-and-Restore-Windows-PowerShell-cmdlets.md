@@ -1,49 +1,42 @@
 ---
-layout: Conceptual
 title: CA Backup and Restore Windows PowerShell cmdlets | Microsoft Learn
+description: 'Learn more about: CA Backup and Restore Windows PowerShell cmdlets'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/component-updates/ca-backup-and-restore-windows-powershell-cmdlets
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 9e2a3275-f495-3e8b-52e6-0069fb4b7da3
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: 'Learn more about: CA Backup and Restore Windows PowerShell cmdlets'
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2023-05-16T00:00:00.0000000Z
+ms.date: 2023-05-16T00:00:00Z
 ms.topic: how-to
 ms.custom:
 - inhenkel
 - sfi-image-nochange
-locale: en-us
 document_id: 7a200a93-59b1-9db1-ed61-8441dd7bb8f1
 document_version_independent_id: f3edf34c-5a58-6c4d-e037-51384f7bf7fb
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/manage/component-updates/CA-Backup-and-Restore-Windows-PowerShell-cmdlets.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/manage/component-updates/ca-backup-and-restore-windows-powershell-cmdlets
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/manage/component-updates/CA-Backup-and-Restore-Windows-PowerShell-cmdlets.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 9e2a3275-f495-3e8b-52e6-0069fb4b7da3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/manage/component-updates/CA-Backup-and-Restore-Windows-PowerShell-cmdlets.md
 ---
 
-# CA Backup and Restore Windows PowerShell cmdlets | Microsoft Learn
+# CA Backup and Restore Windows PowerShell cmdlets
 
 > 
 > **Author**: Justin Turner, Senior Support Escalation Engineer with the Windows group

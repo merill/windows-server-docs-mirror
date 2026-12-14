@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Persistent memory health management for Storage Spaces Direct in Windows Server | Microsoft Learn
+description: This article provides information about error handling and health management specific to persistent memory (PMem) devices in Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/storage-spaces/persistent-memory-health
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 8577aa1e-8bf1-8d46-43e3-f336aaf021fa
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage-spaces
 ms.update-cycle: 1095-days
-description: This article provides information about error handling and health management specific to persistent memory (PMem) devices in Windows Server.
 author: robinharwood
 ms.author: roharwoo
 ms.reviewer: robhindman
 ms.topic: how-to
-ms.date: 2025-02-10T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-02-10T00:00:00Z
 document_id: bb455b2a-56a5-5a83-8bef-d8d09f6b1d18
 document_version_independent_id: bb455b2a-56a5-5a83-8bef-d8d09f6b1d18
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/storage-spaces/persistent-memory-health.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/storage-spaces/persistent-memory-health
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/storage-spaces/persistent-memory-health.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 8577aa1e-8bf1-8d46-43e3-f336aaf021fa
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/storage-spaces/persistent-memory-health.md
 ---
 
-# Persistent memory health management for Storage Spaces Direct in Windows Server | Microsoft Learn
+# Persistent memory health management for Storage Spaces Direct in Windows Server
 
 This article provides information about error handling and health management specific to persistent memory (PMem) devices, often called storage-class memory (SCM), which is a type of non-volatile media that can be used as top-tier storage.
 

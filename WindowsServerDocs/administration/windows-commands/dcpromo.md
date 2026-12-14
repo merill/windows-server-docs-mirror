@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: dcpromo in Windows Server | Microsoft Learn
+description: Learn about using the dcpromo command to install, promote, demote, and remove Active Directory Domain Services (AD DS) from a Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/dcpromo
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 0c3cbed9-9689-cb4e-d796-acd7d252d73a
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Learn about using the dcpromo command to install, promote, demote, and remove Active Directory Domain Services (AD DS) from a Windows Server.
 ms.topic: reference
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2024-04-22T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-04-22T00:00:00Z
 document_id: 88e6cb64-ac39-9e06-6ffa-da8227ca0fde
 document_version_independent_id: 88e6cb64-ac39-9e06-6ffa-da8227ca0fde
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/dcpromo.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/dcpromo
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/dcpromo.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 0c3cbed9-9689-cb4e-d796-acd7d252d73a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/dcpromo.md
 ---
 
-# dcpromo in Windows Server | Microsoft Learn
+# dcpromo in Windows Server
 
 Applies To: Windows Server (All supported versions)
 

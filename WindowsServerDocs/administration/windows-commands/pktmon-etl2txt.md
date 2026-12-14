@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: pktmon etl2txt | Microsoft Learn
+description: Reference article for the pktmon etl2txt command that provides a listing of parameters and what they do.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/pktmon-etl2txt
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 4bcd2997-d85d-3be9-7468-0b55af79eb2d
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the pktmon etl2txt command that provides a listing of parameters and what they do.
 ms.topic: reference
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2021-06-24T00:00:00.0000000Z
-locale: en-us
+ms.date: 2021-06-24T00:00:00Z
 document_id: d6fa435b-0ac7-39c4-c128-9e5ba446e2da
 document_version_independent_id: 3e2121e5-893c-1310-3b2e-1bdc773e3880
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/pktmon-etl2txt.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/pktmon-etl2txt
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/pktmon-etl2txt.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 4bcd2997-d85d-3be9-7468-0b55af79eb2d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/pktmon-etl2txt.md
 ---
 
-# pktmon etl2txt | Microsoft Learn
+# pktmon etl2txt
 
 Convert ETL log file to text format.
 

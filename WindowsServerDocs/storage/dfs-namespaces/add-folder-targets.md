@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Add folder targets in Windows Server | Microsoft Learn
+description: This article describes how to add folder targets (UNC paths) in the Windows Server environment.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/dfs-namespaces/add-folder-targets
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: c0437728-c4d0-dbb1-2d33-07bc8dde889a
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: This article describes how to add folder targets (UNC paths) in the Windows Server environment.
 ms.author: roharwoo
 ms.topic: how-to
 author: robinharwood
-ms.date: 2023-05-11T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-05-11T00:00:00Z
 document_id: 2ec4a34c-e5f5-9dd1-f9de-85ac5d6cf0fe
 document_version_independent_id: aa11ddeb-5179-5440-caaa-76d7af8a4a36
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/dfs-namespaces/add-folder-targets.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/dfs-namespaces/add-folder-targets
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/dfs-namespaces/add-folder-targets.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c783a8fb-cf36-41ad-90c6-0692a0540484
-platformId: c0437728-c4d0-dbb1-2d33-07bc8dde889a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/dfs-namespaces/add-folder-targets.md
 ---
 
-# Add folder targets in Windows Server | Microsoft Learn
+# Add folder targets in Windows Server
 
 A folder target is the Universal Naming Convention (UNC) path of a shared folder or another namespace that is associated with a folder in a namespace. Adding multiple folder targets increases the availability of the folder in the namespace.
 

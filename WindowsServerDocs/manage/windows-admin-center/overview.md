@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Windows Admin Center overview | Microsoft Learn
+description: Learn about Windows Admin Center and choose between Administration Mode for general administration and Virtualization Mode for virtualization infrastructure.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/overview
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: a3fb5794-c7ad-b0fb-dad4-28a01a432ab3
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-admin-center
 ms.update-cycle: 365-days
 feedback_product_url: https://aka.ms/wacfeedback
-description: Learn about Windows Admin Center and choose between Administration Mode for general administration and Virtualization Mode for virtualization infrastructure.
 ms.topic: overview
 author: davannaw-msft
 ms.author: dawhite
-ms.date: 2024-08-22T00:00:00.0000000Z
+ms.date: 2024-08-22T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: bd448b3c-456e-bd11-efb5-278296801fc0
 document_version_independent_id: f82f9906-69aa-fc5b-e479-84b42b6c716f
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/manage/windows-admin-center/overview.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage/windows-admin-center/overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/manage/windows-admin-center/overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: a3fb5794-c7ad-b0fb-dad4-28a01a432ab3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/manage/windows-admin-center/overview.md
 ---
 
-# Windows Admin Center overview | Microsoft Learn
+# Windows Admin Center overview
 
 Windows Admin Center is a browser-based management product for Windows Server infrastructure running in physical, virtual, on-premises, Azure, or hosted environments. If you need to manage individual servers and clusters or large-scale, distributed Hyper-V resources, Windows Admin Center provides dedicated experiences.
 

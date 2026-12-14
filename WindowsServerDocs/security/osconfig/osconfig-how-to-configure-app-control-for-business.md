@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Configure App Control policies in Windows Server | Microsoft Learn
+description: Learn how to configure App Control for Business through OSConfig PowerShell commands to harden security by implementing custom security policies.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/security/osconfig/osconfig-how-to-configure-app-control-for-business
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 44e7f416-76e1-93a8-c235-0e301ee0c9fa
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: Learn how to configure App Control for Business through OSConfig PowerShell commands to harden security by implementing custom security policies.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
 ms.contributor: Dona Mukherjee, Carlos Mayol Berral, Simon Jäger
-ms.date: 2025-05-20T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-05-20T00:00:00Z
 document_id: d62ab467-2b7e-9ccd-5463-3c440bf65b78
 document_version_independent_id: d62ab467-2b7e-9ccd-5463-3c440bf65b78
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/security/osconfig/osconfig-how-to-configure-app-control-for-business.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security/osconfig/osconfig-how-to-configure-app-control-for-business
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/security/osconfig/osconfig-how-to-configure-app-control-for-business.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a23d1459-ff4f-4288-9c98-4f3aadd3dfc9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d5608e6c-9521-4a4c-8ca0-7a000d2f4bfd
-platformId: 44e7f416-76e1-93a8-c235-0e301ee0c9fa
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/security/osconfig/osconfig-how-to-configure-app-control-for-business.md
 ---
 
-# Configure App Control policies in Windows Server | Microsoft Learn
+# Configure App Control policies in Windows Server
 
 App Control for Business is a software-based security layer that reduces attack surface by enforcing an explicit list of software that's allowed to run. Microsoft developed a default policy for Windows Server 2025, which you can implement on the server by using Windows PowerShell cmdlets. App Control implementation is facilitated through the OSConfig security configuration platform and provides two main operation modes:
 

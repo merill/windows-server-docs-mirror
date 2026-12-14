@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Database 32k pages for Active Directory on Windows Server | Microsoft Learn
+description: Learn about Database 32k page optional feature for Active Directory Domain Services and Active Directory Lightweight Domain Services on Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/32k-pages-optional-feature
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 5e5524ea-b27d-f1b3-4696-dd644cf24c11
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: Learn about Database 32k page optional feature for Active Directory Domain Services and Active Directory Lightweight Domain Services on Windows Server.
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2024-10-25T00:00:00.0000000Z
+ms.date: 2024-10-25T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: b9efcd17-fb3d-6857-b32a-be563b662695
 document_version_independent_id: b9efcd17-fb3d-6857-b32a-be563b662695
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/32k-pages-optional-feature.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/32k-pages-optional-feature
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/32k-pages-optional-feature.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 5e5524ea-b27d-f1b3-4696-dd644cf24c11
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/32k-pages-optional-feature.md
 ---
 
-# Database 32k pages for Active Directory on Windows Server | Microsoft Learn
+# Database 32k pages for Active Directory on Windows Server
 
 Active Directory Domain Services (AD DS) and Lightweight Directory Services (LDS) uses an [Extensible Storage Engine (ESE) database](/en-us/windows/win32/extensible-storage-engine/extensible-storage-engine-files). Since its introduction in Windows 2000, ESE used an 8k page database size, this architecture limited the scale of forest and domain objects. A 32k page database format offers an improvement in scalability using 64-bit [Long Value IDs](/en-us/windows/win32/extensible-storage-engine/long-value-columns) (LIDs). Multi-valued attributes are now able to hold approximately 3,200 values. For more information about Active Directory's scalability, see [Active Directory Maximum Limits - Scalability](/en-us/previous-versions/windows/it-pro/windows-server-2003/cc756101%28v=ws.10%29).
 

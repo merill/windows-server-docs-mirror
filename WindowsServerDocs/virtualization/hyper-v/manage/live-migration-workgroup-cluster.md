@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Use live migration with workgroup clusters in Windows Server | Microsoft Learn
+description: This article provides an overview of live migration functionality with workgroup clusters in Windows Server 2025.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/manage/live-migration-workgroup-cluster
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 469e93fe-795b-6c10-9859-c8f679f23c4e
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: This article provides an overview of live migration functionality with workgroup clusters in Windows Server 2025.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2024-07-24T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-07-24T00:00:00Z
 document_id: 8c99180d-075c-317b-3414-3341632757b0
 document_version_independent_id: 8c99180d-075c-317b-3414-3341632757b0
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/manage/live-migration-workgroup-cluster.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/manage/live-migration-workgroup-cluster
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/manage/live-migration-workgroup-cluster.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: 469e93fe-795b-6c10-9859-c8f679f23c4e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/manage/live-migration-workgroup-cluster.md
 ---
 
-# Use live migration with workgroup clusters in Windows Server | Microsoft Learn
+# Use live migration with workgroup clusters in Windows Server
 
 This article describes how to move a virtual machine by doing a live migration between hosts using workgroup clusters. Workgroup clusters are a type of Failover Cluster that doesn't use an on-premises domain controller or Active Directory forest. Instead, workgroup clusters are joined by workgroup. Workgroup clusters were introduced in Windows Server 2016. However, live migration for workgroup clusters wasn't supported until now, in Windows Server 2025. Benefit from the flexibility of live migration combined with the high availability of workgroup clusters.
 

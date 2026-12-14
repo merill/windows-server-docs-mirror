@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Features Removed or No Longer Developed in Windows Server | Microsoft Learn
+description: Learn about the features and functionalities removed or no longer developed in Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/get-started/removed-deprecated-features-windows-server
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 0672ed6e-c481-d5a8-cf31-a759ca6f7fbb
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: getting-started
 ms.update-cycle: 365-days
-description: Learn about the features and functionalities removed or no longer developed in Windows Server.
 ms.topic: concept-article
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2026-11-16T00:00:00.0000000Z
+ms.date: 2026-11-16T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 836b9206-114f-bf1e-fce4-0387fc0f6733
 document_version_independent_id: 836b9206-114f-bf1e-fce4-0387fc0f6733
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/get-started/removed-deprecated-features-windows-server.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: get-started/removed-deprecated-features-windows-server
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/get-started/removed-deprecated-features-windows-server.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-platformId: 0672ed6e-c481-d5a8-cf31-a759ca6f7fbb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/get-started/removed-deprecated-features-windows-server.md
 ---
 
-# Features Removed or No Longer Developed in Windows Server | Microsoft Learn
+# Features Removed or No Longer Developed in Windows Server
 
 Each release of Windows Server brings new features and improvements. Sometimes older features are removed to make room for better alternatives. This article details the features and functionalities removed or deprecated in Windows Server.
 

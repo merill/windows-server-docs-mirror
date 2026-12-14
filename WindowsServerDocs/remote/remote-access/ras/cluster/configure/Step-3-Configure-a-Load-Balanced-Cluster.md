@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Step 3 Configure a Load-Balanced Cluster | Microsoft Learn
+description: Learn how to configure load-balancing on the single server, configure the required certificates, and deploy the cluster.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-access/ras/cluster/configure/step-3-configure-a-load-balanced-cluster
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: e0f7152e-9121-b348-2b40-4799d430840f
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote
 ms.update-cycle: 1095-days
-description: Learn how to configure load-balancing on the single server, configure the required certificates, and deploy the cluster.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2020-08-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2020-08-07T00:00:00Z
 document_id: e11bd568-982b-6416-eb81-874cefaadf69
 document_version_independent_id: 6934bed7-96d2-1e12-f712-b2c1cf7e1a3e
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-access/ras/cluster/configure/Step-3-Configure-a-Load-Balanced-Cluster.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-access/ras/cluster/configure/step-3-configure-a-load-balanced-cluster
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-access/ras/cluster/configure/Step-3-Configure-a-Load-Balanced-Cluster.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f98c9a19-e481-4f15-8047-76b641e6ed57
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f5685781-a4fd-40f1-8126-59abde4643bf
-platformId: e0f7152e-9121-b348-2b40-4799d430840f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-access/ras/cluster/configure/Step-3-Configure-a-Load-Balanced-Cluster.md
 ---
 
-# Step 3 Configure a Load-Balanced Cluster | Microsoft Learn
+# Step 3 Configure a Load-Balanced Cluster
 
 After preparing servers for the cluster, configure load-balancing on the single server, configure the required certificates, and deploy the cluster.
 

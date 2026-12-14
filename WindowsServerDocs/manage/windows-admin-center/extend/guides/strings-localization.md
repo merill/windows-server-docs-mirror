@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Strings and localization in Windows Admin Center | Microsoft Learn
+description: Learn about getting your strings ready for localization in Windows Admin Center SDK (Project Honolulu)
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/extend/guides/strings-localization
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 4be5f78c-9c79-8664-c1ef-346f69cda4b1
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-admin-center
 ms.update-cycle: 365-days
 feedback_product_url: https://aka.ms/wacfeedback
-description: Learn about getting your strings ready for localization in Windows Admin Center SDK (Project Honolulu)
 ms.topic: concept-article
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2018-06-18T00:00:00.0000000Z
-locale: en-us
+ms.date: 2018-06-18T00:00:00Z
 document_id: c148af76-1727-0f80-6eee-acf12e7b762a
 document_version_independent_id: 63432638-b57c-35d1-3b96-634d2de2eddc
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/manage/windows-admin-center/extend/guides/strings-localization.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage/windows-admin-center/extend/guides/strings-localization
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/manage/windows-admin-center/extend/guides/strings-localization.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-platformId: 4be5f78c-9c79-8664-c1ef-346f69cda4b1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/manage/windows-admin-center/extend/guides/strings-localization.md
 ---
 
-# Strings and localization in Windows Admin Center | Microsoft Learn
+# Strings and localization in Windows Admin Center
 
 Let's go more in-depth into the Windows Admin Center Extensions SDK and talk about strings and localization.
 

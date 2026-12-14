@@ -1,48 +1,41 @@
 ---
-layout: Conceptual
 title: Overview of Extended Security Updates for Windows Server 2012, and 2012 R2 | Microsoft Learn
+description: Extended Security Updates for Windows Server help you stay protected after end of support. Learn how to upgrade or migrate to Azure for continued security.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/get-started/extended-security-updates-overview
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: ec4fb014-e63c-1501-2ca3-c0a8d0cec803
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: getting-started
 ms.update-cycle: 365-days
-description: Extended Security Updates for Windows Server help you stay protected after end of support. Learn how to upgrade or migrate to Azure for continued security.
 ms.topic: concept-article
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-06-05T00:00:00.0000000Z
+ms.date: 2025-06-05T00:00:00Z
 ms.mktglfcycl: manage
 ms.sitesec: library
-locale: en-us
 document_id: 23b0ff5c-e77e-6cf1-5a0e-86a62908d73d
 document_version_independent_id: e58c39e4-dc33-3639-14e7-a970a214b0ed
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/get-started/extended-security-updates-overview.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: get-started/extended-security-updates-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/get-started/extended-security-updates-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c783a8fb-cf36-41ad-90c6-0692a0540484
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: ec4fb014-e63c-1501-2ca3-c0a8d0cec803
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/get-started/extended-security-updates-overview.md
 ---
 
-# Overview of Extended Security Updates for Windows Server 2012, and 2012 R2 | Microsoft Learn
+# Overview of Extended Security Updates for Windows Server 2012, and 2012 R2
 
 The Extended Security Update (ESU) program is a last resort option for customers who need to run certain legacy Microsoft products past the end of support. Windows Server [Long Term Servicing Channel](servicing-channels-comparison) (LTSC) has a minimum of 10 years of support: five years for mainstream support and five years for extended support, which includes regular security updates.
 

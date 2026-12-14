@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: route | Microsoft Learn
+description: Reference article for the route command, which modifies and displays entries in the local IP routing table.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/route_ws2008
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 0081ce75-6fb3-447f-97fa-23f8e1ae45ee
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the route command, which modifies and displays entries in the local IP routing table.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2022-10-05T00:00:00.0000000Z
-locale: en-us
+ms.date: 2022-10-05T00:00:00Z
 document_id: b5298689-e441-3788-b31d-967dbce4f735
 document_version_independent_id: 5b078c74-5b82-3b35-5842-8ce6142b2152
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/route_ws2008.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/route_ws2008
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/route_ws2008.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 0081ce75-6fb3-447f-97fa-23f8e1ae45ee
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/route_ws2008.md
 ---
 
-# route | Microsoft Learn
+# route
 
 Displays and modifies the entries in the local IP routing table. If used without parameters, **route** displays help at the command prompt.
 

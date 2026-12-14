@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: TLS - SSL (Schannel SSP) Overview | Microsoft Learn
+description: Learn about the changes in functionality in the Schannel Security Support Provider (SSP).
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/security/tls/what-s-new-in-tls-ssl-schannel-ssp-overview
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 30df9d7a-3e5b-e138-5eb5-f48f4e02279c
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,36 +14,26 @@ ms.subservice: security
 ms.update-cycle: 1095-days
 ms.author: roharwoo
 author: Andrei-Popov
-description: Learn about the changes in functionality in the Schannel Security Support Provider (SSP).
 ms.topic: concept-article
-ms.date: 2018-05-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2018-05-16T00:00:00Z
 document_id: 06414ab1-9678-958c-369d-7fb94c03774f
 document_version_independent_id: 8ec30777-5537-7691-916a-b6f6b124d8ea
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/security/tls/what-s-new-in-tls-ssl-schannel-ssp-overview.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security/tls/what-s-new-in-tls-ssl-schannel-ssp-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/security/tls/what-s-new-in-tls-ssl-schannel-ssp-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 30df9d7a-3e5b-e138-5eb5-f48f4e02279c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/security/tls/what-s-new-in-tls-ssl-schannel-ssp-overview.md
 ---
 
-# TLS - SSL (Schannel SSP) Overview | Microsoft Learn
+# TLS - SSL (Schannel SSP) Overview
 
 This topic for the IT professional describes the changes in functionality in the Schannel Security Support Provider (SSP), which includes the Transport Layer Security (TLS), the Secure Sockets Layer (SSL), and the Datagram Transport Layer Security (DTLS) authentication protocols, for Windows Server 2012 R2 , Windows Server 2012 , Windows 8.1, and Windows 8.
 

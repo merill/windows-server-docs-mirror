@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Backup your Windows Servers from Windows Admin Center with Azure Backup | Microsoft Learn
+description: Use Windows Admin Center (Project Honolulu) to Backup Windows Servers with Azure Backup
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/azure/azure-backup
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: b40d22ac-14f9-3a1b-f343-a0cd216b89b4
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-admin-center
 ms.update-cycle: 365-days
 feedback_product_url: https://aka.ms/wacfeedback
-description: Use Windows Admin Center (Project Honolulu) to Backup Windows Servers with Azure Backup
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2019-03-25T00:00:00.0000000Z
-locale: en-us
+ms.date: 2019-03-25T00:00:00Z
 document_id: 479b98ab-7e71-7280-16d0-477257932d1f
 document_version_independent_id: 199d0f44-b204-b57d-336b-d6d3ec6246f6
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/manage/windows-admin-center/azure/azure-backup.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage/windows-admin-center/azure/azure-backup
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/manage/windows-admin-center/azure/azure-backup.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: b40d22ac-14f9-3a1b-f343-a0cd216b89b4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/manage/windows-admin-center/azure/azure-backup.md
 ---
 
-# Backup your Windows Servers from Windows Admin Center with Azure Backup | Microsoft Learn
+# Backup your Windows Servers from Windows Admin Center with Azure Backup
 
 [Learn more about Azure integration with Windows Admin Center.](./)
 

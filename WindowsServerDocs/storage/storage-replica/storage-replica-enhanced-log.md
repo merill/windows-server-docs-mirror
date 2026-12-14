@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Use Enhanced Log in Storage Replica | Microsoft Learn
+description: Learn how to use Enhanced Log in Storage Replica and about the performance improvements it delivers to your replication groups.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/storage-replica/storage-replica-enhanced-log
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: deef69ac-59fc-eaa8-865a-00ab161af5fb
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: Learn how to use Enhanced Log in Storage Replica and about the performance improvements it delivers to your replication groups.
 author: robinharwood
 ms.topic: how-to
 ms.author: roharwoo
-ms.date: 2025-05-13T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-05-13T00:00:00Z
 document_id: 679607c9-3e7c-bcd2-f2bc-52254f5d1f6e
 document_version_independent_id: 679607c9-3e7c-bcd2-f2bc-52254f5d1f6e
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/storage-replica/storage-replica-enhanced-log.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/storage-replica/storage-replica-enhanced-log
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/storage-replica/storage-replica-enhanced-log.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a23d1459-ff4f-4288-9c98-4f3aadd3dfc9
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d5608e6c-9521-4a4c-8ca0-7a000d2f4bfd
-platformId: deef69ac-59fc-eaa8-865a-00ab161af5fb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/storage-replica/storage-replica-enhanced-log.md
 ---
 
-# Use Enhanced Log in Storage Replica | Microsoft Learn
+# Use Enhanced Log in Storage Replica
 
 Storage Replica in Windows Server uses a general-purpose logging service to replicate I/O to the secondary volume in any replication group. Beginning in Windows Server 2025, users can opt in to a higher performance logging service called *Enhanced Log*. To differentiate this redesigned logging service, we refer to the original logging service as *Traditional Log*.
 

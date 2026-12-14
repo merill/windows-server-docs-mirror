@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: cleanmgr | Microsoft Learn
+description: Configure the Disk Cleanup tool (Cleanmgr.exe) to automatically clean up certain files.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/cleanmgr
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 08726126-7c39-f36a-c179-7132429be29f
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Configure the Disk Cleanup tool (Cleanmgr.exe) to automatically clean up certain files.
 ms.reviewer: cosmosdarwin
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2024-01-18T00:00:00.0000000Z
+ms.date: 2024-01-18T00:00:00Z
 ms.topic: reference
-locale: en-us
 document_id: 768ab539-031f-b493-edc9-2958ced20fc2
 document_version_independent_id: cab3aa07-fc05-1a74-875b-fd37983593d4
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/cleanmgr.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/cleanmgr
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/cleanmgr.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 08726126-7c39-f36a-c179-7132429be29f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/cleanmgr.md
 ---
 
-# cleanmgr | Microsoft Learn
+# cleanmgr
 
 Clears unnecessary files from your computer's hard disk. You can use command-line options to specify that **Cleanmgr** cleans up Temp files, Internet files, downloaded files, and Recycle Bin files. You can then schedule the task to run at a specific time by using the **Scheduled Tasks** tool.
 

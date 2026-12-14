@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Create a File Screen Exception | Microsoft Learn
+description: This article describes how to create a file screen exception
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/fsrm/create-file-screen-exception
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: bdb2560c-5904-9fed-3e95-08a54db31aa9
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: This article describes how to create a file screen exception
-ms.date: 2017-07-07T00:00:00.0000000Z
+ms.date: 2017-07-07T00:00:00Z
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-locale: en-us
 document_id: 408d28e0-45f9-db4f-f76a-c5cfd5a63cf4
 document_version_independent_id: acd3a898-a2ff-8025-e1e8-42a7ce3f84ee
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/fsrm/create-file-screen-exception.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/fsrm/create-file-screen-exception
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/fsrm/create-file-screen-exception.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: bdb2560c-5904-9fed-3e95-08a54db31aa9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/fsrm/create-file-screen-exception.md
 ---
 
-# Create a File Screen Exception | Microsoft Learn
+# Create a File Screen Exception
 
 Occasionally, you need to allow exceptions to file screening. For example, you might want to block video files from a file server, but you need to allow your training group to save the video files for their computer-based training. To allow files that other file screens are blocking, create a *file screen exception*.
 

@@ -1,51 +1,42 @@
 ---
-layout: Conceptual
 title: Failover Clustering Storage Architectures in Windows Server | Microsoft Learn
+description: Explore Windows Server Failover Clustering storage topologies like SAN, NAS, hyperconverged, disaggregated, and mixed topologies scale compute and storage efficiently.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/failover-clustering/storage-architectures
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: a5bf6dca-0c79-c432-4c5b-9cc1d6958c71
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: failover-clustering
 ms.update-cycle: 1095-days
 ms.reviewer: robhind
-description: Explore Windows Server Failover Clustering storage topologies like SAN, NAS, hyperconverged, disaggregated, and mixed topologies scale compute and storage efficiently.
 ms.topic: concept-article
 author: robinharwood
 ms.author: roharwoo
 ms.review: robhind
-ms.date: 2025-11-17T00:00:00.0000000Z
+ms.date: 2025-11-17T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: dcce2774-a829-c4ff-0d4e-c55410ec5023
 document_version_independent_id: dcce2774-a829-c4ff-0d4e-c55410ec5023
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/failover-clustering/storage-architectures.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: failover-clustering/storage-architectures
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/failover-clustering/storage-architectures.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cbe4ca68-43ac-4375-aba5-5945a6394c20
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ced846cc-6a3c-4c8f-9dfb-3de0e90e2742
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: a5bf6dca-0c79-c432-4c5b-9cc1d6958c71
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/failover-clustering/storage-architectures.md
 ---
 
-# Failover Clustering Storage Architectures in Windows Server | Microsoft Learn
+# Failover Clustering Storage Architectures in Windows Server
 
 Windows Server Failover Clustering supports several storage architecture patterns that provide high availability and resiliency for clustered roles. This article covers storage architectures including SAN, NAS, hyperconverged, disaggregated Storage Spaces Direct, and mixed topologies.
 

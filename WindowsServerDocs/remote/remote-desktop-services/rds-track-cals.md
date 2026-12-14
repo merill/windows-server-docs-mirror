@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Track your Remote Desktop Services client access licenses (RDS CALs) | Microsoft Learn
+description: Learn how to track CALs across your RDS deployment.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/rds-track-cals
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: c7067fc4-8a51-03d8-b3dc-da2a1ff92d85
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote-desktop-services
 ms.update-cycle: 1095-days
-description: Learn how to track CALs across your RDS deployment.
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2024-07-03T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-07-03T00:00:00Z
 document_id: 5db2bb5f-5b0a-fe7f-acf8-5760dd0df259
 document_version_independent_id: 8a3ba9d8-2696-7652-0c9c-90b3bb70d9dc
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-desktop-services/rds-track-cals.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-desktop-services/rds-track-cals
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-desktop-services/rds-track-cals.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ddab3cd8-636f-4a91-896e-1c23f399a6bd
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f409bb5d-e203-40c5-9d95-0ee717231beb
-platformId: c7067fc4-8a51-03d8-b3dc-da2a1ff92d85
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-desktop-services/rds-track-cals.md
 ---
 
-# Track your Remote Desktop Services client access licenses (RDS CALs) | Microsoft Learn
+# Track your Remote Desktop Services client access licenses (RDS CALs)
 
 You can use the Remote Desktop Licensing Manager tool to create reports to track the RDS Per User CALs that have been issued by a Remote Desktop license server.
 

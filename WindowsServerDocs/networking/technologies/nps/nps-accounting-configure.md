@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Configure Network Policy Server Accounting | Microsoft Learn
+description: This topic provides information about text file and SQL Server logging for Network Policy Server in Windows Server 2016.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/technologies/nps/nps-accounting-configure
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 8480a991-a7c4-24f1-e41a-6342f7324c80
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: This topic provides information about text file and SQL Server logging for Network Policy Server in Windows Server 2016.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2018-05-25T00:00:00.0000000Z
-locale: en-us
+ms.date: 2018-05-25T00:00:00Z
 document_id: 03e100d8-029a-a685-3bcc-244262c1bca1
 document_version_independent_id: 973b0c38-1214-506e-1035-d73636cd1095
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/technologies/nps/nps-accounting-configure.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/technologies/nps/nps-accounting-configure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/technologies/nps/nps-accounting-configure.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cbe4ca68-43ac-4375-aba5-5945a6394c20
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ced846cc-6a3c-4c8f-9dfb-3de0e90e2742
-platformId: 8480a991-a7c4-24f1-e41a-6342f7324c80
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/technologies/nps/nps-accounting-configure.md
 ---
 
-# Configure Network Policy Server Accounting | Microsoft Learn
+# Configure Network Policy Server Accounting
 
 There are three types of logging for Network Policy Server (NPS):
 

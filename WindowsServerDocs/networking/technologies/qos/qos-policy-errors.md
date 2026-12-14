@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: QoS Policy Error and Event Messages | Microsoft Learn
+description: This topic provides a list of error and event messages for Quality of Service (QoS) Policy in Windows Server 2016.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/technologies/qos/qos-policy-errors
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: dc7c652b-b952-e64b-8298-46aa5d791292
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: This topic provides a list of error and event messages for Quality of Service (QoS) Policy in Windows Server 2016.
 ms.topic: error-reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2020-08-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2020-08-07T00:00:00Z
 document_id: 5c759428-43ab-34e4-37c4-f0c2b96c1a15
 document_version_independent_id: a444c186-7be5-900e-8aad-af44c1b1a953
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/technologies/qos/qos-policy-errors.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/technologies/qos/qos-policy-errors
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/technologies/qos/qos-policy-errors.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-platformId: dc7c652b-b952-e64b-8298-46aa5d791292
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/technologies/qos/qos-policy-errors.md
 ---
 
-# QoS Policy Error and Event Messages | Microsoft Learn
+# QoS Policy Error and Event Messages
 
 Following are the error and event messages that are associated with QoS Policy.
 

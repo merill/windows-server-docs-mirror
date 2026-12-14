@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Troubleshoot Active Directory Federation Services with events and logging | Microsoft Learn
+description: Learn how to use the admin and Tracelog to troubleshoot various Active Directory Federation Services issues.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/troubleshooting/ad-fs-tshoot-logging
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: eb61d826-22b8-242d-2256-b2a056dfcbf7
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,35 +14,27 @@ ms.subservice: ad-fs
 ms.update-cycle: 1095-days
 ms.author: justinha
 author: Justinha
-description: Learn how to use the admin and Tracelog to troubleshoot various Active Directory Federation Services issues.
-ms.date: 2023-05-25T00:00:00.0000000Z
+ms.date: 2023-05-25T00:00:00Z
 ms.topic: troubleshooting-general
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 073ab477-ac4c-9951-9d50-9d979176cff1
 document_version_independent_id: 384cd6f7-2249-3f33-9b9e-1c6abeae69cb
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-fs/troubleshooting/ad-fs-tshoot-logging.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-fs/troubleshooting/ad-fs-tshoot-logging
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-fs/troubleshooting/ad-fs-tshoot-logging.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: eb61d826-22b8-242d-2256-b2a056dfcbf7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-fs/troubleshooting/ad-fs-tshoot-logging.md
 ---
 
-# Troubleshoot Active Directory Federation Services with events and logging | Microsoft Learn
+# Troubleshoot Active Directory Federation Services with events and logging
 
 Active Directory Federation Services (AD FS) provides two primary logs that you can use to troubleshoot. They are:
 

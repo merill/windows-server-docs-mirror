@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Azure Arc Onboarding with Windows Admin Center | Microsoft Learn
+description: Azure Arc onboarding in Windows Admin Center Virtualization Mode lets you connect multiple managed machines to Azure at scale. Learn how to get started.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/azure/onboard-azure-arc-virtualization-mode
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 602bbeae-9863-6215-48f3-2265ac0fac13
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-admin-center
 ms.update-cycle: 365-days
 feedback_product_url: https://aka.ms/wacfeedback
-description: Azure Arc onboarding in Windows Admin Center Virtualization Mode lets you connect multiple managed machines to Azure at scale. Learn how to get started.
 author: robinharwood
 ms.author: roharwoo
 ms.topic: how-to
-ms.date: 2026-11-05T00:00:00.0000000Z
+ms.date: 2026-11-05T00:00:00Z
 ai-usage: ai-generated
-locale: en-us
 document_id: d2a67b11-d2cb-ca09-020e-9285d4eede36
 document_version_independent_id: d2a67b11-d2cb-ca09-020e-9285d4eede36
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/manage/windows-admin-center/azure/onboard-azure-arc-virtualization-mode.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage/windows-admin-center/azure/onboard-azure-arc-virtualization-mode
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/manage/windows-admin-center/azure/onboard-azure-arc-virtualization-mode.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 602bbeae-9863-6215-48f3-2265ac0fac13
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/manage/windows-admin-center/azure/onboard-azure-arc-virtualization-mode.md
 ---
 
-# Azure Arc Onboarding with Windows Admin Center | Microsoft Learn
+# Azure Arc Onboarding with Windows Admin Center
 
 Azure Arc onboarding connects physical and virtual machines to Azure so you can manage them as Azure resources. In Windows Admin Center, use Virtualization Mode when you need to apply the same Azure configuration to multiple managed machines and monitor each machine's onboarding progress.
 

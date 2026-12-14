@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: 'Tutorial: Configure Certificate Authority Templates for Always On VPN | Microsoft Learn'
+description: Learn how to create certificate templates and enroll and validate certificates for users, VPN server, and NPS server to use with Always On VPN connections.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-access/tutorial-aovpn-deploy-create-certificates
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 8263c825-c125-89d7-1bd9-1a8c863b6cda
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote
 ms.update-cycle: 1095-days
-description: Learn how to create certificate templates and enroll and validate certificates for users, VPN server, and NPS server to use with Always On VPN connections.
 ms.topic: tutorial
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-05-08T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-05-08T00:00:00Z
 document_id: 3c6178f2-5716-460e-5ed1-66d5fb8c7022
 document_version_independent_id: 3c6178f2-5716-460e-5ed1-66d5fb8c7022
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-access/tutorial-aovpn-deploy-create-certificates.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-access/tutorial-aovpn-deploy-create-certificates
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-access/tutorial-aovpn-deploy-create-certificates.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 8263c825-c125-89d7-1bd9-1a8c863b6cda
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-access/tutorial-aovpn-deploy-create-certificates.md
 ---
 
-# Tutorial: Configure Certificate Authority Templates for Always On VPN | Microsoft Learn
+# Tutorial: Configure Certificate Authority Templates for Always On VPN
 
 This tutorial shows you how to configure the Certificate Authority (CA) templates for the Always On VPN deployment. It continues the series to deploy Always On VPN in a sample environment. Previously in the series, you [deployed a sample infrastructure](tutorial-aovpn-deploy-setup).
 

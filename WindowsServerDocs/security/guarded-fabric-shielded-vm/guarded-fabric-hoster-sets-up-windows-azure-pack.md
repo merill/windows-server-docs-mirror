@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Shielded VMs - Hosting service provider sets up Windows Azure Pack | Microsoft Learn
+description: 'Learn more about: Shielded VMs - Hosting service provider sets up Windows Azure Pack'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/security/guarded-fabric-shielded-vm/guarded-fabric-hoster-sets-up-windows-azure-pack
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: d54f4f9b-abe8-6db0-0ea9-d5840533aed1
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: 'Learn more about: Shielded VMs - Hosting service provider sets up Windows Azure Pack'
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2018-08-29T00:00:00.0000000Z
-locale: en-us
+ms.date: 2018-08-29T00:00:00Z
 document_id: 6160a5aa-e6c0-8d44-a2f7-55a0531a3c03
 document_version_independent_id: 38f74c18-d9cb-de17-11dc-d46322b91c58
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/security/guarded-fabric-shielded-vm/guarded-fabric-hoster-sets-up-windows-azure-pack.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security/guarded-fabric-shielded-vm/guarded-fabric-hoster-sets-up-windows-azure-pack
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/security/guarded-fabric-shielded-vm/guarded-fabric-hoster-sets-up-windows-azure-pack.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: d54f4f9b-abe8-6db0-0ea9-d5840533aed1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/security/guarded-fabric-shielded-vm/guarded-fabric-hoster-sets-up-windows-azure-pack.md
 ---
 
-# Shielded VMs - Hosting service provider sets up Windows Azure Pack | Microsoft Learn
+# Shielded VMs - Hosting service provider sets up Windows Azure Pack
 
 This topic describes how a hosting service provider can configure Windows Azure Pack so that tenants can use it to deploy shielded VMs. Windows Azure Pack is a web portal that extends the functionality of System Center Virtual Machine Manager to allow tenants to deploy and manage their own VMs through a simple web interface. Windows Azure Pack fully supports shielded VMs and makes it even easier for your tenants to create and manage their shielding data files.
 

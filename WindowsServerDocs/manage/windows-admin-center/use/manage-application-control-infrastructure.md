@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: WDAC enforced infrastructure in Windows Admin Center | Microsoft Learn
+description: Learn about Windows Defender Application Control (WDAC) enforced servers and clusters in using Windows Admin Center including settings and requirements.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/use/manage-application-control-infrastructure
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 2e72e4ea-97a6-42b5-d6aa-31cb5091ebf2
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-admin-center
 ms.update-cycle: 365-days
 feedback_product_url: https://aka.ms/wacfeedback
-description: Learn about Windows Defender Application Control (WDAC) enforced servers and clusters in using Windows Admin Center including settings and requirements.
 ms.topic: concept-article
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-08-14T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-08-14T00:00:00Z
 document_id: eb530174-97c8-f5a3-cc32-ac2f39bf4934
 document_version_independent_id: eb530174-97c8-f5a3-cc32-ac2f39bf4934
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/manage/windows-admin-center/use/manage-application-control-infrastructure.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage/windows-admin-center/use/manage-application-control-infrastructure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/manage/windows-admin-center/use/manage-application-control-infrastructure.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 2e72e4ea-97a6-42b5-d6aa-31cb5091ebf2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/manage/windows-admin-center/use/manage-application-control-infrastructure.md
 ---
 
-# WDAC enforced infrastructure in Windows Admin Center | Microsoft Learn
+# WDAC enforced infrastructure in Windows Admin Center
 
 Windows Defender Application Control (WDAC) enhances security by restricting which applications and code can run on your systems, including kernel-level code. WDAC policies can block unsigned scripts, `.msi` installers, and enforce [ConstrainedLanguage](/en-us/powershell/module/microsoft.powershell.core/about/about_language_modes) mode in Windows PowerShell.
 

@@ -1,48 +1,41 @@
 ---
-layout: Conceptual
 title: Manage DNS zones using DNS server in Windows Server | Microsoft Learn
+description: Learn how to create DNS zones and manage them with DNS server in Windows Server using PowerShell and the DNS Manager console.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/dns/manage-dns-zones
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 20d5edb4-94d6-7d40-30b4-17f8c48b0eb3
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Learn how to create DNS zones and manage them with DNS server in Windows Server using PowerShell and the DNS Manager console.
 author: robinharwood
 ms.author: roharwoo
 ms.topic: how-to
-ms.date: 2025-01-02T00:00:00.0000000Z
+ms.date: 2025-01-02T00:00:00Z
 ms.custom: template-how-to, team=cloud_advocates
 ms.contributors: orthomas
-locale: en-us
 document_id: bbc421e8-79d1-5dd5-5421-aae0c45e468b
 document_version_independent_id: bbc421e8-79d1-5dd5-5421-aae0c45e468b
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/dns/manage-dns-zones.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/dns/manage-dns-zones
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/dns/manage-dns-zones.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-platformId: 20d5edb4-94d6-7d40-30b4-17f8c48b0eb3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/dns/manage-dns-zones.md
 ---
 
-# Manage DNS zones using DNS server in Windows Server | Microsoft Learn
+# Manage DNS zones using DNS server in Windows Server
 
 Create primary, secondary, stub, and reverse DNS zones using the DNS server role in Windows Server. This article also shows you how to configure zone transfer settings and perform zone delegation.
 

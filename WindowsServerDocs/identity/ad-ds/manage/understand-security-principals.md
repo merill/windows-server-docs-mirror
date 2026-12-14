@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Security Principals | Microsoft Learn
+description: This article discusses security principals for Windows Server accounts and security groups and how they work in Active Directory.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/understand-security-principals
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 9a9109a2-373b-7af8-32ad-baad1909b0c4
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: This article discusses security principals for Windows Server accounts and security groups and how they work in Active Directory.
 author: robinharwood
 ms.author: roharwoo
 ms.topic: concept-article
-ms.date: 2025-07-08T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-07-08T00:00:00Z
 document_id: a3b89056-ea67-dd0e-2f7f-eb602db7f4c5
 document_version_independent_id: a3b89056-ea67-dd0e-2f7f-eb602db7f4c5
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/manage/understand-security-principals.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/manage/understand-security-principals
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/manage/understand-security-principals.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 9a9109a2-373b-7af8-32ad-baad1909b0c4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/manage/understand-security-principals.md
 ---
 
-# Security Principals | Microsoft Learn
+# Security Principals
 
 This reference article describes security principals for Windows accounts and security groups, in addition to security technologies that are related to security principals.
 

@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: sc.exe config | Microsoft Learn
+description: Reference article for the sc.exe config command, which changes service configurations by modifying the value of a service's entries in the registry and in the Service Control Manager database.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/sc-config
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: c54bea7f-98e5-f73b-cc44-edc2a842d6e5
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the sc.exe config command, which changes service configurations by modifying the value of a service's entries in the registry and in the Service Control Manager database.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2018-06-05T00:00:00.0000000Z
+ms.date: 2018-06-05T00:00:00Z
 ms.custom: sfi-ropc-nochange
-locale: en-us
 document_id: 62f6080f-a19b-df74-7156-372dbce9e9de
 document_version_independent_id: 80fbd3ca-27d0-b624-6e05-6d3cde5aed4e
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/sc-config.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/sc-config
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/sc-config.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: c54bea7f-98e5-f73b-cc44-edc2a842d6e5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/sc-config.md
 ---
 
-# sc.exe config | Microsoft Learn
+# sc.exe config
 
 Modifies the value of a service's entries in the registry and in the Service Control Manager database.
 

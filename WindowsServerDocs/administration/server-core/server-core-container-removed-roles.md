@@ -1,46 +1,41 @@
 ---
-layout: Conceptual
 title: Roles, Role Services, and Features not in Server Core containers - Windows Server, version 1803 | Microsoft Learn
+description: Learn about the roles and features we removed from the Server Core container image for Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/server-core/server-core-container-removed-roles
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 245ddd18-45ea-97a2-59ae-9919e16e5d93
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: administration
 ms.update-cycle: 1095-days
-description: Learn about the roles and features we removed from the Server Core container image for Windows Server.
 ms.mktglfcycl: manage
 ms.sitesec: library
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2018-05-07T00:00:00.0000000Z
+ms.date: 2018-05-07T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: ca45d9b5-df21-5a91-53c8-33557c2775e2
 document_version_independent_id: e5abe541-1bd3-27aa-940a-58d3c2395bdc
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/server-core/server-core-container-removed-roles.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/server-core/server-core-container-removed-roles
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/server-core/server-core-container-removed-roles.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c783a8fb-cf36-41ad-90c6-0692a0540484
-platformId: 245ddd18-45ea-97a2-59ae-9919e16e5d93
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/server-core/server-core-container-removed-roles.md
 ---
 
-# Roles, Role Services, and Features not in Server Core containers - Windows Server, version 1803 | Microsoft Learn
+# Roles, Role Services, and Features not in Server Core containers - Windows Server, version 1803
 
 In Windows Server, version 1803, we've [reduced the overall size of the Server Core container image to **1.58 GB**](https://blogs.technet.microsoft.com/virtualization/2018/01/22/a-smaller-windows-server-core-container-with-better-application-compatibility/). The way we've done this is by optimizing the architecture and removing things you don't need in a [Server Core container](/en-us/virtualization/windowscontainers/about/). Some were things that didn't work in containers, some were roles and features no one's been using.
 

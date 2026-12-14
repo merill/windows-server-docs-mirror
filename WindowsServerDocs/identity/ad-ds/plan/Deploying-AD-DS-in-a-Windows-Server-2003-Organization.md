@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Deploying AD DS in a Windows Server 2003 Organization | Microsoft Learn
+description: 'Learn more about: Deploying AD DS in a Windows Server 2003 Organization'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/deploying-ad-ds-in-a-windows-server-2003-organization
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 567e3ca0-a4d5-a639-53a6-f860c0b6b765
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: 'Learn more about: Deploying AD DS in a Windows Server 2003 Organization'
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-05-12T00:00:00.0000000Z
+ms.date: 2025-05-12T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: e653e107-c95a-50fa-e685-31ce312a6e6e
 document_version_independent_id: ae950306-6ae8-a6c2-ebb7-f68f6f1b8501
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/plan/Deploying-AD-DS-in-a-Windows-Server-2003-Organization.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/plan/deploying-ad-ds-in-a-windows-server-2003-organization
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/plan/Deploying-AD-DS-in-a-Windows-Server-2003-Organization.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c783a8fb-cf36-41ad-90c6-0692a0540484
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 567e3ca0-a4d5-a639-53a6-f860c0b6b765
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/plan/Deploying-AD-DS-in-a-Windows-Server-2003-Organization.md
 ---
 
-# Deploying AD DS in a Windows Server 2003 Organization | Microsoft Learn
+# Deploying AD DS in a Windows Server 2003 Organization
 
 If your organization is currently running Windows Server 2003 Active Directory, you can deploy Windows Server 2008 Active Directory Domain Services (AD DS) by either performing an in-place upgrade of some or all of your domain controllers' operating systems to Windows Server 2008 or by introducing domain controllers running Windows Server 2008 into your environment.
 

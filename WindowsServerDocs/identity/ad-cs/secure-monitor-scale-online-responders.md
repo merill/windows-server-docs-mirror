@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Secure and Scale AD CS Online Responders - Windows Server | Microsoft Learn
+description: Keep AD CS Online Responders protected and available on Windows Server 2025 by managing OCSP signing certificates, renewal, monitoring, and scale-out.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-cs/secure-monitor-scale-online-responders
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 6739091e-d915-f221-1860-15e3ac225c95
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: Keep AD CS Online Responders protected and available on Windows Server 2025 by managing OCSP signing certificates, renewal, monitoring, and scale-out.
 author: Orin-Thomas
 ms.author: orthomas
 ms.topic: how-to
-ms.date: 2026-08-17T00:00:00.0000000Z
+ms.date: 2026-08-17T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 267ef0fa-a48d-36b8-293b-37617140f652
 document_version_independent_id: 267ef0fa-a48d-36b8-293b-37617140f652
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-cs/secure-monitor-scale-online-responders.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-cs/secure-monitor-scale-online-responders
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-cs/secure-monitor-scale-online-responders.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a23d1459-ff4f-4288-9c98-4f3aadd3dfc9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d5608e6c-9521-4a4c-8ca0-7a000d2f4bfd
-platformId: 6739091e-d915-f221-1860-15e3ac225c95
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-cs/secure-monitor-scale-online-responders.md
 ---
 
-# Secure and Scale AD CS Online Responders - Windows Server | Microsoft Learn
+# Secure and Scale AD CS Online Responders - Windows Server
 
 An Online Responder answers real-time queries about whether a certificate is still valid or revoked, by using the Online Certificate Status Protocol (OCSP). It signs each status response, so clients across your organization depend on its signing certificate, certificate revocation list (CRL) availability, and endpoint configuration staying available and trustworthy.
 

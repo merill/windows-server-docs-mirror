@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Mirror-accelerated parity | Microsoft Learn
+description: 'Learn more about: Mirror-accelerated parity'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/refs/mirror-accelerated-parity
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 83e7bd9e-b2ed-7b3a-d0af-1e8b7fe7e75b
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: 'Learn more about: Mirror-accelerated parity'
 ms.author: roharwoo
 ms.topic: concept-article
 author: robinharwood
-ms.date: 2018-10-17T00:00:00.0000000Z
-locale: en-us
+ms.date: 2018-10-17T00:00:00Z
 document_id: ded3f989-3b37-0b0e-325d-e430a6e30540
 document_version_independent_id: 1d3e3abc-b56d-8deb-1e51-1c33535bd671
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/refs/mirror-accelerated-parity.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/refs/mirror-accelerated-parity
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/refs/mirror-accelerated-parity.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 83e7bd9e-b2ed-7b3a-d0af-1e8b7fe7e75b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/refs/mirror-accelerated-parity.md
 ---
 
-# Mirror-accelerated parity | Microsoft Learn
+# Mirror-accelerated parity
 
 Storage Spaces can provide fault tolerance for data using two fundamental techniques: mirror and parity. In [Storage Spaces Direct](../storage-spaces/storage-spaces-direct-overview), ReFS introduces mirror-accelerated parity, which enables you to create volumes that use both mirror and parity resiliencies. Mirror-accelerated parity offers inexpensive, space-efficient storage without sacrificing performance.
 

@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Active Directory domain-wide schema updates | Microsoft Learn
+description: Domain-wide schema updates performed by adprep /domainprep when promoting a Domain Controller
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/deploy/domain-wide-updates
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 74d498c2-c560-66ae-f160-65114498157d
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: Domain-wide schema updates performed by adprep /domainprep when promoting a Domain Controller
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-05-12T00:00:00.0000000Z
+ms.date: 2025-05-12T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 33d7414b-2c00-702e-66f0-7b56dddbe429
 document_version_independent_id: 3985f4bc-886b-7d76-cc96-774555ffd380
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/deploy/Domain-Wide-Updates.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/deploy/domain-wide-updates
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/deploy/Domain-Wide-Updates.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 74d498c2-c560-66ae-f160-65114498157d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/deploy/Domain-Wide-Updates.md
 ---
 
-# Active Directory domain-wide schema updates | Microsoft Learn
+# Active Directory domain-wide schema updates
 
 You can review the following set of changes to help understand and prepare for the schema updates performed by adprep /domainprep in Windows Server.
 

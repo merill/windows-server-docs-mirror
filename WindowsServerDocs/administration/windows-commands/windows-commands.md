@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Windows commands | Microsoft Learn
+description: Reference
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/windows-commands
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 4dd20d64-5a35-5d4d-62d9-ad19dc514ac5
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference
 ms.topic: reference
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-07-29T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-07-29T00:00:00Z
 document_id: 6d382ca0-6538-5e1d-3e83-e31c9ab6a911
 document_version_independent_id: 11eff296-6158-f89a-4941-8735529183e9
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/windows-commands.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/windows-commands
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/windows-commands.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 4dd20d64-5a35-5d4d-62d9-ad19dc514ac5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/windows-commands.md
 ---
 
-# Windows commands | Microsoft Learn
+# Windows commands
 
 All supported versions of Windows and Windows Server have a set of Win32 console commands built in. This set of documentation describes the Windows Commands you can use to automate tasks by using scripts or scripting tools.
 

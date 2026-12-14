@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Run Hyper-V in a Virtual Machine with Nested Virtualization | Microsoft Learn
+description: Learn how to use nested virtualization to run Hyper-V in a virtual machine and emulate configurations that normally require multiple hosts.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/enable-nested-virtualization
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 7e136990-c4c0-654f-38d9-ee4e89cffcfb
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: Learn how to use nested virtualization to run Hyper-V in a virtual machine and emulate configurations that normally require multiple hosts.
 keywords: windows 10, windows 11, hyper-v
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-06-10T00:00:00.0000000Z
+ms.date: 2025-06-10T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 9026b0ef-6af6-972e-34c9-09d770a38464
 document_version_independent_id: 9026b0ef-6af6-972e-34c9-09d770a38464
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/enable-nested-virtualization.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/enable-nested-virtualization
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/enable-nested-virtualization.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 7e136990-c4c0-654f-38d9-ee4e89cffcfb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/enable-nested-virtualization.md
 ---
 
-# Run Hyper-V in a Virtual Machine with Nested Virtualization | Microsoft Learn
+# Run Hyper-V in a Virtual Machine with Nested Virtualization
 
 Nested virtualization enables you to run Hyper-V inside a virtual machine, allowing you to emulate complex environments without needing multiple physical hosts. This article explains how to configure and use nested virtualization on supported Windows platforms, including prerequisites, setup steps, and networking options. Use this article to test scenarios, run emulators, or develop solutions that require multiple layers of virtualization.
 

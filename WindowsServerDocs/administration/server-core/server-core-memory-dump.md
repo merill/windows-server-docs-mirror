@@ -1,46 +1,41 @@
 ---
-layout: Conceptual
 title: Configure memory dump files for Server Core installation | Microsoft Learn
+description: Learn how to configure memory dump files for a Server Core installation of Windows Server
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/server-core/server-core-memory-dump
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 5bd27c6a-4ba3-9092-31c6-47e677e5dafc
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: administration
 ms.update-cycle: 1095-days
-description: Learn how to configure memory dump files for a Server Core installation of Windows Server
 ms.mktglfcycl: manage
 ms.sitesec: library
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2017-10-17T00:00:00.0000000Z
+ms.date: 2017-10-17T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 2ebe4d3c-a5d8-215c-9b62-1f178f7be7d2
 document_version_independent_id: b315eed6-b09d-96be-efda-37121747646e
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/server-core/server-core-memory-dump.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/server-core/server-core-memory-dump
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/server-core/server-core-memory-dump.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c783a8fb-cf36-41ad-90c6-0692a0540484
-platformId: 5bd27c6a-4ba3-9092-31c6-47e677e5dafc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/server-core/server-core-memory-dump.md
 ---
 
-# Configure memory dump files for Server Core installation | Microsoft Learn
+# Configure memory dump files for Server Core installation
 
 Use the following steps to configure a memory dump for your Server Core installation.
 

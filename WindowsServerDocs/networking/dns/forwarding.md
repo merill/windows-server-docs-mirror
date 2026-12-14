@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: DNS Forwarding and Fallback in Windows Server | Microsoft Learn
+description: DNS forwarding in Windows Server routes queries through conditional forwarders, delegations, and root hints. Learn how timeouts and fallback affect resolution.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/dns/forwarding
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: c1d9a23d-cb17-4c65-37bc-64f3428c4089
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: DNS forwarding in Windows Server routes queries through conditional forwarders, delegations, and root hints. Learn how timeouts and fallback affect resolution.
 ms.topic: concept-article
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2026-09-23T00:00:00.0000000Z
+ms.date: 2026-09-23T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: ac7032ad-8ce4-7700-160c-c5ce29a595dd
 document_version_independent_id: ac7032ad-8ce4-7700-160c-c5ce29a595dd
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/dns/forwarding.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/dns/forwarding
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/dns/forwarding.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: c1d9a23d-cb17-4c65-37bc-64f3428c4089
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/dns/forwarding.md
 ---
 
-# DNS Forwarding and Fallback in Windows Server | Microsoft Learn
+# DNS Forwarding and Fallback in Windows Server
 
 DNS forwarding is a name-resolution process in which one DNS server sends a recursive query to another DNS server that acts as a forwarder. DNS Server can use server-level forwarders for general name resolution and conditional forwarders for selected DNS namespaces. Understanding how forwarding interacts with delegations, root hints, and timeouts helps you predict which server receives a query and when resolution can continue on another path.
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Build a Custom Authentication Method for AD FS in Windows Server | Microsoft Learn
+description: This scenario describes how to build a custom authentication method for AD FS in Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/development/ad-fs-build-custom-auth-method
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 9000a7c1-67fe-de53-8200-680f344d7222
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,38 +14,26 @@ ms.subservice: ad-fs
 ms.update-cycle: 1095-days
 ms.author: justinha
 author: Justinha
-description: This scenario describes how to build a custom authentication method for AD FS in Windows Server.
-ms.date: 2024-02-13T00:00:00.0000000Z
+ms.date: 2024-02-13T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 432d0552-7fd9-7220-c5b2-3dd726ce54fa
 document_version_independent_id: fa375dbe-43da-abcc-bc52-87f48b3d0b0c
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-fs/development/ad-fs-build-custom-auth-method.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-fs/development/ad-fs-build-custom-auth-method
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-fs/development/ad-fs-build-custom-auth-method.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 9000a7c1-67fe-de53-8200-680f344d7222
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-fs/development/ad-fs-build-custom-auth-method.md
 ---
 
-# Build a Custom Authentication Method for AD FS in Windows Server | Microsoft Learn
+# Build a Custom Authentication Method for AD FS in Windows Server
 
 This walkthrough provides instructions for implementing a custom authentication method for AD FS in Windows Server 2012 R2. For more information, see [Additional Authentication Methods](../operations/configure-additional-authentication-methods-for-ad-fs).
 
@@ -63,18 +54,18 @@ This walk-through uses Visual Studio 2012. The project can be built using any de
 1. In Visual Studio 2012: Choose File-&gt;New-&gt;Project...
 2. Select Class Library and be sure you are targeting .NET 4.5.
 
-    ![Screenshot of the New Project dialog box showing the Class Library option selected.](media/ad-fs-build-custom-auth-method/dn783423.71a57ae1-d53d-462b-a846-5b3c02c7d3f2(msdn.10).jpg)
+    ![Screenshot of the New Project dialog box showing the Class Library option selected.](media/ad-fs-build-custom-auth-method/dn783423.71a57ae1-d53d-462b-a846-5b3c02c7d3f2%28msdn.10%29.jpg)
 3. Make a copy of **Microsoft.IdentityServer.Web.dll** from %windir%\ADFS on the Windows Server 2012 R2 server where AD FS has been installed and paste it in your Project folder on your development machine.
 4. In **Solution Explorer**, right click **References** and **Add Reference...**
 5. Browse to your local copy of **Microsoft.IdentityServer.Web.dll** and **Add...**
 6. Click **OK** to confirm the new reference:
 
-    ![Screenshot of the Reference Manager dialog box showing the Microsoft.IdentityServer.Web.dll selected.](media/ad-fs-build-custom-auth-method/dn783423.f18df353-9259-4744-b4b6-dd780ce90951(msdn.10).jpg)
+    ![Screenshot of the Reference Manager dialog box showing the Microsoft.IdentityServer.Web.dll selected.](media/ad-fs-build-custom-auth-method/dn783423.f18df353-9259-4744-b4b6-dd780ce90951%28msdn.10%29.jpg)
 
     You should now be set up to resolve all of the types required for the provider.
 7. Add a new class to your project (Right click your project, **Add...Class...**) and give it a name like **MyAdapter**, shown below:
 
-    ![Screenshot of the Add New Item dialog box with the Class option selected.](media/ad-fs-build-custom-auth-method/dn783423.6b6a7a8b-9d66-40c7-8a86-a2e3b9e14d09(msdn.10).jpg)
+    ![Screenshot of the Add New Item dialog box with the Class option selected.](media/ad-fs-build-custom-auth-method/dn783423.6b6a7a8b-9d66-40c7-8a86-a2e3b9e14d09%28msdn.10%29.jpg)
 8. In the new file MyAdapter.cs, replace the existing code with the following:
 
     ```csharp
@@ -376,7 +367,7 @@ This walk-through uses Visual Studio 2012. The project can be built using any de
     ```
 14. Then, select **Project-&gt;Add Component... Resources** file and name the file **Resources**, and click **Add:**
 
-    ![Screenshot of the Add New Item dialog box showing Resource File selected.](media/ad-fs-build-custom-auth-method/dn783423.3369ad8f-f65f-4f36-a6d5-6a3edbc1911a(msdn.10).jpg)
+    ![Screenshot of the Add New Item dialog box showing Resource File selected.](media/ad-fs-build-custom-auth-method/dn783423.3369ad8f-f65f-4f36-a6d5-6a3edbc1911a%28msdn.10%29.jpg)
 15. Then, within the **Resources.resx** file, choose **Add Resource...Add existing file**. Navigate to the text file (containing the html fragment) that you saved above.
 
     Ensure your GetFormHtml code resolves the name of the new resource correctly by the resources file (.resx file) name prefix followed by the name of the resource itself:
@@ -398,7 +389,7 @@ The adapter should be built into a strongly named .NET assembly that can be inst
 1. Right click your project name in Solution Explorer and click **Properties**.
 2. On the **Signing** tab, check **Sign the assembly** and choose **&lt;New...&gt;** under **Choose a strong name key file:** Enter a key file name and password and click **OK**. Then ensure **Sign the assembly** is checked and **Delay sign only** is unchecked. The properties **Signing** page should look like this:
 
-    ![build the provider](media/ad-fs-build-custom-auth-method/dn783423.0b1a1db2-d64e-4bb8-8c01-ef34296a2668(msdn.10).jpg)
+    ![build the provider](media/ad-fs-build-custom-auth-method/dn783423.0b1a1db2-d64e-4bb8-8c01-ef34296a2668%28msdn.10%29.jpg)
 3. Then build the solution.
 
 ## Deploy the adapter to your AD FS test machine
@@ -513,9 +504,9 @@ Finally, perform the steps below to test your adapter:
 
     If you have more than one adapter configured, you will see the MFA choice page with your friendly name from above.
 
-    ![Screenshot of the the M F A forms page with example challenge questions.](media/ad-fs-build-custom-auth-method/dn783423.c98d2712-cbd3-4cb9-ac03-2838b81c4f63(msdn.10).jpg)
+    ![Screenshot of the the M F A forms page with example challenge questions.](media/ad-fs-build-custom-auth-method/dn783423.c98d2712-cbd3-4cb9-ac03-2838b81c4f63%28msdn.10%29.jpg)
 
-    ![Screenshot of the the M F A choice page.](media/ad-fs-build-custom-auth-method/dn783423.fd3aefc0-ef6c-4a8c-a737-4914c78ff2d2(msdn.10).jpg)
+    ![Screenshot of the the M F A choice page.](media/ad-fs-build-custom-auth-method/dn783423.fd3aefc0-ef6c-4a8c-a737-4914c78ff2d2%28msdn.10%29.jpg)
 
 You now have a working implementation of the interface and you have the knowledge of how the model works. You can try as an extra example to set break points in the BeginAuthentication and the TryEndAuthentication. Notice how BeginAuthentication is executed when the user first enters the MFA form, whereas TryEndAuthentication is triggered at each Submit of the form.
 
@@ -589,7 +580,7 @@ Now you have to update the adapter on the test box. You must first undo the AD F
 
 Clear all MFA related checkboxes in the MFA UI, shown below, then click OK.
 
-![clear policy](media/ad-fs-build-custom-auth-method/dn783423.c111b4e7-5b05-413c-8b0f-222a0e91ac1f(msdn.10).jpg)
+![clear policy](media/ad-fs-build-custom-auth-method/dn783423.c111b4e7-5b05-413c-8b0f-222a0e91ac1f%28msdn.10%29.jpg)
 
 ### Unregister provider (Windows PowerShell)
 
@@ -652,6 +643,6 @@ Finally, perform the steps below to test your adapter:
 
 You should see a successful sign-in when entering *adfabric* at the MFA authentication page.
 
-![Screenshot of the M F A forms page with example challenge text.](media/ad-fs-build-custom-auth-method/dn783423.630d8a91-3bfe-4cba-8acf-03eae21530ee(msdn.10).jpg)
+![Screenshot of the M F A forms page with example challenge text.](media/ad-fs-build-custom-auth-method/dn783423.630d8a91-3bfe-4cba-8acf-03eae21530ee%28msdn.10%29.jpg)
 
-![Screenshot of the M F A successful sign in page.](media/ad-fs-build-custom-auth-method/dn783423.c340fa73-f70f-4870-b8dd-07900fea4469(msdn.10).jpg)
+![Screenshot of the M F A successful sign in page.](media/ad-fs-build-custom-auth-method/dn783423.c340fa73-f70f-4870-b8dd-07900fea4469%28msdn.10%29.jpg)

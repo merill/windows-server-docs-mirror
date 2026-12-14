@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Active Directory Forest-Wide Updates | Microsoft Learn
+description: Learn more about Forest-Wide Updates
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/deploy/rodc/forest-wide-updates
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: cb6366be-b2ee-213d-aba7-941b7b273157
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: Learn more about Forest-Wide Updates
 author: robinharwood
 ms.author: roharwoo
 ms.topic: concept-article
-ms.date: 2025-05-12T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-05-12T00:00:00Z
 document_id: d8b8ba9b-02ec-ba9c-44dc-295daad4ceca
 document_version_independent_id: 2e5ca719-877c-5d23-52ea-4eaa2007b53e
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/deploy/RODC/Forest-Wide-Updates.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/deploy/rodc/forest-wide-updates
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/deploy/RODC/Forest-Wide-Updates.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: cb6366be-b2ee-213d-aba7-941b7b273157
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/deploy/RODC/Forest-Wide-Updates.md
 ---
 
-# Active Directory Forest-Wide Updates | Microsoft Learn
+# Active Directory Forest-Wide Updates
 
 You can review the following set of changes to help understand and prepare for the schema updates that are performed when running `adprep /forestprep` on Windows Server.
 

@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Windows Server Servicing Channels | Microsoft Learn
+description: Discover how Windows Server LTSC and Annual Channel differ in release cycles, support, and installation options to meet your organization's needs.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/get-started/servicing-channels-comparison
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 6b698459-c703-a63a-4f13-bdb17b1a8384
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: getting-started
 ms.update-cycle: 365-days
-description: Discover how Windows Server LTSC and Annual Channel differ in release cycles, support, and installation options to meet your organization's needs.
 ms.topic: concept-article
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-06-25T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-06-25T00:00:00Z
 document_id: dd87c102-6f5d-376b-4665-98ff94b4ca41
 document_version_independent_id: f6140fb6-30bc-e9e7-463a-bf5bfc926165
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/get-started/servicing-channels-comparison.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: get-started/servicing-channels-comparison
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/get-started/servicing-channels-comparison.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c783a8fb-cf36-41ad-90c6-0692a0540484
-platformId: 6b698459-c703-a63a-4f13-bdb17b1a8384
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/get-started/servicing-channels-comparison.md
 ---
 
-# Windows Server Servicing Channels | Microsoft Learn
+# Windows Server Servicing Channels
 
 Beginning in September 2023 Windows Server has two primary release channels available, the Long-Term Servicing Channel and the Annual Channel. The Long-Term Servicing Channel (LTSC) provides a longer term option focuses on providing a traditional lifecycle of quality and security updates, whereas the Annual Channel (AC) provides more frequent releases. The more frequent releases of the AC deliver faster innovation, focusing on containers and microservices.
 

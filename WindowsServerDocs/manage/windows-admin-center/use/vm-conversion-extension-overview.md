@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: VM Conversion Extension in Windows Admin Center (Preview) | Microsoft Learn
+description: Discover the VM Conversion extension for Windows Admin Center. Migrate VMware VMs to Hyper-V with ease, ensuring minimal downtime and seamless transitions.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/use/vm-conversion-extension-overview
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 334d7a54-c046-6d56-e303-eb4fcd7ac3cc
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-admin-center
 ms.update-cycle: 365-days
 feedback_product_url: https://aka.ms/wacfeedback
-description: Discover the VM Conversion extension for Windows Admin Center. Migrate VMware VMs to Hyper-V with ease, ensuring minimal downtime and seamless transitions.
 author: robinharwood
 ms.topic: overview
-ms.date: 2025-08-13T00:00:00.0000000Z
+ms.date: 2025-08-13T00:00:00Z
 ms.author: roharwoo
 ms.reviewer: shsathee,pmiddha
-locale: en-us
 document_id: 87800a60-f2a7-6220-9351-784dab1dea56
 document_version_independent_id: 87800a60-f2a7-6220-9351-784dab1dea56
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/manage/windows-admin-center/use/vm-conversion-extension-overview.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage/windows-admin-center/use/vm-conversion-extension-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/manage/windows-admin-center/use/vm-conversion-extension-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 334d7a54-c046-6d56-e303-eb4fcd7ac3cc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/manage/windows-admin-center/use/vm-conversion-extension-overview.md
 ---
 
-# VM Conversion Extension in Windows Admin Center (Preview) | Microsoft Learn
+# VM Conversion Extension in Windows Admin Center (Preview)
 
 Important
 

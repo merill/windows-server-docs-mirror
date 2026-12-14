@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Create a DFS Namespace in Windows Server | Microsoft Learn
+description: Use
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/dfs-namespaces/create-a-dfs-namespace
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 3cb38bd8-250a-57f9-cbcb-8d371d280cf0
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: Use
-ms.date: 2025-04-03T00:00:00.0000000Z
+ms.date: 2025-04-03T00:00:00Z
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
 ai-usage: ai-assisted
-locale: en-us
 document_id: d7572800-ac08-d2e8-59c3-f83f067ec5f2
 document_version_independent_id: b6d35e71-ca3b-275a-aea7-62336c0c380b
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/dfs-namespaces/create-a-dfs-namespace.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/dfs-namespaces/create-a-dfs-namespace
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/dfs-namespaces/create-a-dfs-namespace.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 3cb38bd8-250a-57f9-cbcb-8d371d280cf0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/dfs-namespaces/create-a-dfs-namespace.md
 ---
 
-# Create a DFS Namespace in Windows Server | Microsoft Learn
+# Create a DFS Namespace in Windows Server
 
 This article describes how to create a Distributed File System (DFS) namespace in Windows Server. A DFS namespace is a virtual view of shared folders in an organization. It allows users to access shared folders using a single path, regardless of the physical location of the shared folders.
 

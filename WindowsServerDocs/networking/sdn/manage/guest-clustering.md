@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Guest clustering in a virtual network | Microsoft Learn
+description: Virtual machines connected to a virtual network are only permitted to use the IP addresses that Network Controller has assigned to communicate on the network.  Clustering technologies that require a floating IP address, such as Microsoft Failover Clustering, require some extra steps to function correctly.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/sdn/manage/guest-clustering
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 10a71a8c-03fa-a4ac-c235-cf7d701ec684
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: sdn
 ms.update-cycle: 1095-days
-description: Virtual machines connected to a virtual network are only permitted to use the IP addresses that Network Controller has assigned to communicate on the network.  Clustering technologies that require a floating IP address, such as Microsoft Failover Clustering, require some extra steps to function correctly.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2021-11-20T00:00:00.0000000Z
-locale: en-us
+ms.date: 2021-11-20T00:00:00Z
 document_id: fb8958f9-42fc-89e5-bfd1-473a63f8c94a
 document_version_independent_id: 78c386dc-4d0f-575a-2358-415dc1617f9a
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/sdn/manage/guest-clustering.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/sdn/manage/guest-clustering
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/sdn/manage/guest-clustering.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/20ed8455-bc18-4537-87a4-83784e7b2a39
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f98c9a19-e481-4f15-8047-76b641e6ed57
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9a7f703b-30bb-4d62-9eb4-97213f571849
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f5685781-a4fd-40f1-8126-59abde4643bf
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: 10a71a8c-03fa-a4ac-c235-cf7d701ec684
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/sdn/manage/guest-clustering.md
 ---
 
-# Guest clustering in a virtual network | Microsoft Learn
+# Guest clustering in a virtual network
 
 Virtual machines connected to a virtual network are only permitted to use the IP addresses that Network Controller has assigned to communicate on the network. Clustering technologies that require a floating IP address, such as Microsoft Failover Clustering, require some extra steps to function correctly.
 
@@ -171,12 +162,12 @@ You can use the following steps to configure a failover cluster.
 2. Create the cluster on one node.
 
     ```PowerShell
-    New-Cluster -Name $ClusterName -NoStorage -Node $nodes[0]
+    New-Cluster -Name $ClusterName -NoStorage -Node $nodes[0]
     ```
 3. Stop the cluster resource.
 
     ```PowerShell
-    Stop-ClusterResource "Cluster Name" 
+    Stop-ClusterResource "Cluster Name" 
     ```
 4. Set the cluster IP and probe port.
 
@@ -188,13 +179,13 @@ You can use the following steps to configure a failover cluster.
 5. Start the cluster resources.
 
     ```PowerShell
-     Start-ClusterResource "Cluster IP Address"  -Wait 60 
-     Start-ClusterResource "Cluster Name"  -Wait 60 
+     Start-ClusterResource "Cluster IP Address"  -Wait 60 
+     Start-ClusterResource "Cluster Name"  -Wait 60 
     ```
 6. Add the remaining nodes.
 
     ```PowerShell
-    Add-ClusterNode $nodes[1]
+    Add-ClusterNode $nodes[1]
     ```
 
 ***Your cluster is active.*** Traffic going to the VIP on the specified port is directed at the active node.

@@ -1,46 +1,41 @@
 ---
-layout: Conceptual
 title: Secure DNS Client over HTTPS (DoH) on Windows Server 2022 | Microsoft Learn
+description: Starting with Windows Server 2022, the DNS client supports DNS-over-HTTPS (DoH). When DoH is enabled, DNS queries between Windows Server’s DNS client and the DNS server pass across a secure HTTPS connection rather than in plain text. By passing the DNS query across an encrypted connection, it's protected from interception by untrusted third parties.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/dns/doh-client-support
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: b40ea0c9-78ff-96c9-313c-6b845a493fbd
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Starting with Windows Server 2022, the DNS client supports DNS-over-HTTPS (DoH). When DoH is enabled, DNS queries between Windows Server’s DNS client and the DNS server pass across a secure HTTPS connection rather than in plain text. By passing the DNS query across an encrypted connection, it's protected from interception by untrusted third parties.
 ms.topic: how-to
 author: Orin-Thomas
 ms.author: orthomas
-ms.date: 2023-12-03T00:00:00.0000000Z
+ms.date: 2023-12-03T00:00:00Z
 ms.custom: os_security, network_security
 ms.contributors: orthomas-08202021
-locale: en-us
 document_id: 9246017b-6ed9-aa61-a2c6-893121ce99f3
 document_version_independent_id: 9b052f26-7130-4fa7-d413-1144fb784417
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/dns/doh-client-support.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/dns/doh-client-support
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/dns/doh-client-support.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: b40ea0c9-78ff-96c9-313c-6b845a493fbd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/dns/doh-client-support.md
 ---
 
-# Secure DNS Client over HTTPS (DoH) on Windows Server 2022 | Microsoft Learn
+# Secure DNS Client over HTTPS (DoH) on Windows Server 2022
 
 Starting with Windows Server 2022, the DNS client supports DNS-over-HTTPS (DoH). When DoH is enabled, DNS queries between Windows Server’s DNS client and the DNS server pass across a secure HTTPS connection rather than in plain text. By passing the DNS query across an encrypted connection, it's protected from interception by untrusted third parties.
 

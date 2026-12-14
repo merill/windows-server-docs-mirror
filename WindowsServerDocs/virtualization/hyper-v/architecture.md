@@ -1,40 +1,39 @@
 ---
-layout: Conceptual
 title: Hyper-v Architecture | Microsoft Learn
+description: Describes the Hyper-V architecture and its role in virtualization and provides an overview and glossary of the architecture.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/architecture
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 0187d68a-7902-7585-0a33-5543deaaa3d6
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: Describes the Hyper-V architecture and its role in virtualization and provides an overview and glossary of the architecture.
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2026-01-21T00:00:00.0000000Z
+ms.date: 2026-01-21T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: df4c233d-464c-70bd-5eb8-a4d4bb2151ff
 document_version_independent_id: df4c233d-464c-70bd-5eb8-a4d4bb2151ff
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/architecture.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/architecture
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/architecture.md
-platformId: 0187d68a-7902-7585-0a33-5543deaaa3d6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/architecture.md
 ---
 
-# Hyper-v Architecture | Microsoft Learn
+# Hyper-v Architecture
 
 Hyper-V is a hypervisor-based virtualization technology for certain x64 versions of Windows. The hypervisor is core to virtualization. It is the processor-specific virtualization platform that allows multiple isolated operating systems to share a single hardware platform.
 

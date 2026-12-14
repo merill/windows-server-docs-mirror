@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Troubleshoot AD FS | Microsoft Learn
+description: Learn about the strategies and tools that you can use to diagnose and troubleshoot various aspects of Active Directory Federation Services.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/troubleshooting/ad-fs-tshoot-overview
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 03e9e0c3-3072-bbb5-73d1-1a88c388f5be
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,34 +14,26 @@ ms.subservice: ad-fs
 ms.update-cycle: 1095-days
 ms.author: justinha
 author: Justinha
-description: Learn about the strategies and tools that you can use to diagnose and troubleshoot various aspects of Active Directory Federation Services.
-ms.date: 2023-05-19T00:00:00.0000000Z
+ms.date: 2023-05-19T00:00:00Z
 ms.topic: troubleshooting-general
-locale: en-us
 document_id: baef5a1f-dd97-c75b-3306-30ccfc4ae180
 document_version_independent_id: 0abb596b-6ed3-3391-90ee-bec23218553a
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-fs/troubleshooting/ad-fs-tshoot-overview.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-fs/troubleshooting/ad-fs-tshoot-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-fs/troubleshooting/ad-fs-tshoot-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 03e9e0c3-3072-bbb5-73d1-1a88c388f5be
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-fs/troubleshooting/ad-fs-tshoot-overview.md
 ---
 
-# Troubleshoot AD FS | Microsoft Learn
+# Troubleshoot AD FS
 
 Active Directory Federation Services (AD FS) has many moving pieces, touches many different things, and has many different dependencies. This complexity can give rise to various issues. This article helps to get you started on troubleshooting these issues. It introduces you to the common areas where you should focus, how to enable features for more information, and the various tools to track down problems.
 

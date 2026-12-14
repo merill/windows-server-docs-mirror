@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Recover a failover cluster without quorum in Windows Server | Microsoft Learn
+description: How to recover a failover cluster without quorum in a disaster recovery scenario in Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/failover-clustering/recover-failover-cluster-without-quorum
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 058c5e1e-72f6-e756-e424-bedd3f5b30a9
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: failover-clustering
 ms.update-cycle: 1095-days
-description: How to recover a failover cluster without quorum in a disaster recovery scenario in Windows Server.
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-03-27T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-03-27T00:00:00Z
 document_id: b29677ce-cc06-aa32-8510-246703ebca70
 document_version_independent_id: b29677ce-cc06-aa32-8510-246703ebca70
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/failover-clustering/recover-failover-cluster-without-quorum.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: failover-clustering/recover-failover-cluster-without-quorum
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/failover-clustering/recover-failover-cluster-without-quorum.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-platformId: 058c5e1e-72f6-e756-e424-bedd3f5b30a9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/failover-clustering/recover-failover-cluster-without-quorum.md
 ---
 
-# Recover a failover cluster without quorum in Windows Server | Microsoft Learn
+# Recover a failover cluster without quorum in Windows Server
 
 Recovering a failover cluster without quorum is a critical skill as it enables you to swiftly restore services and minimize downtime if quorum is lost. Quorum is essential for the proper functioning of a failover cluster, as it prevents split-brain scenarios and ensures consistent data integrity. Without quorum, the cluster can't make authoritative decisions, leading to service interruptions. By following these guidelines, administrators can enhance their system's resilience and maintain continuous, reliable operations, even in the face of unexpected challenges.
 

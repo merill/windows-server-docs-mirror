@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Remote Desktop Services Architecture in Azure - Deployment Patterns and Best Practices | Microsoft Learn
+description: Explore proven Remote Desktop Services architecture patterns for Azure deployments. Learn basic and highly available RDS configurations with Azure PaaS integration.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/desktop-hosting-logical-architecture
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 62c6a810-f83b-6ca4-0fd8-fab00b49718b
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote-desktop-services
 ms.update-cycle: 1095-days
-description: Explore proven Remote Desktop Services architecture patterns for Azure deployments. Learn basic and highly available RDS configurations with Azure PaaS integration.
 ms.topic: concept-article
 ai-usage: ai-assisted
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-07-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-07-07T00:00:00Z
 document_id: f7279474-d477-e029-e1b9-c8b8342077a6
 document_version_independent_id: e84b3157-2b40-54ee-183f-23dc7cc81ad2
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-desktop-services/Desktop-hosting-logical-architecture.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-desktop-services/desktop-hosting-logical-architecture
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-desktop-services/Desktop-hosting-logical-architecture.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ddab3cd8-636f-4a91-896e-1c23f399a6bd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f409bb5d-e203-40c5-9d95-0ee717231beb
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: 62c6a810-f83b-6ca4-0fd8-fab00b49718b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-desktop-services/Desktop-hosting-logical-architecture.md
 ---
 
-# Remote Desktop Services Architecture in Azure - Deployment Patterns and Best Practices | Microsoft Learn
+# Remote Desktop Services Architecture in Azure - Deployment Patterns and Best Practices
 
 Remote Desktop Services (RDS) provides a flexible platform for hosting Windows applications and desktops in the cloud or on-premises. This article describes common RDS deployment architectures and shows how to integrate RDS with Azure services to meet your organization's needs.
 

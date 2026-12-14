@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Dynamic Memory for Hyper-V Virtual Machines | Microsoft Learn
+description: Provides an overview of Dynamic Memory for Hyper-V virtual machines, including how it works and best practices.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/dynamic-memory
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: c8c3aa9f-264b-a92a-ed0b-d51076e41dc4
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: Provides an overview of Dynamic Memory for Hyper-V virtual machines, including how it works and best practices.
 ms.topic: concept-article
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-10-27T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-10-27T00:00:00Z
 document_id: 7d0de3ca-274d-11cc-ec29-2223f04324d7
 document_version_independent_id: 7d0de3ca-274d-11cc-ec29-2223f04324d7
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/dynamic-memory.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/dynamic-memory
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/dynamic-memory.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-platformId: c8c3aa9f-264b-a92a-ed0b-d51076e41dc4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/dynamic-memory.md
 ---
 
-# Dynamic Memory for Hyper-V Virtual Machines | Microsoft Learn
+# Dynamic Memory for Hyper-V Virtual Machines
 
 If you have idle or low-load virtual machines, such as in pooled Virtual Desktop Infrastructure (VDI) environments, Dynamic Memory enables you to increase consolidation and improve reliability for restart operations. You also gain agility in responding to requirement changes with these new capabilities.
 

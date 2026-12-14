@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Remote Desktop Services overview in Windows Server | Microsoft Learn
+description: Provides an overview of Remote Desktop Services.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/overview
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: ea919a15-9159-9ed6-4899-b3beea7c1c3d
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote-desktop-services
 ms.update-cycle: 1095-days
-description: Provides an overview of Remote Desktop Services.
 ms.topic: overview
 ai-usage: ai-assisted
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-10-30T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-10-30T00:00:00Z
 document_id: 8f1a1d52-07d9-904b-22c0-2dda72bdd07e
 document_version_independent_id: 85745b67-95c8-7d7e-70f3-49e306ecbb71
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-desktop-services/overview.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-desktop-services/overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-desktop-services/overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ddab3cd8-636f-4a91-896e-1c23f399a6bd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f409bb5d-e203-40c5-9d95-0ee717231beb
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: ea919a15-9159-9ed6-4899-b3beea7c1c3d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-desktop-services/overview.md
 ---
 
-# Remote Desktop Services overview in Windows Server | Microsoft Learn
+# Remote Desktop Services overview in Windows Server
 
 Remote Desktop Services (RDS) in Windows Server is a built-in platform for securely delivering managed desktops and applications to users, whether they're in the office, working from home, or connecting from branch and partner locations. By centralizing processing in the datacenter and remoting only the UI, Remote Desktop Services helps you reduce management overhead, improve security, and give users consistent, performant access to the resources they need.
 

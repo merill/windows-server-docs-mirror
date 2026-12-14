@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Volume Shadow Copy Service (VSS) | Microsoft Learn
+description: Learn how to use Volume Shadow Copy Service to coordinate the actions that are required to create a consistent shadow copy for backup and restore operations in Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/file-server/volume-shadow-copy-service
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: adcdec93-053b-2371-b319-3bbdb0753222
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: Learn how to use Volume Shadow Copy Service to coordinate the actions that are required to create a consistent shadow copy for backup and restore operations in Windows Server.
 ms.topic: concept-article
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-07-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-07-07T00:00:00Z
 document_id: 9d7bd11a-e693-26a0-d374-5cfb1d2335d3
 document_version_independent_id: bc9a2fb3-fa85-4ec0-8e0f-6e7c4906262b
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/file-server/volume-shadow-copy-service.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/file-server/volume-shadow-copy-service
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/file-server/volume-shadow-copy-service.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: adcdec93-053b-2371-b319-3bbdb0753222
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/file-server/volume-shadow-copy-service.md
 ---
 
-# Volume Shadow Copy Service (VSS) | Microsoft Learn
+# Volume Shadow Copy Service (VSS)
 
 Backing up and restoring critical business data can be complex due to the following issues:
 
@@ -76,7 +67,7 @@ A complete VSS solution requires all of the following basic parts:
 
 The following diagram illustrates how the VSS service coordinates with requesters, writers, and providers to create a shadow copy of a volume.
 
-![Diagram showing how the VSS service coordinates with requesters, writers, and providers to create a shadow copy of a volume.](media/volume-shadow-copy-service/ee923636.94dfb91e-8fc9-47c6-abc6-b96077196741(ws.10).jpg)
+![Diagram showing how the VSS service coordinates with requesters, writers, and providers to create a shadow copy of a volume.](media/volume-shadow-copy-service/ee923636.94dfb91e-8fc9-47c6-abc6-b96077196741%28ws.10%29.jpg)
 
 *Figure 1: Architectural diagram of Volume Shadow Copy Service*
 
@@ -84,7 +75,7 @@ The following diagram illustrates how the VSS service coordinates with requester
 
 This section puts the various roles of the requester, writer, and provider into context by listing the steps that need to be taken to create a shadow copy. The following diagram shows how VSS controls the overall coordination of the requester, writer, and provider.
 
-![Diagram showing how the Volume Shadow Copy Service controls the overall coordination of the requester, writer, and provider.](media/volume-shadow-copy-service/ee923636.1c481a14-d6bc-4796-a3ff-8c6e2174749b(ws.10).jpg)
+![Diagram showing how the Volume Shadow Copy Service controls the overall coordination of the requester, writer, and provider.](media/volume-shadow-copy-service/ee923636.1c481a14-d6bc-4796-a3ff-8c6e2174749b%28ws.10%29.jpg)
 
 *Figure 2: Shadow copy creation process*
 
@@ -240,7 +231,7 @@ With VSS and a storage array with a hardware provider that's designed for use wi
 2. Import the shadow copy to a server that's connected to the SAN. (You can import to a different server or the same server.)
 3. The data is now ready to be used.
 
-![Diagram showing how to transport a shadow copy between two servers.](media/volume-shadow-copy-service/ee923636.633752e0-92f6-49a7-9348-f451b1dc0ed7(ws.10).jpg)
+![Diagram showing how to transport a shadow copy between two servers.](media/volume-shadow-copy-service/ee923636.633752e0-92f6-49a7-9348-f451b1dc0ed7%28ws.10%29.jpg)
 
 *Figure 3: Shadow copy creation and transport between two servers*
 

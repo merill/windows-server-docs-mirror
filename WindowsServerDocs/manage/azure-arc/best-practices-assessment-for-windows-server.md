@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: How to configure best practices assessment for Arc-enabled Windows servers | Microsoft Learn
+description: Learn how to deploy the best Practices Assessment tool to evaluate your servers by identifying and providing guidance on areas for improvement for Arc-enabled Windows servers and Azure VMs.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/manage/azure-arc/best-practices-assessment-for-windows-server
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 9d95d5c2-865a-a9b1-4fa8-90bae50e98e9
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: manage
 ms.update-cycle: 1095-days
-description: Learn how to deploy the best Practices Assessment tool to evaluate your servers by identifying and providing guidance on areas for improvement for Arc-enabled Windows servers and Azure VMs.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2024-10-31T00:00:00.0000000Z
+ms.date: 2024-10-31T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 92f09978-f705-4743-33c6-c1c3d6705f33
 document_version_independent_id: 92f09978-f705-4743-33c6-c1c3d6705f33
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/manage/azure-arc/best-practices-assessment-for-windows-server.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../administration/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage/azure-arc/best-practices-assessment-for-windows-server
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/manage/azure-arc/best-practices-assessment-for-windows-server.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: 9d95d5c2-865a-a9b1-4fa8-90bae50e98e9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/manage/azure-arc/best-practices-assessment-for-windows-server.md
 ---
 
-# How to configure best practices assessment for Arc-enabled Windows servers | Microsoft Learn
+# How to configure best practices assessment for Arc-enabled Windows servers
 
 The Best Practices Assessment tool continually scans your Windows Server to evaluate its configurations against Windows best practices. These assessments can be scheduled to run automatically or initiated manually as needed. The assessment evaluates several aspects of the Server environment, including server baselines, server security, Hyper-V, failover clusters, and Internet Information Services (IIS). It also collects and analyzes server data to generate a list of issues that require remediation guidance and best practices for improving the performance of your server infrastructure, including deploying applications, software updates, and operating systems.
 

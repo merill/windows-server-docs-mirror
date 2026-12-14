@@ -1,54 +1,40 @@
 ---
-layout: FAQ
 title: AD Forest Recovery - FAQ | Microsoft Learn
+description: 'Learn more about: AD Forest Recovery - FAQ'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-faq
-summary: >
-  <blockquote>
-
-  </blockquote>
-
-  <p>This document contains frequently asked questions (FAQs) regarding forest recovery:</p>
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 75d07692-8ea7-bb61-38ad-beb0651f7b19
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: faq
+summary: "<blockquote>\n</blockquote>\n<p>This document contains frequently asked questions (FAQs) regarding forest recovery:</p>"
+schema: FAQ
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: 'Learn more about: AD Forest Recovery - FAQ'
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-05-12T00:00:00.0000000Z
+ms.date: 2025-05-12T00:00:00Z
 ms.topic: faq
 ms.custom: ac9e5a3d-8b1e-41b7-8e02-f64b7acf1359, inhenkel
-locale: en-us
 document_id: 6c962da5-3485-a792-4d70-165185bd6a8b
 document_version_independent_id: 6c962da5-3485-a792-4d70-165185bd6a8b
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-faq.yml
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: faq
 toc_rel: ../../../toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-faq.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 75d07692-8ea7-bb61-38ad-beb0651f7b19
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-faq.yml
 ---
 
-# AD Forest Recovery - FAQ | Microsoft Learn
+# AD Forest Recovery - FAQ
 
 This document contains frequently asked questions (FAQs) regarding forest recovery:
 

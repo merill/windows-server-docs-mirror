@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Network File System (NFS) Overview in Windows Server | Microsoft Learn
+description: Learn about Network File System (NFS) in Windows Server, supported versions, and how it enables file sharing across platforms. Discover deployment benefits.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/nfs/nfs-overview
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 3737a54c-f969-e990-a52e-f2d11ae7e15a
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: Learn about Network File System (NFS) in Windows Server, supported versions, and how it enables file sharing across platforms. Discover deployment benefits.
 ms.topic: overview
 ai-usage: ai-assisted
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-05-13T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-05-13T00:00:00Z
 document_id: 20741e00-6d40-c122-88b2-562b38d39b1e
 document_version_independent_id: e556fb83-dc86-94ed-d0e0-616a6499c1e8
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/nfs/nfs-overview.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/nfs/nfs-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/nfs/nfs-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 3737a54c-f969-e990-a52e-f2d11ae7e15a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/nfs/nfs-overview.md
 ---
 
-# Network File System (NFS) Overview in Windows Server | Microsoft Learn
+# Network File System (NFS) Overview in Windows Server
 
 Network File System (NFS) is a distributed file system protocol available in Windows Server that enables file sharing between Windows and non-Windows systems. It's based on the protocol specification [RFC 1094](https://datatracker.ietf.org/doc/html/rfc1094).
 

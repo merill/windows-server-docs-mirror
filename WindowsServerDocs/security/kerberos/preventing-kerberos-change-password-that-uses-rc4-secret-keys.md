@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Preventing Kerberos change password that use RC4 secret keys | Microsoft Learn
+description: 'Learn more about: Preventing Kerberos change password that uses RC4 secret keys'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/security/kerberos/preventing-kerberos-change-password-that-uses-rc4-secret-keys
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 6a9bc689-3634-63a0-4abc-0337380bc575
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: 'Learn more about: Preventing Kerberos change password that uses RC4 secret keys'
 ms.topic: concept-article
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-05-12T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-05-12T00:00:00Z
 document_id: 9f128b86-49d9-d48a-21dc-16018aff18db
 document_version_independent_id: 54aee3ca-7a31-d5c1-2628-b1592bc1a74a
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/security/kerberos/preventing-kerberos-change-password-that-uses-rc4-secret-keys.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security/kerberos/preventing-kerberos-change-password-that-uses-rc4-secret-keys
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/security/kerberos/preventing-kerberos-change-password-that-uses-rc4-secret-keys.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6c57776-ab71-4356-880c-c5ff411d7fe1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e2d3fbf8-36df-4730-9ac5-e1c53887f039
-platformId: 6a9bc689-3634-63a0-4abc-0337380bc575
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/security/kerberos/preventing-kerberos-change-password-that-uses-rc4-secret-keys.md
 ---
 
-# Preventing Kerberos change password that use RC4 secret keys | Microsoft Learn
+# Preventing Kerberos change password that use RC4 secret keys
 
 This topic for the IT professional explains some limitations in the Kerberos protocol that could lead to a malicious user taking control of a user's account. There is a limitation in the Kerberos Network Authentication Service (V5) standard (RFC 4120), which is well-known within the industry, whereby an attacker can authenticate as a user or change that user's password if the attacker knows the user's secret key.
 

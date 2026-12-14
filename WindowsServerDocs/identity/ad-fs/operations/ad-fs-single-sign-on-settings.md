@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: AD FS 2016 Single Sign On Settings | Microsoft Learn
+description: 'Learn more about: AD FS single sign-on Settings'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/operations/ad-fs-single-sign-on-settings
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 476a1075-a91d-831f-da0a-5216204e70db
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,34 +14,26 @@ ms.subservice: ad-fs
 ms.update-cycle: 1095-days
 ms.author: justinha
 author: Justinha
-description: 'Learn more about: AD FS single sign-on Settings'
 ms.topic: how-to
-ms.date: 2025-04-08T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-04-08T00:00:00Z
 document_id: 7bef1d22-1712-5da4-8f77-4071210ff67b
 document_version_independent_id: 49c5d531-c7d0-4c14-e878-f8fa7f675c3a
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-fs/operations/ad-fs-single-sign-on-settings.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-fs/operations/ad-fs-single-sign-on-settings
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-fs/operations/ad-fs-single-sign-on-settings.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 476a1075-a91d-831f-da0a-5216204e70db
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-fs/operations/ad-fs-single-sign-on-settings.md
 ---
 
-# AD FS 2016 Single Sign On Settings | Microsoft Learn
+# AD FS 2016 Single Sign On Settings
 
 Single sign-on (SSO) allows users to authenticate once and access multiple resources without being prompted for more credentials. This article describes the default AD FS behavior for SSO and the configuration settings that let you customize this behavior.
 

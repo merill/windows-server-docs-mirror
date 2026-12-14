@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Remote Access | Microsoft Learn
+description: This topic provides an overview of the Remote Access services in Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-access/remote-access
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: cae7fa99-2da2-b644-a4a3-f29ded37d5e6
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote
 ms.update-cycle: 1095-days
-description: This topic provides an overview of the Remote Access services in Windows Server.
 ms.topic: overview
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2022-09-28T00:00:00.0000000Z
-locale: en-us
+ms.date: 2022-09-28T00:00:00Z
 document_id: a9d8e4f9-6717-41fb-cca8-64e936965cf0
 document_version_independent_id: a208cb51-3070-9be2-f8e3-1b61ffaf8ade
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-access/Remote-Access.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-access/remote-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-access/Remote-Access.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: cae7fa99-2da2-b644-a4a3-f29ded37d5e6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-access/Remote-Access.md
 ---
 
-# Remote Access | Microsoft Learn
+# Remote Access
 
 When you install the Remote Access Server Role with the *Add Roles and Features Wizard* or Windows PowerShell, you can choose to install one or more of the following three role services:
 

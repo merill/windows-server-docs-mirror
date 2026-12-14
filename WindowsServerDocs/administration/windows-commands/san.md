@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: san | Microsoft Learn
+description: Reference article for the san command that displays or sets the storage area network (SAN) policy for the operating system.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/san
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: e3795c5d-fae7-0abc-9e20-9c245f9c7c32
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the san command that displays or sets the storage area network (SAN) policy for the operating system.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2023-04-01T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-04-01T00:00:00Z
 document_id: 7edff16f-948d-6381-7431-acb48bdb05c7
 document_version_independent_id: f062f74b-6512-727f-c2c2-d3df63e0f9d4
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/san.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/san
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/san.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-platformId: e3795c5d-fae7-0abc-9e20-9c245f9c7c32
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/san.md
 ---
 
-# san | Microsoft Learn
+# san
 
 Displays or sets the storage area network (san) policy for the operating system. If used without parameters, the current san policy is displayed.
 

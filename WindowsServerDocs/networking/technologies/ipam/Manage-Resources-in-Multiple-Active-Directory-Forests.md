@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Manage Resources in Multiple Active Directory Forests | Microsoft Learn
+description: Learn how to use IPAM to manage domain controllers, DHCP servers, and DNS servers in multiple Active Directory forests.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/technologies/ipam/manage-resources-in-multiple-active-directory-forests
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: d9c4221d-9e4e-c734-7400-290103b9c751
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Learn how to use IPAM to manage domain controllers, DHCP servers, and DNS servers in multiple Active Directory forests.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2020-08-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2020-08-07T00:00:00Z
 document_id: dd7cb4d7-d5b8-ed2c-06dd-d3da871abb23
 document_version_independent_id: b5e8ead8-18f1-06a5-043b-27162380f69e
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/technologies/ipam/Manage-Resources-in-Multiple-Active-Directory-Forests.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/technologies/ipam/manage-resources-in-multiple-active-directory-forests
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/technologies/ipam/Manage-Resources-in-Multiple-Active-Directory-Forests.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: d9c4221d-9e4e-c734-7400-290103b9c751
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/technologies/ipam/Manage-Resources-in-Multiple-Active-Directory-Forests.md
 ---
 
-# Manage Resources in Multiple Active Directory Forests | Microsoft Learn
+# Manage Resources in Multiple Active Directory Forests
 
 You can use this topic to learn how to use IPAM to manage domain controllers, DHCP servers, and DNS servers in multiple Active Directory forests.
 

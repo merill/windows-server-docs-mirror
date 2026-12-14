@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Configure a Server Core installation of Windows Server and Azure Local with the Server Configuration tool (SConfig) | Microsoft Learn
+description: In Windows Server and Azure Local, you can use the Server Configuration tool (SConfig) to configure and manage several common aspects of server lifecycle. It includes network configuration, Active Directory domain membership, installation of Microsoft updates, and operating system activation
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/server-core/server-core-sconfig
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 898c406c-22d5-9ee9-3a79-944c214450fb
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: administration
 ms.update-cycle: 1095-days
-description: In Windows Server and Azure Local, you can use the Server Configuration tool (SConfig) to configure and manage several common aspects of server lifecycle. It includes network configuration, Active Directory domain membership, installation of Microsoft updates, and operating system activation
 ms.topic: how-to
 author: Orin-Thomas
 ms.author: roharwoo
-ms.date: 2021-08-18T00:00:00.0000000Z
-locale: en-us
+ms.date: 2021-08-18T00:00:00Z
 document_id: eebefbdc-d7c1-2afd-af63-8b1916182a51
 document_version_independent_id: 907ebc57-b322-a799-9b4a-7c1cc4fae516
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/server-core/server-core-sconfig.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/server-core/server-core-sconfig
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/server-core/server-core-sconfig.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/289b8734-3abd-4162-bc19-e661c3f4c940
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a94795e-9024-410d-b38e-b67941440893
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 898c406c-22d5-9ee9-3a79-944c214450fb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/server-core/server-core-sconfig.md
 ---
 
-# Configure a Server Core installation of Windows Server and Azure Local with the Server Configuration tool (SConfig) | Microsoft Learn
+# Configure a Server Core installation of Windows Server and Azure Local with the Server Configuration tool (SConfig)
 
 You can use the Server Configuration tool (SConfig) to configure and manage a Windows Server instance or Azure Local. When Windows Server is installed with the Server Core installation option, SConfig is the primary way to configure and manage common aspects of the operating system, including:
 

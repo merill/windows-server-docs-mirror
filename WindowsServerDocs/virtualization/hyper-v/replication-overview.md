@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Hyper-V Replica overview | Microsoft Learn
+description: Replicate virtual machines between Hyper-V hosts using Hyper-V Replica as part of a business continuity and disaster recovery (BCDR) strategy.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/replication-overview
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 18f10355-cdb7-c04c-a529-fa90c4ecf11f
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: Replicate virtual machines between Hyper-V hosts using Hyper-V Replica as part of a business continuity and disaster recovery (BCDR) strategy.
 ms.topic: concept-article
 ai-usage: ai-assisted
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-11-10T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-11-10T00:00:00Z
 document_id: f6c70745-b594-09c8-5e68-b256c5716f72
 document_version_independent_id: c6fa4b5a-0208-c236-720e-c106c3c9a515
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/replication-overview.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/replication-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/replication-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 18f10355-cdb7-c04c-a529-fa90c4ecf11f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/replication-overview.md
 ---
 
-# Hyper-V Replica overview | Microsoft Learn
+# Hyper-V Replica overview
 
 Hyper-V Replica is a built-in feature of Hyper-V in Windows Server that enables the replication of virtual machines (VMs) between Hyper-V hosts for business continuity and disaster recovery (BCDR) purposes. It enables you to create and maintain offline copies of VMs on a secondary host, and even extend to a third host, which you can use for failover if a primary host fails. Hyper-V Replica isn't available in Hyper-V in Windows client operating systems.
 

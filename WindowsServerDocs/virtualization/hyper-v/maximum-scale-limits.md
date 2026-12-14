@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Hyper-V Maximum Scale Limits in Windows Server | Microsoft Learn
+description: View Hyper-V maximum scale limits for virtual machines and hosts in Windows Server. Use them to plan capacity and support demanding workloads.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/maximum-scale-limits
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: f49c0f78-7fc1-9859-85cb-61a5c22e8dde
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: View Hyper-V maximum scale limits for virtual machines and hosts in Windows Server. Use them to plan capacity and support demanding workloads.
 ms.topic: limits-and-quotas
 ai-usage: ai-assisted
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-10-17T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-10-17T00:00:00Z
 document_id: df984a19-acff-10dc-4f63-47c41892c4f4
 document_version_independent_id: 878cc727-527e-ff8e-177d-488d5f1c0139
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/maximum-scale-limits.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/maximum-scale-limits
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/maximum-scale-limits.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: f49c0f78-7fc1-9859-85cb-61a5c22e8dde
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/maximum-scale-limits.md
 ---
 
-# Hyper-V Maximum Scale Limits in Windows Server | Microsoft Learn
+# Hyper-V Maximum Scale Limits in Windows Server
 
 Hyper-V can scale to provide your workloads with the resources they need. This article details Hyper-V scalability limits in supported versions of Windows Server for virtual machines (VMs) and hosts, including virtual processors, memory, storage, and checkpoints. Use these maximums to plan capacity and support demanding workloads.
 

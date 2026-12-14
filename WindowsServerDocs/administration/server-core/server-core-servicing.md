@@ -1,48 +1,41 @@
 ---
-layout: Conceptual
 title: Configure Windows Server Core Windows Update | Microsoft Learn
+description: Learn how to configure Windows Server Core in updating the operating system automatically and manually through the command line.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/server-core/server-core-servicing
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 4bdc61b3-01aa-5219-abf3-979e6b724cd0
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: administration
 ms.update-cycle: 1095-days
-description: Learn how to configure Windows Server Core in updating the operating system automatically and manually through the command line.
 ms.mktglfcycl: manage
 ms.sitesec: library
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-03-10T00:00:00.0000000Z
+ms.date: 2025-03-10T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 35b743aa-a61e-2ecb-ef34-2d6fd31c836b
 document_version_independent_id: 6dcc4daa-056f-3d9a-8e7a-ba2f584a815b
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/server-core/server-core-servicing.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/server-core/server-core-servicing
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/server-core/server-core-servicing.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 4bdc61b3-01aa-5219-abf3-979e6b724cd0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/server-core/server-core-servicing.md
 ---
 
-# Configure Windows Server Core Windows Update | Microsoft Learn
+# Configure Windows Server Core Windows Update
 
 Configuring Windows Update settings on a Windows Server Core installation can be performed using the SConfig menu or via the command line. This article describes the steps and commands needed to configure the Windows Update settings. Server Core allows for Windows updates to be installed in the following ways:
 

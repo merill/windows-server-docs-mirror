@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Creating an AD FS farm without Domain Administrator privileges | Microsoft Learn
+description: Using the Install-AdfsFarm cmdlet and script to create an AD FS farm using delegated admin credentials
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/deployment/install-ad-fs-delegated-admin
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 02256883-fadd-5eaa-4aa1-fe390693f0f1
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,34 +14,26 @@ ms.subservice: ad-fs
 ms.update-cycle: 1095-days
 ms.author: justinha
 author: Justinha
-description: Using the Install-AdfsFarm cmdlet and script to create an AD FS farm using delegated admin credentials
-ms.date: 2026-07-09T00:00:00.0000000Z
+ms.date: 2026-07-09T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 8fe5bdad-ce17-2d40-19d3-0bdc1f33c2bd
 document_version_independent_id: 54b4444a-ddc5-77d2-f48d-6e265485a10b
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-fs/deployment/Install-AD-FS-Delegated-Admin.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-fs/deployment/install-ad-fs-delegated-admin
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-fs/deployment/Install-AD-FS-Delegated-Admin.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 02256883-fadd-5eaa-4aa1-fe390693f0f1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-fs/deployment/Install-AD-FS-Delegated-Admin.md
 ---
 
-# Creating an AD FS farm without Domain Administrator privileges | Microsoft Learn
+# Creating an AD FS farm without Domain Administrator privileges
 
 ## Overview
 
@@ -141,12 +136,16 @@ param (
 
 $ServiceAccountSplit = $ServiceAccount.Split("\");
 if ($ServiceAccountSplit.Length -ne 2)
-{Write-error "Specify the ServiceAccount identifier in 'domain\username' format"exit 1
+{
+	Write-error "Specify the ServiceAccount identifier in 'domain\username' format"
+	exit 1
 }
 
 $AdfsAdministratorAccountSplit = $AdfsAdministratorAccount.Split("\");
 if ($AdfsAdministratorAccountSplit.Length -ne 2)
-{Write-error "Specify the AdfsAdministratorAccount identifier in 'domain\username' format"exit 1
+{
+	Write-error "Specify the AdfsAdministratorAccount identifier in 'domain\username' format"
+	exit 1
 }
 
 #######################################

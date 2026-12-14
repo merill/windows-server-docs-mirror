@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: convert dynamic | Microsoft Learn
+description: Reference article for the convert dynamic command, which converts a basic disk into a dynamic disk.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/convert-dynamic
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 69800a7f-f4ac-feed-eacb-40a98baa9466
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the convert dynamic command, which converts a basic disk into a dynamic disk.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2017-10-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2017-10-16T00:00:00Z
 document_id: 843821e4-cbab-da62-392b-d2dba6a4d3b4
 document_version_independent_id: 4abffe46-63bc-73eb-ebb1-c89129121ecb
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/convert-dynamic.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/convert-dynamic
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/convert-dynamic.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-platformId: 69800a7f-f4ac-feed-eacb-40a98baa9466
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/convert-dynamic.md
 ---
 
-# convert dynamic | Microsoft Learn
+# convert dynamic
 
 Converts a basic disk into a dynamic disk. A basic disk must be selected for this operation to succeed. Use the [select disk command](select-disk) to select a basic disk and shift the focus to it.
 

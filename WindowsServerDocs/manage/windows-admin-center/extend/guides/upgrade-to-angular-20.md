@@ -1,40 +1,39 @@
 ---
-layout: Conceptual
 title: Angular 20 Upgrade for Windows Admin Center | Microsoft Learn
+description: Upgrade your Windows Admin Center extensions to Angular 20 for the latest framework features, security patches, and faster builds. Follow this guide to get started.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/extend/guides/upgrade-to-angular-20
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 30431beb-5bb1-86aa-e97f-ed2f4de6d799
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-admin-center
 ms.update-cycle: 365-days
 feedback_product_url: https://aka.ms/wacfeedback
-description: Upgrade your Windows Admin Center extensions to Angular 20 for the latest framework features, security patches, and faster builds. Follow this guide to get started.
 ms.topic: upgrade-and-migration-article
 author: pmiddha
 ms.author: pmiddha
-ms.date: 2026-08-18T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-08-18T00:00:00Z
 document_id: 67bb5c59-fd90-da16-a1d7-e5be1d802d52
 document_version_independent_id: 67bb5c59-fd90-da16-a1d7-e5be1d802d52
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/manage/windows-admin-center/extend/guides/upgrade-to-angular-20.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage/windows-admin-center/extend/guides/upgrade-to-angular-20
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/manage/windows-admin-center/extend/guides/upgrade-to-angular-20.md
-platformId: 30431beb-5bb1-86aa-e97f-ed2f4de6d799
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/manage/windows-admin-center/extend/guides/upgrade-to-angular-20.md
 ---
 
-# Angular 20 Upgrade for Windows Admin Center | Microsoft Learn
+# Angular 20 Upgrade for Windows Admin Center
 
 This guide walks you through upgrading a Windows Admin Center extension from Angular 15 to Angular 20. New fixes and updates to the Windows Admin Center shell and SDK reach only extensions built on Angular 20, so upgrading keeps your extension current and supported.
 

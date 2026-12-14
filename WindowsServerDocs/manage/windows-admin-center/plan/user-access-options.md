@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: User access options with Windows Admin Center | Microsoft Learn
+description: Learn about user access options, identity providers, and role-based access control for Windows Admin Center in Administration and Virtualization modes.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/plan/user-access-options
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 06e7f018-428a-626f-6494-6d8692859e6a
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-admin-center
 ms.update-cycle: 365-days
 feedback_product_url: https://aka.ms/wacfeedback
-description: Learn about user access options, identity providers, and role-based access control for Windows Admin Center in Administration and Virtualization modes.
 ms.topic: concept-article
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2019-03-07T00:00:00.0000000Z
+ms.date: 2019-03-07T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: acae660a-58ce-fa6c-4b39-1ef467d21b1d
 document_version_independent_id: eeabb63a-ced9-02a2-3b8e-858e5488c4b5
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/manage/windows-admin-center/plan/user-access-options.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage/windows-admin-center/plan/user-access-options
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/manage/windows-admin-center/plan/user-access-options.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 06e7f018-428a-626f-6494-6d8692859e6a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/manage/windows-admin-center/plan/user-access-options.md
 ---
 
-# User access options with Windows Admin Center | Microsoft Learn
+# User access options with Windows Admin Center
 
 User access options in Windows Admin Center determine who can connect to a gateway and what they can manage. Choosing the right access controls helps you protect your server environment while granting users only the permissions they need.
 

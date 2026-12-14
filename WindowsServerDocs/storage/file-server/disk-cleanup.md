@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Using Disk Cleanup on Windows Server | Microsoft Learn
+description: Learn how to use command-line options to configure the Disk Cleanup tool (Cleanmgr.exe) to automatically clear certain files.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/file-server/disk-cleanup
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: d08d52aa-cd85-15b3-c9fb-7fdbb09d3c97
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: Learn how to use command-line options to configure the Disk Cleanup tool (Cleanmgr.exe) to automatically clear certain files.
 ms.reviewer: cosmosdarwin
 author: robinharwood
 ms.author: roharwoo
 ms.topic: how-to
-ms.date: 2025-01-15T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-01-15T00:00:00Z
 document_id: 7226c88e-03b8-b123-e257-171dd4cb03ba
 document_version_independent_id: 973ec668-3612-887a-a254-67e34bf70f04
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/file-server/disk-cleanup.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/file-server/disk-cleanup
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/file-server/disk-cleanup.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: d08d52aa-cd85-15b3-c9fb-7fdbb09d3c97
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/file-server/disk-cleanup.md
 ---
 
-# Using Disk Cleanup on Windows Server | Microsoft Learn
+# Using Disk Cleanup on Windows Server
 
 The Disk Cleanup tool clears unnecessary files in a Windows Server environment. This tool is available by default on Windows Server 2019 and Windows Server 2016, but you might have to take a few manual steps to enable it on earlier versions of Windows Server.
 

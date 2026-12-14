@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: fsutil resource | Microsoft Learn
+description: Reference article for the fsutil resource command, which manages a Transactional Resource Manager and its behavior.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/fsutil-resource
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 53b0da85-32c6-5968-970e-89bb5aef6418
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the fsutil resource command, which manages a Transactional Resource Manager and its behavior.
 ms.author: roharwoo
 author: robinharwood
 ms.topic: reference
-ms.date: 2017-10-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2017-10-16T00:00:00Z
 document_id: 103a059e-9079-9e7c-cbb3-95cde62384a0
 document_version_independent_id: 4bde29e5-d6ce-28fc-633a-60bdc624ebd5
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/fsutil-resource.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/fsutil-resource
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/fsutil-resource.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/4e834929-0ce1-4c1d-9c81-fcb14721edfb
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/75670257-a3f0-4627-9981-8046f99219e6
-platformId: 53b0da85-32c6-5968-970e-89bb5aef6418
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/fsutil-resource.md
 ---
 
-# fsutil resource | Microsoft Learn
+# fsutil resource
 
 Creates a Secondary Transactional Resource Manager, starts or stops a Transactional Resource Manager, or displays information about a Transactional Resource Manager, and modifies the following behavior:
 

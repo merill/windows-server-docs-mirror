@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Kerberos Constrained Delegation Overview in Windows Server | Microsoft Learn
+description: Learn about the new capabilities for Kerberos constrained delegation in Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/security/kerberos/kerberos-constrained-delegation-overview
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 02c15786-eaa3-2316-381e-c7229bbd6fae
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: Learn about the new capabilities for Kerberos constrained delegation in Windows Server.
 ms.topic: concept-article
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-08-25T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-08-25T00:00:00Z
 document_id: 1b8ae5c0-92f8-31b5-18e1-c62dacb1aec1
 document_version_independent_id: dea7c908-2bbd-91c2-9bde-db81bbb94ab1
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/security/kerberos/kerberos-constrained-delegation-overview.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security/kerberos/kerberos-constrained-delegation-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/security/kerberos/kerberos-constrained-delegation-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 02c15786-eaa3-2316-381e-c7229bbd6fae
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/security/kerberos/kerberos-constrained-delegation-overview.md
 ---
 
-# Kerberos Constrained Delegation Overview in Windows Server | Microsoft Learn
+# Kerberos Constrained Delegation Overview in Windows Server
 
 This article describes new capabilities for Kerberos constrained delegation in Windows Server.
 

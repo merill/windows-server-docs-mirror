@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Planning a Work Folders deployment | Microsoft Learn
+description: How to plan a Work Folders deployment including system requirements and how to prepare your network environment.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/work-folders/plan-work-folders
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 8491e9c0-e369-e922-10cc-577ef5e3a743
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -12,35 +15,25 @@ ms.update-cycle: 1095-days
 ms.topic: concept-article
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2017-04-05T00:00:00.0000000Z
-description: How to plan a Work Folders deployment including system requirements and how to prepare your network environment.
-locale: en-us
+ms.date: 2017-04-05T00:00:00Z
 document_id: a7074b89-8645-115d-bc9f-014d1812257c
 document_version_independent_id: ca7910ae-ee68-fb02-9e0f-87c9d7151647
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/work-folders/plan-work-folders.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/work-folders/plan-work-folders
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/work-folders/plan-work-folders.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 8491e9c0-e369-e922-10cc-577ef5e3a743
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/work-folders/plan-work-folders.md
 ---
 
-# Planning a Work Folders deployment | Microsoft Learn
+# Planning a Work Folders deployment
 
 This topic explains the design process for a Work Folders implementation, and assumes that you have the following background:
 

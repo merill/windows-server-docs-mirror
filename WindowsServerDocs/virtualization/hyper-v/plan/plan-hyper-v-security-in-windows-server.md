@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Plan for Hyper-V security in Windows Server | Microsoft Learn
+description: Provides a list of security considerations for Hyper-V hosts and virtual machines
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/plan/plan-hyper-v-security-in-windows-server
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 20707363-c2b5-1e65-eaa6-c0ab03423536
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: Provides a list of security considerations for Hyper-V hosts and virtual machines
 ms.topic: concept-article
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2018-08-03T00:00:00.0000000Z
-locale: en-us
+ms.date: 2018-08-03T00:00:00Z
 document_id: d08a577e-a4bc-93df-4d5c-bc2fafedc554
 document_version_independent_id: 6df4d1e8-f726-a0cd-08f3-031d4127d95d
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/plan/plan-hyper-v-security-in-windows-server.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/plan/plan-hyper-v-security-in-windows-server
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/plan/plan-hyper-v-security-in-windows-server.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: 20707363-c2b5-1e65-eaa6-c0ab03423536
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/plan/plan-hyper-v-security-in-windows-server.md
 ---
 
-# Plan for Hyper-V security in Windows Server | Microsoft Learn
+# Plan for Hyper-V security in Windows Server
 
 Secure the Hyper-V host operating system, the virtual machines, configuration files, and virtual machine data. Use the following list of recommended practices as a checklist to help you secure your Hyper-V environment.
 

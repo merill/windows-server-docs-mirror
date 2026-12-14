@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Add or Remove Roles and Features in Windows Server | Microsoft Learn
+description: Learn how to add or remove roles and features in Windows Server on local, remote servers, or offline virtual hard disks (VHDs), including to multiple servers concurrently. Get step-by-step guidance.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/server-manager/add-remove-roles-features
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 6fc21515-fdea-6880-4599-11f1e0e3d513
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: administration
 ms.update-cycle: 1095-days
-description: Learn how to add or remove roles and features in Windows Server on local, remote servers, or offline virtual hard disks (VHDs), including to multiple servers concurrently. Get step-by-step guidance.
 ms.topic: install-set-up-deploy
 ai-usage: ai-assisted
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-06-09T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-06-09T00:00:00Z
 document_id: 40518236-8d06-ceba-333f-2aa53066a3b8
 document_version_independent_id: be734b7c-164b-7623-0978-2f5b053d910e
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/server-manager/add-remove-roles-features.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/server-manager/add-remove-roles-features
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/server-manager/add-remove-roles-features.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 6fc21515-fdea-6880-4599-11f1e0e3d513
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/server-manager/add-remove-roles-features.md
 ---
 
-# Add or Remove Roles and Features in Windows Server | Microsoft Learn
+# Add or Remove Roles and Features in Windows Server
 
 In Windows Server, the Server Manager console and Windows PowerShell cmdlets for Server Manager enable you to add roles and features to a local or remote server, or offline virtual hard disk (VHD). You can add multiple roles and features at the same time. This article describes how to add or remove roles and features in Windows Server, including multiple servers concurrently.
 

@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Use Robocopy to pre-seed files for DFS Replication | Microsoft Learn
+description: How to use Robocopy.exe to pre-seed files for DFS Replication.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/dfs-replication/preseed-dfsr-with-robocopy
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: e1bbe3c7-225a-abad-bd9d-e86e244e6135
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: How to use Robocopy.exe to pre-seed files for DFS Replication.
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2018-05-18T00:00:00.0000000Z
-locale: en-us
+ms.date: 2018-05-18T00:00:00Z
 document_id: e6f75e00-448b-27fa-daff-1ff7e9f37f78
 document_version_independent_id: 4ecd8cd9-024f-db45-2f53-f2091a1e7ae6
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/dfs-replication/preseed-dfsr-with-robocopy.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/dfs-replication/preseed-dfsr-with-robocopy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/dfs-replication/preseed-dfsr-with-robocopy.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: e1bbe3c7-225a-abad-bd9d-e86e244e6135
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/dfs-replication/preseed-dfsr-with-robocopy.md
 ---
 
-# Use Robocopy to pre-seed files for DFS Replication | Microsoft Learn
+# Use Robocopy to pre-seed files for DFS Replication
 
 This topic explains how to use the command-line tool, **Robocopy.exe**, to pre-seed files when setting up replication for Distributed File System (DFS) Replication (also known as DFSR or DFS-R) in Windows Server. By pre-seeding files before you set up DFS Replication, add a new replication partner, or replace a server, you can speed up initial synchronization and enable cloning of the DFS Replication database in Windows Server 2012 R2. The Robocopy method is one of several pre-seeding methods; for an overview, see [Step 1: pre-seed files for DFS Replication](/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/dn495046%28v%3dws.11%29).
 

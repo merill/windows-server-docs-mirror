@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Control Live Migration SMB Bandwidth Control Cluster-wide in Windows Server and Azure Local | Microsoft Learn
+description: Learn how to configure cluster-wide SMB bandwidth limits for Live Migration in Windows Server and Azure Local to optimize network performance and reliability.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/failover-clustering/configure-live-migration-smb-bandwidth
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 5d4a3f80-d870-ad76-f063-13d3567505e4
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: failover-clustering
 ms.update-cycle: 1095-days
-description: Learn how to configure cluster-wide SMB bandwidth limits for Live Migration in Windows Server and Azure Local to optimize network performance and reliability.
 author: robinharwood
 ms.author: roharwoo
 ms.topic: how-to
-ms.date: 2025-10-23T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-10-23T00:00:00Z
 document_id: b84bab0a-c804-253a-c985-e1a664c071b9
 document_version_independent_id: b84bab0a-c804-253a-c985-e1a664c071b9
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/failover-clustering/configure-live-migration-smb-bandwidth.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: failover-clustering/configure-live-migration-smb-bandwidth
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/failover-clustering/configure-live-migration-smb-bandwidth.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/289b8734-3abd-4162-bc19-e661c3f4c940
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a94795e-9024-410d-b38e-b67941440893
-platformId: 5d4a3f80-d870-ad76-f063-13d3567505e4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/failover-clustering/configure-live-migration-smb-bandwidth.md
 ---
 
-# Control Live Migration SMB Bandwidth Control Cluster-wide in Windows Server and Azure Local | Microsoft Learn
+# Control Live Migration SMB Bandwidth Control Cluster-wide in Windows Server and Azure Local
 
 Cluster-wide parameters enable you to reserve network bandwidth for SMB between failover cluster nodes. With automatic configuration of the SMB bandwidth limits for live migration, administrators no longer need to analyze and configure these limits on individual cluster nodes. This article shows you how to configure cluster-wide Live Migration SMB Bandwidth control in Windows Server and Azure Local.
 

@@ -1,45 +1,36 @@
 ---
-layout: Landing
 title: Hyper-V documentation | Microsoft Learn
+description: Hyper-V in Windows Server enables you to run Windows and Linux virtual machines at scale, providing flexibility and maximizing resources.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/
-summary: Hyper-V in Windows Server enables you to run Windows and Linux virtual machines at scale, providing flexibility and maximizing resources.
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 0ad9a28d-20ec-9ccf-4564-abc343ec19c5
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: landing
+summary: Hyper-V in Windows Server enables you to run Windows and Linux virtual machines at scale, providing flexibility and maximizing resources.
+schema: Landing
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: Hyper-V in Windows Server enables you to run Windows and Linux virtual machines at scale, providing flexibility and maximizing resources.
 ms.topic: landing-page
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-07-24T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-07-24T00:00:00Z
 document_id: 61621d6b-b093-0a2e-613e-500cbb8169ad
 document_version_independent_id: 5b9d53aa-65c9-f714-70f8-7830512a376f
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/index.yml
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: landing
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/index.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: 0ad9a28d-20ec-9ccf-4564-abc343ec19c5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/index.yml
 ---
 
 # Hyper-V documentation

@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: What's New in Active Directory Domain Services Installation and Removal | Microsoft Learn
+description: "Learn more about: What's New in Active Directory Domain Services Installation and Removal"
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/deploy/what-s-new-in-active-directory-domain-services-installation-and-removal
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: f78c07c9-3071-1a2f-6416-9fbfd6b23b7c
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: "Learn more about: What's New in Active Directory Domain Services Installation and Removal"
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-05-12T00:00:00.0000000Z
+ms.date: 2025-05-12T00:00:00Z
 ms.topic: whats-new
-locale: en-us
 document_id: a47bfb61-128f-ada5-8943-a1247648ceb4
 document_version_independent_id: 535f74cc-dc7d-25ea-0195-242ca65de300
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/deploy/What-s-New-in-Active-Directory-Domain-Services-Installation-and-Removal.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/deploy/what-s-new-in-active-directory-domain-services-installation-and-removal
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/deploy/What-s-New-in-Active-Directory-Domain-Services-Installation-and-Removal.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-platformId: f78c07c9-3071-1a2f-6416-9fbfd6b23b7c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/deploy/What-s-New-in-Active-Directory-Domain-Services-Installation-and-Removal.md
 ---
 
-# What's New in Active Directory Domain Services Installation and Removal | Microsoft Learn
+# What's New in Active Directory Domain Services Installation and Removal
 
 Active Directory Domain Services (AD DS) deployment in Windows Server 2012 is simpler and faster than previous versions of Windows Server. The AD DS installation process is now built on Windows PowerShell and is integrated with Server Manager. The number of steps required to introduce domain controllers into an existing Active Directory environment is reduced. This makes the process for creating a new Active Directory environment simpler and more efficient. The new AD DS deployment process minimizes the chances of errors that would have otherwise blocked installation.
 

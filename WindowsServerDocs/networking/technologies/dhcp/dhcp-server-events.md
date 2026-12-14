@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: DHCP server events in Windows Server | Microsoft Learn
+description: View a summary of DHCP server events for operational, administrative, system, filter, and audit events.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/technologies/dhcp/dhcp-server-events
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 6517678a-da68-f401-c50b-83ed1f6d0519
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: View a summary of DHCP server events for operational, administrative, system, filter, and audit events.
 ms.topic: troubleshooting-general
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-03-12T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-03-12T00:00:00Z
 document_id: 0e8effd8-aa9d-c533-fa58-b2da7c277013
 document_version_independent_id: 0e8effd8-aa9d-c533-fa58-b2da7c277013
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/technologies/dhcp/dhcp-server-events.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/technologies/dhcp/dhcp-server-events
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/technologies/dhcp/dhcp-server-events.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 6517678a-da68-f401-c50b-83ed1f6d0519
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/technologies/dhcp/dhcp-server-events.md
 ---
 
-# DHCP server events in Windows Server | Microsoft Learn
+# DHCP server events in Windows Server
 
 DHCP server logs events for all changes that are made. In this article, learn where to view DHCP server events, and see the ID, category, and text for each event.
 

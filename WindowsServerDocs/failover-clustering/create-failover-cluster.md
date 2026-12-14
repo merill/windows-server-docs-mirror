@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Create a failover cluster | Microsoft Learn
+description: How to create a failover cluster for Windows Server 2012 R2, Windows Server 2012, Windows Server 2016, and Windows Server 2019.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/failover-clustering/create-failover-cluster
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 5cca564e-c83c-17a8-a624-35c408264d3d
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: failover-clustering
 ms.update-cycle: 1095-days
-description: How to create a failover cluster for Windows Server 2012 R2, Windows Server 2012, Windows Server 2016, and Windows Server 2019.
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-01-15T00:00:00.0000000Z
+ms.date: 2025-01-15T00:00:00Z
 zone_pivot_groups: failover-clustering-management-tools
-locale: en-us
 document_id: d947ba9b-b87a-867f-1f86-bba7fcfcc734
 document_version_independent_id: 251fb0e6-79a8-a135-3ff3-f82a02cff4ab
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/failover-clustering/create-failover-cluster.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: failover-clustering/create-failover-cluster
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/failover-clustering/create-failover-cluster.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 5cca564e-c83c-17a8-a624-35c408264d3d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/failover-clustering/create-failover-cluster.md
 ---
 
-# Create a failover cluster | Microsoft Learn
+# Create a failover cluster
 
 This article shows how to create a failover cluster by using Windows Admin Center, the Failover Cluster Manager snap-in, or Windows PowerShell. The article covers a typical deployment in which computer objects for the cluster and its associated clustered roles are created in Active Directory Domain Services (AD DS). If you're deploying a failover cluster that uses Storage Spaces Direct (S2D) instead, see [Deploy Storage Spaces Direct](../storage/storage-spaces/deploy-storage-spaces-direct#step-35-enable-storage-spaces-direct). For information about using a failover cluster in Azure Local, see [Create an Azure Local](/en-us/azure/azure-local/deploy/create-cluster?context=/windows-server/context/windows-server-failover-clustering).
 

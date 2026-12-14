@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Configure NUMA to Optimize Hyper-V Memory | Microsoft Learn
+description: Learn how to configure NUMA in Hyper-V to optimize memory access and performance of virtual machines running on NUMA-enabled hardware.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/manage/configure-non-uniform-memory-access
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: b4ea879f-95d6-ecca-c1ca-948d22840eac
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: Learn how to configure NUMA in Hyper-V to optimize memory access and performance of virtual machines running on NUMA-enabled hardware.
 ms.topic: how-to
 ai-usage: ai-assisted
 author: dknappettmsft
 ms.author: daknappe
-ms.date: 2026-07-03T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-07-03T00:00:00Z
 document_id: ad02a654-00c6-0f3a-2299-356ac694379b
 document_version_independent_id: ad02a654-00c6-0f3a-2299-356ac694379b
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/manage/configure-non-uniform-memory-access.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/manage/configure-non-uniform-memory-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/manage/configure-non-uniform-memory-access.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: b4ea879f-95d6-ecca-c1ca-948d22840eac
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/manage/configure-non-uniform-memory-access.md
 ---
 
-# Configure NUMA to Optimize Hyper-V Memory | Microsoft Learn
+# Configure NUMA to Optimize Hyper-V Memory
 
 Non-Uniform Memory Access (NUMA) lets virtual machines (VMs) access memory that's physically closer to the CPU cores they use. This feature improves performance for workloads that are sensitive to memory access latency, such as databases and high-performance computing applications. By configuring the NUMA topology and NUMA spanning for your Hyper-V host and VMs, you control how VMs map to the host's physical NUMA nodes.
 

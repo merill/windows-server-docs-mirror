@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: System Insights capabilities in Windows Server | Microsoft Learn
+description: Discover System Insights capabilities in Windows Server, including default capabilities and prediction models. Optimize your server performance with predictive analytics.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/manage/system-insights/understanding-capabilities
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 3c5cd936-d957-4001-6f1d-686afba43a19
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: manage
 ms.update-cycle: 1095-days
-description: Discover System Insights capabilities in Windows Server, including default capabilities and prediction models. Optimize your server performance with predictive analytics.
 ms.topic: concept-article
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-06-04T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-06-04T00:00:00Z
 document_id: 9f83cd69-4bc2-6a6e-1759-15f0fa19272d
 document_version_independent_id: 40d00525-f19e-0904-85a8-561e15c9fc19
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/manage/system-insights/understanding-capabilities.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../administration/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage/system-insights/understanding-capabilities
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/manage/system-insights/understanding-capabilities.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 3c5cd936-d957-4001-6f1d-686afba43a19
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/manage/system-insights/understanding-capabilities.md
 ---
 
-# System Insights capabilities in Windows Server | Microsoft Learn
+# System Insights capabilities in Windows Server
 
 System Insights capabilities in Windows Server use predictive analytics to help administrators forecast resource usage and optimize server performance. This article explains the default capabilities, prediction models, and how to interpret their results.
 

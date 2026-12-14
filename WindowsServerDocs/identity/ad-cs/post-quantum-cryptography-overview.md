@@ -1,46 +1,41 @@
 ---
-layout: Conceptual
 title: Post-Quantum Cryptography in AD CS overview - Windows Server | Microsoft Learn
+description: Learn about Post-Quantum Cryptography support in Active Directory Certificate Services, including algorithms available today and those planned for future releases.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-cs/post-quantum-cryptography-overview
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: f2f353ec-3ba0-0dfc-97cd-bddb58fe3e20
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: Learn about Post-Quantum Cryptography support in Active Directory Certificate Services, including algorithms available today and those planned for future releases.
 author: robinharwood
 ms.author: roharwoo
 ms.reviewer: Tjha
 ms.topic: concept-article
-ms.date: 2026-05-12T00:00:00.0000000Z
+ms.date: 2026-05-12T00:00:00Z
 ai-usage: ai-generated
-locale: en-us
 document_id: b328604e-ca22-646c-b6a1-af646d51e03a
 document_version_independent_id: b328604e-ca22-646c-b6a1-af646d51e03a
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-cs/post-quantum-cryptography-overview.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-cs/post-quantum-cryptography-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-cs/post-quantum-cryptography-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: f2f353ec-3ba0-0dfc-97cd-bddb58fe3e20
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-cs/post-quantum-cryptography-overview.md
 ---
 
-# Post-Quantum Cryptography in AD CS overview - Windows Server | Microsoft Learn
+# Post-Quantum Cryptography in AD CS overview - Windows Server
 
 Post-Quantum Cryptography (PQC) in Active Directory Certificate Services (AD CS) enables issuing and managing certificates with algorithms designed to resist attacks from quantum-capable computers.
 

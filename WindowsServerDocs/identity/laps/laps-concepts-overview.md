@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Windows LAPS architecture | Microsoft Learn
+description: Documents basic design concepts for Windows Local Administrator Password Solution (Windows LAPS).
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/laps/laps-concepts-overview
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 19ef4019-c46b-925a-5aaa-2da6f6a42aab
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: Documents basic design concepts for Windows Local Administrator Password Solution (Windows LAPS).
 author: jay98014
 ms.author: roharwoo
-ms.date: 2025-05-12T00:00:00.0000000Z
+ms.date: 2025-05-12T00:00:00Z
 ms.topic: concept-article
 ms.custom: sfi-image-nochange, sfi-ga-nochange
-locale: en-us
 document_id: bf6b4d57-ec97-de2a-6b5f-b70ef4eb30f1
 document_version_independent_id: bf6b4d57-ec97-de2a-6b5f-b70ef4eb30f1
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/laps/laps-concepts-overview.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/laps/laps-concepts-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/laps/laps-concepts-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c783a8fb-cf36-41ad-90c6-0692a0540484
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-platformId: 19ef4019-c46b-925a-5aaa-2da6f6a42aab
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/laps/laps-concepts-overview.md
 ---
 
-# Windows LAPS architecture | Microsoft Learn
+# Windows LAPS architecture
 
 Learn about the basic design and security concepts for Windows Local Administrator Password Solution (Windows LAPS), including:
 

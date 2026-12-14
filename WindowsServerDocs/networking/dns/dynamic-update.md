@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Dynamic DNS Update in Windows and Windows Server | Microsoft Learn
+description: Learn about dynamic DNS updates in Windows and Windows Server, including how client and server computers update their DNS names, how secure dynamic update works, and how to resolve name conflicts.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/dns/dynamic-update
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 6b1ff888-4fa1-daf1-c882-475d4ded71fe
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Learn about dynamic DNS updates in Windows and Windows Server, including how client and server computers update their DNS names, how secure dynamic update works, and how to resolve name conflicts.
 ms.topic: concept-article
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-02-13T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-02-13T00:00:00Z
 document_id: 547ff7d9-91b5-bd1c-ed11-128ed4c5ed44
 document_version_independent_id: 547ff7d9-91b5-bd1c-ed11-128ed4c5ed44
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/dns/dynamic-update.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/dns/dynamic-update
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/dns/dynamic-update.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-platformId: 6b1ff888-4fa1-daf1-c882-475d4ded71fe
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/dns/dynamic-update.md
 ---
 
-# Dynamic DNS Update in Windows and Windows Server | Microsoft Learn
+# Dynamic DNS Update in Windows and Windows Server
 
 Dynamic update allows DNS client computers to register and update their resource records with a DNS server whenever changes occur. This feature reduces the need for manual administration of zone records, especially for clients that frequently move or change locations and use DHCP to obtain an IP address.
 

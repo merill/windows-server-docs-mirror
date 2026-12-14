@@ -1,50 +1,41 @@
 ---
-layout: Conceptual
 title: DNS zones in DNS Server on Windows Server | Microsoft Learn
+description: Learn about the different DNS zone types and how they're stored with DNS server in Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/dns/zone-types
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: e533e77c-7a8b-b5ef-6b0d-f80296faf2f2
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Learn about the different DNS zone types and how they're stored with DNS server in Windows Server.
 author: robinharwood
 ms.author: roharwoo
 ms.topic: concept-article
-ms.date: 2025-01-31T00:00:00.0000000Z
+ms.date: 2025-01-31T00:00:00Z
 ms.custom: template-concept, team=cloud_advocates
 ms.contributors: orthomas
-locale: en-us
 document_id: a267953e-b18a-a846-2c20-64bfedfbf540
 document_version_independent_id: a267953e-b18a-a846-2c20-64bfedfbf540
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/dns/zone-types.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/dns/zone-types
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/dns/zone-types.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: e533e77c-7a8b-b5ef-6b0d-f80296faf2f2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/dns/zone-types.md
 ---
 
-# DNS zones in DNS Server on Windows Server | Microsoft Learn
+# DNS zones in DNS Server on Windows Server
 
 A DNS zone is the specific portion of a DNS namespace hosted on a DNS server. A DNS zone contains resource records, and the DNS server responds to queries for records in that namespace. For example, the DNS server that's authoritative for resolving `www.contoso.com` to an IP address would host the `contoso.com` zone.
 

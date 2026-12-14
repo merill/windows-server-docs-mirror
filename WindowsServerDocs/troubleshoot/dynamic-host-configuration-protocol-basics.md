@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: DHCP (Dynamic Host Configuration Protocol) Basics | Microsoft Learn
+description: 'Learn more about: DHCP (Dynamic Host Configuration Protocol) Basics'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/troubleshoot/dynamic-host-configuration-protocol-basics
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 749e1499-9a0c-ce00-ad74-8222da4972be
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: troubleshoot
 ms.update-cycle: 1095-days
-description: 'Learn more about: DHCP (Dynamic Host Configuration Protocol) Basics'
-ms.date: 2020-05-26T00:00:00.0000000Z
+ms.date: 2020-05-26T00:00:00Z
 ms.topic: troubleshooting
 author: robinharwood
 ms.author: roharwoo
-ms.reviewer: 
-locale: en-us
+ms.reviewer: ''
 document_id: 73153ab0-ccc2-a270-ffe4-783aaf40455c
 document_version_independent_id: 1e12552d-7c40-8e02-03a0-4abb785e536f
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/troubleshoot/dynamic-host-configuration-protocol-basics.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../networking/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: troubleshoot/dynamic-host-configuration-protocol-basics
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/troubleshoot/dynamic-host-configuration-protocol-basics.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-platformId: 749e1499-9a0c-ce00-ad74-8222da4972be
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/troubleshoot/dynamic-host-configuration-protocol-basics.md
 ---
 
-# DHCP (Dynamic Host Configuration Protocol) Basics | Microsoft Learn
+# DHCP (Dynamic Host Configuration Protocol) Basics
 
 Dynamic Host Configuration Protocol (DHCP) is a standard protocol defined by RFC 1541 (which is superseded by RFC 2131) that allows a server to dynamically distribute IP addressing and configuration information to clients. Normally the DHCP server provides the client with at least this basic information:
 
@@ -161,8 +154,8 @@ IP: ID = 0x3C30; Proto = UDP; Len: 328
  IP: Fragment Offset = 0 (0x0) bytes
  IP: Time to Live = 128 (0x80)
  IP: Protocol = UDP - User Datagram
- IP: Checksum = 0x2FA8
- IP: Source Address = 157.54.48.151
+ IP: Checksum = 0x0C36
+ IP: Source Address = 192.168.48.151
  IP: Destination Address = 255.255.255.255
  IP: Data: Number of data bytes remaining = 308 (0x0134)
 
@@ -176,7 +169,7 @@ DHCP: Offer (xid=21274A1D)
  DHCP: Flags (flags) = 0 (0x0)
  DHCP: 0............... = No Broadcast
  DHCP: Client IP Address (ciaddr) = 0.0.0.0
- DHCP: Your IP Address (yiaddr) = 157.54.50.5
+ DHCP: Your IP Address (yiaddr) = 192.168.50.5
  DHCP: Server IP Address (siaddr) = 0.0.0.0
  DHCP: Relay IP Address (giaddr) = 0.0.0.0
  DHCP: Client Ethernet Address (chaddr) = 08002B2ED85E
@@ -189,9 +182,9 @@ DHCP: Offer (xid=21274A1D)
  DHCP: Renewal Time Value (T1) = 8 Days, 0:00:00
  DHCP: Rebinding Time Value (T2) = 14 Days, 0:00:00
  DHCP: IP Address Lease Time = 16 Days, 0:00:00
- DHCP: Server Identifier = 157.54.48.151
- DHCP: Router = 157.54.48.1
- DHCP: NetBIOS Name Service = 157.54.16.154
+ DHCP: Server Identifier = 192.168.48.151
+ DHCP: Router = 192.168.48.1
+ DHCP: NetBIOS Name Service = 192.168.16.154
  DHCP: NetBIOS Node Type = (Length: 1) 04
  DHCP: End of this option field
 
@@ -244,8 +237,8 @@ DHCP: Request (xid=21274A1D)
  DHCP: Option Field (options)
  DHCP: DHCP Message Type = DHCP Request
  DHCP: Client-identifier = (Type: 1) 08 00 2b 2e d8 5e
- DHCP: Requested Address = 157.54.50.5
- DHCP: Server Identifier = 157.54.48.151
+ DHCP: Requested Address = 192.168.50.5
+ DHCP: Server Identifier = 192.168.48.151
  DHCP: Host Name = JUMBO-WS
  DHCP: Parameter Request List = (Length: 7) 01 0f 03 2c 2e 2f 06
  DHCP: End of this option field
@@ -274,8 +267,8 @@ IP: ID = 0x3D30; Proto = UDP; Len: 328
  IP: Fragment Offset = 0 (0x0) bytes
  IP: Time to Live = 128 (0x80)
  IP: Protocol = UDP - User Datagram
- IP: Checksum = 0x2EA8
- IP: Source Address = 157.54.48.151
+ IP: Checksum = 0x0B36
+ IP: Source Address = 192.168.48.151
  IP: Destination Address = 255.255.255.255
  IP: Data: Number of data bytes remaining = 308 (0x0134)
 
@@ -289,7 +282,7 @@ DHCP: ACK (xid=21274A1D)
  DHCP: Flags (flags) = 0 (0x0)
  DHCP: 0............... = No Broadcast
  DHCP: Client IP Address (ciaddr) = 0.0.0.0
- DHCP: Your IP Address (yiaddr) = 157.54.50.5
+ DHCP: Your IP Address (yiaddr) = 192.168.50.5
  DHCP: Server IP Address (siaddr) = 0.0.0.0
  DHCP: Relay IP Address (giaddr) = 0.0.0.0
  DHCP: Client Ethernet Address (chaddr) = 08002B2ED85E
@@ -301,10 +294,10 @@ DHCP: ACK (xid=21274A1D)
  DHCP: Renewal Time Value (T1) = 8 Days, 0:00:00
  DHCP: Rebinding Time Value (T2) = 14 Days, 0:00:00
  DHCP: IP Address Lease Time = 16 Days, 0:00:00
- DHCP: Server Identifier = 157.54.48.151
+ DHCP: Server Identifier = 192.168.48.151
  DHCP: Subnet Mask = 255.255.240.0
- DHCP: Router = 157.54.48.1
- DHCP: NetBIOS Name Service = 157.54.16.154
+ DHCP: Router = 192.168.48.1
+ DHCP: NetBIOS Name Service = 192.168.16.154
  DHCP: NetBIOS Node Type = (Length: 1) 04
  DHCP: End of this option field
 
@@ -355,7 +348,7 @@ DHCP: Request (xid=2757554E)
  DHCP: Option Field (options)
  DHCP: DHCP Message Type = DHCP Request
  DHCP: Client-identifier = (Type: 1) 08 00 2b 2e d8 5e
- DHCP: Requested Address = 157.54.50.5
+ DHCP: Requested Address = 192.168.50.5
  DHCP: Host Name = JUMBO-WS
  DHCP: Parameter Request List = (Length: 7) 01 0f 03 2c 2e 2f 06
  DHCP: End of this option field
@@ -382,8 +375,8 @@ IP: ID = 0x3F1A; Proto = UDP; Len: 328
  IP: Fragment Offset = 0 (0x0) bytes
  IP: Time to Live = 128 (0x80)
  IP: Protocol = UDP - User Datagram
- IP: Checksum = 0x2CBE
- IP: Source Address = 157.54.48.151
+ IP: Checksum = 0x094C
+ IP: Source Address = 192.168.48.151
  IP: Destination Address = 255.255.255.255
  IP: Data: Number of data bytes remaining = 308 (0x0134)
 
@@ -406,7 +399,7 @@ DHCP: NACK (xid=74A005CE)
  DHCP: Magic Cookie = [OK]
  DHCP: Option Field (options)
  DHCP: DHCP Message Type = DHCP NACK
- DHCP: Server Identifier = 157.54.48.151
+ DHCP: Server Identifier = 192.168.48.151
  DHCP: End of this option field
 
 ```
@@ -456,7 +449,7 @@ DHCP: Discover (xid=3ED14752)
  DHCP: Option Field (options)
  DHCP: DHCP Message Type = DHCP Discover
  DHCP: Client-identifier = (Type: 1) 08 00 2b 2e d8 5e
- DHCP: Requested Address = 157.54.51.5
+ DHCP: Requested Address = 192.168.51.5
  DHCP: Host Name = JUMBO-WS
  DHCP: Parameter Request List = (Length: 7) 01 0f 03 2c 2e 2f 06
  DHCP: End of this option field

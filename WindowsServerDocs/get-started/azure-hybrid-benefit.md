@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Azure Hybrid Benefit for Windows Server | Microsoft Learn
+description: Azure Hybrid Benefit for Windows Server lets you reduce costs by using your on-premises Windows Server licenses with Software Assurance enabled for VMs in Azure. Use Azure Local and Azure Kubernetes Service (AKS) on Azure Local and Windows Server at no extra cost.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/get-started/azure-hybrid-benefit
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 9cef5763-8acb-4251-bd62-e4439fedb776
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: getting-started
 ms.update-cycle: 365-days
-description: Azure Hybrid Benefit for Windows Server lets you reduce costs by using your on-premises Windows Server licenses with Software Assurance enabled for VMs in Azure. Use Azure Local and Azure Kubernetes Service (AKS) on Azure Local and Windows Server at no extra cost.
-ms.date: 2025-09-03T00:00:00.0000000Z
+ms.date: 2025-09-03T00:00:00Z
 ms.topic: concept-article
 author: robinharwood
 ms.author: roharwoo
-locale: en-us
 document_id: 90e335dd-0bc5-a7e3-650b-e3dd1823176b
 document_version_independent_id: 18f34ef3-ff61-0473-a64b-ac5a64dbe1d7
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/get-started/azure-hybrid-benefit.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: get-started/azure-hybrid-benefit
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/get-started/azure-hybrid-benefit.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/289b8734-3abd-4162-bc19-e661c3f4c940
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a94795e-9024-410d-b38e-b67941440893
-platformId: 9cef5763-8acb-4251-bd62-e4439fedb776
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/get-started/azure-hybrid-benefit.md
 ---
 
-# Azure Hybrid Benefit for Windows Server | Microsoft Learn
+# Azure Hybrid Benefit for Windows Server
 
 Azure Hybrid Benefit enables commercial customers to use their qualifying on-premises licenses to get Windows virtual machines (VMs) on Azure at a reduced cost. This article focuses on the benefits of using qualifying Windows Server licenses to get cost savings for Windows Server VMs in Azure, Azure Local, and Azure Kubernetes Service (AKS) hybrid deployments.
 

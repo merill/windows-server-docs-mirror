@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Deploy Storage Spaces Direct on Windows Server | Microsoft Learn
+description: Step-by-step instructions to deploy software-defined storage with Storage Spaces Direct in Windows Server as either hyperconverged infrastructure or converged (also known as disaggregated) infrastructure.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/storage-spaces/deploy-storage-spaces-direct
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 663b91e4-8b72-8322-8c41-caf6aa7ea33b
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage-spaces
 ms.update-cycle: 1095-days
-description: Step-by-step instructions to deploy software-defined storage with Storage Spaces Direct in Windows Server as either hyperconverged infrastructure or converged (also known as disaggregated) infrastructure.
 ms.author: roharwoo
 author: robinharwood
 ms.topic: how-to
-ms.date: 2025-11-24T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-11-24T00:00:00Z
 document_id: af5d56ce-6ce8-772c-f1c5-c314b9f05dcd
 document_version_independent_id: 2ca4d497-707f-4507-7431-ef3fdbb3ec7d
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/storage-spaces/deploy-storage-spaces-direct.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/storage-spaces/deploy-storage-spaces-direct
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/storage-spaces/deploy-storage-spaces-direct.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/289b8734-3abd-4162-bc19-e661c3f4c940
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a94795e-9024-410d-b38e-b67941440893
-platformId: 663b91e4-8b72-8322-8c41-caf6aa7ea33b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/storage-spaces/deploy-storage-spaces-direct.md
 ---
 
-# Deploy Storage Spaces Direct on Windows Server | Microsoft Learn
+# Deploy Storage Spaces Direct on Windows Server
 
 This article provides step-by-step instructions to deploy [Storage Spaces Direct](storage-spaces-direct-overview) on Windows Server. To deploy Storage Spaces Direct as part of Azure Local, see [About Azure Local](/en-us/azure/azure-local/deploy/deployment-introduction?context=/windows-server/context/windows-server-storage).
 

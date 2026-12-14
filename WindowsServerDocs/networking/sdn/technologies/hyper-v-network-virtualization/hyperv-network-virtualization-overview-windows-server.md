@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Hyper-V Network Virtualization Overview in Windows Server | Microsoft Learn
+description: This topic provides an overview of Hyper-V Network Virtualization in Windows Server 2019 and 2016
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/sdn/technologies/hyper-v-network-virtualization/hyperv-network-virtualization-overview-windows-server
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: f87a12e9-1f2d-09fe-935e-398b4aef8f06
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: sdn
 ms.update-cycle: 1095-days
-description: This topic provides an overview of Hyper-V Network Virtualization in Windows Server 2019 and 2016
 ms.topic: overview
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2021-10-27T00:00:00.0000000Z
-locale: en-us
+ms.date: 2021-10-27T00:00:00Z
 document_id: 2eb69950-db7d-ccaf-8445-7d80fb686a53
 document_version_independent_id: 34442248-6201-d0c5-15d1-50eac3466c7d
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/sdn/technologies/hyper-v-network-virtualization/hyperv-network-virtualization-overview-windows-server.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/sdn/technologies/hyper-v-network-virtualization/hyperv-network-virtualization-overview-windows-server
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/sdn/technologies/hyper-v-network-virtualization/hyperv-network-virtualization-overview-windows-server.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/20ed8455-bc18-4537-87a4-83784e7b2a39
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9a7f703b-30bb-4d62-9eb4-97213f571849
-platformId: f87a12e9-1f2d-09fe-935e-398b4aef8f06
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/sdn/technologies/hyper-v-network-virtualization/hyperv-network-virtualization-overview-windows-server.md
 ---
 
-# Hyper-V Network Virtualization Overview in Windows Server | Microsoft Learn
+# Hyper-V Network Virtualization Overview in Windows Server
 
 In Windows Server and Virtual Machine Manager, Microsoft provides an end-to-end network virtualization solution. There are five major components that comprise Microsoft's network virtualization solution:
 

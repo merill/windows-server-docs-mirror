@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Overview of the Test Lab Scenario | Microsoft Learn
+description: Learn about what DirectAccess is deployed with and the four subnets that make up the the test lab.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-access/directaccess/tlg-multisite/overview-of-the-test-lab-scenario_4
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: c9585bd0-83d7-758b-178a-1d064d7fb7eb
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote
 ms.update-cycle: 1095-days
-description: Learn about what DirectAccess is deployed with and the four subnets that make up the the test lab.
 ms.topic: tutorial
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2020-08-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2020-08-07T00:00:00Z
 document_id: 18fc2e26-1e74-e227-e4fd-de16952598d1
 document_version_independent_id: 2fb9eed7-6c4b-9063-9048-f6ec948ef825
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-access/directaccess/tlg-multisite/Overview-of-the-Test-Lab-Scenario_4.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-access/directaccess/tlg-multisite/overview-of-the-test-lab-scenario_4
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-access/directaccess/tlg-multisite/Overview-of-the-Test-Lab-Scenario_4.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/7352ca82-c945-4fdf-9a72-119b613f0175
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/04aed1aa-867d-41c7-836d-36bdb27db265
-platformId: c9585bd0-83d7-758b-178a-1d064d7fb7eb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-access/directaccess/tlg-multisite/Overview-of-the-Test-Lab-Scenario_4.md
 ---
 
-# Overview of the Test Lab Scenario | Microsoft Learn
+# Overview of the Test Lab Scenario
 
 In this test lab scenario, DirectAccess is deployed with:
 

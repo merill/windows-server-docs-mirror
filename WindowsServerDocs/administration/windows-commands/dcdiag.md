@@ -1,50 +1,41 @@
 ---
-layout: Conceptual
 title: dcdiag | Microsoft Learn
+description: DCDiag is used to diagnose Active Directory domain controller health and as a troubleshooting tool by performing several network connectivity tests.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/dcdiag
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 2d035847-9802-c700-7bb3-7476f3213083
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: DCDiag is used to diagnose Active Directory domain controller health and as a troubleshooting tool by performing several network connectivity tests.
 ms.topic: reference
-ms.date: 2023-11-14T00:00:00.0000000Z
+ms.date: 2023-11-14T00:00:00Z
 ms.author: roharwoo
 author: robinharwood
 ms.custom: template-how-to, team=cloud_advocates
 ms.contributor: nedpyle
-locale: en-us
 document_id: 9d55024a-ba26-ab78-f4e7-58a5463791e5
 document_version_independent_id: 9d55024a-ba26-ab78-f4e7-58a5463791e5
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/dcdiag.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/dcdiag
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/dcdiag.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 2d035847-9802-c700-7bb3-7476f3213083
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/dcdiag.md
 ---
 
-# dcdiag | Microsoft Learn
+# dcdiag
 
 > 
 > Applies To: Windows Server 2022, Windows Server 2019, Windows Server 2016

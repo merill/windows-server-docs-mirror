@@ -1,50 +1,42 @@
 ---
-layout: Conceptual
 title: Get started with OpenSSH Server for Windows | Microsoft Learn
+description: Learn how to install and connect to remote machines using the OpenSSH Client and Server for Windows.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/openssh/openssh_install_firstuse
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 59c49c05-304e-0a54-8ac2-3798f16f4d15
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: administration
 ms.update-cycle: 1095-days
-description: Learn how to install and connect to remote machines using the OpenSSH Client and Server for Windows.
-ms.date: 2025-09-04T00:00:00.0000000Z
+ms.date: 2025-09-04T00:00:00Z
 ms.topic: quickstart
 ms.author: roharwoo
 author: robinharwood
 ms.custom: se-defect-target
 ai-usage: ai-assisted
 zone_pivot_groups: openssh-windows-version
-locale: en-us
 document_id: 18a5a4e5-2604-23c2-1374-68a6974170bc
 document_version_independent_id: f93809cc-eb5e-6b9b-ed58-c8811a8ee21f
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/OpenSSH/OpenSSH_Install_FirstUse.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/openssh/openssh_install_firstuse
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/OpenSSH/OpenSSH_Install_FirstUse.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-2PlusCloud: []
-platformId: 59c49c05-304e-0a54-8ac2-3798f16f4d15
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/OpenSSH/OpenSSH_Install_FirstUse.md
 ---
 
-# Get started with OpenSSH Server for Windows | Microsoft Learn
+# Get started with OpenSSH Server for Windows
 
 OpenSSH is a connectivity tool for remote sign-in that uses the SSH protocol. It encrypts all traffic between client and server to eliminate eavesdropping, connection hijacking, and other attacks.
 

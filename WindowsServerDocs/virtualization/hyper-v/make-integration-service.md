@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Make your own integration services | Microsoft Learn
+description: Windows 10 integration services.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/make-integration-service
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: f83695ec-8a32-285a-126c-e93ab6308267
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: Windows 10 integration services.
 keywords: windows 10, hyper-v, HVSocket, AF_HYPERV
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2017-04-07T00:00:00.0000000Z
+ms.date: 2017-04-07T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: ad88dd94-396c-fa67-f543-0cbceb15e7d2
 document_version_independent_id: ad88dd94-396c-fa67-f543-0cbceb15e7d2
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/make-integration-service.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/make-integration-service
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/make-integration-service.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e0ffb20c-01c6-407b-a9bd-29111652a1dc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3904bce4-d817-48cf-85fd-b6146fca83b7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: f83695ec-8a32-285a-126c-e93ab6308267
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/make-integration-service.md
 ---
 
-# Make your own integration services | Microsoft Learn
+# Make your own integration services
 
 Starting in Windows 10 Anniversary Update, anyone can make applications that communicate between the Hyper-V host and its virtual machines using Hyper-V sockets -- a Windows Socket with a new address family and specialized endpoint for targeting virtual machines. All communication over Hyper-V sockets runs without using networking and all data stays on the same physical memory. Applications using Hyper-V sockets are similar to Hyper-V's integration services.
 

@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: How to configure Azure Site Recovery for Arc-enabled Windows servers | Microsoft Learn
+description: Learn how to deploy Azure Site Recovery to manage and orchestrate replication, failover, and failback for both on-premises Arc-enabled Windows servers and Azure VMs.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/manage/azure-arc/azure-site-recovery-for-windows-server
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 98a4766b-baa4-71f1-a4dd-43c03548e5e0
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: manage
 ms.update-cycle: 1095-days
-description: Learn how to deploy Azure Site Recovery to manage and orchestrate replication, failover, and failback for both on-premises Arc-enabled Windows servers and Azure VMs.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2024-10-31T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-10-31T00:00:00Z
 document_id: 5e9751e9-4ea2-2e74-719b-18cc085c8653
 document_version_independent_id: 5e9751e9-4ea2-2e74-719b-18cc085c8653
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/manage/azure-arc/azure-site-recovery-for-windows-server.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../administration/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage/azure-arc/azure-site-recovery-for-windows-server
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/manage/azure-arc/azure-site-recovery-for-windows-server.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bba62c59-6b53-4be4-8b9d-6624f9184c22
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f3a81ffb-ee36-4ec7-b54a-01b6681aff65
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: 98a4766b-baa4-71f1-a4dd-43c03548e5e0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/manage/azure-arc/azure-site-recovery-for-windows-server.md
 ---
 
-# How to configure Azure Site Recovery for Arc-enabled Windows servers | Microsoft Learn
+# How to configure Azure Site Recovery for Arc-enabled Windows servers
 
 The Azure Site Recovery configuration tool is designed to manage and coordinate the replication, failover, and failback processes for on-premises and Azure virtual machines (VM) running on Arc-enabled Windows Server operating system (OS). During this public preview, the tool is only compatible with Hyper-V enabled machines, ensuring that your on-premises workloads remain operational during outages by replicating them to Azure as a secondary location.
 

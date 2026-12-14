@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: manage-bde unlock | Microsoft Learn
+description: Reference article for the manage-bde unlock command, which unlocks a BitLocker-protected drive by using a recovery password or a recovery key.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/manage-bde-unlock
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 20e80471-54cd-06a1-4d10-733e12cc7b4c
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the manage-bde unlock command, which unlocks a BitLocker-protected drive by using a recovery password or a recovery key.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2023-01-17T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-01-17T00:00:00Z
 document_id: 4a504df6-57a1-96a8-e00b-971fd9a3ed0b
 document_version_independent_id: a9fe4704-fc82-2eca-cfc2-981e805e73a6
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/manage-bde-unlock.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/manage-bde-unlock
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/manage-bde-unlock.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: 20e80471-54cd-06a1-4d10-733e12cc7b4c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/manage-bde-unlock.md
 ---
 
-# manage-bde unlock | Microsoft Learn
+# manage-bde unlock
 
 Unlocks a BitLocker-protected drive by using a recovery password or a recovery key.
 

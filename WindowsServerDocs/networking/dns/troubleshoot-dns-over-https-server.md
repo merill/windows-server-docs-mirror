@@ -1,50 +1,41 @@
 ---
-layout: Conceptual
 title: Troubleshoot DNS over HTTPS in DNS Server on Windows Server | Microsoft Learn
+description: Learn how to troubleshoot DNS over HTTPS (DoH) issues on Windows DNS Server including service configuration, certificate binding, client connectivity, and query processing problems.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/dns/troubleshoot-dns-over-https-server
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: b7d03889-32dc-99ae-3c64-fd6f7679a663
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Learn how to troubleshoot DNS over HTTPS (DoH) issues on Windows DNS Server including service configuration, certificate binding, client connectivity, and query processing problems.
 ms.topic: troubleshooting-general
 ms.author: roharwoo
-ms.date: 2026-02-12T00:00:00.0000000Z
+ms.date: 2026-02-12T00:00:00Z
 author: robinharwood
 ms.reviewer: canasjorge,sruthytv
 ai-usage: ai-assisted
-locale: en-us
 document_id: 4b7d6662-9c6b-5e72-839a-ba7f39ee6769
 document_version_independent_id: 4b7d6662-9c6b-5e72-839a-ba7f39ee6769
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/dns/troubleshoot-dns-over-https-server.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/dns/troubleshoot-dns-over-https-server
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/dns/troubleshoot-dns-over-https-server.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: b7d03889-32dc-99ae-3c64-fd6f7679a663
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/dns/troubleshoot-dns-over-https-server.md
 ---
 
-# Troubleshoot DNS over HTTPS in DNS Server on Windows Server | Microsoft Learn
+# Troubleshoot DNS over HTTPS in DNS Server on Windows Server
 
 Are your clients unable to connect to your DNS server using DoH, or are encrypted DNS queries failing without a clear reason? This article helps you identify and fix common DNS over HTTPS (DoH) problems on Windows DNS Server. Whether you're dealing with certificate binding errors, port conflicts, or performance issues, you'll find step-by-step guidance to get DoH working correctly.
 

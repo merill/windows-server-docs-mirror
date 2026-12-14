@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Configure a federation server with Device Registration Service | Microsoft Learn
+description: 'Learn more about: Configure a federation server with Device Registration Service'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/deployment/configure-a-federation-server-with-device-registration-service
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 351e4d8d-9d91-4ed9-1a52-66dda1281be0
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,38 +14,26 @@ ms.subservice: ad-fs
 ms.update-cycle: 1095-days
 ms.author: justinha
 author: Justinha
-description: 'Learn more about: Configure a federation server with Device Registration Service'
-ms.date: 2024-02-13T00:00:00.0000000Z
+ms.date: 2024-02-13T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: ed8700a9-1545-7d06-cbdf-d04cd3d17c1b
 document_version_independent_id: e36d8cbb-8f37-0cb3-162b-154098b096c1
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-fs/deployment/Configure-a-federation-server-with-Device-Registration-Service.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-fs/deployment/configure-a-federation-server-with-device-registration-service
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-fs/deployment/Configure-a-federation-server-with-Device-Registration-Service.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 351e4d8d-9d91-4ed9-1a52-66dda1281be0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-fs/deployment/Configure-a-federation-server-with-Device-Registration-Service.md
 ---
 
-# Configure a federation server with Device Registration Service | Microsoft Learn
+# Configure a federation server with Device Registration Service
 
 You can enable Device Registration Service (DRS) on your federation server after you complete the procedures in [Step 4: Configure a Federation Server](/en-us/previous-versions/orphan-topics/ws.11/dn303424%28v=ws.11%29). The Device Registration Service provides an onboarding mechanism for seamless second factor authentication, persistent single sign-on (SSO), and conditional access to consumers that require access to company resources. For more information about DRS, see [Join to Workplace from Any Device for SSO and Seamless Second Factor Authentication Across Company Applications](../operations/join-to-workplace-from-any-device-for-sso-and-seamless-second-factor-authentication-across-company-applications)
 

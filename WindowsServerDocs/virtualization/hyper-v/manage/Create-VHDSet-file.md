@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Create Hyper-V VHD Set files | Microsoft Learn
+description: Steps to create a VHDset file on Hyper-v 2016
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/manage/create-vhdset-file
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 9993f65a-ba20-5b57-83b4-eb521c7eed3d
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: Steps to create a VHDset file on Hyper-v 2016
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2017-01-26T00:00:00.0000000Z
+ms.date: 2017-01-26T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 5562d8e6-31f9-e752-6cb1-ce6fe8648f2e
 document_version_independent_id: 9dd01d1b-5510-4134-6dac-c3ddfddf88a8
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/manage/Create-VHDSet-file.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/manage/create-vhdset-file
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/manage/Create-VHDSet-file.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/97159432-14a9-4307-a469-d2f2c75f0e33
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/50565c62-5f6b-4687-be38-323113c72c2e
-platformId: 9993f65a-ba20-5b57-83b4-eb521c7eed3d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/manage/Create-VHDSet-file.md
 ---
 
-# Create Hyper-V VHD Set files | Microsoft Learn
+# Create Hyper-V VHD Set files
 
 VHD Set files are a new shared Virtual Disk model for guest clusters in Windows Server 2016. VHD Set files support online resizing of shared virtual disks, support Hyper-V Replica, and can be included in application-consistent checkpoints.
 

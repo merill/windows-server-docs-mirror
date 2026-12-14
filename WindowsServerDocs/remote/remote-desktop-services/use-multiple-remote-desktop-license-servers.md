@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Use multiple Remote Desktop license servers | Microsoft Learn
+description: Learn how to use multiple Remote Desktop (RD) license servers so that they communicate with one another.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/use-multiple-remote-desktop-license-servers
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 458d54d5-c61b-5ae6-c9d7-7793e5542b39
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote-desktop-services
 ms.update-cycle: 1095-days
-description: Learn how to use multiple Remote Desktop (RD) license servers so that they communicate with one another.
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2024-09-09T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-09-09T00:00:00Z
 document_id: 7a4feef1-6590-53ad-b8fc-100223ce8bde
 document_version_independent_id: 7a4feef1-6590-53ad-b8fc-100223ce8bde
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-desktop-services/use-multiple-remote-desktop-license-servers.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-desktop-services/use-multiple-remote-desktop-license-servers
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-desktop-services/use-multiple-remote-desktop-license-servers.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ddab3cd8-636f-4a91-896e-1c23f399a6bd
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f409bb5d-e203-40c5-9d95-0ee717231beb
-platformId: 458d54d5-c61b-5ae6-c9d7-7793e5542b39
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-desktop-services/use-multiple-remote-desktop-license-servers.md
 ---
 
-# Use multiple Remote Desktop license servers | Microsoft Learn
+# Use multiple Remote Desktop license servers
 
 When using multiple Remote Desktop (RD) license servers, after applying the security update for [CVE-2024-38231](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-38231), ensure that the servers can properly communicate with one another. It's important that RD license servers can communicate with one another in either of the following scenarios:
 

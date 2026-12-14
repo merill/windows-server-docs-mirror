@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Network Connectivity Status Indicator troubleshooting guide for Windows | Microsoft Learn
+description: This guide demonstrates how to perform diagnostics using the Network Connectivity Status Indicator (NCSI) to troubleshoot and determine Internet connectivity.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/ncsi/ncsi-troubleshooting-guide
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 08fbe99b-7a6c-341f-15cb-3f18da5f8f6c
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: This guide demonstrates how to perform diagnostics using the Network Connectivity Status Indicator (NCSI) to troubleshoot and determine Internet connectivity.
 ms.topic: troubleshooting-general
-ms.date: 2023-06-06T00:00:00.0000000Z
+ms.date: 2023-06-06T00:00:00Z
 ms.author: roharwoo
 author: robinharwood
 ms.contributors: rnitsch
-locale: en-us
 document_id: 19e5ab49-e195-6be0-63ac-1ac8f68a6556
 document_version_independent_id: 19e5ab49-e195-6be0-63ac-1ac8f68a6556
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/ncsi/ncsi-troubleshooting-guide.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/ncsi/ncsi-troubleshooting-guide
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/ncsi/ncsi-troubleshooting-guide.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 08fbe99b-7a6c-341f-15cb-3f18da5f8f6c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/ncsi/ncsi-troubleshooting-guide.md
 ---
 
-# Network Connectivity Status Indicator troubleshooting guide for Windows | Microsoft Learn
+# Network Connectivity Status Indicator troubleshooting guide for Windows
 
 Troubleshooting NCSI (Network Connectivity Status Indicator) issues are generally performed with packet capture data but NCSI event logs can also be a useful tool when correlated with the packet traffic. This guide serves to assist users on how diagnosing NCSI issues from common scenarios.
 

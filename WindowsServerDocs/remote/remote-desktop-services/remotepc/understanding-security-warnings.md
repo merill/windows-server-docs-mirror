@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Understanding security warnings when opening Remote Desktop (RDP) files | Microsoft Learn
+description: Learn how to interpret and respond to security warnings in the Remote Desktop Connection app.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/remotepc/understanding-security-warnings
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: afd0cc50-2944-5520-4ce1-8035735f67fc
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote-desktop-services
 ms.update-cycle: 1095-days
-description: Learn how to interpret and respond to security warnings in the Remote Desktop Connection app.
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.author: phfavrod
 author: PhilemonRed
-ms.date: 2026-04-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-04-07T00:00:00Z
 document_id: b2a2826b-2db6-3d2c-3d5d-6383f5994f48
 document_version_independent_id: b2a2826b-2db6-3d2c-3d5d-6383f5994f48
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-desktop-services/remotepc/understanding-security-warnings.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-desktop-services/remotepc/understanding-security-warnings
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-desktop-services/remotepc/understanding-security-warnings.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ddab3cd8-636f-4a91-896e-1c23f399a6bd
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f409bb5d-e203-40c5-9d95-0ee717231beb
-platformId: afd0cc50-2944-5520-4ce1-8035735f67fc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-desktop-services/remotepc/understanding-security-warnings.md
 ---
 
-# Understanding security warnings when opening Remote Desktop (RDP) files | Microsoft Learn
+# Understanding security warnings when opening Remote Desktop (RDP) files
 
 Starting with [the April 2026 security update](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-26151), the Remote Desktop Connection app shows new security warnings when you open RDP files. This article explains what these warnings mean and how to respond to them safely.
 

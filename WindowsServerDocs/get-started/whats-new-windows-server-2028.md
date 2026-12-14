@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: 'Windows Server 2028 Preview: New features | Microsoft Learn'
+description: Windows Server 2028 Preview introduces new identity, management, automation, security, recovery, storage, and virtualization features.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/get-started/whats-new-windows-server-2028
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: db8ff25e-2ab9-357a-ae87-5beb264f3b2b
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: getting-started
 ms.update-cycle: 365-days
-description: Windows Server 2028 Preview introduces new identity, management, automation, security, recovery, storage, and virtualization features.
 ms.topic: whats-new
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2026-11-16T00:00:00.0000000Z
+ms.date: 2026-11-16T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 04d0ba19-bb60-a597-cde8-a6090de2c035
 document_version_independent_id: 04d0ba19-bb60-a597-cde8-a6090de2c035
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/get-started/whats-new-windows-server-2028.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: get-started/whats-new-windows-server-2028
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/get-started/whats-new-windows-server-2028.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: db8ff25e-2ab9-357a-ae87-5beb264f3b2b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/get-started/whats-new-windows-server-2028.md
 ---
 
-# Windows Server 2028 Preview: New features | Microsoft Learn
+# Windows Server 2028 Preview: New features
 
 Windows Server 2028 Preview introduces new capabilities across identity, management, automation, security, recovery, storage, and virtualization. Administrators and technical decision-makers can evaluate these capabilities before release to identify features that merit testing and deployment planning.
 

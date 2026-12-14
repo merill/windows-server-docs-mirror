@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Comparison of Windows Server editions | Microsoft Learn
+description: 'Learn about the differences between Windows Server Standard, Datacenter, Datacenter: Azure Edition and Annual Channel for Containers editions.'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/get-started/editions-comparison
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: ddd53142-e9f9-8e4c-3027-4a11c0eb38c6
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: getting-started
 ms.update-cycle: 365-days
-description: 'Learn about the differences between Windows Server Standard, Datacenter, Datacenter: Azure Edition and Annual Channel for Containers editions.'
 ms.topic: product-comparison
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-05-01T00:00:00.0000000Z
+ms.date: 2025-05-01T00:00:00Z
 zone_pivot_groups: windows-os-version
-locale: en-us
 document_id: 5667111c-6198-d8ee-a0e4-b8040aa1ef8c
 document_version_independent_id: 5667111c-6198-d8ee-a0e4-b8040aa1ef8c
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/get-started/editions-comparison.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: get-started/editions-comparison
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/get-started/editions-comparison.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: ddd53142-e9f9-8e4c-3027-4a11c0eb38c6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/get-started/editions-comparison.md
 ---
 
-# Comparison of Windows Server editions | Microsoft Learn
+# Comparison of Windows Server editions
 
 Use this article to compare the Standard, Datacenter, and Datacenter: Azure Edition of Windows Server to see which is most appropriate for you.
 

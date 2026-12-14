@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Understand and deploy persistent memory | Microsoft Learn
+description: This article provides details on what persistent memory is and how to deploy it as storage in Azure Local and Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/storage-spaces/deploy-persistent-memory
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 4299f93d-40c3-e37b-252c-94e8d43992c3
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage-spaces
 ms.update-cycle: 1095-days
-description: This article provides details on what persistent memory is and how to deploy it as storage in Azure Local and Windows Server.
 author: robinharwood
 ms.author: roharwoo
 ms.topic: how-to
-ms.date: 2023-04-17T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-04-17T00:00:00Z
 document_id: 215635e1-95bf-a57d-4b18-e372b9b513a8
 document_version_independent_id: 215635e1-95bf-a57d-4b18-e372b9b513a8
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/storage-spaces/deploy-persistent-memory.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/storage-spaces/deploy-persistent-memory
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/storage-spaces/deploy-persistent-memory.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/289b8734-3abd-4162-bc19-e661c3f4c940
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a94795e-9024-410d-b38e-b67941440893
-platformId: 4299f93d-40c3-e37b-252c-94e8d43992c3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/storage-spaces/deploy-persistent-memory.md
 ---
 
-# Understand and deploy persistent memory | Microsoft Learn
+# Understand and deploy persistent memory
 
 Persistent memory (or PMem) is a new type of memory technology that retains its content through power cycles and can be used as top-tier storage, which is why you may hear people refer to PMem as "storage-class memory" or SCM. This article provides background on persistent memory and explains how to deploy it as the top storage tier in Azure Local and Windows Server.
 

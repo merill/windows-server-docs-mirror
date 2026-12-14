@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: refsutil salvage | Microsoft Learn
+description: Reference article for the refsutil salvage tool, which attempts to diagnose and recover a damaged Resilient File System (ReFS) volume by copying data to another volume in Windows.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/refsutil-salvage
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: f9c6536b-463f-ac96-827f-3ff76584078e
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the refsutil salvage tool, which attempts to diagnose and recover a damaged Resilient File System (ReFS) volume by copying data to another volume in Windows.
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-04-02T00:00:00.0000000Z
+ms.date: 2025-04-02T00:00:00Z
 ms.topic: reference
-locale: en-us
 document_id: ed7e9ea0-dc27-e126-7b0e-2e631174e27b
 document_version_independent_id: ed7e9ea0-dc27-e126-7b0e-2e631174e27b
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/refsutil-salvage.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/refsutil-salvage
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/refsutil-salvage.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: f9c6536b-463f-ac96-827f-3ff76584078e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/refsutil-salvage.md
 ---
 
-# refsutil salvage | Microsoft Learn
+# refsutil salvage
 
 The `refsutil salvage` command attempts to diagnose severely damaged Resilient File System (ReFS) volumes. It works by identifying files that remain intact despite the damage. Once these recoverable files are identified, the tool copies them to a different, specified volume.
 

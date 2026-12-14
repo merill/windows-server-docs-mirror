@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Storage Spaces and Storage Spaces Direct health and operational states | Microsoft Learn
+description: How to find and understand the different health and operational states of Storage Spaces Direct and Storage Spaces (including physical disks, pools, and virtual disks), and what to do about them.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/storage-spaces/storage-spaces-states
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: cb9daa5c-18d4-a79c-53c9-9211b099fb25
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage-spaces
 ms.update-cycle: 1095-days
-description: How to find and understand the different health and operational states of Storage Spaces Direct and Storage Spaces (including physical disks, pools, and virtual disks), and what to do about them.
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2019-12-06T00:00:00.0000000Z
+ms.date: 2019-12-06T00:00:00Z
 ms.topic: troubleshooting-general
-locale: en-us
 document_id: 0e8fb486-de40-c55d-d088-03f1e03c4b8c
 document_version_independent_id: bc7b91bf-9e77-8b98-d7b8-e5d30ab4f2fc
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/storage-spaces/storage-spaces-states.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/storage-spaces/storage-spaces-states
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/storage-spaces/storage-spaces-states.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-platformId: cb9daa5c-18d4-a79c-53c9-9211b099fb25
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/storage-spaces/storage-spaces-states.md
 ---
 
-# Storage Spaces and Storage Spaces Direct health and operational states | Microsoft Learn
+# Storage Spaces and Storage Spaces Direct health and operational states
 
 This topic describes the health and operational states of storage pools, virtual disks (which sit underneath volumes in Storage Spaces), and drives in [Storage Spaces Direct](storage-spaces-direct-overview) and [Storage Spaces](overview). These states can be invaluable when trying to troubleshoot various issues such as why you can't delete a virtual disk because of a read-only configuration. It also discusses why a drive can't be added to a pool (the CannotPoolReason).
 

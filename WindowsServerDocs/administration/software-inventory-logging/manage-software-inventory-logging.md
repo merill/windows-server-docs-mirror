@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Manage Software Inventory Logging | Microsoft Learn
+description: Describes how to manage Software Inventory Logging
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/software-inventory-logging/manage-software-inventory-logging
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: e5508f27-88c2-c147-38e7-8bce8be37ecc
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: administration
 ms.update-cycle: 1095-days
-description: Describes how to manage Software Inventory Logging
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2017-10-16T00:00:00.0000000Z
+ms.date: 2017-10-16T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 31fc65ae-7fc7-65f8-36d0-5d55acb4c9ee
 document_version_independent_id: 6c37e44c-6e00-c692-a8a9-a63202a6b43a
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/software-inventory-logging/manage-software-inventory-logging.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/software-inventory-logging/manage-software-inventory-logging
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/software-inventory-logging/manage-software-inventory-logging.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: e5508f27-88c2-c147-38e7-8bce8be37ecc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/software-inventory-logging/manage-software-inventory-logging.md
 ---
 
-# Manage Software Inventory Logging | Microsoft Learn
+# Manage Software Inventory Logging
 
 This document describes how to manage Software Inventory Logging, a feature that helps datacenter administrators easily log Microsoft software asset management data for their deployments over time. This document describes how to manage Software Inventory Logging. Before using Software Inventory Logging with Windows Server 2012 R2, make sure that Windows Update [KB 3000850](https://support.microsoft.com/kb/3000850) and [KB 3060681](https://support.microsoft.com/kb/3060681) are installed on each system needing to be inventoried. No Windows Updates are required for Windows Server 2016. This feature runs locally on each server to be inventoried. It does not collect data from remote servers.
 

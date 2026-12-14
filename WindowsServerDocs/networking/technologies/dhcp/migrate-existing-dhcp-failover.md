@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Migrate existing DHCP failover deployment on Windows Server | Microsoft Learn
+description: This article serves as a guide for how to migrate a Dynamic Host Configuration Protocol (DHCP) failover relationship in Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/technologies/dhcp/migrate-existing-dhcp-failover
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 546cac70-69c7-4d13-cc1e-2af21c7a81b0
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: This article serves as a guide for how to migrate a Dynamic Host Configuration Protocol (DHCP) failover relationship in Windows Server.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-05-08T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-05-08T00:00:00Z
 document_id: 1342da2c-b17d-a796-2b5c-b601b12c9cc1
 document_version_independent_id: 1342da2c-b17d-a796-2b5c-b601b12c9cc1
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/technologies/dhcp/migrate-existing-dhcp-failover.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/technologies/dhcp/migrate-existing-dhcp-failover
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/technologies/dhcp/migrate-existing-dhcp-failover.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-platformId: 546cac70-69c7-4d13-cc1e-2af21c7a81b0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/technologies/dhcp/migrate-existing-dhcp-failover.md
 ---
 
-# Migrate existing DHCP failover deployment on Windows Server | Microsoft Learn
+# Migrate existing DHCP failover deployment on Windows Server
 
 Migrating an existing DHCP failover deployment to a newer version of Windows Server ensures your network infrastructure remains up-to-date, secure, and efficient. This comprehensive guide walks you through the entire migration process, starting with breaking the failover relationship on your current servers, exporting and importing DHCP settings, and configuring failover on the new servers. By following this guide, IT administrators can transition their DHCP failover setup to the latest Windows Server environment, ensuring minimal downtime, and uninterrupted network services.
 

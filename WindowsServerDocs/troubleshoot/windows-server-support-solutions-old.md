@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Top support solutions for Windows Server | Microsoft Learn
+description: Get links to solutions for Windows Server issues
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/troubleshoot/windows-server-support-solutions-old
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 26848a0f-fcab-8615-2eb3-f7b962f51716
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: troubleshoot
 ms.update-cycle: 1095-days
-description: Get links to solutions for Windows Server issues
-ms.date: 2018-03-16T00:00:00.0000000Z
+ms.date: 2018-03-16T00:00:00Z
 ms.topic: troubleshooting
 author: robinharwood
 ms.author: roharwoo
-locale: en-us
 document_id: b05a2f54-463b-3903-7782-946c8499bdfd
 document_version_independent_id: 04ed0d4c-b12f-024a-7d6a-de4329d127ac
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/troubleshoot/windows-server-support-solutions-old.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: troubleshoot/windows-server-support-solutions-old
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/troubleshoot/windows-server-support-solutions-old.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 26848a0f-fcab-8615-2eb3-f7b962f51716
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/troubleshoot/windows-server-support-solutions-old.md
 ---
 
-# Top support solutions for Windows Server | Microsoft Learn
+# Top support solutions for Windows Server
 
 Microsoft regularly releases both updates and solutions for Windows Server. To ensure your servers can receive future updates, including security updates, it's important to keep your servers updated. Check out [Windows 10 and Windows Server 2016 update history](https://support.microsoft.com/help/4000825/windows-10-windows-server-2016-update-history) for a complete list of released updates.
 

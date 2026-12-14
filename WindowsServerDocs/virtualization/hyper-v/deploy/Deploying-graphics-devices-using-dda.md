@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Deploy graphics devices by using Discrete Device Assignment | Microsoft Learn
+description: Learn how to use DDA to deploy graphics devices in Windows Server and how to mount a GPU to a virtual machine.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/deploy/deploying-graphics-devices-using-dda
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 388fa753-2299-7c28-7356-745bc38809cc
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: Learn how to use DDA to deploy graphics devices in Windows Server and how to mount a GPU to a virtual machine.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2026-01-30T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-01-30T00:00:00Z
 document_id: cd3f9056-fa1c-5f71-e7ff-538829bf6f2f
 document_version_independent_id: 2613fd35-4215-9b6c-0c25-19638049e61f
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/deploy/Deploying-graphics-devices-using-dda.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/deploy/deploying-graphics-devices-using-dda
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/deploy/Deploying-graphics-devices-using-dda.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: 388fa753-2299-7c28-7356-745bc38809cc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/deploy/Deploying-graphics-devices-using-dda.md
 ---
 
-# Deploy graphics devices by using Discrete Device Assignment | Microsoft Learn
+# Deploy graphics devices by using Discrete Device Assignment
 
 Learn how to use Discrete Device Assignment (DDA) to pass an entire PCIe device into a virtual machine (VM) on standalone (non-clustered) Hyper-V hosts with PowerShell. Doing so allows high performance access to devices like [NVMe storage](deploying-storage-devices-using-dda) or graphics cards from within a VM while being able to apply the device's native drivers. For more information on devices that work and possible security implications, see [Plan for Deploying Devices using Discrete Device Assignment](../plan/plan-for-deploying-devices-using-discrete-device-assignment).
 

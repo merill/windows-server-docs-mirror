@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: BranchCache Hosted Cache Mode Deployment Planning | Microsoft Learn
+description: Learn how to plan your deployment of BranchCache in Hosted Cache mode.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/core-network-guide/cncg/bc-hcm/3-bc-hcm-plan
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: ee7ca7ab-c5b3-edc7-e628-41901e59a5e2
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Learn how to plan your deployment of BranchCache in Hosted Cache mode.
 ms.topic: concept-article
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2020-08-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2020-08-07T00:00:00Z
 document_id: 5ae68b99-74f7-e163-c505-d5bc5f95af65
 document_version_independent_id: 8bf9e47d-7064-e88c-3db9-4603f20f383c
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/core-network-guide/cncg/bc-hcm/3-Bc-Hcm-Plan.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/core-network-guide/cncg/bc-hcm/3-bc-hcm-plan
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/core-network-guide/cncg/bc-hcm/3-Bc-Hcm-Plan.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-platformId: ee7ca7ab-c5b3-edc7-e628-41901e59a5e2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/core-network-guide/cncg/bc-hcm/3-Bc-Hcm-Plan.md
 ---
 
-# BranchCache Hosted Cache Mode Deployment Planning | Microsoft Learn
+# BranchCache Hosted Cache Mode Deployment Planning
 
 You can use this topic to plan your deployment of BranchCache in Hosted Cache mode.
 

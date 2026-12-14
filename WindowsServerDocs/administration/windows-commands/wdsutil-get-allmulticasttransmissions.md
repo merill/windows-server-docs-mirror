@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: wdsutil get-allmulticasttransmissions | Microsoft Learn
+description: Reference article for wdsutil get-allmulticasttransmissions, which displays information about all multicast transmissions on a server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/wdsutil-get-allmulticasttransmissions
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 552d9041-588f-66fb-d971-c975e1189ba4
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for wdsutil get-allmulticasttransmissions, which displays information about all multicast transmissions on a server.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2017-10-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2017-10-16T00:00:00Z
 document_id: 9f4140b5-401c-8e2c-0b21-012d808b6a65
 document_version_independent_id: fb17b335-ce95-711a-74a4-7d8557f026e3
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/wdsutil-get-allmulticasttransmissions.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/wdsutil-get-allmulticasttransmissions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/wdsutil-get-allmulticasttransmissions.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 552d9041-588f-66fb-d971-c975e1189ba4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/wdsutil-get-allmulticasttransmissions.md
 ---
 
-# wdsutil get-allmulticasttransmissions | Microsoft Learn
+# wdsutil get-allmulticasttransmissions
 
 Displays information about all multicast transmissions on a server.
 

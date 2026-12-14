@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Data Deduplication interoperability in Windows Server | Microsoft Learn
+description: Discover supported and unsupported scenarios to ensure compatibility and avoid configuration issues in your Windows Server environment.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/data-deduplication/interop
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 360e8aff-ae92-bc3d-b0b1-d3cb94c79e15
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: Discover supported and unsupported scenarios to ensure compatibility and avoid configuration issues in your Windows Server environment.
 ms.topic: concept-article
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-06-30T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-06-30T00:00:00Z
 document_id: fbca43fe-2459-af79-0ab0-6c598217239f
 document_version_independent_id: 7e824aea-3911-d256-4002-d62711005efd
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/data-deduplication/interop.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/data-deduplication/interop
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/data-deduplication/interop.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 360e8aff-ae92-bc3d-b0b1-d3cb94c79e15
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/data-deduplication/interop.md
 ---
 
-# Data Deduplication interoperability in Windows Server | Microsoft Learn
+# Data Deduplication interoperability in Windows Server
 
 Data Deduplication is a Windows Server feature that helps optimize storage by identifying and removing duplicate data without affecting file access or integrity. This article describes how Data Deduplication interoperates with other Windows Server technologies, including supported and unsupported scenarios. Use this information to ensure compatibility and maintain optimal performance when deploying Data Deduplication in your environment.
 

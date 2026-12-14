@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: cmd | Microsoft Learn
+description: Reference article for the cmd command, which starts a new instance of the command interpreter.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/cmd
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 6a3eea47-97e9-8121-9c98-96d81e697390
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the cmd command, which starts a new instance of the command interpreter.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-05-23T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-05-23T00:00:00Z
 document_id: 0df94452-999b-43a0-be42-722fbabedaf3
 document_version_independent_id: 84206d79-507f-b562-9d3f-cc3683b7abe6
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/cmd.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/cmd
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/cmd.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 6a3eea47-97e9-8121-9c98-96d81e697390
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/cmd.md
 ---
 
-# cmd | Microsoft Learn
+# cmd
 
 Starts a new instance of the command interpreter, cmd.exe. If used without parameters, `cmd` displays the version and copyright information of the operating system.
 

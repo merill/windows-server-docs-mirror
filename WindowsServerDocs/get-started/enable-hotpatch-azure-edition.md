@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Enable Hotpatch for Azure Edition virtual machines | Microsoft Learn
+description: 'Learn how to enable Hotpatch for Windows Server Datacenter: Azure Edition when built using ISO installation media.'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/get-started/enable-hotpatch-azure-edition
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: bd528530-6a86-b02d-1cc4-e1e5d283daa5
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: getting-started
 ms.update-cycle: 365-days
-description: 'Learn how to enable Hotpatch for Windows Server Datacenter: Azure Edition when built using ISO installation media.'
 author: robinharwood
 ms.author: roharwoo
 ms.topic: how-to
-ms.date: 2026-12-03T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-12-03T00:00:00Z
 document_id: c8228819-98c5-dfc3-ecaf-a89ea4e4e093
 document_version_independent_id: c8228819-98c5-dfc3-ecaf-a89ea4e4e093
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/get-started/enable-hotpatch-azure-edition.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: get-started/enable-hotpatch-azure-edition
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/get-started/enable-hotpatch-azure-edition.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/289b8734-3abd-4162-bc19-e661c3f4c940
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a94795e-9024-410d-b38e-b67941440893
-platformId: bd528530-6a86-b02d-1cc4-e1e5d283daa5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/get-started/enable-hotpatch-azure-edition.md
 ---
 
-# Enable Hotpatch for Azure Edition virtual machines | Microsoft Learn
+# Enable Hotpatch for Azure Edition virtual machines
 
 Hotpatch for Windows Server 2022 Datacenter: Azure Edition virtual machines (VMs) hosted on Azure Local allows you to install security updates on an ISO-deployed machine on Azure Local without requiring a reboot after installation. You can use Hotpatch with both Desktop Experience and Server Core. This article will teach you how to configure Hotpatch after installing or upgrading the operating system using an ISO.
 

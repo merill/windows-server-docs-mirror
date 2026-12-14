@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Enable DNS Logging and Diagnostics in Windows Server | Microsoft Learn
+description: Learn how to enable enhanced DNS logging, auditing, and analytic events for the DNS Server role in Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/dns/dns-logging-and-diagnostics
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 2532790c-c617-477d-1dc1-a33c26fd7a90
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Learn how to enable enhanced DNS logging, auditing, and analytic events for the DNS Server role in Windows Server.
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-02-27T00:00:00.0000000Z
+ms.date: 2025-02-27T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 231ffd11-4765-3f30-fd12-53b5bc7b2469
 document_version_independent_id: 231ffd11-4765-3f30-fd12-53b5bc7b2469
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/dns/dns-logging-and-diagnostics.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/dns/dns-logging-and-diagnostics
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/dns/dns-logging-and-diagnostics.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 2532790c-c617-477d-1dc1-a33c26fd7a90
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/dns/dns-logging-and-diagnostics.md
 ---
 
-# Enable DNS Logging and Diagnostics in Windows Server | Microsoft Learn
+# Enable DNS Logging and Diagnostics in Windows Server
 
 Learn how to enable enhanced DNS logging, auditing, and analytic events for the DNS Server role in Windows Server. DNS logging and diagnostics provide detailed information about DNS server operations, including zone changes, dynamic updates, and DNSSEC operations. DNS logging and diagnostics can help you monitor DNS server performance, troubleshoot DNS issues, and track DNS server activity.
 

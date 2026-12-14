@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Prepare your development environment | Microsoft Learn
+description: Preparing your development environment Windows Admin Center SDK (Project Honolulu)
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/extend/prepare-development-environment
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: c1d2ee7c-55fe-540d-c2b0-2fda094b1f88
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-admin-center
 ms.update-cycle: 365-days
 feedback_product_url: https://aka.ms/wacfeedback
-description: Preparing your development environment Windows Admin Center SDK (Project Honolulu)
 ms.topic: how-to
 author: davannaw-msft
 ms.author: dawhite
 ms.localizationpriority: medium
-ms.date: 2026-08-17T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-08-17T00:00:00Z
 document_id: 3c1ca48c-bed3-ec92-de57-937a96695526
 document_version_independent_id: 638dfd52-44a5-a090-7cc6-d72c46cdb8a9
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/manage/windows-admin-center/extend/prepare-development-environment.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage/windows-admin-center/extend/prepare-development-environment
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/manage/windows-admin-center/extend/prepare-development-environment.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: c1d2ee7c-55fe-540d-c2b0-2fda094b1f88
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/manage/windows-admin-center/extend/prepare-development-environment.md
 ---
 
-# Prepare your development environment | Microsoft Learn
+# Prepare your development environment
 
 Let's get started developing extensions with the Windows Admin Center SDK! In this document, we'll cover the process to get your environment up and running to build and test an extension for Windows Admin Center.
 

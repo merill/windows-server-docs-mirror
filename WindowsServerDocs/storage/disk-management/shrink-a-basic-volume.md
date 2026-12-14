@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Shrink a Basic Volume | Microsoft Learn
+description: See how to decrease the space used by primary partitions and logical drives by shrinking them into adjacent, contiguous space on the same disk.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/disk-management/shrink-a-basic-volume
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: dfeede01-f491-ab0b-a838-f6224091ed1c
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: See how to decrease the space used by primary partitions and logical drives by shrinking them into adjacent, contiguous space on the same disk.
-ms.date: 2025-04-22T00:00:00.0000000Z
+ms.date: 2025-04-22T00:00:00Z
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-locale: en-us
 document_id: f91258c0-7929-4d60-3f88-e67c957584c6
 document_version_independent_id: d952a74b-1f86-de68-df1e-1956ac045fc7
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/disk-management/shrink-a-basic-volume.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/disk-management/shrink-a-basic-volume
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/disk-management/shrink-a-basic-volume.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-platformId: dfeede01-f491-ab0b-a838-f6224091ed1c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/disk-management/shrink-a-basic-volume.md
 ---
 
-# Shrink a Basic Volume | Microsoft Learn
+# Shrink a Basic Volume
 
 You can decrease the space used by primary partitions and logical drives by shrinking them into adjacent, contiguous space on the same disk. For example, you might discover that you need another partition but don't have more disks. To create new unallocated space, you can shrink the existing partition from the end of the volume. That space can then be used for a new partition. Certain file types can block the shrink operation. For more information, see Other considerations.
 

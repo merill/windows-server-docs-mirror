@@ -1,48 +1,41 @@
 ---
-layout: Conceptual
 title: DNSSEC Key Master | Microsoft Learn
+description: Understand the role of the Key Master in DNSSEC deployments, including key management, server requirements, and transfer scenarios.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/dns/dnssec-key-master
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 36549b75-9206-5cd3-1de8-b364e52e5778
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Understand the role of the Key Master in DNSSEC deployments, including key management, server requirements, and transfer scenarios.
 author: Orin-Thomas
 ms.author: roharwoo
 ms.topic: concept-article
-ms.date: 2025-08-01T00:00:00.0000000Z
+ms.date: 2025-08-01T00:00:00Z
 ms.custom: template-how-to, team=cloud_advocates
 ai-usage: ai-assisted
-locale: en-us
 document_id: 445fe283-a319-6cee-3d77-ac632b575e12
 document_version_independent_id: 445fe283-a319-6cee-3d77-ac632b575e12
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/dns/dnssec-key-master.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/dns/dnssec-key-master
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/dns/dnssec-key-master.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 36549b75-9206-5cd3-1de8-b364e52e5778
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/dns/dnssec-key-master.md
 ---
 
-# DNSSEC Key Master | Microsoft Learn
+# DNSSEC Key Master
 
 In this article, you'll learn about what the Key Master is, its role in DNS Security Extensions (DNSSEC) deployments, and how to manage it effectively.
 

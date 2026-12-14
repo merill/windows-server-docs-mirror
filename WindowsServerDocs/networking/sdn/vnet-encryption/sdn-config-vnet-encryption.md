@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Configure Encryption for a Virtual Network | Microsoft Learn
+description: Learn how to create the encryption certificate, create the certificate credential, and configuring a virtual network for encryption.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/sdn/vnet-encryption/sdn-config-vnet-encryption
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 0829a7ef-d86d-8f00-903f-f25edf57d3c0
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: sdn
 ms.update-cycle: 1095-days
-description: Learn how to create the encryption certificate, create the certificate credential, and configuring a virtual network for encryption.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2021-11-02T00:00:00.0000000Z
-locale: en-us
+ms.date: 2021-11-02T00:00:00Z
 document_id: 282db077-10f2-b428-9c13-6f63018c2c06
 document_version_independent_id: 48e8e2b8-bbc9-3a22-8593-cdbfb83c9ef9
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/sdn/vnet-encryption/sdn-config-vnet-encryption.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/sdn/vnet-encryption/sdn-config-vnet-encryption
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/sdn/vnet-encryption/sdn-config-vnet-encryption.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/20ed8455-bc18-4537-87a4-83784e7b2a39
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9a7f703b-30bb-4d62-9eb4-97213f571849
-platformId: 0829a7ef-d86d-8f00-903f-f25edf57d3c0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/sdn/vnet-encryption/sdn-config-vnet-encryption.md
 ---
 
-# Configure Encryption for a Virtual Network | Microsoft Learn
+# Configure Encryption for a Virtual Network
 
 Virtual network encryption allows for encryption of virtual network traffic between VMs that communicate with each other within subnets marked as ‘Encryption Enabled.' It also utilizes Datagram Transport Layer Security (DTLS) on the virtual subnet to encrypt packets. DTLS protects against eavesdropping, tampering, and forgery by anyone with access to the physical network.
 

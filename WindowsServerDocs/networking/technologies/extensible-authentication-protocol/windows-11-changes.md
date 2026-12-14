@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: EAP - What's changed in Windows 11 | Microsoft Learn
+description: This article presents information about the changes in Windows 11 for Extensible Authentication Protocol (EAP) settings.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/technologies/extensible-authentication-protocol/windows-11-changes
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 94098b98-5364-7823-bc52-b2f07c82c373
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: This article presents information about the changes in Windows 11 for Extensible Authentication Protocol (EAP) settings.
 author: robinharwood
 ms.author: roharwoo
 ms.topic: concept-article
-ms.date: 2024-06-27T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-06-27T00:00:00Z
 document_id: c8121181-78f8-a648-f02b-b70d9ee0aff9
 document_version_independent_id: c8121181-78f8-a648-f02b-b70d9ee0aff9
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/technologies/extensible-authentication-protocol/windows-11-changes.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/technologies/extensible-authentication-protocol/windows-11-changes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/technologies/extensible-authentication-protocol/windows-11-changes.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19ec6774-09b8-473e-a17e-b17b518bbad7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ade36b61-c646-4bd8-87ee-f3a843461962
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 94098b98-5364-7823-bc52-b2f07c82c373
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/technologies/extensible-authentication-protocol/windows-11-changes.md
 ---
 
-# EAP - What's changed in Windows 11 | Microsoft Learn
+# EAP - What's changed in Windows 11
 
 Windows 11 supports WPA3-Enterprise, a Wi-Fi security standard that defines a set of requirements around server certificate validation for EAP authentication. Windows 11 also supports TLS 1.3 by default. This article details the changes in EAP behavior in Windows 11 due to these features.
 

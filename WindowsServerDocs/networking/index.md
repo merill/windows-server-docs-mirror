@@ -1,48 +1,45 @@
 ---
-layout: Landing
 title: Networking documentation | Microsoft Learn
+description: This topic provides an overview of the Software Defined Networking and Network Platform technologies that are available in Windows Server 2016.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/
-summary: Networking is a foundational part of the Software Defined Datacenter (SDDC) platform, and Windows Server 2016 provides new and improved Software Defined Networking (SDN) technologies to help you move to a fully realized SDDC solution for your organization.
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: aac2f754-0555-8fea-7554-f2ab8574f520
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: landing
+summary: Networking is a foundational part of the Software Defined Datacenter (SDDC) platform, and Windows Server 2016 provides new and improved Software Defined Networking (SDN) technologies to help you move to a fully realized SDDC solution for your organization.
+schema: Landing
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: This topic provides an overview of the Software Defined Networking and Network Platform technologies that are available in Windows Server 2016.
 ms.topic: landing-page
 author: AnirbanPaul
 ms.author: anpaul
-ms.date: 2020-06-11T00:00:00.0000000Z
+ms.date: 2020-06-11T00:00:00Z
 ms.localizationpriority: medium
-locale: en-us
 document_id: 287a4a92-1243-f965-d8f1-c13ba34cf94b
 document_version_independent_id: 8c1544d2-95cf-7779-16ac-164e6add54b8
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/index.yml
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: landing
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/index.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
 2PlusCloud:
 - Azure
 - M365
 - Power
-__autotagging_hash:
-- 56CCE17B1A504D701ED6A8196CA4778D76BB3C650E002613D86938441D1C582B
-platformId: aac2f754-0555-8fea-7554-f2ab8574f520
+- Azure
+- M365
+- Power
+__autotagging_hash: 56CCE17B1A504D701ED6A8196CA4778D76BB3C650E002613D86938441D1C582B
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/index.yml
 ---
 
 # Networking documentation

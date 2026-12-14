@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Install the BranchCache Feature | Microsoft Learn
+description: Learn how to install the BranchCache feature and start the BranchCache service on a computer running Windows Server 2016, Windows Server 2012 R2, or Windows Server 2012.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/branchcache/deploy/install-the-branchcache-feature
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 60689536-e105-23f5-cc57-09c2e3e17ad2
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Learn how to install the BranchCache feature and start the BranchCache service on a computer running Windows Server 2016, Windows Server 2012 R2, or Windows Server 2012.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2021-01-05T00:00:00.0000000Z
-locale: en-us
+ms.date: 2021-01-05T00:00:00Z
 document_id: 3e94268e-a5ec-5a5e-a4b0-f6f219f98a97
 document_version_independent_id: 4074a136-191b-17d6-2f09-6467f55f96e0
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/branchcache/deploy/Install-the-BranchCache-Feature.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/branchcache/deploy/install-the-branchcache-feature
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/branchcache/deploy/Install-the-BranchCache-Feature.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 60689536-e105-23f5-cc57-09c2e3e17ad2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/branchcache/deploy/Install-the-BranchCache-Feature.md
 ---
 
-# Install the BranchCache Feature | Microsoft Learn
+# Install the BranchCache Feature
 
 You can use this procedure to install the BranchCache feature and start the BranchCache service on a computer running Windows Server® 2016, Windows Server 2012 R2, or Windows Server 2012.
 

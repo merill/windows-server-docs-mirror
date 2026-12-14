@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Checklist - Configuring the Account Partner Organization | Microsoft Learn
+description: 'Learn more about: Checklist: Configuring the Account Partner Organization'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/deployment/checklist--configuring-the-account-partner-organization
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: d0cfd4c6-1e74-19f2-5824-cbe6ef0a562f
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,34 +14,26 @@ ms.subservice: ad-fs
 ms.update-cycle: 1095-days
 ms.author: justinha
 author: Justinha
-description: 'Learn more about: Checklist: Configuring the Account Partner Organization'
-ms.date: 2024-02-13T00:00:00.0000000Z
+ms.date: 2024-02-13T00:00:00Z
 ms.topic: checklist
-locale: en-us
 document_id: bb1f6762-5f15-b683-d7f3-3ab97dffdb9f
 document_version_independent_id: 47c10c58-de4a-2d0c-2b23-7190822c3674
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-fs/deployment/Checklist--Configuring-the-Account-Partner-Organization.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-fs/deployment/checklist--configuring-the-account-partner-organization
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-fs/deployment/Checklist--Configuring-the-Account-Partner-Organization.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: d0cfd4c6-1e74-19f2-5824-cbe6ef0a562f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-fs/deployment/Checklist--Configuring-the-Account-Partner-Organization.md
 ---
 
-# Checklist - Configuring the Account Partner Organization | Microsoft Learn
+# Checklist - Configuring the Account Partner Organization
 
 The account partner organization contains the users that will access Web-based applications in the resource partner. Administrators in this organization must use the AD FS Management snap-in to create relying party trusts to represent their trust relationships with resource partner organizations. In turn, the resource partner administrator must create claims provider trusts for each account partner organization that they want to trust.
 

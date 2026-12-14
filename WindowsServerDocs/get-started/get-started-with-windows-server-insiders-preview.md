@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Get started with Windows Server Insiders Preview | Microsoft Learn
+description: This article describes how users can become Windows Server Insiders members and test Windows Server Insiders Preview release builds.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/get-started/get-started-with-windows-server-insiders-preview
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: f67ce0d9-702d-4b91-5ba6-5b4a5b91783f
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: getting-started
 ms.update-cycle: 365-days
-description: This article describes how users can become Windows Server Insiders members and test Windows Server Insiders Preview release builds.
 ms.topic: get-started
 author: robinharwood
 ms.author: roharwoo
 ms.contributor: stacycl
-ms.date: 2024-11-22T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-11-22T00:00:00Z
 document_id: f7947976-1afb-befe-2660-09d02bd83b79
 document_version_independent_id: f7947976-1afb-befe-2660-09d02bd83b79
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/get-started/get-started-with-windows-server-insiders-preview.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: get-started/get-started-with-windows-server-insiders-preview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/get-started/get-started-with-windows-server-insiders-preview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: f67ce0d9-702d-4b91-5ba6-5b4a5b91783f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/get-started/get-started-with-windows-server-insiders-preview.md
 ---
 
-# Get started with Windows Server Insiders Preview | Microsoft Learn
+# Get started with Windows Server Insiders Preview
 
 Join the Windows Insider Program for Windows Server and gain exclusive access to Windows Server Insider Previews and Remote Server Administration tools. By becoming a part of this community, you'll have the opportunity to help shape the future of Windows Server and be at the forefront of innovation!
 

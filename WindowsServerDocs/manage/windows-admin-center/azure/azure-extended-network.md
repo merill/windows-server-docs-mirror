@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Extend your on-premises subnets into Azure using extended network for Azure | Microsoft Learn
+description: Extend your on-premises subnets into Azure using extended network for Azure
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/azure/azure-extended-network
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: ec9b9f49-988b-d762-1ee9-31b31c80b033
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-admin-center
 ms.update-cycle: 365-days
 feedback_product_url: https://aka.ms/wacfeedback
-description: Extend your on-premises subnets into Azure using extended network for Azure
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2019-12-17T00:00:00.0000000Z
+ms.date: 2019-12-17T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 589ff9f9-fedf-357f-93b4-2118af942443
 document_version_independent_id: a8a9470d-2778-530a-f30e-ae53d83de7df
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/manage/windows-admin-center/azure/azure-extended-network.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage/windows-admin-center/azure/azure-extended-network
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/manage/windows-admin-center/azure/azure-extended-network.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: ec9b9f49-988b-d762-1ee9-31b31c80b033
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/manage/windows-admin-center/azure/azure-extended-network.md
 ---
 
-# Extend your on-premises subnets into Azure using extended network for Azure | Microsoft Learn
+# Extend your on-premises subnets into Azure using extended network for Azure
 
 Extended network for Azure enables you to stretch an on-premises subnet into Azure to let on-premises virtual machines keep their original on-premises private IP addresses when migrating to Azure.
 

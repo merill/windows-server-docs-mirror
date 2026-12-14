@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: High-performance networking | Microsoft Learn
+description: Learn about high-performance networking and how hardware accelerations improve networking performance in conjunction with the software but are not intimately part of any software feature.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/technologies/hpn/hpn-hardware-only-features
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: d66cecb0-8e00-4a44-279f-7a33578b65e4
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Learn about high-performance networking and how hardware accelerations improve networking performance in conjunction with the software but are not intimately part of any software feature.
 ms.topic: concept-article
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2021-10-26T00:00:00.0000000Z
-locale: en-us
+ms.date: 2021-10-26T00:00:00Z
 document_id: 57d9f2cd-4171-80c3-8e5a-d0cf4218c3e2
 document_version_independent_id: e33109ce-190e-dbc5-788b-d1dbea209187
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/technologies/hpn/hpn-hardware-only-features.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/technologies/hpn/hpn-hardware-only-features
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/technologies/hpn/hpn-hardware-only-features.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/289b8734-3abd-4162-bc19-e661c3f4c940
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a94795e-9024-410d-b38e-b67941440893
-platformId: d66cecb0-8e00-4a44-279f-7a33578b65e4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/technologies/hpn/hpn-hardware-only-features.md
 ---
 
-# High-performance networking | Microsoft Learn
+# High-performance networking
 
 These hardware accelerations improve networking performance in conjunction with the software but are not intimately part of any software feature. Examples of these include Interrupt Moderation, Flow Control, and Receive-side IPv4 Checksum Offload. To learn more, see [Host network requirements for Azure Local](/en-us/azure/azure-local/concepts/host-network-requirements?context=/windows-server/context/windows-server-edge-networking).
 

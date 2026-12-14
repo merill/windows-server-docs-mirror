@@ -1,47 +1,39 @@
 ---
-layout: FAQ
 title: Windows LAPS frequently asked questions | Microsoft Learn
+description: Get answers to frequently asked questions about Windows LAPS.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/laps/laps-faq
-summary: >
-  <p>This article provides answers to many commonly asked questions about Windows Local Administrator
-
-  Password Solution (Windows LAPS).</p>
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: a5d26e33-6cdd-5de7-3628-fc29358a2f42
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: faq
+summary: "<p>This article provides answers to many commonly asked questions about Windows Local Administrator\nPassword Solution (Windows LAPS).</p>"
+schema: FAQ
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: Get answers to frequently asked questions about Windows LAPS.
 author: jay98014
 ms.author: roharwoo
 ms.topic: faq
-ms.date: 2025-05-12T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-05-12T00:00:00Z
 document_id: 991083f2-950b-3d1c-4f80-14c9a61176de
 document_version_independent_id: 991083f2-950b-3d1c-4f80-14c9a61176de
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/laps/laps-faq.yml
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: faq
 toc_rel: ../toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/laps/laps-faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/laps/laps-faq.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: a5d26e33-6cdd-5de7-3628-fc29358a2f42
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/laps/laps-faq.yml
 ---
 
-# Windows LAPS frequently asked questions | Microsoft Learn
+# Windows LAPS frequently asked questions
 
 This article provides answers to many commonly asked questions about Windows Local Administrator Password Solution (Windows LAPS).
 

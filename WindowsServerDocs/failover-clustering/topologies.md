@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Failover Clustering topologies in Windows Server | Microsoft Learn
+description: Learn about the different failover cluster topologies available in Windows Server, including single rack, campus, stretch, and multi-cluster configurations.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/failover-clustering/topologies
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 1bd1d2a2-e141-6656-30ad-1af8225b7411
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: failover-clustering
 ms.update-cycle: 1095-days
-description: Learn about the different failover cluster topologies available in Windows Server, including single rack, campus, stretch, and multi-cluster configurations.
 author: robinharwood
 ms.author: roharwoo
 ms.topic: concept-article
-ms.date: 2026-02-24T00:00:00.0000000Z
+ms.date: 2026-02-24T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: e34fddb5-a63e-5abd-46fa-b140dba0dce0
 document_version_independent_id: e34fddb5-a63e-5abd-46fa-b140dba0dce0
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/failover-clustering/topologies.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: failover-clustering/topologies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/failover-clustering/topologies.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/289b8734-3abd-4162-bc19-e661c3f4c940
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a94795e-9024-410d-b38e-b67941440893
-platformId: 1bd1d2a2-e141-6656-30ad-1af8225b7411
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/failover-clustering/topologies.md
 ---
 
-# Failover Clustering topologies in Windows Server | Microsoft Learn
+# Failover Clustering topologies in Windows Server
 
 Windows Server Failover Clustering supports multiple deployment topologies to meet different business requirements for high availability and disaster recovery for your applications, services, and data. These topologies provide the reliability, resilience, and uptime critical across on-premises, hybrid, public cloud, private cloud, and sovereign cloud environments.
 

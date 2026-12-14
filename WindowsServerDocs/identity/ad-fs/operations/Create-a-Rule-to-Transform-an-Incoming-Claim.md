@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Create a Rule to Transform an Incoming Claim | Microsoft Learn
+description: 'Learn more about: Create a Rule to Transform an Incoming Claim'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/operations/create-a-rule-to-transform-an-incoming-claim
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: d9a9c87c-1ef0-825a-2859-18fb04483481
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,34 +14,26 @@ ms.subservice: ad-fs
 ms.update-cycle: 1095-days
 ms.author: justinha
 author: Justinha
-description: 'Learn more about: Create a Rule to Transform an Incoming Claim'
-ms.date: 2024-02-13T00:00:00.0000000Z
+ms.date: 2024-02-13T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 9fc5faeb-ed96-ecbe-63e3-8e3dd7ac59d5
 document_version_independent_id: aee0f598-002a-bcf6-43c2-ef2c9f10a311
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-fs/operations/Create-a-Rule-to-Transform-an-Incoming-Claim.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-fs/operations/create-a-rule-to-transform-an-incoming-claim
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-fs/operations/Create-a-Rule-to-Transform-an-Incoming-Claim.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-platformId: d9a9c87c-1ef0-825a-2859-18fb04483481
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-fs/operations/Create-a-Rule-to-Transform-an-Incoming-Claim.md
 ---
 
-# Create a Rule to Transform an Incoming Claim | Microsoft Learn
+# Create a Rule to Transform an Incoming Claim
 
 By using the **Transform an Incoming Claim** rule template in Active Directory Federation Services (AD FS), you can select an incoming claim, change its claim type, and change its claim value. For example, you can use this rule template to create a rule that sends a role claim with the same claim value of an incoming group claim. You can also use this rule to send a group claim with a claim value of Purchasers when there is an incoming group claim with a value of Admins, or you can send only user principal name (UPN) claims that end with @fabrikam.
 

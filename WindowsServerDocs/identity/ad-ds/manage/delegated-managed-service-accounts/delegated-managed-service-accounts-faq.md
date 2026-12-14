@@ -1,45 +1,39 @@
 ---
-layout: FAQ
 title: Delegated Managed Service Accounts FAQ | Microsoft Learn
+description: Frequently asked questions about Delegated Managed Service Accounts (dMSA).
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/delegated-managed-service-accounts/delegated-managed-service-accounts-faq
-summary: >
-  <p>This article contains answers to frequently asked questions (FAQs) about using Delegated Managed Service Accounts (dMSA) in Windows Server 2025.</p>
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 172bcb43-f154-9712-4afb-39fd7fb13249
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: faq
+summary: <p>This article contains answers to frequently asked questions (FAQs) about using Delegated Managed Service Accounts (dMSA) in Windows Server 2025.</p>
+schema: FAQ
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: Frequently asked questions about Delegated Managed Service Accounts (dMSA).
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2024-08-15T00:00:00.0000000Z
+ms.date: 2024-08-15T00:00:00Z
 ms.topic: faq
-locale: en-us
 document_id: f804c40c-6cd4-8c2a-b615-d0180dcee623
 document_version_independent_id: f804c40c-6cd4-8c2a-b615-d0180dcee623
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/manage/delegated-managed-service-accounts/delegated-managed-service-accounts-faq.yml
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: faq
 toc_rel: ../../../toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/manage/delegated-managed-service-accounts/delegated-managed-service-accounts-faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/manage/delegated-managed-service-accounts/delegated-managed-service-accounts-faq.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a23d1459-ff4f-4288-9c98-4f3aadd3dfc9
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d5608e6c-9521-4a4c-8ca0-7a000d2f4bfd
-platformId: 172bcb43-f154-9712-4afb-39fd7fb13249
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/manage/delegated-managed-service-accounts/delegated-managed-service-accounts-faq.yml
 ---
 
-# Delegated Managed Service Accounts FAQ | Microsoft Learn
+# Delegated Managed Service Accounts FAQ
 
 This article contains answers to frequently asked questions (FAQs) about using Delegated Managed Service Accounts (dMSA) in Windows Server 2025.
 

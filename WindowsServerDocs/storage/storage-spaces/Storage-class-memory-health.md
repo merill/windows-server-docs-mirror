@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Storage-class Memory (NVDIMM-N) Health Management in Windows | Microsoft Learn
+description: 'Learn more about: Storage-class Memory (NVDIMM-N) Health Management in Windows'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/storage-spaces/storage-class-memory-health
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 107bf57e-38c6-513e-9a9e-a73649597f95
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage-spaces
 ms.update-cycle: 1095-days
-description: 'Learn more about: Storage-class Memory (NVDIMM-N) Health Management in Windows'
 ms.author: roharwoo
 ms.topic: concept-article
 author: robinharwood
-ms.date: 2019-06-25T00:00:00.0000000Z
-locale: en-us
+ms.date: 2019-06-25T00:00:00Z
 document_id: e8fa1509-78bf-abb4-da52-d512c57f85ac
 document_version_independent_id: 55776b9a-1d42-e788-777b-5efc8c763c4b
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/storage-spaces/Storage-class-memory-health.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/storage-spaces/storage-class-memory-health
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/storage-spaces/Storage-class-memory-health.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 107bf57e-38c6-513e-9a9e-a73649597f95
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/storage-spaces/Storage-class-memory-health.md
 ---
 
-# Storage-class Memory (NVDIMM-N) Health Management in Windows | Microsoft Learn
+# Storage-class Memory (NVDIMM-N) Health Management in Windows
 
 This article provides system administrators and IT Pros with information about error handling and health management specific to storage-class memory (NVDIMM-N) devices in Windows, highlighting the differences between storage-class memory and traditional storage devices.
 

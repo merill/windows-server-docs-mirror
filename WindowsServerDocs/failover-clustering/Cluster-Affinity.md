@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Cluster affinity | Microsoft Learn
+description: This article describes failover cluster affinity and antiaffinity levels
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/failover-clustering/cluster-affinity
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: e2741bd6-ea1d-b86c-49a4-6be89e1ee703
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -12,33 +15,25 @@ ms.update-cycle: 1095-days
 ms.topic: concept-article
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2021-10-20T00:00:00.0000000Z
-description: This article describes failover cluster affinity and antiaffinity levels
-locale: en-us
+ms.date: 2021-10-20T00:00:00Z
 document_id: 9e3fbba0-6f07-6b29-a184-fb2b31414b69
 document_version_independent_id: baafd6b1-5edd-944a-5c2b-9f22c285c4cb
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/failover-clustering/Cluster-Affinity.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: failover-clustering/cluster-affinity
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/failover-clustering/Cluster-Affinity.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: e2741bd6-ea1d-b86c-49a4-6be89e1ee703
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/failover-clustering/Cluster-Affinity.md
 ---
 
-# Cluster affinity | Microsoft Learn
+# Cluster affinity
 
 A failover cluster can hold many roles that can move between nodes and run. There are times when certain roles (that is, virtual machines, resource groups, and so on) should not run on the same node. This could be because of resource consumption, memory usage, and so on. For example, there are two virtual machines that are memory and CPU intensive and if the two virtual machines are running on the same node, one or both of the virtual machines could have performance impact issues. This article will explain cluster antiaffinity levels and how you can use them.
 

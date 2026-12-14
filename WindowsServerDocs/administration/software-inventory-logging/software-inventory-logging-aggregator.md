@@ -1,47 +1,41 @@
 ---
-layout: Conceptual
 title: Software Inventory Logging Aggregator | Microsoft Learn
+description: Describes how to install and manage Software Inventory Logging Aggregator-software-inventory-logging
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/software-inventory-logging/software-inventory-logging-aggregator
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 9f684621-a8c3-8e73-6bca-ecf0a2ca4a9e
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: administration
 ms.update-cycle: 1095-days
-description: Describes how to install and manage Software Inventory Logging Aggregator-software-inventory-logging
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2017-10-16T00:00:00.0000000Z
+ms.date: 2017-10-16T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
+ai-usage: ai-assisted
 document_id: a25ff32e-6518-429d-0560-7539aaed95b7
 document_version_independent_id: 4bb36ec9-9cf1-4514-8781-2b03ee72c3df
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/software-inventory-logging/software-inventory-logging-aggregator.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/software-inventory-logging/software-inventory-logging-aggregator
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/software-inventory-logging/software-inventory-logging-aggregator.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cbe4ca68-43ac-4375-aba5-5945a6394c20
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ced846cc-6a3c-4c8f-9dfb-3de0e90e2742
-platformId: 9f684621-a8c3-8e73-6bca-ecf0a2ca4a9e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/software-inventory-logging/software-inventory-logging-aggregator.md
 ---
 
-# Software Inventory Logging Aggregator | Microsoft Learn
+# Software Inventory Logging Aggregator
 
 ## What is Software Inventory Logging Aggregator?
 
@@ -268,8 +262,7 @@ Run the following cmdlets in the PowerShell console as an administrator on each 
 
 You will need a valid client SSL certificate in .pfx format to use these steps. The thumbprint of this certificate will need to be added to your SIL Aggregator using the `Set-SILAggregator –AddCertificateThumbprint` cmdlet. This client certificate does not need to match the name of your SIL Aggregator.
 
-- `$secpasswd = ConvertTo-SecureString "<password for the account with permissions to the network location holding your client pfx file>" -AsPlainText –Force`
-- `$mycreds = New-Object System.Management.Automation.PSCredential ("<user account with permissions to the network location holding your client  pfx file>", $secpasswd)`
+- `$mycreds = Get-Credential -Message "Enter credentials for the network location that contains the client PFX file"`
 - `$driveLetters = ([int][char]'C')..([int][char]'Z') | % {[char]$_}`
 - `$occupiedDriveLetters = Get-Volume | % DriveLetter`
 - `$availableDriveLetters = $driveLetters | ? {$occupiedDriveLetters -notcontains $_}`
@@ -277,7 +270,7 @@ You will need a valid client SSL certificate in .pfx format to use these steps. 
 - `New-PSDrive -Name $firstAvailableDriveLetter -PSProvider filesystem -root <\\server\path to share which holds your pfx certificate file> -credential $mycreds`
 - `Copy-Item ${firstAvailableDriveLetter}:\<certificatename.pfx file in directory of new drive> c:\<location of your choice>`
 - `Remove-PSDrive –Name $firstAvailableDriveLetter`
-- `$mypwd = ConvertTo-SecureString -String "<password for the certificate pfx file>" -Force –AsPlainText`
+- `$mypwd = Read-Host -Prompt "Enter the password for the certificate PFX file" -AsSecureString`
 - `Import-PfxCertificate -FilePath c:\<location\\certificatename.pfx> cert:\localMachine\my -Password $mypwd`
 - `Set-sillogging –targeturi "https://<machinename of your SIL Aggregator>" –certificatethumbprint`
 
@@ -412,7 +405,7 @@ Copyright (c) 2010, RENCI
 
     `TargetURI        : https://SilContoso`
 
-    `CertificateThumbprint  : 3efc6b8ce7d5eefba5107ede9d1caca550417452, 2dc4ea8bfb64b1246a8c1ffa1b701cd1042a3412`
+    `CertificateThumbprint  : AA11BB22CC33DD44EE55FF66AA77BB88CC99DD00, BB22CC33DD44EE55FF66AA77BB88CC99DD00EE11`
 
     `UserProfile       : Local`
 

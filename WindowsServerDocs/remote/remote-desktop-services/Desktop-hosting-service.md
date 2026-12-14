@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Desktop hosting service | Microsoft Learn
+description: Learn about the desktop hosting service's components in Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/desktop-hosting-service
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: ba0c64d9-1e74-026f-e2ab-567899476a7a
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote-desktop-services
 ms.update-cycle: 1095-days
-description: Learn about the desktop hosting service's components in Windows Server.
 author: robinharwood
-ms.date: 2024-07-03T00:00:00.0000000Z
+ms.date: 2024-07-03T00:00:00Z
 ms.topic: concept-article
 ms.author: roharwoo
-locale: en-us
 document_id: 6860dad2-43e4-ec2d-a104-3372a2049c9c
 document_version_independent_id: ce129983-70bf-ded4-ce53-2e26850a00b2
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-desktop-services/Desktop-hosting-service.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-desktop-services/desktop-hosting-service
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-desktop-services/Desktop-hosting-service.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab7faaf-d791-4a26-96a2-3b11738538e7
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-- https://authoring-docs-microsoft.poolparty.biz/devrel/302e28b0-1f09-4811-9a9b-2a72e0770581
-platformId: ba0c64d9-1e74-026f-e2ab-567899476a7a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-desktop-services/Desktop-hosting-service.md
 ---
 
-# Desktop hosting service | Microsoft Learn
+# Desktop hosting service
 
 This article will tell you more about the desktop hosting service's components.
 

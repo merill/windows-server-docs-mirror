@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: What is Server Core? | Microsoft Learn
+description: Discover the benefits of the Server Core installation option in Windows Server. Learn how it reduces the attack surface and optimizes performance for server roles.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/server-core/what-is-server-core
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: f3bf20f9-95f0-0908-7178-33b43c992851
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: administration
 ms.update-cycle: 1095-days
-description: Discover the benefits of the Server Core installation option in Windows Server. Learn how it reduces the attack surface and optimizes performance for server roles.
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-10-31T00:00:00.0000000Z
+ms.date: 2025-10-31T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 216d2c6e-b4ea-c927-0c99-bf35366529f0
 document_version_independent_id: 9fa31ffc-3465-a8f6-7426-7c4d76f3cc85
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/server-core/what-is-server-core.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/server-core/what-is-server-core
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/server-core/what-is-server-core.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-platformId: f3bf20f9-95f0-0908-7178-33b43c992851
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/server-core/what-is-server-core.md
 ---
 
-# What is Server Core? | Microsoft Learn
+# What is Server Core?
 
 The Server Core option is a minimal installation option that's available when you deploy the Standard or Datacenter edition of Windows Server. Server Core includes most but not all server roles. Server Core has a smaller disk footprint, and therefore a smaller attack surface due to a smaller code base.
 

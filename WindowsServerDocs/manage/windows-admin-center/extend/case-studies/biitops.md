@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Windows Admin Center SDK Case Study - BiitOps | Microsoft Learn
+description: Windows Admin Center SDK Case Study - BiitOps
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/extend/case-studies/biitops
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 74f27767-69ac-e711-4af2-3950d9da0659
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-admin-center
 ms.update-cycle: 365-days
 feedback_product_url: https://aka.ms/wacfeedback
-description: Windows Admin Center SDK Case Study - BiitOps
 ms.topic: partner-tools
 author: davannaw-msft
 ms.author: dawhite
-ms.date: 2019-06-02T00:00:00.0000000Z
+ms.date: 2019-06-02T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: bd2c8db8-9698-20c0-4893-2319d6594119
 document_version_independent_id: 01d0f959-cf72-1e0a-01be-d7a2cc228484
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/manage/windows-admin-center/extend/case-studies/biitops.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage/windows-admin-center/extend/case-studies/biitops
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/manage/windows-admin-center/extend/case-studies/biitops.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c783a8fb-cf36-41ad-90c6-0692a0540484
-platformId: 74f27767-69ac-e711-4af2-3950d9da0659
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/manage/windows-admin-center/extend/case-studies/biitops.md
 ---
 
-# Windows Admin Center SDK Case Study - BiitOps | Microsoft Learn
+# Windows Admin Center SDK Case Study - BiitOps
 
 BiitOps provides operational insights and data to help management and IT Operations make informed decisions.
 

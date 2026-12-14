@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Virtualized Domain Controller Technical Reference Appendix | Microsoft Learn
+description: 'Learn more about: Virtualized Domain Controller Technical Reference Appendix'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/reference/virtual-dc/virtualized-domain-controller-technical-reference-appendix
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 9d950f88-dbc7-5f29-ac39-3e23dfeee21a
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: 'Learn more about: Virtualized Domain Controller Technical Reference Appendix'
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-05-12T00:00:00.0000000Z
+ms.date: 2025-05-12T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 41c45585-2085-fb33-f1c2-895b021f8b6b
 document_version_independent_id: 42e30bd7-a3db-b984-bb8d-c5b708135374
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/reference/virtual-dc/Virtualized-Domain-Controller-Technical-Reference-Appendix.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/reference/virtual-dc/virtualized-domain-controller-technical-reference-appendix
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/reference/virtual-dc/Virtualized-Domain-Controller-Technical-Reference-Appendix.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: 9d950f88-dbc7-5f29-ac39-3e23dfeee21a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/reference/virtual-dc/Virtualized-Domain-Controller-Technical-Reference-Appendix.md
 ---
 
-# Virtualized Domain Controller Technical Reference Appendix | Microsoft Learn
+# Virtualized Domain Controller Technical Reference Appendix
 
 This topic covers:
 

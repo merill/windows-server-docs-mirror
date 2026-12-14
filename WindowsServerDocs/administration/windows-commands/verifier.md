@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: verifier | Microsoft Learn
+description: Reference article for the verifier command, which runs the Driver Verifier manager utility.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/verifier
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 4d7b1794-fa0b-5520-df8b-81667107f099
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the verifier command, which runs the Driver Verifier manager utility.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2022-10-20T00:00:00.0000000Z
-locale: en-us
+ms.date: 2022-10-20T00:00:00Z
 document_id: 5828ff59-dddb-9bdb-7f9d-7fa8b8e5a02c
 document_version_independent_id: b244e83a-8e49-4f45-0201-cfa4849cea8a
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/verifier.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/verifier
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/verifier.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 4d7b1794-fa0b-5520-df8b-81667107f099
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/verifier.md
 ---
 
-# verifier | Microsoft Learn
+# verifier
 
 Driver Verifier monitors Windows kernel-mode drivers and graphics drivers to detect illegal function calls or actions that might corrupt the system. Driver Verifier can subject Windows drivers to a variety of stresses and tests to find improper behavior. You can configure which tests to run, which allows you to put a driver through heavy stress loads or through more streamlined testing. You can also run Driver Verifier on multiple drivers simultaneously, or on one driver at a time.
 

@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Storage Spaces overview | Microsoft Learn
+description: Discover how Storage Spaces in Windows Server simplifies storage management, provides redundancy, and supports flexible virtual disks. Learn how to optimize your organization’s storage.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/storage-spaces/overview
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: f2931c6c-1f58-e1b4-86c9-0661c96d30e5
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage-spaces
 ms.update-cycle: 1095-days
-description: Discover how Storage Spaces in Windows Server simplifies storage management, provides redundancy, and supports flexible virtual disks. Learn how to optimize your organization’s storage.
 ms.topic: concept-article
 ai-usage: ai-assisted
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-05-12T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-05-12T00:00:00Z
 document_id: 5889391f-be98-72d7-45cc-7843687125f0
 document_version_independent_id: e7210874-fedb-39f8-9e5b-01d12fc27ccf
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/storage-spaces/overview.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/storage-spaces/overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/storage-spaces/overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: f2931c6c-1f58-e1b4-86c9-0661c96d30e5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/storage-spaces/overview.md
 ---
 
-# Storage Spaces overview | Microsoft Learn
+# Storage Spaces overview
 
 Storage Spaces in Windows Server is a robust storage virtualization technology that enables you to efficiently manage, protect, and scale your storage infrastructure. It allows you to aggregate multiple physical drives into a single logical storage pool, from which you can create virtual disks known as Storage Spaces. These virtual disks can be provisioned with various resiliency options, providing redundancy, fault tolerance, and flexibility to meet diverse storage requirements. It's conceptually similar to redundant array of independent disks (RAID)
 

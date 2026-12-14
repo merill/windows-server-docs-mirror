@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: How to configure remote support for Arc-enabled Windows servers (preview) | Microsoft Learn
+description: Learn how to configure, grant, and revoke remote support assistance for your Arc-enabled Windows server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/manage/azure-arc/remote-support-for-windows-server
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 4da83504-2648-2d39-7050-f1d3a1bfe007
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: manage
 ms.update-cycle: 1095-days
-description: Learn how to configure, grant, and revoke remote support assistance for your Arc-enabled Windows server.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-03-04T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-03-04T00:00:00Z
 document_id: 418b1456-04b0-74d0-3e3c-1a03357e56ab
 document_version_independent_id: 418b1456-04b0-74d0-3e3c-1a03357e56ab
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/manage/azure-arc/remote-support-for-windows-server.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../administration/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage/azure-arc/remote-support-for-windows-server
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/manage/azure-arc/remote-support-for-windows-server.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
-platformId: 4da83504-2648-2d39-7050-f1d3a1bfe007
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/manage/azure-arc/remote-support-for-windows-server.md
 ---
 
-# How to configure remote support for Arc-enabled Windows servers (preview) | Microsoft Learn
+# How to configure remote support for Arc-enabled Windows servers (preview)
 
 By enabling Remote Support (preview), you allow a Microsoft Support professional to resolve your issue faster by accessing your device remotely for troubleshooting. You have complete control over the level of access that Microsoft support professionals have, the duration of access, and your consent is required to access your device. Microsoft support can only access your device after you submitted a support request. To learn how to create a request, see [Create an Azure support request](/en-us/azure/azure-portal/supportability/how-to-create-azure-support-request).
 

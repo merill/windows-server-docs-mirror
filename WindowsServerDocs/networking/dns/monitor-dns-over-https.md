@@ -1,48 +1,41 @@
 ---
-layout: Conceptual
 title: Monitor DNS over HTTPS events and performance in DNS Server on Windows Server | Microsoft Learn
+description: Learn how to monitor DNS over HTTPS (DoH) activity using event logs and performance counters in DNS Server on Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/dns/monitor-dns-over-https
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: ea4b8587-1c32-1df2-9232-dcd6cb9886a7
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Learn how to monitor DNS over HTTPS (DoH) activity using event logs and performance counters in DNS Server on Windows Server.
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
 ms.reviewer: canasjorge,sruthytv
-ms.date: 2026-02-12T00:00:00.0000000Z
+ms.date: 2026-02-12T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 16ff9d38-5dc3-d08c-b9d7-fae5d0447f1d
 document_version_independent_id: 16ff9d38-5dc3-d08c-b9d7-fae5d0447f1d
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/dns/monitor-dns-over-https.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/dns/monitor-dns-over-https
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/dns/monitor-dns-over-https.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: ea4b8587-1c32-1df2-9232-dcd6cb9886a7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/dns/monitor-dns-over-https.md
 ---
 
-# Monitor DNS over HTTPS events and performance in DNS Server on Windows Server | Microsoft Learn
+# Monitor DNS over HTTPS events and performance in DNS Server on Windows Server
 
 This article explains how to monitor DNS over HTTPS (DoH) activity on DNS Server using event logs and performance counters.
 

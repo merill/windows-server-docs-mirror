@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Troubleshooting DNS Servers | Microsoft Learn
+description: This article introduces how to troubleshoot DNS issue from server-side.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/dns/troubleshoot/troubleshoot-dns-server
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: f4b5ba9e-d3e3-98cd-5c77-f9cc9a04cbee
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: This article introduces how to troubleshoot DNS issue from server-side.
 ms.topic: troubleshooting-general
 ms.author: roharwoo
-ms.date: 2025-06-20T00:00:00.0000000Z
+ms.date: 2025-06-20T00:00:00Z
 author: robinharwood
-locale: en-us
 document_id: 44298cb9-cf08-0349-b378-e7b4e14bf932
 document_version_independent_id: 68b0d48f-c703-ff84-f1fc-7a3e9d77fdf8
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/dns/troubleshoot/troubleshoot-dns-server.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/dns/troubleshoot/troubleshoot-dns-server
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/dns/troubleshoot/troubleshoot-dns-server.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-platformId: f4b5ba9e-d3e3-98cd-5c77-f9cc9a04cbee
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/dns/troubleshoot/troubleshoot-dns-server.md
 ---
 
-# Troubleshooting DNS Servers | Microsoft Learn
+# Troubleshooting DNS Servers
 
 This article discusses how to troubleshoot issues on DNS servers.
 

@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Configure the BranchCache Hash Publication Group Policy Object | Microsoft Learn
+description: Learn how to configure the BranchCache hash publication Group Policy Object (GPO) so that all file servers that you added to your OU have the same hash publication policy setting applied to them.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/branchcache/deploy/configure-the-branchcache-hash-publication-group-policy-object
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 622459fd-2aa3-ca46-aa1e-0b550a5771ed
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Learn how to configure the BranchCache hash publication Group Policy Object (GPO) so that all file servers that you added to your OU have the same hash publication policy setting applied to them.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2021-01-05T00:00:00.0000000Z
-locale: en-us
+ms.date: 2021-01-05T00:00:00Z
 document_id: 6e711ca8-53dd-b0a3-8c11-49623fd42ab3
 document_version_independent_id: 48fe102f-57b4-f5a4-f0ca-c7782637825b
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/branchcache/deploy/Configure-the-BranchCache-Hash-Publication-Group-Policy-Object.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/branchcache/deploy/configure-the-branchcache-hash-publication-group-policy-object
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/branchcache/deploy/Configure-the-BranchCache-Hash-Publication-Group-Policy-Object.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 622459fd-2aa3-ca46-aa1e-0b550a5771ed
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/branchcache/deploy/Configure-the-BranchCache-Hash-Publication-Group-Policy-Object.md
 ---
 
-# Configure the BranchCache Hash Publication Group Policy Object | Microsoft Learn
+# Configure the BranchCache Hash Publication Group Policy Object
 
 You can use this procedure to configure the BranchCache hash publication Group Policy Object (GPO) so that all file servers that you added to your OU have the same hash publication policy setting applied to them.
 

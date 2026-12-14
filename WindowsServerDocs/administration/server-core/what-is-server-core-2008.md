@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: What is Server Core 2008? | Microsoft Learn
+description: Learn about the Server Core installation option in Windows Server 2008
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/server-core/what-is-server-core-2008
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: abed89ea-ed53-fe98-32d0-5f25917f42d6
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: administration
 ms.update-cycle: 1095-days
-description: Learn about the Server Core installation option in Windows Server 2008
-ms.date: 2017-11-01T00:00:00.0000000Z
+ms.date: 2017-11-01T00:00:00Z
 ms.topic: concept-article
 author: robinharwood
 ms.author: roharwoo
-locale: en-us
 document_id: c15be7ea-76d8-7c2e-ffb5-7dd8b6665611
 document_version_independent_id: 35c8363f-7354-1fcf-f2c1-676be98b4769
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/server-core/what-is-server-core-2008.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/server-core/what-is-server-core-2008
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/server-core/what-is-server-core-2008.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c783a8fb-cf36-41ad-90c6-0692a0540484
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: abed89ea-ed53-fe98-32d0-5f25917f42d6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/server-core/what-is-server-core-2008.md
 ---
 
-# What is Server Core 2008? | Microsoft Learn
+# What is Server Core 2008?
 
 Note
 

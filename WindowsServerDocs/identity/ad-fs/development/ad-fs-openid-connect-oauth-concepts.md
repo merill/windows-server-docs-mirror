@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: AD FS OpenID Connect/OAuth concepts | Microsoft Learn
+description: Learn about Active Directory Federation Services modern authentication concepts.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/development/ad-fs-openid-connect-oauth-concepts
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: e796191b-3e79-65e7-150c-422406889001
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,41 +14,29 @@ ms.subservice: ad-fs
 ms.update-cycle: 1095-days
 ms.author: justinha
 author: Justinha
-description: Learn about Active Directory Federation Services modern authentication concepts.
-ms.date: 2023-05-25T00:00:00.0000000Z
+ms.date: 2023-05-25T00:00:00Z
 ms.topic: concept-article
 ms.custom:
 - inhenkel
 - sfi-image-nochange
-locale: en-us
 document_id: 305d0726-a212-975f-822e-9a23af6e7ccb
 document_version_independent_id: b88a9450-4376-2fd2-aaaa-3b2d086dd266
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-fs/development/ad-fs-openid-connect-oauth-concepts.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-fs/development/ad-fs-openid-connect-oauth-concepts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-fs/development/ad-fs-openid-connect-oauth-concepts.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7ebba99b-05c3-4387-8883-f7bbf6632cb8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/006ab567-b18c-4cf1-9a25-c24daa46ede1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: e796191b-3e79-65e7-150c-422406889001
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-fs/development/ad-fs-openid-connect-oauth-concepts.md
 ---
 
-# AD FS OpenID Connect/OAuth concepts | Microsoft Learn
+# AD FS OpenID Connect/OAuth concepts
 
 > 
 > Applies to Active Directory Federation Services (AD FS) 2016 and later

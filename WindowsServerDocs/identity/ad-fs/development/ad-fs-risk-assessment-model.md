@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Build Plug-ins with AD FS 2019 Risk Assessment Model | Microsoft Learn
+description: 'Learn more about: Build Plug-ins with AD FS 2019 Risk Assessment Model'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/development/ad-fs-risk-assessment-model
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: fc849344-f263-0d12-77e8-5a80dff785e3
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,35 +14,27 @@ ms.subservice: ad-fs
 ms.update-cycle: 1095-days
 ms.author: justinha
 author: Justinha
-description: 'Learn more about: Build Plug-ins with AD FS 2019 Risk Assessment Model'
-ms.date: 2024-02-13T00:00:00.0000000Z
+ms.date: 2024-02-13T00:00:00Z
 ms.topic: how-to
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: ba037098-c09c-3cc0-9af1-af69307dd25d
 document_version_independent_id: 978ee625-ee8b-7abf-7275-1f7952c766eb
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-fs/development/ad-fs-risk-assessment-model.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-fs/development/ad-fs-risk-assessment-model
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-fs/development/ad-fs-risk-assessment-model.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: fc849344-f263-0d12-77e8-5a80dff785e3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-fs/development/ad-fs-risk-assessment-model.md
 ---
 
-# Build Plug-ins with AD FS 2019 Risk Assessment Model | Microsoft Learn
+# Build Plug-ins with AD FS 2019 Risk Assessment Model
 
 You can now build your own plug-ins to block or assign a risk score to authentication requests during various stages – request received, pre-authentication and post-authentication. This can be accomplished using the new Risk Assessment Model introduced with AD FS 2019.
 

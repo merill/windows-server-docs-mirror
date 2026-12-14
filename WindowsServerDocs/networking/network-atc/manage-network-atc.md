@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Manage Network ATC | Microsoft Learn
+description: This topic covers how to manage your Network ATC deployment.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/network-atc/manage-network-atc
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 7cf58ee9-c7f8-d796-62ec-f9b2ba1c9400
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: This topic covers how to manage your Network ATC deployment.
 author: robinharwood
 ms.topic: how-to
-ms.date: 2025-05-20T00:00:00.0000000Z
+ms.date: 2025-05-20T00:00:00Z
 ms.author: roharwoo
-locale: en-us
 document_id: da77f1ba-053f-2117-4d0c-d14b3fdebba4
 document_version_independent_id: da77f1ba-053f-2117-4d0c-d14b3fdebba4
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/network-atc/manage-network-atc.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/network-atc/manage-network-atc
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/network-atc/manage-network-atc.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/289b8734-3abd-4162-bc19-e661c3f4c940
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a94795e-9024-410d-b38e-b67941440893
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 7cf58ee9-c7f8-d796-62ec-f9b2ba1c9400
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/network-atc/manage-network-atc.md
 ---
 
-# Manage Network ATC | Microsoft Learn
+# Manage Network ATC
 
 > 
 > Applies to: Windows Server 2025; Azure Local 2311.2 and later

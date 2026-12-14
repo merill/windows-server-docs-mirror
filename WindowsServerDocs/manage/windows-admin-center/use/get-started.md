@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Get Started with Windows Admin Center | Microsoft Learn
+description: Get started with Windows Admin Center after you download and install it on a Windows PC.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/use/get-started
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 5c504f36-e83f-2fef-588e-027ee94ac32c
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-admin-center
 ms.update-cycle: 365-days
 feedback_product_url: https://aka.ms/wacfeedback
-description: Get started with Windows Admin Center after you download and install it on a Windows PC.
 ms.topic: get-started
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-07-24T00:00:00.0000000Z
+ms.date: 2025-07-24T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 6eeacf83-f081-d3ac-2d08-60bf6acde0a4
 document_version_independent_id: 20153ee2-be3c-5a77-3fba-0b5bfe763bec
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/manage/windows-admin-center/use/get-started.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage/windows-admin-center/use/get-started
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/manage/windows-admin-center/use/get-started.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 5c504f36-e83f-2fef-588e-027ee94ac32c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/manage/windows-admin-center/use/get-started.md
 ---
 
-# Get Started with Windows Admin Center | Microsoft Learn
+# Get Started with Windows Admin Center
 
 Windows Admin Center is a browser-based management tool that simplifies the administration of servers, clusters, Windows PCs, and Azure virtual machines.
 

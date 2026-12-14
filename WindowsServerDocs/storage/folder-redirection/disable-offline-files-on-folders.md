@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Disable Offline Files on individual redirected folders | Microsoft Learn
+description: How to disable Offline Files caching on individual folders that are redirected to network shares by using Folder Redirection.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/folder-redirection/disable-offline-files-on-folders
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 6fdd56aa-8a69-0e53-529b-7b0d0de7f91b
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: How to disable Offline Files caching on individual folders that are redirected to network shares by using Folder Redirection.
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2018-09-10T00:00:00.0000000Z
-locale: en-us
+ms.date: 2018-09-10T00:00:00Z
 document_id: f9174c37-b841-20a2-30f8-49877517508f
 document_version_independent_id: 99ad2ea1-7c67-321c-4dc7-292ad53fd2f7
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/folder-redirection/disable-offline-files-on-folders.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/folder-redirection/disable-offline-files-on-folders
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/folder-redirection/disable-offline-files-on-folders.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 6fdd56aa-8a69-0e53-529b-7b0d0de7f91b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/folder-redirection/disable-offline-files-on-folders.md
 ---
 
-# Disable Offline Files on individual redirected folders | Microsoft Learn
+# Disable Offline Files on individual redirected folders
 
 This topic describes how to disable Offline Files caching on individual folders that are redirected to network shares by using Folder Redirection. This provides the ability to specify which folders to exclude from caching locally, reducing the Offline Files cache size and time required to synchronize Offline Files.
 

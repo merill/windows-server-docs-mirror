@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: SDN Data Path Diagnostics Extension in Windows Admin Center | Microsoft Learn
+description: Describes how to automate Packet Monitor-based packet captures with the SDN Data Path Diagnostics Extension in Windows Admin Center.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/technologies/pktmon/pktmon-sdn-data-path-wac-extension
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: fb1a9e9e-5e84-f69e-029d-3b1f3f390a8c
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Describes how to automate Packet Monitor-based packet captures with the SDN Data Path Diagnostics Extension in Windows Admin Center.
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2021-10-27T00:00:00.0000000Z
+ms.date: 2021-10-27T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 7600c262-9ac6-db84-cd6e-103eeba4e757
 document_version_independent_id: 40494715-f462-9dd6-05ed-9a95018a65ac
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/technologies/pktmon/pktmon-sdn-data-path-wac-extension.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/technologies/pktmon/pktmon-sdn-data-path-wac-extension
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/technologies/pktmon/pktmon-sdn-data-path-wac-extension.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: fb1a9e9e-5e84-f69e-029d-3b1f3f390a8c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/technologies/pktmon/pktmon-sdn-data-path-wac-extension.md
 ---
 
-# SDN Data Path Diagnostics Extension in Windows Admin Center | Microsoft Learn
+# SDN Data Path Diagnostics Extension in Windows Admin Center
 
 SDN Data Path Diagnostics is a tool within the SDN monitoring extension of Windows Admin Center that automates Packet Monitor-based packet captures according to various SDN scenarios, and presents the output in a single view that is easy to follow and manipulate.​
 

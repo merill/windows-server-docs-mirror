@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: rename | Microsoft Learn
+description: Learn how to use the rename command to rename files or directories from the command line in Windows Server, including wildcard examples for batch renaming.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/rename
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 5f798d89-a3c8-bca5-e375-3b88eebe51ca
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Learn how to use the rename command to rename files or directories from the command line in Windows Server, including wildcard examples for batch renaming.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2017-10-16T00:00:00.0000000Z
+ms.date: 2017-10-16T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 3dffdafe-c47c-fca1-d46e-eaea65e50ece
 document_version_independent_id: 1847815e-969c-dec5-2683-3d2d2f188a53
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/rename.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/rename
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/rename.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86a4b315-a9f1-4577-b985-6fb0e0e67420
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/96ac410d-d052-4707-8007-df31dd0fe041
-platformId: 5f798d89-a3c8-bca5-e375-3b88eebe51ca
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/rename.md
 ---
 
-# rename | Microsoft Learn
+# rename
 
 Renames one or more files or directories. Use wildcard characters (`*` and `?`) to rename multiple files in a single command.
 

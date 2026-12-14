@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Add a module to a tool extension | Microsoft Learn
+description: Develop a tool extension in Windows Admin Center SDK (Project Honolulu) - Add a module to a tool extension.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/extend/guides/add-module
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 6c50f250-a851-17c0-7a9d-e7adbc12d8be
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-admin-center
 ms.update-cycle: 365-days
 feedback_product_url: https://aka.ms/wacfeedback
-description: Develop a tool extension in Windows Admin Center SDK (Project Honolulu) - Add a module to a tool extension.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2023-04-01T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-04-01T00:00:00Z
 document_id: 509069d6-f50c-b1e3-3212-642ba08ef69e
 document_version_independent_id: 4b0f0790-d433-81da-c5e6-dccbfa1a4759
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/manage/windows-admin-center/extend/guides/add-module.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage/windows-admin-center/extend/guides/add-module
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/manage/windows-admin-center/extend/guides/add-module.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 6c50f250-a851-17c0-7a9d-e7adbc12d8be
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/manage/windows-admin-center/extend/guides/add-module.md
 ---
 
-# Add a module to a tool extension | Microsoft Learn
+# Add a module to a tool extension
 
 In this article, add an empty module to a tool extension we've created with the Windows Admin Center CLI.
 

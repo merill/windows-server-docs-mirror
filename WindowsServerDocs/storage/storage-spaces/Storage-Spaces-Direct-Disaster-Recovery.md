@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Disaster Recovery Scenarios for Storage Spaces Direct in Windows Server | Microsoft Learn
+description: This article describes the scenarios available today for disaster recovery of Storage Spaces Direct
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/storage-spaces/storage-spaces-direct-disaster-recovery
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 3126ad96-563f-ac0c-84c5-6478f5f0e027
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -12,37 +15,25 @@ ms.update-cycle: 1095-days
 ms.topic: example-scenario
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-10-01T00:00:00.0000000Z
-description: This article describes the scenarios available today for disaster recovery of Storage Spaces Direct
-locale: en-us
+ms.date: 2025-10-01T00:00:00Z
 document_id: 5882b621-309b-acb0-e418-c8ce4f05c20a
 document_version_independent_id: f3ec456a-b5a6-cacc-f585-514009d57519
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/storage-spaces/Storage-Spaces-Direct-Disaster-Recovery.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/storage-spaces/storage-spaces-direct-disaster-recovery
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/storage-spaces/Storage-Spaces-Direct-Disaster-Recovery.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: 3126ad96-563f-ac0c-84c5-6478f5f0e027
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/storage-spaces/Storage-Spaces-Direct-Disaster-Recovery.md
 ---
 
-# Disaster Recovery Scenarios for Storage Spaces Direct in Windows Server | Microsoft Learn
+# Disaster Recovery Scenarios for Storage Spaces Direct in Windows Server
 
 This article provides scenarios on how Storage Spaces Direct can be configured for disaster recovery.
 

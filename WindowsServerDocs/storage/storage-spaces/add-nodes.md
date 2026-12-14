@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Adding servers or drives to Storage Spaces Direct | Microsoft Learn
+description: How to add servers or drives to a Storage Spaces Direct cluster
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/storage-spaces/add-nodes
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: df8b22cb-ebe0-4da1-9dc6-2d3c3876fa53
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -12,35 +15,25 @@ ms.update-cycle: 1095-days
 ms.author: roharwoo
 ms.topic: how-to
 author: robinharwood
-ms.date: 2017-11-06T00:00:00.0000000Z
-description: How to add servers or drives to a Storage Spaces Direct cluster
-locale: en-us
+ms.date: 2017-11-06T00:00:00Z
 document_id: a8ef6cf7-c004-630a-c317-8dbb907b0196
 document_version_independent_id: 83b57edc-d230-1729-a54c-c3a58920e67f
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/storage-spaces/add-nodes.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/storage-spaces/add-nodes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/storage-spaces/add-nodes.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: df8b22cb-ebe0-4da1-9dc6-2d3c3876fa53
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/storage-spaces/add-nodes.md
 ---
 
-# Adding servers or drives to Storage Spaces Direct | Microsoft Learn
+# Adding servers or drives to Storage Spaces Direct
 
 This topic describes how to add servers or drives to Storage Spaces Direct.
 

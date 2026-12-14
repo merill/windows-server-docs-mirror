@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Secure, Delegate, Audit AD CS Administration - Windows Server | Microsoft Learn
+description: Use least privilege, controlled certificate enrollment, and audit collection to operate an AD CS certification authority on Windows Server 2025.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-cs/secure-delegate-audit-certification-authority
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 3d341e7c-0863-7915-e07f-6b6f2831167f
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: Use least privilege, controlled certificate enrollment, and audit collection to operate an AD CS certification authority on Windows Server 2025.
 author: Orin-Thomas
 ms.author: orthomas
 ms.topic: how-to
-ms.date: 2026-08-17T00:00:00.0000000Z
+ms.date: 2026-08-17T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: a4e3dbed-fdff-347f-c8fe-8495775e3a8a
 document_version_independent_id: a4e3dbed-fdff-347f-c8fe-8495775e3a8a
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-cs/secure-delegate-audit-certification-authority.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-cs/secure-delegate-audit-certification-authority
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-cs/secure-delegate-audit-certification-authority.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 3d341e7c-0863-7915-e07f-6b6f2831167f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-cs/secure-delegate-audit-certification-authority.md
 ---
 
-# Secure, Delegate, Audit AD CS Administration - Windows Server | Microsoft Learn
+# Secure, Delegate, Audit AD CS Administration - Windows Server
 
 Active Directory Certificate Services (AD CS) runs a certification authority (CA) that issues the digital certificates your organization trusts to identify users, devices, and services. Because a CA can create credentials that your entire environment trusts, a single over-privileged or compromised administrative account can both weaken CA policy and issue certificates.
 

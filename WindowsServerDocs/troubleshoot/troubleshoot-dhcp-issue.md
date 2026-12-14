@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Troubleshooting guide for Dynamic Host Configuration Protocol (DHCP) | Microsoft Learn
+description: This article introduces a troubleshooting guide for DHCP issues.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/troubleshoot/troubleshoot-dhcp-issue
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: e2181536-cc79-043d-de19-0ef50f143d66
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: troubleshoot
 ms.update-cycle: 1095-days
-description: This article introduces a troubleshooting guide for DHCP issues.
-ms.date: 2020-05-26T00:00:00.0000000Z
+ms.date: 2020-05-26T00:00:00Z
 ms.topic: troubleshooting
 author: robinharwood
 ms.author: roharwoo
-locale: en-us
 document_id: d1cc607e-4f20-b719-ed4f-97fcb3b21feb
 document_version_independent_id: 7a08238f-e236-9388-b072-715d63ec3163
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/troubleshoot/troubleshoot-dhcp-issue.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../networking/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: troubleshoot/troubleshoot-dhcp-issue
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/troubleshoot/troubleshoot-dhcp-issue.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: e2181536-cc79-043d-de19-0ef50f143d66
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/troubleshoot/troubleshoot-dhcp-issue.md
 ---
 
-# Troubleshooting guide for Dynamic Host Configuration Protocol (DHCP) | Microsoft Learn
+# Troubleshooting guide for Dynamic Host Configuration Protocol (DHCP)
 
 For any device (such as a computer or phone) to be able to operate in a network, it must be assigned an IP address. You can assign an IP address manually or automatically. The automatic assignment is handled by the DHCP service (Microsoft or third-party server).
 

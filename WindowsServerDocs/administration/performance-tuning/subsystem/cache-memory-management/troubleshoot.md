@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Troubleshoot Cache and Memory Manager Performance Issues | Microsoft Learn
+description: Troubleshoot Cache and Memory Manager Performance Issues on Windows Server 2016
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/performance-tuning/subsystem/cache-memory-management/troubleshoot
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: bc480a59-e99a-8c8f-b022-df8959b2d3c5
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: administration
 ms.update-cycle: 1095-days
-description: Troubleshoot Cache and Memory Manager Performance Issues on Windows Server 2016
 ms.topic: troubleshooting-general
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2023-02-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-02-07T00:00:00Z
 document_id: 6fe81add-b285-ff8e-f383-2df80332e722
 document_version_independent_id: 4e96ec10-8088-0d77-bc8b-d2197aebf9d9
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/performance-tuning/subsystem/cache-memory-management/troubleshoot.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/performance-tuning/subsystem/cache-memory-management/troubleshoot
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/performance-tuning/subsystem/cache-memory-management/troubleshoot.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f9cf537e-3e5a-4f31-a8e2-d06c28985eda
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b0200c40-0bea-4a73-a79b-8c68e19d3d16
-platformId: bc480a59-e99a-8c8f-b022-df8959b2d3c5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/performance-tuning/subsystem/cache-memory-management/troubleshoot.md
 ---
 
-# Troubleshoot Cache and Memory Manager Performance Issues | Microsoft Learn
+# Troubleshoot Cache and Memory Manager Performance Issues
 
 Before Windows Server 2012, two primary potential issues caused system file cache to grow until available memory was almost depleted under certain workloads. When this situation results in the system being sluggish, you can determine whether the server is facing one of these issues.
 

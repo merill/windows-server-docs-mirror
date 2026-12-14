@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Network Policy Server (NPS) overview | Microsoft Learn
+description: Learn about using Network Policy Server (NPS) in Windows Server to manage network access authentication, authorization, and accounting.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/technologies/nps/nps-top
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: f391b6a3-0452-0d94-765c-1ae18aa24117
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Learn about using Network Policy Server (NPS) in Windows Server to manage network access authentication, authorization, and accounting.
 ms.topic: overview
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-05-05T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-05-05T00:00:00Z
 document_id: b59f3064-2e3e-7819-032a-064f9f7187c7
 document_version_independent_id: a02c64ae-ee4f-8ac9-b3f4-40610c60a0ff
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/technologies/nps/nps-top.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/technologies/nps/nps-top
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/technologies/nps/nps-top.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: f391b6a3-0452-0d94-765c-1ae18aa24117
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/technologies/nps/nps-top.md
 ---
 
-# Network Policy Server (NPS) overview | Microsoft Learn
+# Network Policy Server (NPS) overview
 
 This article provides an overview of the Network Policy Server (NPS) in Windows Server. You can use NPS to create and enforce organization-wide network access policies for connection request authentication and authorization. You can also configure NPS as a Remote Authentication Dial-In User Service (RADIUS) proxy. When you use NPS as a RADIUS proxy, NPS forwards connection requests to a remote NPS RADIUS server or other RADIUS servers. You can use the proxy configuration to load-balance connection requests and forward them to the correct domain for authentication and authorization. NPS is installed when you install the Network Policy and Access Services (NPAS) role in Windows Server.
 

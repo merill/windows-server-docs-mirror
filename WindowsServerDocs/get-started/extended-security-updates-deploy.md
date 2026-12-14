@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: How to get Extended Security Updates (ESU) for Windows Server 2012, and 2012 R2 | Microsoft Learn
+description: Learn how to get Extended Security Updates (ESU) for Windows Server 2012, and Windows Server 2012 R2 after the end of their support lifecycle.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/get-started/extended-security-updates-deploy
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 8b102157-fb2d-cf0f-8534-d10a75d54d9e
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: getting-started
 ms.update-cycle: 365-days
-description: Learn how to get Extended Security Updates (ESU) for Windows Server 2012, and Windows Server 2012 R2 after the end of their support lifecycle.
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-05-23T00:00:00.0000000Z
+ms.date: 2025-05-23T00:00:00Z
 ms.mktglfcycl: manage
-locale: en-us
 document_id: 7dcff2c4-c085-edf7-3c48-5efb66b5e20f
 document_version_independent_id: df733284-d817-5fef-ccf3-861737734fdf
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/get-started/extended-security-updates-deploy.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: get-started/extended-security-updates-deploy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/get-started/extended-security-updates-deploy.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
-platformId: 8b102157-fb2d-cf0f-8534-d10a75d54d9e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/get-started/extended-security-updates-deploy.md
 ---
 
-# How to get Extended Security Updates (ESU) for Windows Server 2012, and 2012 R2 | Microsoft Learn
+# How to get Extended Security Updates (ESU) for Windows Server 2012, and 2012 R2
 
 Extended Security Updates (ESU) for Windows Server include security updates and bulletins rated *critical* and *important*. Before using ESU, you should read [Extended Security Updates for Windows Server Overview](extended-security-updates-overview) to understand what ESUs are, how long they're available for, and what your options are.
 

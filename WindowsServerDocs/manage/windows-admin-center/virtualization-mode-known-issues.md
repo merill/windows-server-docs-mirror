@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Known issues for Windows Admin Center Virtualization Mode (preview) | Microsoft Learn
+description: Track current known issues, limitations, causes, and workarounds for Windows Admin Center Virtualization Mode during preview.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/virtualization-mode-known-issues
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 7f549dd3-71f9-676e-9a95-08e2e9676c06
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-admin-center
 ms.update-cycle: 365-days
 feedback_product_url: https://aka.ms/wacfeedback
-description: Track current known issues, limitations, causes, and workarounds for Windows Admin Center Virtualization Mode during preview.
 author: robinharwood
 ms.author: roharwoo
 ms.topic: troubleshooting-known-issue
-ms.date: 2025-11-17T00:00:00.0000000Z
+ms.date: 2025-11-17T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: d622e73d-0a2c-2813-716a-0e5931974477
 document_version_independent_id: d622e73d-0a2c-2813-716a-0e5931974477
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/manage/windows-admin-center/virtualization-mode-known-issues.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage/windows-admin-center/virtualization-mode-known-issues
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/manage/windows-admin-center/virtualization-mode-known-issues.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 7f549dd3-71f9-676e-9a95-08e2e9676c06
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/manage/windows-admin-center/virtualization-mode-known-issues.md
 ---
 
-# Known issues for Windows Admin Center Virtualization Mode (preview) | Microsoft Learn
+# Known issues for Windows Admin Center Virtualization Mode (preview)
 
 Important
 

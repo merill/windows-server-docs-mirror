@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Wireless Access Deployment Planning | Microsoft Learn
+description: Learn how to plan wireless AP installations and plan wireless client configuration and access.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/core-network-guide/cncg/wireless/d-wireless-access-planning
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: cc7c7159-dd28-3991-b621-fa0425f863b5
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Learn how to plan wireless AP installations and plan wireless client configuration and access.
 ms.topic: best-practice
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2020-08-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2020-08-07T00:00:00Z
 document_id: db877141-79db-6e4c-23cb-4bfea9948e53
 document_version_independent_id: 4a35da83-cea0-9e7c-d963-6436c02f28e0
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/core-network-guide/cncg/wireless/d-wireless-access-planning.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/core-network-guide/cncg/wireless/d-wireless-access-planning
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/core-network-guide/cncg/wireless/d-wireless-access-planning.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/eea02214-631d-404a-92d1-5a3357c32a26
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f42c31d7-eed9-43b7-9757-54caffb53cdc
-platformId: cc7c7159-dd28-3991-b621-fa0425f863b5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/core-network-guide/cncg/wireless/d-wireless-access-planning.md
 ---
 
-# Wireless Access Deployment Planning | Microsoft Learn
+# Wireless Access Deployment Planning
 
 Before you deploy wireless access, you must plan the following items:
 

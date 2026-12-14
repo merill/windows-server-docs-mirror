@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Sysmon in Windows | Microsoft Learn
+description: Learn how to use Sysmon, a Windows system service and device driver, to monitor and log system activity to the Windows event log. Explore syntax and examples.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/sysmon
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 81ac5fc3-3874-fd5e-04c6-bef079e58b37
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Learn how to use Sysmon, a Windows system service and device driver, to monitor and log system activity to the Windows event log. Explore syntax and examples.
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2026-02-23T00:00:00.0000000Z
+ms.date: 2026-02-23T00:00:00Z
 ms.topic: reference
-locale: en-us
 document_id: ac8a97a2-7055-f2c0-72fe-c137282f0266
 document_version_independent_id: ac8a97a2-7055-f2c0-72fe-c137282f0266
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/sysmon.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/sysmon
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/sysmon.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 81ac5fc3-3874-fd5e-04c6-bef079e58b37
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/sysmon.md
 ---
 
-# Sysmon in Windows | Microsoft Learn
+# Sysmon in Windows
 
 System Monitor (Sysmon) is a Windows system service and device driver that you install on a system. It stays resident across system reboots to monitor and log system activity to the Windows event log. It provides detailed information about process creations, network connections, and changes to file creation time.
 

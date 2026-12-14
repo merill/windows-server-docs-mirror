@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Configure DNS aging and scavenging in Windows Server | Microsoft Learn
+description: Enable, configure, verify, and operate DNS aging and scavenging on Windows Server using DNS Manager or the DnsServer PowerShell module.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/dns/configure-aging-scavenging
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 8828919a-96db-6782-7e4d-c33441dc16b6
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Enable, configure, verify, and operate DNS aging and scavenging on Windows Server using DNS Manager or the DnsServer PowerShell module.
 keywords:
 - configure DNS aging and scavenging
 - enable DNS scavenging
@@ -21,37 +23,26 @@ keywords:
 author: robinharwood
 ms.author: roharwoo
 ms.topic: how-to
-ms.date: 2026-09-23T00:00:00.0000000Z
+ms.date: 2026-09-23T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: a67aafbf-b438-a80e-e100-8ddf65a70a92
 document_version_independent_id: a67aafbf-b438-a80e-e100-8ddf65a70a92
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/dns/configure-aging-scavenging.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/dns/configure-aging-scavenging
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/dns/configure-aging-scavenging.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 8828919a-96db-6782-7e4d-c33441dc16b6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/dns/configure-aging-scavenging.md
 ---
 
-# Configure DNS aging and scavenging in Windows Server | Microsoft Learn
+# Configure DNS aging and scavenging in Windows Server
 
 Aging and scavenging remove stale resource records that accumulate in zone data over time. Without them, obsolete records build up, which wastes storage, slows zone transfers, and causes clients to receive outdated name resolution answers.
 

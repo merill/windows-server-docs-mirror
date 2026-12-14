@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Troubleshoot problems on the DHCP server | Microsoft Learn
+description: Find out how to troubleshoot problems on the DHCP server and collect data.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/troubleshoot/troubleshoot-problems-on-dhcp-server
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 6bbf1dbc-14ef-289b-0bfb-eb2f0d29ba9b
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: troubleshoot
 ms.update-cycle: 1095-days
-description: Find out how to troubleshoot problems on the DHCP server and collect data.
-ms.date: 2023-09-27T00:00:00.0000000Z
+ms.date: 2023-09-27T00:00:00Z
 ms.topic: troubleshooting
 author: robinharwood
 ms.author: roharwoo
-locale: en-us
 document_id: 70ed7e4c-0e62-887f-e3aa-db50bcb9d2b9
 document_version_independent_id: 4d40f939-2773-a34b-ff7b-4f9d8e29878b
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/troubleshoot/troubleshoot-problems-on-dhcp-server.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../networking/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: troubleshoot/troubleshoot-problems-on-dhcp-server
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/troubleshoot/troubleshoot-problems-on-dhcp-server.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 6bbf1dbc-14ef-289b-0bfb-eb2f0d29ba9b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/troubleshoot/troubleshoot-problems-on-dhcp-server.md
 ---
 
-# Troubleshoot problems on the DHCP server | Microsoft Learn
+# Troubleshoot problems on the DHCP server
 
 This article discusses how to troubleshoot problems that occur on the DHCP server.
 

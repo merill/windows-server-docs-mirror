@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Best Practices for Secure Planning and Deployment of AD FS | Microsoft Learn
+description: 'Learn more about: Best Practices for Secure Planning and Deployment of AD FS'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/design/best-practices-for-secure-planning-and-deployment-of-ad-fs
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 0dbebec1-7e63-fd53-b826-3002cf2e1cf0
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
@@ -11,34 +14,26 @@ ms.subservice: ad-fs
 ms.update-cycle: 1095-days
 ms.author: justinha
 author: Justinha
-description: 'Learn more about: Best Practices for Secure Planning and Deployment of AD FS'
-ms.date: 2024-02-13T00:00:00.0000000Z
+ms.date: 2024-02-13T00:00:00Z
 ms.topic: best-practice
-locale: en-us
 document_id: 343cf896-bed0-5f26-aa83-7feff8b9e1da
 document_version_independent_id: 101bb4cb-3285-0a76-1f98-46345fa8b830
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-fs/design/Best-Practices-for-Secure-Planning-and-Deployment-of-AD-FS.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-fs/design/best-practices-for-secure-planning-and-deployment-of-ad-fs
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-fs/design/Best-Practices-for-Secure-Planning-and-Deployment-of-AD-FS.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 0dbebec1-7e63-fd53-b826-3002cf2e1cf0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-fs/design/Best-Practices-for-Secure-Planning-and-Deployment-of-AD-FS.md
 ---
 
-# Best Practices for Secure Planning and Deployment of AD FS | Microsoft Learn
+# Best Practices for Secure Planning and Deployment of AD FS
 
 This topic provides best-practice information to help you plan and evaluate security when you design your Active Directory Federation Services (AD FS) deployment. This topic is a starting point for reviewing and assessing considerations that affect the overall security of your use of AD FS. The information in this topic is meant to complement and extend your existing security planning and other design best practices.
 

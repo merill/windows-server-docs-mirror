@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Group Policy overview for Windows Server | Microsoft Learn
+description: Learn about what Group Policy does and how it works with Active Directory Domain Services in Windows.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-overview
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 0f1e59b7-574d-2dcc-032e-0d09152267af
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: Learn about what Group Policy does and how it works with Active Directory Domain Services in Windows.
 author: Orin-Thomas
 ms.topic: overview
 ms.author: roharwoo
 contributor: orthomas
-ms.date: 2025-06-10T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-06-10T00:00:00Z
 document_id: 3d93eba4-5457-a319-d4ab-018efe60ac18
 document_version_independent_id: 3d93eba4-5457-a319-d4ab-018efe60ac18
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/manage/group-policy/group-policy-overview.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/manage/group-policy/group-policy-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/manage/group-policy/group-policy-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 0f1e59b7-574d-2dcc-032e-0d09152267af
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/manage/group-policy/group-policy-overview.md
 ---
 
-# Group Policy overview for Windows Server | Microsoft Learn
+# Group Policy overview for Windows Server
 
 Group Policy enables configuration and settings management of user and computer settings on computers running Windows Server and Windows Client operating systems. In addition to using Group Policy to define configurations for groups of users and client computers, you can also use Group Policy to help manage server computers, by configuring many server-specific operational and security settings.
 

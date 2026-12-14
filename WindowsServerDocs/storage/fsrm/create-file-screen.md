@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Create a File Screen | Microsoft Learn
+description: This article describes how to create a file screen
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/fsrm/create-file-screen
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 9b133c2d-f33b-961b-f9bc-91b36afc5875
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: This article describes how to create a file screen
-ms.date: 2017-07-07T00:00:00.0000000Z
+ms.date: 2017-07-07T00:00:00Z
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-locale: en-us
 document_id: 90b5d7f3-773a-483d-bef0-a7a34766625b
 document_version_independent_id: 6d1444c2-538b-cd62-34dd-ed59e5cc30d1
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/fsrm/create-file-screen.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/fsrm/create-file-screen
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/fsrm/create-file-screen.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 9b133c2d-f33b-961b-f9bc-91b36afc5875
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/fsrm/create-file-screen.md
 ---
 
-# Create a File Screen | Microsoft Learn
+# Create a File Screen
 
 When creating a new file screen, you can choose to save a file screen template that is based on the custom file screen properties that you define. The advantage of this is that a link is maintained between file screens and the template that is used to create them, so that in the future, changes to the template can be applied to all file screens that derive from it. This is a feature that simplifies the implementation of storage policy changes by providing one central point where you can make all updates.
 

@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Deploy Remote Access in an Enterprise | Microsoft Learn
+description: This topic provides an introduction to the DirectAccess scenario in Windows Server 2016 for the Enterprise.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-access/ras/deploy-remote-access-in-an-enterprise
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 6975a45b-37e5-8e37-33ad-a407b88730c1
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote
 ms.update-cycle: 1095-days
-description: This topic provides an introduction to the DirectAccess scenario in Windows Server 2016 for the Enterprise.
 ms.topic: install-set-up-deploy
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2020-08-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2020-08-07T00:00:00Z
 document_id: 74a65263-b05e-732b-03a0-7b2b19ae058f
 document_version_independent_id: 33578290-03c5-4f82-99e5-170af238efc2
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-access/ras/Deploy-Remote-Access-in-an-Enterprise.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-access/ras/deploy-remote-access-in-an-enterprise
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-access/ras/Deploy-Remote-Access-in-an-Enterprise.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 6975a45b-37e5-8e37-33ad-a407b88730c1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-access/ras/Deploy-Remote-Access-in-an-Enterprise.md
 ---
 
-# Deploy Remote Access in an Enterprise | Microsoft Learn
+# Deploy Remote Access in an Enterprise
 
 This topic provides an introduction to the DirectAccess scenario for the Enterprise.
 

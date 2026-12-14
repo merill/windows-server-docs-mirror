@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: start | Microsoft Learn
+description: Reference article for the start command, which starts a separate Command Prompt window to run a specified program or command.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/start
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 0bd3e6fc-cc51-e22a-41ef-49c66bd67a30
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-commands
 ms.update-cycle: 1095-days
-description: Reference article for the start command, which starts a separate Command Prompt window to run a specified program or command.
 ms.topic: reference
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2026-04-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-04-16T00:00:00Z
 document_id: a52b78b6-e846-0b32-25c0-f9aab145b112
 document_version_independent_id: 0c56bb98-4f1f-dd55-63ae-8bb18535cee1
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/administration/windows-commands/start.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: administration/windows-commands/start
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/administration/windows-commands/start.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19ec6774-09b8-473e-a17e-b17b518bbad7
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ade36b61-c646-4bd8-87ee-f3a843461962
-platformId: 0bd3e6fc-cc51-e22a-41ef-49c66bd67a30
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/administration/windows-commands/start.md
 ---
 
-# start | Microsoft Learn
+# start
 
 Starts a separate Command Prompt window to run a specified program or command.
 

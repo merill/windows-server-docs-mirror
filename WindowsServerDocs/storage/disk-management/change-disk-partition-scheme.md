@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Convert a disk to GPT or MBR | Microsoft Learn
+description: Learn how to convert a disk to GPT or MBR partition scheme (style) using Disk Management and the command line in Windows.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/disk-management/change-disk-partition-scheme
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: f4a638c1-10d8-b09b-03db-fed1a3b9090a
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: Learn how to convert a disk to GPT or MBR partition scheme (style) using Disk Management and the command line in Windows.
-ms.date: 2025-06-17T00:00:00.0000000Z
+ms.date: 2025-06-17T00:00:00Z
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-locale: en-us
 document_id: 28e747b1-411e-7f53-69d5-69c3730bf223
 document_version_independent_id: d8da91d3-7b35-5a49-e484-e16fc31011ef
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/disk-management/change-disk-partition-scheme.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/disk-management/change-disk-partition-scheme
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/disk-management/change-disk-partition-scheme.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: f4a638c1-10d8-b09b-03db-fed1a3b9090a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/disk-management/change-disk-partition-scheme.md
 ---
 
-# Convert a disk to GPT or MBR | Microsoft Learn
+# Convert a disk to GPT or MBR
 
 Master Boot Record (MBR) disks use the legacy BIOS partitioning scheme (also known as partition style) and supports up to four primary partitions per disk. MBR is limited to disks of 2 TB or smaller and isn't recommended for larger drives. GUID Partition Table (GPT) disks use the modern Unified Extensible Firmware Interface (UEFI), supports more than four partitions, and can manage disks larger than 2 TB.
 

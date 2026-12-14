@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: SMB - File and printer sharing ports should be open | Microsoft Learn
+description: Learn how to keep file and printer sharing ports open for Server Message Block (SMB)-based network services and resolve the Best Practices Analyzer scan issue.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/file-server/best-practices-analyzer/smb-open-file-sharing-ports
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 1d37b483-7037-70dd-640a-dee02aec3d02
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: Learn how to keep file and printer sharing ports open for Server Message Block (SMB)-based network services and resolve the Best Practices Analyzer scan issue.
-ms.date: 2023-03-20T00:00:00.0000000Z
+ms.date: 2023-03-20T00:00:00Z
 author: robinharwood
 ms.author: roharwoo
 ms.topic: troubleshooting-problem-resolution
-locale: en-us
 document_id: 3de18f70-664d-1e0a-9f41-13ea5c74a422
 document_version_independent_id: a21b8ac8-d637-9d15-bc8e-e2f43cd7f6cc
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/file-server/best-practices-analyzer/smb-open-file-sharing-ports.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/file-server/best-practices-analyzer/smb-open-file-sharing-ports
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/file-server/best-practices-analyzer/smb-open-file-sharing-ports.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 1d37b483-7037-70dd-640a-dee02aec3d02
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/file-server/best-practices-analyzer/smb-open-file-sharing-ports.md
 ---
 
-# SMB - File and printer sharing ports should be open | Microsoft Learn
+# SMB - File and printer sharing ports should be open
 
 > 
 > **Applies To**: Windows Server 2022, Windows Server 2019, Windows Server 2016, Windows Server 2012 R2, Windows Server 2012, Windows Server 2008 R2

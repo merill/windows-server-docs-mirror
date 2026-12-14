@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Storage Migration Service known issues | Microsoft Learn
+description: Known issues and troubleshooting support for Storage Migration Service, such as how to collect logs for Microsoft Support.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/storage-migration-service/known-issues
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 678b433d-6b3f-b349-121f-cb0369193de8
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: Known issues and troubleshooting support for Storage Migration Service, such as how to collect logs for Microsoft Support.
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2023-04-24T00:00:00.0000000Z
+ms.date: 2023-04-24T00:00:00Z
 ms.topic: troubleshooting-known-issue
-locale: en-us
 document_id: f348eda3-6195-cd36-9bf9-769b6c37927b
 document_version_independent_id: a2255385-394e-7ee0-a90d-dcaca017a3d4
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/storage-migration-service/known-issues.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/storage-migration-service/known-issues
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/storage-migration-service/known-issues.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5bfc2259-d89d-4d6b-97d7-584a51208ec1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/4e3dafb9-38f2-4708-bb18-eecf2c0a9843
-platformId: 678b433d-6b3f-b349-121f-cb0369193de8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/storage-migration-service/known-issues.md
 ---
 
-# Storage Migration Service known issues | Microsoft Learn
+# Storage Migration Service known issues
 
 This article contains answers to known issues when using [Storage Migration Service](overview) to migrate servers.
 

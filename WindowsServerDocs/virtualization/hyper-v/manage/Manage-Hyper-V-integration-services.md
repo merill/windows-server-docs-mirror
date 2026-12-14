@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Manage Hyper-V Integration Services | Microsoft Learn
+description: This article describes how to turn Hyper-V integration services on and off, and install them if needed.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/manage/manage-hyper-v-integration-services
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 5d9a04ca-b2d2-97ab-5128-d5b8b9a7bf24
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: This article describes how to turn Hyper-V integration services on and off, and install them if needed.
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2025-02-18T00:00:00.0000000Z
+ms.date: 2025-02-18T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: cf5eedca-3535-d00e-98ab-9e25496a30a7
 document_version_independent_id: 797c37a7-ccd5-ed59-2dc3-5cf3892bbf3b
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/manage/Manage-Hyper-V-integration-services.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/manage/manage-hyper-v-integration-services
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/manage/Manage-Hyper-V-integration-services.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 5d9a04ca-b2d2-97ab-5128-d5b8b9a7bf24
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/manage/Manage-Hyper-V-integration-services.md
 ---
 
-# Manage Hyper-V Integration Services | Microsoft Learn
+# Manage Hyper-V Integration Services
 
 Hyper-V Integration Services enhance virtual machine performance and provide convenience features by leveraging two-way communication with the Hyper-V host. Many of these services are conveniences, such as guest file copy, while others are important to the virtual machine's functionality, such as synthetic device drivers. This set of services and drivers are sometimes referred to as *integration components*. You can control whether or not individual convenience services operate for any given virtual machine. The driver components aren't intended to be serviced manually.
 

@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Configure EAP Profiles and Settings in Windows | Microsoft Learn
+description: This article presents information about different ways to configure Extensible Authentication Protocol (EAP) settings.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/technologies/extensible-authentication-protocol/configure-eap-profiles
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 062122ae-11d1-b44e-92c5-4e48e76ac9be
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: This article presents information about different ways to configure Extensible Authentication Protocol (EAP) settings.
 author: robinharwood
 ms.author: roharwoo
 ms.topic: concept-article
-ms.date: 2025-07-01T00:00:00.0000000Z
+ms.date: 2025-07-01T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 1e818388-3006-88d8-23a8-a22411d6d484
 document_version_independent_id: 1e818388-3006-88d8-23a8-a22411d6d484
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/technologies/extensible-authentication-protocol/configure-eap-profiles.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/technologies/extensible-authentication-protocol/configure-eap-profiles
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/technologies/extensible-authentication-protocol/configure-eap-profiles.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 062122ae-11d1-b44e-92c5-4e48e76ac9be
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/technologies/extensible-authentication-protocol/configure-eap-profiles.md
 ---
 
-# Configure EAP Profiles and Settings in Windows | Microsoft Learn
+# Configure EAP Profiles and Settings in Windows
 
 This article presents information about commonly used ways to configure Extensible Authentication Protocol (EAP) settings. Specifically, it describes configuring EAP profiles by using XML and command-line tools. It also shows how to configure EAP settings and profiles by using various UI in Windows.
 

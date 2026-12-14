@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Create a connection provider for a solution extension | Microsoft Learn
+description: Develop a solution extension Windows Admin Center SDK (Project Honolulu) - create a connection provider
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/extend/guides/create-connection-provider
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: d3b42f47-e4ae-73e1-299b-02732a99c377
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: windows-admin-center
 ms.update-cycle: 365-days
 feedback_product_url: https://aka.ms/wacfeedback
-description: Develop a solution extension Windows Admin Center SDK (Project Honolulu) - create a connection provider
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2019-06-06T00:00:00.0000000Z
-locale: en-us
+ms.date: 2019-06-06T00:00:00Z
 document_id: 391adc6f-387d-1482-7c4f-a1c3112d0754
 document_version_independent_id: 6152eeb5-29f9-df73-5dcb-f07615ff717d
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/manage/windows-admin-center/extend/guides/create-connection-provider.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage/windows-admin-center/extend/guides/create-connection-provider
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/manage/windows-admin-center/extend/guides/create-connection-provider.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: d3b42f47-e4ae-73e1-299b-02732a99c377
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/manage/windows-admin-center/extend/guides/create-connection-provider.md
 ---
 
-# Create a connection provider for a solution extension | Microsoft Learn
+# Create a connection provider for a solution extension
 
 Connection Providers play an important role in how Windows Admin Center defines and communicates with connectable objects, or targets. Primarily, a Connection Provider performs actions while a connection is being made, such as ensuring that the target is online and available, and also ensuring that the connecting user has permission to access the target.
 

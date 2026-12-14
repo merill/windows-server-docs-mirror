@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: What is a failover cluster quorum witness in Windows Server? | Microsoft Learn
+description: Learn more about failover cluster quorum cloud witness, disk witness, and file share witness on maintaining high cluster availability.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/failover-clustering/what-is-quorum-witness
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: a0a71837-5171-dfd2-d92a-609cea5fe72e
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: failover-clustering
 ms.update-cycle: 1095-days
-description: Learn more about failover cluster quorum cloud witness, disk witness, and file share witness on maintaining high cluster availability.
 ms.author: roharwoo
 author: robinharwood
 ms.topic: concept-article
-ms.date: 2025-03-28T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-03-28T00:00:00Z
 document_id: 511dc993-f56c-7d8c-1abf-e83c6b220812
 document_version_independent_id: 511dc993-f56c-7d8c-1abf-e83c6b220812
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/failover-clustering/what-is-quorum-witness.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: failover-clustering/what-is-quorum-witness
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/failover-clustering/what-is-quorum-witness.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ea957f26-244e-4bd1-9b19-105f0a0a73d6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/85dd85bb-c2e5-412e-96b2-f2765a3fe51c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-platformId: a0a71837-5171-dfd2-d92a-609cea5fe72e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/failover-clustering/what-is-quorum-witness.md
 ---
 
-# What is a failover cluster quorum witness in Windows Server? | Microsoft Learn
+# What is a failover cluster quorum witness in Windows Server?
 
 In a failover cluster, a quorum witness is a component that helps maintain the high availability of the cluster by participating in the quorum voting process. The quorum is a concept used to determine the number of failures that the cluster can sustain while still remaining operational.
 

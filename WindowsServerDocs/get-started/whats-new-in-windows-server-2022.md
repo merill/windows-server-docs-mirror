@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: What's New in Windows Server 2022 | Microsoft Learn
+description: Find out what's new in Windows Server 2022.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/get-started/whats-new-in-windows-server-2022
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 9baf7ab6-2a2a-aebb-b5ae-9d9292803eed
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: getting-started
 ms.update-cycle: 365-days
-description: Find out what's new in Windows Server 2022.
 ms.topic: whats-new
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-07-03T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-07-03T00:00:00Z
 document_id: ba81756c-da0d-bd78-887a-1fae9244632c
 document_version_independent_id: e9887d69-0077-a794-66de-6f47bf81b389
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/get-started/whats-new-in-windows-server-2022.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: get-started/whats-new-in-windows-server-2022
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/get-started/whats-new-in-windows-server-2022.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 9baf7ab6-2a2a-aebb-b5ae-9d9292803eed
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/get-started/whats-new-in-windows-server-2022.md
 ---
 
-# What's New in Windows Server 2022 | Microsoft Learn
+# What's New in Windows Server 2022
 
 This article describes some of the new features in Windows Server 2022. Windows Server 2022 is built on the strong foundation of Windows Server 2019 and brings many innovations on three key themes: security, Azure hybrid integration and management, and the application platform.
 

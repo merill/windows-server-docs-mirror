@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Software Restriction Policies Technical Overview | Microsoft Learn
+description: Learn about software restriction policies, when and how to use the feature, and what changes have been implemented in past releases.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/software-restriction-policies/software-restriction-policies-technical-overview
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 3badd93e-ebbe-45a8-c7ee-37e9927ad2ef
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
-description: Learn about software restriction policies, when and how to use the feature, and what changes have been implemented in past releases.
 ms.topic: concept-article
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2016-10-12T00:00:00.0000000Z
-locale: en-us
+ms.date: 2016-10-12T00:00:00Z
 document_id: de105cf8-3800-4d3e-d506-7ab4c0609caf
 document_version_independent_id: b9f9cf66-4433-95f8-ef88-5a336e44ace6
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/software-restriction-policies/software-restriction-policies-technical-overview.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/software-restriction-policies/software-restriction-policies-technical-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/software-restriction-policies/software-restriction-policies-technical-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 3badd93e-ebbe-45a8-c7ee-37e9927ad2ef
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/software-restriction-policies/software-restriction-policies-technical-overview.md
 ---
 
-# Software Restriction Policies Technical Overview | Microsoft Learn
+# Software Restriction Policies Technical Overview
 
 This topic describes software restriction policies, when and how to use the feature, what changes have been implemented in past releases, and provides links to additional resources to help you create and deploy software restriction policies beginning with Windows Server 2008 and Windows Vista.
 

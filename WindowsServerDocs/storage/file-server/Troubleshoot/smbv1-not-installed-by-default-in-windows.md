@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: 'SMBv1 Availability: Windows Server and Windows | Microsoft Learn'
+description: Discover SMBv1 protocol changes in Windows Server and Windows, explore alternatives for legacy compatibility, and learn best practices.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/file-server/troubleshoot/smbv1-not-installed-by-default-in-windows
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: c40e6c10-a226-3ef8-3a2d-e3ac46b1070a
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: Discover SMBv1 protocol changes in Windows Server and Windows, explore alternatives for legacy compatibility, and learn best practices.
 ms.topic: troubleshooting-problem-resolution
 ai-usage: ai-assisted
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2026-11-18T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-11-18T00:00:00Z
 document_id: 6efee75e-7541-0166-76ac-81ecbe4cb022
 document_version_independent_id: 35b346a7-ea72-325e-81c9-a1056dca72f4
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/file-server/Troubleshoot/smbv1-not-installed-by-default-in-windows.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/file-server/troubleshoot/smbv1-not-installed-by-default-in-windows
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/file-server/Troubleshoot/smbv1-not-installed-by-default-in-windows.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e0ffb20c-01c6-407b-a9bd-29111652a1dc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3904bce4-d817-48cf-85fd-b6146fca83b7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: c40e6c10-a226-3ef8-3a2d-e3ac46b1070a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/file-server/Troubleshoot/smbv1-not-installed-by-default-in-windows.md
 ---
 
-# SMBv1 Availability: Windows Server and Windows | Microsoft Learn
+# SMBv1 Availability: Windows Server and Windows
 
 Server Message Block version 1 (SMBv1) is a legacy network file-sharing protocol that Windows uses to access shared files and printers. Because SMBv1 has significant security vulnerabilities, Windows 11 and Windows Server 2019 through Windows Server 2025 don't install it by default. Starting with Windows Server 2028 Preview, Windows Server no longer includes SMBv1, and you can't install or enable it. For more information, see [SMBv1 removal in Windows Server 2028](../../../get-started/removed-deprecated-features-windows-server#features-removed).
 
@@ -94,15 +85,15 @@ If you try to connect to devices that support only SMBv1, or if these devices tr
 When a remote server requires an SMBv1 connection from this client, and the SMBv1 client is installed, the following event is logged. This mechanism audits the use of SMBv1 and is also used by the automatic uninstaller to set the 15-day timer of removing SMBv1 because of lack of use.
 
 ```output
-Log Name:      Microsoft-Windows-SmbClient/Security
-Source:        Microsoft-Windows-SMBClient
-Date:          Date/Time
-Event ID:      32002
+Log Name:      Microsoft-Windows-SmbClient/Security
+Source:        Microsoft-Windows-SMBClient
+Date:          Date/Time
+Event ID:      32002
 Task Category: None
-Level:         Info
-Keywords:      (128)
-User:          NETWORK SERVICE
-Computer:      computer1.contoso.com
+Level:         Info
+Keywords:      (128)
+User:          NETWORK SERVICE
+Computer:      computer1.contoso.com
 Description:
 The local computer received an SMB1 negotiate response.
 
@@ -117,15 +108,15 @@ SMB1 is deprecated and should not be installed nor enabled. For more information
 When a remote server required an SMBv1 connection from this client, and the SMBv1 client isn't installed, the following event is logged. This event shows why the connection fails.
 
 ```output
-Log Name:      Microsoft-Windows-SmbClient/Security
-Source:        Microsoft-Windows-SMBClient
-Date:          Date/Time
-Event ID:      32000
+Log Name:      Microsoft-Windows-SmbClient/Security
+Source:        Microsoft-Windows-SMBClient
+Date:          Date/Time
+Event ID:      32000
 Task Category: None
-Level:         Info
-Keywords:      (128)
-User:          NETWORK SERVICE
-Computer:      computer1.contoso.com
+Level:         Info
+Keywords:      (128)
+User:          NETWORK SERVICE
+Computer:      computer1.contoso.com
 Description:
 SMB1 negotiate response received from remote device when SMB1 cannot be negotiated by the local computer.
 Dialect:

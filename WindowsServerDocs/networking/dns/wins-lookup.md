@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: DNS WINS Lookup Integration in Windows Server | Microsoft Learn
+description: Learn about DNS WINS lookup integration, WINS resource records, how WINS lookup works, and how WINS reverse lookup works in Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/dns/wins-lookup
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 9ee00c62-d774-ab58-383c-7bdb04d5e06f
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Learn about DNS WINS lookup integration, WINS resource records, how WINS lookup works, and how WINS reverse lookup works in Windows Server.
 ms.topic: concept-article
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-02-13T00:00:00.0000000Z
+ms.date: 2025-02-13T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 9bd1a2d3-1a5e-4a08-fcf2-c7bd6a426f3f
 document_version_independent_id: 9bd1a2d3-1a5e-4a08-fcf2-c7bd6a426f3f
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/dns/wins-lookup.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/dns/wins-lookup
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/dns/wins-lookup.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 9ee00c62-d774-ab58-383c-7bdb04d5e06f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/dns/wins-lookup.md
 ---
 
-# DNS WINS Lookup Integration in Windows Server | Microsoft Learn
+# DNS WINS Lookup Integration in Windows Server
 
 Windows Internet Name Service (WINS) is a legacy computer name registration and resolution service that maps computer NetBIOS names to IP addresses. Support for using Windows Internet Name Service (WINS) is provided to look up DNS names that the DNS domain namespace can't resolve. To accomplish WINS lookup using the DNS server role on Windows Server, two specific resource record types are used to and can be enabled for any zones loaded by the DNS service:
 

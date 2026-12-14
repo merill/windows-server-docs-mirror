@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Step 3 Plan the Multisite Deployment | Microsoft Learn
+description: Learn how to plan any additional certificate requirements, how client computers select entry points, and IPv6 addresses assigned in your deployment.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-access/ras/multisite/plan/step-3-plan-the-multisite-deployment
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 1151b0c3-276b-2084-65b3-2845aeee9d5f
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote
 ms.update-cycle: 1095-days
-description: Learn how to plan any additional certificate requirements, how client computers select entry points, and IPv6 addresses assigned in your deployment.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2020-08-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2020-08-07T00:00:00Z
 document_id: 7e677714-e0cd-a4b3-e3bb-b9d179f1af95
 document_version_independent_id: bdfaa0d4-89d3-7b4e-3a58-e239417cab6d
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-access/ras/multisite/plan/Step-3-Plan-the-Multisite-Deployment.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-access/ras/multisite/plan/step-3-plan-the-multisite-deployment
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-access/ras/multisite/plan/Step-3-Plan-the-Multisite-Deployment.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f98c9a19-e481-4f15-8047-76b641e6ed57
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f5685781-a4fd-40f1-8126-59abde4643bf
-platformId: 1151b0c3-276b-2084-65b3-2845aeee9d5f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-access/ras/multisite/plan/Step-3-Plan-the-Multisite-Deployment.md
 ---
 
-# Step 3 Plan the Multisite Deployment | Microsoft Learn
+# Step 3 Plan the Multisite Deployment
 
 After planning the multisite infrastructure, plan any additional certificate requirements, how client computers select entry points, and IPv6 addresses assigned in your deployment.
 

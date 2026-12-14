@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Guidance about how to configure protected accounts | Microsoft Learn
+description: 'Learn more about: Guidance about how to configure protected accounts'
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/how-to-configure-protected-accounts
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 48a7b39a-d263-b6e1-7ba6-ee8aea509901
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: ad-ds
 ms.update-cycle: 1095-days
-description: 'Learn more about: Guidance about how to configure protected accounts'
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-07-09T00:00:00.0000000Z
+ms.date: 2025-07-09T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 4903f3fb-b787-32b6-3755-6a8f098559db
 document_version_independent_id: 896944cb-ee07-36b8-a0e7-29eb82fef90d
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-ds/manage/How-to-Configure-Protected-Accounts.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/ad-ds/manage/how-to-configure-protected-accounts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/identity/ad-ds/manage/How-to-Configure-Protected-Accounts.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-platformId: 48a7b39a-d263-b6e1-7ba6-ee8aea509901
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/identity/ad-ds/manage/How-to-Configure-Protected-Accounts.md
 ---
 
-# Guidance about how to configure protected accounts | Microsoft Learn
+# Guidance about how to configure protected accounts
 
 Through Pass-the-hash (PtH) attacks, an attacker can authenticate to a remote server or service by using the underlying NTLM hash of a user's password (or other credential derivatives). Microsoft has previously [published guidance](https://www.microsoft.com/download/details.aspx?id=36036) to mitigate pass-the-hash attacks. Windows Server 2012 R2 includes new features to help mitigate such attacks further. For more information about other security features that help protect against credential theft, see [Credentials Protection and Management](/en-us/previous-versions/windows/it-pro/windows-server-2012-R2-and-2012/dn408190%28v=ws.11%29). This article explains how to configure the following new features:
 

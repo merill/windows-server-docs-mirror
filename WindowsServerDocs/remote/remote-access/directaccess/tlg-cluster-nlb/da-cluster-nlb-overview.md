@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Overview of the DirectAccess Cluster-NLB Test Lab Scenario | Microsoft Learn
+description: Learn about the DirectAccess Cluster-NLB test lab Scenario and the three subnets it consists of.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-access/directaccess/tlg-cluster-nlb/da-cluster-nlb-overview
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: eac5835a-fdb1-fac8-e9fb-b159ea264096
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote
 ms.update-cycle: 1095-days
-description: Learn about the DirectAccess Cluster-NLB test lab Scenario and the three subnets it consists of.
 ms.topic: concept-article
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2020-08-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2020-08-07T00:00:00Z
 document_id: 546d29b7-1f9c-11a0-fb8f-44a78f6f21e1
 document_version_independent_id: b78e77c4-d2e9-bdd7-4a43-d9853fe8a744
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-access/directaccess/tlg-cluster-nlb/da-cluster-nlb-overview.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-access/directaccess/tlg-cluster-nlb/da-cluster-nlb-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-access/directaccess/tlg-cluster-nlb/da-cluster-nlb-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-platformId: eac5835a-fdb1-fac8-e9fb-b159ea264096
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-access/directaccess/tlg-cluster-nlb/da-cluster-nlb-overview.md
 ---
 
-# Overview of the DirectAccess Cluster-NLB Test Lab Scenario | Microsoft Learn
+# Overview of the DirectAccess Cluster-NLB Test Lab Scenario
 
 In this test lab scenario, DirectAccess is deployed with:
 

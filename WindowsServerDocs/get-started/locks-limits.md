@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Locks and limits in Windows Server | Microsoft Learn
+description: In this article, you can compare the operating system locks and limits across the different editions of Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/get-started/locks-limits
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 95b23455-97bc-df35-8c4b-ac80e278645a
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: getting-started
 ms.update-cycle: 365-days
-description: In this article, you can compare the operating system locks and limits across the different editions of Windows Server.
 ms.topic: product-comparison
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-06-27T00:00:00.0000000Z
+ms.date: 2025-06-27T00:00:00Z
 zone_pivot_groups: windows-os-version
-locale: en-us
 document_id: b7367fa3-3f82-7dd4-1e7d-cd4fa0f96366
 document_version_independent_id: b7367fa3-3f82-7dd4-1e7d-cd4fa0f96366
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/get-started/locks-limits.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: get-started/locks-limits
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/get-started/locks-limits.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 95b23455-97bc-df35-8c4b-ac80e278645a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/get-started/locks-limits.md
 ---
 
-# Locks and limits in Windows Server | Microsoft Learn
+# Locks and limits in Windows Server
 
 Choosing the right edition of Windows Server is essential for meeting your organization's technical and business requirements. This article provides a side-by-side comparison of key operating system locks and limits across supported Windows Server editions. Use these tables to compare key features across Windows Server editions, such as:
 

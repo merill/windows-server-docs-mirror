@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Hyper-V Virtual Fibre Channel in Windows Server | Microsoft Learn
+description: Learn about how Virtual Fibre Channel works and device support in Hyper-V for Windows Server.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/plan/virtual-fibre-channel-for-hyper-v
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 7fc3bd2a-38e6-d4af-5f19-2de9d53648dc
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: hyper-v
 ms.update-cycle: 1095-days
-description: Learn about how Virtual Fibre Channel works and device support in Hyper-V for Windows Server.
 ms.topic: concept-article
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2024-04-12T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-04-12T00:00:00Z
 document_id: f62a0033-7ea5-3074-df1d-b7861a4aa3c5
 document_version_independent_id: f62a0033-7ea5-3074-df1d-b7861a4aa3c5
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/virtualization/hyper-v/plan/virtual-fibre-channel-for-hyper-v.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtualization/hyper-v/plan/virtual-fibre-channel-for-hyper-v
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/virtualization/hyper-v/plan/virtual-fibre-channel-for-hyper-v.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: 7fc3bd2a-38e6-d4af-5f19-2de9d53648dc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/virtualization/hyper-v/plan/virtual-fibre-channel-for-hyper-v.md
 ---
 
-# Hyper-V Virtual Fibre Channel in Windows Server | Microsoft Learn
+# Hyper-V Virtual Fibre Channel in Windows Server
 
 Hyper-V provides Fibre Channel ports within guest operating systems (OSes) that let you connect to Fibre Channel directly from your virtual machines (VMs). This feature lets you virtualize workloads that use direct access to Fibre Channel storage, cluster guests over Fibre Channel, and gives you more storage options for servers hosted in your virtualization infrastructure. This article gives a brief overview of Fibre Channel on Hyper-V so you can understand how to implement the Virtual Fibre Channel into your Hyper-V planning.
 

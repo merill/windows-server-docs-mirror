@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Overview of Server Message Block signing in Windows | Microsoft Learn
+description: Learn how to configure SMB signing, how to determine whether SMB signing is enabled, and how to disable SMB signing.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/storage/file-server/smb-signing-overview
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 2b4ab173-4014-7e6c-e43a-110897dfc2d7
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: storage
 ms.update-cycle: 1095-days
-description: Learn how to configure SMB signing, how to determine whether SMB signing is enabled, and how to disable SMB signing.
-ms.date: 2024-10-25T00:00:00.0000000Z
+ms.date: 2024-10-25T00:00:00Z
 author: robinharwood
 ms.author: roharwoo
 ms.topic: overview
-locale: en-us
 document_id: 8aa8fd23-0c7e-1461-23a7-443ea43deb30
 document_version_independent_id: 8aa8fd23-0c7e-1461-23a7-443ea43deb30
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/file-server/smb-signing-overview.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: storage/file-server/smb-signing-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/storage/file-server/smb-signing-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 2b4ab173-4014-7e6c-e43a-110897dfc2d7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/storage/file-server/smb-signing-overview.md
 ---
 
-# Overview of Server Message Block signing in Windows | Microsoft Learn
+# Overview of Server Message Block signing in Windows
 
 This article describes Server Message Block (SMB) 2.x and 3.x signing in Windows and Windows Server. The article also describes SMB signing security considerations and policy settings.
 

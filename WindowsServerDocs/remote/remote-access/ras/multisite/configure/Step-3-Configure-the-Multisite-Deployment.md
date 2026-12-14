@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Step 3 Configure the Multisite Deployment | Microsoft Learn
+description: Learn about the steps required to set up the  Remote Access multisite deployment.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/remote/remote-access/ras/multisite/configure/step-3-configure-the-multisite-deployment
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 5410afd5-5e33-d32f-5616-2dc3cd595392
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: remote
 ms.update-cycle: 1095-days
-description: Learn about the steps required to set up the  Remote Access multisite deployment.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2020-08-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2020-08-07T00:00:00Z
 document_id: b2e7adde-e8c3-0708-eb16-85d624ed01c1
 document_version_independent_id: 866fc34e-8b00-6e80-6bc2-24502bdad2d7
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/remote/remote-access/ras/multisite/configure/Step-3-Configure-the-Multisite-Deployment.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote/remote-access/ras/multisite/configure/step-3-configure-the-multisite-deployment
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/remote/remote-access/ras/multisite/configure/Step-3-Configure-the-Multisite-Deployment.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 5410afd5-5e33-d32f-5616-2dc3cd595392
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/remote/remote-access/ras/multisite/configure/Step-3-Configure-the-Multisite-Deployment.md
 ---
 
-# Step 3 Configure the Multisite Deployment | Microsoft Learn
+# Step 3 Configure the Multisite Deployment
 
 After configuring the multisite infrastructure follow these steps to set up the Remote Access multisite deployment.
 

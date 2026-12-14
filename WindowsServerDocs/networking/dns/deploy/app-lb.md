@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Use DNS Policy for Application Load Balancing | Microsoft Learn
+description: Learn how to learn how to configure DNS policy to perform application load balancing.
 canonicalUrl: https://learn.microsoft.com/en-us/windows-server/networking/dns/deploy/app-lb
-breadcrumb_path: /windows-server/breadcrumbs/toc.json
+platformId: 68d76b13-321c-920c-45c0-a4e2a11b59aa
+locale: en-us
 uhfHeaderId: MSDocsHeader-WindowsServer
+page_type: conceptual
+breadcrumb_path: /windows-server/breadcrumbs/toc.json
 feedback_system: Standard
 recommendations: true
 ms.service: windows-server
 ms.subservice: networking
 ms.update-cycle: 1095-days
-description: Learn how to learn how to configure DNS policy to perform application load balancing.
 ms.topic: how-to
 ms.author: roharwoo
 author: robinharwood
-ms.date: 2021-01-05T00:00:00.0000000Z
-locale: en-us
+ms.date: 2021-01-05T00:00:00Z
 document_id: 5bb1b428-6fe2-cde9-3c05-595676b26be7
 document_version_independent_id: dd23fffe-6422-c22c-db4a-72da2f110941
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/networking/dns/deploy/app-lb.md
 site_name: Docs
 depot_name: MSDN.WindowsServerDocs-pr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.WindowsServerDocs-pr/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: networking/dns/deploy/app-lb
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: WindowsServerDocs/networking/dns/deploy/app-lb.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 68d76b13-321c-920c-45c0-a4e2a11b59aa
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs/blob/main/WindowsServerDocs/networking/dns/deploy/app-lb.md
 ---
 
-# Use DNS Policy for Application Load Balancing | Microsoft Learn
+# Use DNS Policy for Application Load Balancing
 
 You can use this topic to learn how to configure DNS policy to perform application load balancing.
 
