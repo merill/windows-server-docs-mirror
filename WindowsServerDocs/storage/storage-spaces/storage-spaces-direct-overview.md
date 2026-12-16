@@ -16,6 +16,7 @@ ms.author: cosdar
 ms.topic: overview
 author: cosmosdarwin
 ms.date: 2025-02-11T00:00:00Z
+ai-usage: ai-assisted
 document_id: 072d78ce-5d31-cea0-ef9f-0c5328e4b505
 document_version_independent_id: e31b2c93-f040-8f71-b5b6-1f615b992de6
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/storage/storage-spaces/storage-spaces-direct-overview.md
@@ -68,7 +69,9 @@ In these volumes, you can place your files, such as .vhd and .vhdx for VMs. You 
 
 The following section describes the features and components of a Storage Spaces Direct stack.
 
-![Storage Spaces Direct Stack.](media/storage-spaces-direct-overview/converged-full-stack.png)
+![Diagram that shows local drives forming a storage pool, with cluster shared Resilient File System (ReFS) volumes supporting Hyper-V VMs.](media/storage-spaces-direct-overview/converged-full-stack.png)
+
+ Diagram that shows the layers of the Storage Spaces Direct stack. From bottom to top, local hard disk drives (HDDs) and solid-state drives (SSDs) in three servers form a storage pool through the Software Storage Bus. Ethernet with remote direct memory access (RDMA) connects the servers. Storage Spaces and cluster shared ReFS volumes expose SMB3 file shares through `\\FileServer\Share` to Hyper-V virtual machines running on a three-server cluster.
 
 **Networking Hardware.** Storage Spaces Direct uses SMB3, including SMB Direct and SMB Multichannel, over Ethernet to communicate between servers. We strongly recommend using 10+ GbE with remote-direct memory access (RDMA), either iWARP or RoCE.
 
@@ -96,12 +99,12 @@ Storage Spaces Direct offers the following key benefits:
 
 | Image | Description |
 | --- | --- |
-| ![Simplicity](media/storage-spaces-direct-overview/simplicity-icon.png) | **Simplicity.** Go from industry-standard servers running Windows Server or Azure Local, to your first Storage Spaces Direct cluster in under 15 minutes. For System Center users, deployment is just one checkbox. |
-| ![High performance](media/storage-spaces-direct-overview/performance-icon.png) | **High performance.** Whether all-flash or hybrid, Storage Spaces Direct can exceed [13.7 million IOPS per server](https://techcommunity.microsoft.com/t5/storage-at-microsoft/the-new-hci-industry-record-13-7-million-iops-with-windows/ba-p/428314). The hypervisor-embedded architecture of Storage Spaces Direct provides consistent, low latency, built-in read/write cache, and support for cutting-edge NVMe drives mounted directly on the PCIe bus. |
-| ![Fault tolerance](media/storage-spaces-direct-overview/fault-tolerance-icon.png) | **Fault tolerance.** Built-in resiliency handles drive, server, or component failures with continuous availability. Larger deployments can also be configured for [chassis and rack fault tolerance](/en-us/windows-server/failover-clustering/fault-domains). When hardware fails, just swap it out; the software heals itself, with no complicated management steps. |
-| ![Resource efficiency](media/storage-spaces-direct-overview/efficiency-icon.png) | **Resource efficiency.** Erasure coding delivers up to 2.4x greater storage efficiency, with unique innovations, such as Local Reconstruction Codes and ReFS real-time tiers to extend these gains to hard disk drives and mixed hot or cold workloads, all while minimizing CPU consumption to give resources back to where they're needed the most—to the VMs. |
-| ![Manageability](media/storage-spaces-direct-overview/manageability-icon.png) | **Manageability**. Use [Storage QoS Controls](/en-us/windows-server/storage/storage-qos/storage-qos-overview) to keep busy VMs in check with minimum and maximum per-VM IOPS limits. The [Health Service](/en-us/azure/service-health/service-health-overview) provides continuous built-in monitoring and alerting. New APIs make it easy to collect rich, cluster-wide performance and capacity metrics. |
-| ![Scalability](media/storage-spaces-direct-overview/scalability-icon.png) | **Scalability**. Go up to 16 servers and over 400 drives, for up to 4 petabyte (4,000 terabytes) of storage per cluster. To scale out, add more drives or add more servers; Storage Spaces Direct automatically onboards new drives and begin using them. Storage efficiency and performance improve predictably at scale. |
+| ![](media/storage-spaces-direct-overview/simplicity-icon.png) | **Simplicity.** Go from industry-standard servers running Windows Server or Azure Local, to your first Storage Spaces Direct cluster in under 15 minutes. If you use System Center, deployment requires selecting only one checkbox. |
+| ![](media/storage-spaces-direct-overview/performance-icon.png) | **High performance.** Whether your deployment is all-flash or hybrid, Storage Spaces Direct can exceed [13.7 million input/output operations per second (IOPS) per server](https://techcommunity.microsoft.com/t5/storage-at-microsoft/the-new-hci-industry-record-13-7-million-iops-with-windows/ba-p/428314). The hypervisor-embedded architecture of Storage Spaces Direct provides consistent, low latency, built-in read/write cache, and support for cutting-edge NVMe drives mounted directly on the Peripheral Component Interconnect Express (PCIe) bus. |
+| ![](media/storage-spaces-direct-overview/fault-tolerance-icon.png) | **Fault tolerance.** Built-in resiliency handles drive, server, or component failures with continuous availability. Larger deployments can also be configured for [chassis and rack fault tolerance](/en-us/windows-server/failover-clustering/fault-domains). When hardware fails, just swap it out; the software heals itself, with no complicated management steps. |
+| ![](media/storage-spaces-direct-overview/efficiency-icon.png) | **Resource efficiency.** Erasure coding delivers up to 2.4x greater storage efficiency. Innovations such as local reconstruction codes and ReFS real-time tiers extend these gains to hard disk drives and mixed hot or cold workloads while minimizing central processing unit (CPU) consumption, leaving more resources for VMs. |
+| ![](media/storage-spaces-direct-overview/manageability-icon.png) | **Manageability**. Use [Storage Quality of Service (QoS) controls](/en-us/windows-server/storage/storage-qos/storage-qos-overview) to keep busy VMs in check with minimum and maximum per-VM IOPS limits. The [Health Service](/en-us/azure/service-health/service-health-overview) provides continuous built-in monitoring and alerting. New application programming interfaces (APIs) make it easy to collect rich, cluster-wide performance and capacity metrics. |
+| ![](media/storage-spaces-direct-overview/scalability-icon.png) | **Scalability**. Scale up to 16 servers and over 400 drives, with up to 4 petabytes (4,000 terabytes) of storage per cluster. To scale out, add more drives or add more servers; Storage Spaces Direct automatically onboards new drives and begins using them. Storage efficiency and performance improve predictably at scale. |
 
 ## When to use it
 
@@ -126,13 +129,17 @@ Azure Local supports only hyperconverged deployment.
 
 In a hyperconverged deployment, you use single cluster for both compute and storage. The hyperconverged deployment option runs Hyper-V virtual machines or SQL Server databases directly on the servers providing the storage—storing their files on the local volumes. This eliminates the need to configure file server access and permissions, which in turn reduces hardware costs for small-to-medium business and remote or branch office deployments. To deploy Storage Spaces Direct on Windows Server, see [Deploy Storage Spaces Direct on Windows Server](/en-us/windows-server/storage/storage-spaces/deploy-storage-spaces-direct). To deploy Storage Spaces Direct as part of Azure Local, see [About Azure Local deployment](/en-us/azure/azure-local/deploy/deployment-introduction).
 
-![Storage Spaces Direct serves storage to Hyper-V VMs in the same cluster.](media/storage-spaces-direct-overview/hyper-converged-minimal.png)
+![Diagram that shows Hyper-V virtual machines and Storage Spaces Direct on the same three-server cluster.](media/storage-spaces-direct-overview/hyper-converged-minimal.png)
+
+ Diagram that shows a hyperconverged deployment. Three servers form one cluster. Each server runs Hyper-V virtual machines and contributes local drives to Storage Spaces Direct. Storage Spaces Direct combines the drives into shared storage for virtual machines on the same cluster.
 
 ### Converged deployment
 
 In a converged deployment, you use separate clusters for storage and compute. The converged deployment option, also known as 'disaggregated,' layers a Scale-out File Server (SoFS) atop Storage Spaces Direct to provide network-attached storage over SMB3 file shares. This allows for scaling compute and workload independently from the storage cluster, essential for larger-scale deployments such as Hyper-V IaaS (Infrastructure as a Service) for service providers and enterprises.
 
-![Storage Spaces Direct serves storage using the Scale-Out File Server feature to Hyper-V VMs in another server or cluster.](media/storage-spaces-direct-overview/converged-minimal.png)
+![Diagram that shows Hyper-V virtual machines that use a Scale-Out File Server on a separate Storage Spaces Direct cluster.](media/storage-spaces-direct-overview/converged-minimal.png)
+
+ Diagram that shows a converged deployment with separate compute and storage clusters. Three compute servers run Hyper-V virtual machines and connect through a Scale-Out File Server to Storage Spaces Direct. The storage cluster contains three servers, each of which contributes local drives to the shared storage.
 
 ## Manage and monitor
 
@@ -160,7 +167,7 @@ You can use the following tools to manage and monitor Storage Spaces Direct:
 There are [over 10,000 clusters](https://techcommunity.microsoft.com/t5/storage-at-microsoft/storage-spaces-direct-10-000-clusters-and-counting/ba-p/428185) worldwide running Storage Spaces Direct. Organizations of all sizes, from small businesses deploying just two nodes, to large enterprises and governments deploying hundreds of nodes, depend on Storage Spaces Direct for their critical applications and infrastructure.
 
 Visit [Microsoft.com/HCI](https://www.microsoft.com/hci) to read their stories.
-:::image type="content" source="media/storage-spaces-direct-overview/customer-stories.png" alt-text="Grid of customer logos." link="https://azure.microsoft.com/products/local/":::--> 
+:::image type="content" source="media/storage-spaces-direct-overview/customer-stories.png" alt-text="Illustration that shows a grid of Storage Spaces Direct customer logos." link="https://azure.microsoft.com/products/local/":::--> 
 ## Additional references
 
 - [Fault tolerance and storage efficiency](fault-tolerance)

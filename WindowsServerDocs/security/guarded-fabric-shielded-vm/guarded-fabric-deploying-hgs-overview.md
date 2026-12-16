@@ -13,6 +13,7 @@ ms.service: windows-server
 ms.subservice: security
 ms.update-cycle: 1095-days
 ms.topic: install-set-up-deploy
+ai-usage: ai-assisted
 author: robinharwood
 ms.author: roharwoo
 ms.date: 2020-01-14T00:00:00Z
@@ -45,21 +46,21 @@ The following table breaks down the tasks to deploy a guarded fabric and create 
 
 | Step and link to content | Image |
 | --- | --- |
-| 1 - [Verify HGS prerequisites](guarded-fabric-prepare-for-hgs) | ![Step 1, verify prerequisites](../media/guarded-fabric-shielded-vm/guarded-host-verify.png) |
-| 2 - [Configure first HGS node](guarded-fabric-choose-where-to-install-hgs) | ![Step 2, configure the first HGS node](../media/guarded-fabric-shielded-vm/guarded-host-configure-first-hgs-node.png) |
-| 3 - [Configure additional HGS nodes](guarded-fabric-configure-additional-hgs-nodes) | ![Step 3, configure additional HGS nodes](../media/guarded-fabric-shielded-vm/guarded-host-configure-secondary-hgs-nodes.png) |
-| 4 - [Configure fabric DNS](guarded-fabric-configuring-fabric-dns) | ![Step 4, configure fabric DNS](../media/guarded-fabric-shielded-vm/guarded-host-configure-fabric-dns.png) |
-| 5 - [Verify host prerequisites (Key)](guarded-fabric-guarded-host-prerequisites#host-key-attestation) and [Verify host prerequisites (TPM)](guarded-fabric-guarded-host-prerequisites#tpm-trusted-attestation) | ![Step 5, verify host prerequisite key and host prerequisite TPM](../media/guarded-fabric-shielded-vm/guarded-host-verify.png) |
-| 6 - [Create host key (Key)](guarded-fabric-create-host-key) and[Collect host information (TPM)](guarded-fabric-tpm-trusted-attestation-capturing-hardware) | ![Step 6, create host key and collect host info](../media/guarded-fabric-shielded-vm/guarded-host-collect-info-from-hosts.png) |
-| 7 - [Configure HGS with host information](guarded-fabric-add-host-information-to-hgs) | ![Step 7, add host info to HGS](../media/guarded-fabric-shielded-vm/guarded-host-configure-hgs-with-host-info.png) |
-| 8 - [Confirm hosts can attest](guarded-fabric-confirm-hosts-can-attest-successfully) | ![Step 8, confirm host can attest](../media/guarded-fabric-shielded-vm/guarded-host-confirm-hosts-attest.png) |
-| 9 - [Configure VMM (optional)](/en-us/system-center/vmm/deploy-guarded-host-fabric) | ![Step 9, configure VMM (optional)](../media/guarded-fabric-shielded-vm/guarded-host-configure-vmm.png) |
-| 10 - [Create template disks](guarded-fabric-create-a-shielded-vm-template) | ![Step 10, create template disks](../media/guarded-fabric-shielded-vm/guarded-host-create-template-disk.png) |
-| 11 - [Create a VM shielding helper disk for VMM (optional)](guarded-fabric-vm-shielding-helper-vhd) | ![Step 11, create a VM shielding help disk for VMM](../media/guarded-fabric-shielded-vm/guarded-host-create-helper-disk.png) |
-| 12 - [Set up Windows Azure Pack (optional)](guarded-fabric-shielded-vm-windows-azure-pack) | ![Step 12, set up Windows Azure Pack (optional)](../media/guarded-fabric-shielded-vm/guarded-host-windows-azure-pack.png) |
-| 13 - [Create shielding data file](guarded-fabric-tenant-creates-shielding-data) | ![Step 13, create a shielding data file](../media/guarded-fabric-shielded-vm/guarded-host-shielding-data-file.png) |
-| 14 - [Create shielded VMs using Windows Azure Pack](guarded-fabric-shielded-vm-windows-azure-pack) | ![Step 14, create shielded VMs using Windows Azure Pack](../media/guarded-fabric-shielded-vm/guarded-host-shielded-vms.png) |
-| 15 - [Create shielded VMs using VMM](/en-us/system-center/vmm/guarded-deploy-vm) | ![Step 15, create shielded VMs using VMM](../media/guarded-fabric-shielded-vm/guarded-host-shielded-vms.png) |
+| 1 - [Verify HGS prerequisites](guarded-fabric-prepare-for-hgs) | ![](../media/guarded-fabric-shielded-vm/guarded-host-verify.png) |
+| 2 - [Configure first HGS node](guarded-fabric-choose-where-to-install-hgs) | ![](../media/guarded-fabric-shielded-vm/guarded-host-configure-first-hgs-node.png) |
+| 3 - [Configure additional HGS nodes](guarded-fabric-configure-additional-hgs-nodes) | ![](../media/guarded-fabric-shielded-vm/guarded-host-configure-secondary-hgs-nodes.png) |
+| 4 - [Configure fabric DNS](guarded-fabric-configuring-fabric-dns) | ![](../media/guarded-fabric-shielded-vm/guarded-host-configure-fabric-dns.png) |
+| 5 - [Verify host prerequisites (Key)](guarded-fabric-guarded-host-prerequisites#host-key-attestation) and [Verify host prerequisites (TPM)](guarded-fabric-guarded-host-prerequisites#tpm-trusted-attestation) | ![](../media/guarded-fabric-shielded-vm/guarded-host-verify.png) |
+| 6 - [Create host key (Key)](guarded-fabric-create-host-key) and[Collect host information (TPM)](guarded-fabric-tpm-trusted-attestation-capturing-hardware) | ![](../media/guarded-fabric-shielded-vm/guarded-host-collect-info-from-hosts.png) |
+| 7 - [Configure HGS with host information](guarded-fabric-add-host-information-to-hgs) | ![](../media/guarded-fabric-shielded-vm/guarded-host-configure-hgs-with-host-info.png) |
+| 8 - [Confirm hosts can attest](guarded-fabric-confirm-hosts-can-attest-successfully) | ![](../media/guarded-fabric-shielded-vm/guarded-host-confirm-hosts-attest.png) |
+| 9 - [Configure VMM (optional)](/en-us/system-center/vmm/deploy-guarded-host-fabric) | ![](../media/guarded-fabric-shielded-vm/guarded-host-configure-vmm.png) |
+| 10 - [Create template disks](guarded-fabric-create-a-shielded-vm-template) | ![](../media/guarded-fabric-shielded-vm/guarded-host-create-template-disk.png) |
+| 11 - [Create a VM shielding helper disk for VMM (optional)](guarded-fabric-vm-shielding-helper-vhd) | ![](../media/guarded-fabric-shielded-vm/guarded-host-create-helper-disk.png) |
+| 12 - [Set up Windows Azure Pack (optional)](guarded-fabric-shielded-vm-windows-azure-pack) | ![](../media/guarded-fabric-shielded-vm/guarded-host-windows-azure-pack.png) |
+| 13 - [Create shielding data file](guarded-fabric-tenant-creates-shielding-data) | ![](../media/guarded-fabric-shielded-vm/guarded-host-shielding-data-file.png) |
+| 14 - [Create shielded VMs using Windows Azure Pack](guarded-fabric-shielded-vm-windows-azure-pack) | ![](../media/guarded-fabric-shielded-vm/guarded-host-shielded-vms.png) |
+| 15 - [Create shielded VMs using VMM](/en-us/system-center/vmm/guarded-deploy-vm) | ![](../media/guarded-fabric-shielded-vm/guarded-host-shielded-vms.png) |
 
 ## Additional References
 

@@ -14,6 +14,7 @@ ms.subservice: windows-admin-center
 ms.update-cycle: 365-days
 feedback_product_url: https://aka.ms/wacfeedback
 ms.topic: how-to
+ai-usage: ai-assisted
 author: robinharwood
 ms.author: roharwoo
 ms.date: 2019-12-17T00:00:00Z
@@ -111,17 +112,17 @@ Deployment is driven through Windows Admin Center.
 1. [Download and install Windows Admin Center](../overview) onto any computer capable of running Windows Admin Center, other than the two virtual appliances you created earlier.
 2. In Windows Admin Center, select **Settings** (from the upper-right corner of the page) &gt; **Extensions**. Then select **Extensions**:
 
-    ![Screenshot showing the available extensions tab of Settings](../media/azure-extended-network/installed-extensions.png)
+    ![Screenshot of the Windows Admin Center Settings page with the Available extensions tab selected.](../media/azure-extended-network/installed-extensions.png)
 3. On the **Available extensions** tab, select **Extended network**, and then select **Install**.
 
     After a few seconds, you should see a message indicating a successful installation.
 4. [Connect Windows Admin Center to Azure](azure-integration). This step is mandatory to perform operations in this extension.
 5. In Windows Admin Center, go to **All connections** &gt; **Add** and then select **Add** in the **Windows Server** tile. Enter the server name (and credentials if necessary) for the on-premises virtual appliance.
 
-    ![Screenshot of Windows Admin Center showing the extended network tool in Server Manager on the on-premises virtual appliance](../media/azure-extended-network/azure-extended-network.png).
+    ![Screenshot of Windows Admin Center with Azure Extended Network selected in Server Manager.](../media/azure-extended-network/azure-extended-network.png)
 6. Click on **Extended network** to begin. On first open, you're presented with an overview and a setup button:
 
-    ![Image](../media/azure-extended-network/azure-extended-network-intro.png)
+    ![Screenshot of the Azure Extended Network overview page with the Set up button.](../media/azure-extended-network/azure-extended-network-intro.png)
 
 ### Deploy extended network for Azure
 
@@ -136,17 +137,17 @@ Deployment is driven through Windows Admin Center.
 5. Click **Next** after selecting the Subnet CIDR.
 6. Select the subscription, resource group, and virtual network that you're extending into:
 
-    ![Azure Network](../media/azure-extended-network/azure-network.png)
+    ![Screenshot of the Azure Network page with the resource group, subscription, virtual network, location, and subnet fields.](../media/azure-extended-network/azure-network.png)
 
     The region (Azure location) and subnet are selected automatically. Select Next: Extended-Network Gateway Setup to proceed.
 7. Configure the virtual appliances. The on-premises gateway should have its information populated automatically:
 
-    ![on-premises network gateway](../media/azure-extended-network/on-premises-network-gateway.png)
+    ![Screenshot of the On-Premises Extended-Network Gateway page with network addresses and UDP port 4789.](../media/azure-extended-network/on-premises-network-gateway.png)
 
     If it looks correct, you can click **Next**.
 8. For the Azure virtual appliance, select the resource group and VM to use:
 
-    ![Azure Network gateway](../media/azure-extended-network/azure-network-gateway.png)
+    ![Screenshot of the Azure Extended-Network Gateway page with resource, virtual machine, and network address fields.](../media/azure-extended-network/azure-network-gateway.png)
 
 Note
 
@@ -155,7 +156,7 @@ The VM list for the Azure virtual appliance only includes Azure VMs that contain
 1. After selecting the VM, select the Azure Extended-Network Gateway Subnet CIDR. Then click **Next: Deploy**.
 2. Review the summary information then click **Deploy** to begin the deployment process. Deployment takes approximately 5-10 minutes. When deployment is complete, the following panel for managing the extended IP addresses appears, and the status should say **OK**:
 
-    ![installation complete](../media/azure-extended-network/installation-complete.png)
+    ![Screenshot of the Azure Extended-Network page showing gateway addresses, an OK status, and a successful setup notification.](../media/azure-extended-network/installation-complete.png)
 
 ## Manage
 
@@ -163,14 +164,14 @@ Each IP address that you want to be reachable across the extended network needs 
 
 1. Click on **Add IPv4 Addresses**:
 
-    ![Adding ipv4 addresses](../media/azure-extended-network/add-ipv4-addresses.png)
+    ![Screenshot of the Azure Extended-Network page with the Add IPv4 Addresses button highlighted.](../media/azure-extended-network/add-ipv4-addresses.png)
 2. You'll see the **Add new IPv4 Addresses** flyout on the right:
 
-    ![Add ipv4 addresses panel](../media/azure-extended-network/add-ipv4-addresses-panel.png)
+    ![Screenshot of the Add new IPv4 Addresses pane with empty on-premises and Azure address fields.](../media/azure-extended-network/add-ipv4-addresses-panel.png)
 3. Use the **Add** button to manually add an address. Addresses that you add that are on-premises are reachable by the Azure Addresses that you add to the Azure Address list, and vice versa.
 4. Extended network for Azure scans the network to discover IP addresses, and populates the Suggestion lists based on this scan. To extend these addresses, you must use the dropdown list and select the checkbox next to the discovered address. Not all addresses are discoverable. Optionally, use the **Add** button to manually add addresses that are not discovered automatically.
 
-    ![Add ipv4 addresses panel with info](../media/azure-extended-network/add-ipv4-addresses-panel-filled.png)
+    ![Screenshot of the Add new IPv4 Addresses pane with custom and suggested on-premises and Azure addresses.](../media/azure-extended-network/add-ipv4-addresses-panel-filled.png)
 5. Click **Submit** when complete. The status will change to **Updating**, then **Progressing**, and finally back to **OK** when the configuration is complete.
 
     Your addresses are now extended. Use the Add IPv4 Addresses button to add additional addresses at any time. If an IP address is no longer in use at either end of the extended network, select the checkbox next to it and select Remove IPv4 Addresses.

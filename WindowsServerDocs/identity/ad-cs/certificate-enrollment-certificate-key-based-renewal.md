@@ -16,6 +16,7 @@ author: robinharwood
 ms.author: roharwoo
 ms.date: 2019-11-12T00:00:00Z
 ms.topic: how-to
+ai-usage: ai-assisted
 document_id: 318c7e83-4fe9-7f3a-d22c-4ff6045bc729
 document_version_independent_id: 318c7e83-4fe9-7f3a-d22c-4ff6045bc729
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-cs/certificate-enrollment-certificate-key-based-renewal.md
@@ -60,7 +61,7 @@ For this example, the instructions are based on an environment that uses the fol
 - The connection from the user to CEP and CES over HTTPS occurs on a custom port such as 49999. (This port is selected from a dynamic port range and isn't used as a static port by any other service.)
 - When the certificate lifetime is nearing its end, the computer uses certificate-based CES key-based renewal to renew the certificate over the same channel.
 
-![deployment](media/certificate-enrollment-certificate-key-based-renewal-1.png)
+![Diagram of the certificate enrollment and key-based renewal workflow among a client, CEP, CES, Active Directory, and a certification authority (CA).](media/certificate-enrollment-certificate-key-based-renewal-1.png)
 
 ## Configuration instructions
 
@@ -87,8 +88,8 @@ As a prerequisite, you must configure CEP and CES on a server by using username 
 
 You can duplicate an existing computer template, and configure the following settings of the template:
 
-1. On the Subject Name tab of the certificate template, make sure that the **Supply in the Request** and **Use subject information from existing certificates for autoenrollment renewal requests** options are selected. ![New Templates](media/certificate-enrollment-certificate-key-based-renewal-2.png)
-2. Switch to the **Issuance Requirements** tab, and then select the **CA certificate manager approval** check box. ![Issuance Requirements](media/certificate-enrollment-certificate-key-based-renewal-3.png)
+1. On the Subject Name tab of the certificate template, make sure that the **Supply in the Request** and **Use subject information from existing certificates for autoenrollment renewal requests** options are selected. ![Screenshot of the certificate template Subject Name tab with both subject name options selected.](media/certificate-enrollment-certificate-key-based-renewal-2.png)
+2. Switch to the **Issuance Requirements** tab, and then select the **CA certificate manager approval** check box. ![Screenshot of the certificate template Issuance Requirements tab with CA certificate manager approval selected.](media/certificate-enrollment-certificate-key-based-renewal-3.png)
 3. Assign the **Read** and **Enroll** permission to the **cepcessvc** service account for this template.
 4. Publish the new template on the CA.
 
@@ -142,7 +143,7 @@ This command installs the Certificate Enrollment Web Service (CES) to use the ce
 
 ##### Step 2: Check the Internet Information Services (IIS) Manager console
 
-After a successful installation, you expect to see the following display in the Internet Information Services (IIS) Manager console. ![Screenshot that shows the Internet Information Services Manager console.](media/certificate-enrollment-certificate-key-based-renewal-4.png)
+After a successful installation, you expect to see the following display in the Internet Information Services (IIS) Manager console. ![Screenshot of the Internet Information Services Manager console.](media/certificate-enrollment-certificate-key-based-renewal-4.png)
 
 Under **Default Web Site**, select **ADPolicyProvider\_CEP\_UsernamePassword**, and then open **Application Settings**. Note the **ID** and the **URI**.
 
@@ -182,7 +183,7 @@ The service account must be part of **IIS\_IUSRS** group on the server.
 
 ##### Step 2 Check the IIS Manager console
 
-After a successful installation, you expect to see the following display in the IIS Manager console. ![IIS manager](media/certificate-enrollment-certificate-key-based-renewal-5.png)
+After a successful installation, you expect to see the following display in the IIS Manager console. ![Screenshot of IIS Manager showing the key-based renewal application settings and URI for certificate authentication.](media/certificate-enrollment-certificate-key-based-renewal-5.png)
 
 Select **KeyBasedRenewal\_ADPolicyProvider\_CEP\_Certificate** under **Default Web Site** and open **Application Settings**. Take a note of the **ID** and the **URI**. You can add a **Friendly Name** for management.
 
@@ -202,7 +203,7 @@ Note
 
 You don't have to domain join the client machine.
 
-![New Object](media/certificate-enrollment-certificate-key-based-renewal-6.png)
+![Screenshot of the New Object - Computer dialog showing CL1 as the computer name.](media/certificate-enrollment-certificate-key-based-renewal-6.png)
 
 ##### Step 2: Configure the service account for Constrained Delegation (S4U2Self)
 
@@ -225,7 +226,7 @@ We aren't enabling the RENEWALONBEHALOF flag on the CA in this configuration bec
 
 1. In the IIS Manager console, select Default Web Site.
 2. In the action pane, select Edit Site Binding.
-3. Change the default port setting from 443 to your custom port. The example screenshot shows a port setting of 49999. ![Change port](media/certificate-enrollment-certificate-key-based-renewal-7.png)
+3. Change the default port setting from 443 to your custom port. The example screenshot shows a port setting of 49999. ![Screenshot of IIS Manager showing the HTTPS site binding that uses port 49999.](media/certificate-enrollment-certificate-key-based-renewal-7.png)
 
 ##### Step 4: Edit the CA enrollment services Object on Active Directory
 
@@ -240,7 +241,7 @@ We aren't enabling the RENEWALONBEHALOF flag on the CA in this configuration bec
     181https://cepces.contoso.com:49999/ENTCA_CES_Certificate/service.svc/CES1
     ```
 
-    ![ADSI Edit](media/certificate-enrollment-certificate-key-based-renewal-8.png)
+    ![Screenshot of Active Directory Service Interfaces Editor (ADSI Edit) showing the msPKI-Enrollment-Servers attribute values for the custom port.](media/certificate-enrollment-certificate-key-based-renewal-8.png)
 
 #### Configure the client computer
 
@@ -248,28 +249,28 @@ On the client computer, set up the Enrollment policies and Auto-Enrollment polic
 
 1. Select **Start** &gt; **Run**, and then enter **gpedit.msc**.
 2. Go to **Computer Configuration** &gt; **Windows Settings** &gt; **Security Settings**, and then click **Public Key Policies**.
-3. Enable the **Certificate Services Client - Auto-Enrollment policy** to match the settings in the following screenshot. ![Certificate group policy](media/certificate-enrollment-certificate-key-based-renewal-9.png)
+3. Enable the **Certificate Services Client - Auto-Enrollment policy** to match the settings in the following screenshot. ![Screenshot of the Auto-Enrollment Properties dialog showing the enabled certificate renewal settings.](media/certificate-enrollment-certificate-key-based-renewal-9.png)
 4. Enable **Certificate Services Client - Certificate Enrollment Policy**.
 
     a. Click **Add** to add enrollment policy and enter the CEP URI with **UsernamePassword** that we edited in ADSI.
 
     b. For **Authentication type**, select **Username/password**.
 
-    c. Set a priority of **10**, and then validate the policy server. ![Screenshot that shows where to set the priority.](media/certificate-enrollment-certificate-key-based-renewal-10.png)
+    c. Set a priority of **10**, and then validate the policy server. ![Screenshot of where to set the priority.](media/certificate-enrollment-certificate-key-based-renewal-10.png)
 
     Note
 
     Make sure that the port number is added to the URI and is allowed on the firewall.
-5. Enroll the first certificate for the computer through certlm.msc. ![Screenshot that shows where to select the certificate enrollment policy.](media/certificate-enrollment-certificate-key-based-renewal-11.png)
+5. Enroll the first certificate for the computer through certlm.msc. ![Screenshot of where to select the certificate enrollment policy.](media/certificate-enrollment-certificate-key-based-renewal-11.png)
 
-    Select the KBR template and enroll the certificate. ![Screenshot that shows where to select the K B R template.](media/certificate-enrollment-certificate-key-based-renewal-12.png)
+    Select the KBR template and enroll the certificate. ![Screenshot of where to select the key-based renewal template.](media/certificate-enrollment-certificate-key-based-renewal-12.png)
 6. Open **gpedit.msc** again. Edit the **Certificate Services Client – Certificate Enrollment Policy**, and then add the key-based renewal enrollment policy:
 
     a. Click **Add**, enter the CEP URI with **Certificate** that we edited in ADSI.
 
     b. Set a priority of **1**, and then validate the policy server. You'll be prompted to authenticate and choose the certificate we enrolled initially.
 
-    ![Enrollment Policy](media/certificate-enrollment-certificate-key-based-renewal-13.png)
+    ![Screenshot of the Certificate Enrollment Policy Server dialog showing certificate authentication and priority 1.](media/certificate-enrollment-certificate-key-based-renewal-13.png)
 
 Note
 
@@ -297,7 +298,7 @@ For example, the certificate template has a 2-day validity setting and an 8-hour
 
 Therefore, if you advance the time to 8:10 P.M. on the 19th since our renewal window was set to 8-hour on the template, running Certutil -pulse (to trigger the AE engine) enrolls the certificate for you.
 
-![command](media/certificate-enrollment-certificate-key-based-renewal-15.png)
+![Screenshot of Certificate Manager and Windows PowerShell showing renewed certificates after certutil -pulse completes.](media/certificate-enrollment-certificate-key-based-renewal-15.png)
 
 After the test finishes, revert the time setting to the original value, and then restart the client computer.
 

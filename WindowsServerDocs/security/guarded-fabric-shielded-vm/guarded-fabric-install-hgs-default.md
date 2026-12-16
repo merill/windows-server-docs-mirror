@@ -52,7 +52,7 @@ The Host Guardian Service should be installed in a separate Active Directory for
 Run the following commands to install the Host Guardian Service and configure its domain. The password you specify here will only apply to the Directory Services Repair Mode password for Active Directory; it will *not* change your admin account's login password. You may provide any domain name of your choosing for -HgsDomainName.
 
 ```powershell
-$adminPassword = ConvertTo-SecureString -AsPlainText '<password>' -Force
+$adminPassword = Read-Host -Prompt 'Enter the Directory Services Restore Mode password' -AsSecureString
 
 Install-HgsServer -HgsDomainName 'bastion.local' -SafeModeAdministratorPassword $adminPassword -Restart
 ```

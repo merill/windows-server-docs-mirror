@@ -270,8 +270,8 @@ You will need a valid client SSL certificate in .pfx format to use these steps. 
 - `New-PSDrive -Name $firstAvailableDriveLetter -PSProvider filesystem -root <\\server\path to share which holds your pfx certificate file> -credential $mycreds`
 - `Copy-Item ${firstAvailableDriveLetter}:\<certificatename.pfx file in directory of new drive> c:\<location of your choice>`
 - `Remove-PSDrive –Name $firstAvailableDriveLetter`
-- `$mypwd = Read-Host -Prompt "Enter the password for the certificate PFX file" -AsSecureString`
-- `Import-PfxCertificate -FilePath c:\<location\\certificatename.pfx> cert:\localMachine\my -Password $mypwd`
+- `$pfxCredential = Read-Host -Prompt "Enter the password for the certificate PFX file" -AsSecureString`
+- `Import-PfxCertificate -FilePath c:\<location\\certificatename.pfx> cert:\localMachine\my -Password $pfxCredential`
 - `Set-sillogging –targeturi "https://<machinename of your SIL Aggregator>" –certificatethumbprint`
 
     Note
@@ -405,7 +405,7 @@ Copyright (c) 2010, RENCI
 
     `TargetURI        : https://SilContoso`
 
-    `CertificateThumbprint  : AA11BB22CC33DD44EE55FF66AA77BB88CC99DD00, BB22CC33DD44EE55FF66AA77BB88CC99DD00EE11`
+    `CertificateThumbprint  : <client-certificate-thumbprint-1>, <client-certificate-thumbprint-2>`
 
     `UserProfile       : Local`
 

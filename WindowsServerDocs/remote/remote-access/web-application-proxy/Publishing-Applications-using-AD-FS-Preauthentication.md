@@ -126,7 +126,7 @@ The following Windows PowerShell cmdlet or cmdlets perform the same function as 
 ```
 Add-WebApplicationProxyApplication
     -BackendServerURL 'https://sp.contoso.com/app1/'
-    -ExternalCertificateThumbprint '1a2b3c4d5e6f1a2b3c4d5e6f1a2b3c4d5e6f1a2b'
+    -ExternalCertificateThumbprint '<certificate-thumbprint>'
     -ExternalURL 'https://sp.contoso.com/app1/'
     -Name 'SP'
     -ExternalPreAuthentication ADFS
@@ -190,7 +190,7 @@ The following Windows PowerShell cmdlet or cmdlets perform the same function as 
 Add-WebApplicationProxyApplication
     -BackendServerAuthenticationSpn 'HTTP/owa.contoso.com'
     -BackendServerURL 'https://owa.contoso.com/'
-    -ExternalCertificateThumbprint '1a2b3c4d5e6f1a2b3c4d5e6f1a2b3c4d5e6f1a2b'
+    -ExternalCertificateThumbprint '<certificate-thumbprint>'
     -ExternalURL 'https://owa.contoso.com/'
     -Name 'OWA'
     -ExternalPreAuthentication ADFS
@@ -269,7 +269,7 @@ This Windows PowerShell script enables preauthentication for all devices, not ju
 ```
 Add-WebApplicationProxyApplication
      -BackendServerUrl 'https://mail.contoso.com'
-     -ExternalCertificateThumbprint 'AA11BB22CC33DD44EE55FF66AA77BB88CC99DD00'
+     -ExternalCertificateThumbprint '<certificate-thumbprint>'
      -ExternalUrl 'https://mail.contoso.com'
      -Name 'Exchange'
      -ExternalPreAuthentication ADFSforRichClients
@@ -281,7 +281,7 @@ The following preauthenticates only workplace joined devices:
 ```
 Add-WebApplicationProxyApplication
      -BackendServerUrl 'https://mail.contoso.com'
-     -ExternalCertificateThumbprint 'AA11BB22CC33DD44EE55FF66AA77BB88CC99DD00'
+     -ExternalCertificateThumbprint '<certificate-thumbprint>'
      -EnableHTTPRedirect:$true
      -ExternalUrl 'https://mail.contoso.com'
      -Name 'Exchange'
@@ -366,7 +366,7 @@ To publish the application:
 ```
 Add-WebApplicationProxyApplication
     -BackendServerURL 'https://storeapp.contoso.com/'
-    -ExternalCertificateThumbprint '1a2b3c4d5e6f1a2b3c4d5e6f1a2b3c4d5e6f1a2b'
+    -ExternalCertificateThumbprint '<certificate-thumbprint>'
     -ExternalURL 'https://storeapp.contoso.com/'
     -Name 'Microsoft Store app Server'
     -ExternalPreAuthentication ADFS

@@ -16,6 +16,7 @@ ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
 ms.date: 2020-08-07T00:00:00Z
+ai-usage: ai-assisted
 ms.custom: sfi-image-nochange
 document_id: d9bcb324-7723-e93a-2258-52bb1e06ae1d
 document_version_independent_id: ee86e970-d7c2-f12b-28af-f349fbc7ce0c
@@ -40,36 +41,36 @@ You can use this topic to add one or more new DNS resource records by using the 
 
 Membership in **Administrators**, or equivalent, is the minimum required to perform this procedure.
 
-### To add a DNS resource record
+## To add a DNS resource record
 
-1. In Server Manager, click **IPAM**. The IPAM client console appears.
-2. In the navigation pane, in **MONITOR AND MANAGE**, click **DNS Zones**. The navigation pane divides into an upper navigation pane and a lower navigation pane.
-3. In the lower navigation pane, click **Forward Lookup**. All IPAM-managed DNS Forward Lookup zones are displayed in the display pane search results. Right-click the zone where you want to add a resource record, and then click **Add DNS resource record**.
+1. In Server Manager, select **IPAM**. The IPAM client console appears.
+2. In the navigation pane, in **MONITOR AND MANAGE**, select **DNS Zones**. The navigation pane divides into upper and lower navigation panes.
+3. In the lower navigation pane, select **Forward Lookup**. The display pane search results show all IPAM-managed DNS forward lookup zones. Open the shortcut menu for the zone where you want to add a resource record, and then select **Add DNS resource record**.
 
-    ![Add DNS resource record](../../media/add-a-dns-resource-record/ipam_dnsrr_01.jpg)
-4. The **Add DNS Resource Records** dialog box opens. In **Resource record properties**, click **DNS server** and select the DNS server where you want to add one or more new resource records. In **Configure DNS resource records**, click **New**.
+    ![Screenshot of the IPAM Forward Lookup pane with the Add DNS resource record option selected for the redmond.contoso.com zone.](../../media/add-a-dns-resource-record/ipam_dnsrr_01.jpg)
+4. The **Add DNS Resource Records** dialog box opens. In **Resource record properties**, select **DNS server** and select the DNS server where you want to add one or more new resource records. In **Configure DNS resource records**, select **New**.
 
-    ![Configure DNS resource records](../../media/add-a-dns-resource-record/ipam_dnsrr_02.jpg)
-5. The dialog box expands to reveal **New Resource Record**. Click **Resource record type**.
+    ![Screenshot of the Add DNS Resource Records dialog with a DNS server selected and the New button highlighted.](../../media/add-a-dns-resource-record/ipam_dnsrr_02.jpg)
+5. The dialog box expands to reveal **New Resource Record**. Select **Resource record type**.
 
-    ![Resource record type](../../media/add-a-dns-resource-record/ipam_dnsrr_03.jpg)
-6. The list of resource record types is displayed. Click the resource record type that you want to add.
+    ![Screenshot of the expanded Add DNS Resource Records dialog with the Resource record type list ready to open.](../../media/add-a-dns-resource-record/ipam_dnsrr_03.jpg)
+6. The list of resource record types appears. Select the resource record type that you want to add.
 
-    ![Select record type to add](../../media/add-a-dns-resource-record/ipam_dnsrr_04.jpg)
-7. In **New Resource Record,** in **Name**, type a resource record name. In **IP Address**, type an IP address, and then select the resource record properties that are appropriate for your deployment. Click **Add Resource Record**.
+    ![Screenshot of the Resource record type list showing DNS record types available for selection.](../../media/add-a-dns-resource-record/ipam_dnsrr_04.jpg)
+7. In **New Resource Record**, in **Name**, type a resource record name. In **IP Address**, type an IP address, and then select the resource record properties that are appropriate for your deployment. Select **Add Resource Record**.
 
-    ![Screenshot of the Resource record page of the Add Resource Record wizard showing the New Resource Record section.](../../media/add-a-dns-resource-record/ipam_dnsrr_06.jpg)
-8. If you do not want to create additional new resource records, click **OK**. If you want to create additional new resource records, click **New**.
+    ![Screenshot of the New Resource Record section configured to add an A record named hostTemp with IP address 10.1.70.35.](../../media/add-a-dns-resource-record/ipam_dnsrr_06.jpg)
+8. If you don't want to create more resource records, select **OK**. If you want to create more resource records, select **New**.
 
-    ![Click OK or New](../../media/add-a-dns-resource-record/ipam_dnsrr_r2_01.jpg)
-9. The dialog box expands to reveal **New Resource Record**. Click **Resource record type**. The list of resource record types is displayed. Click the resource record type that you want to add.
-10. In **New Resource Record,** in **Name**, type a resource record name. In **IP Address**, type an IP address, and then select the resource record properties that are appropriate for your deployment. Click **Add Resource Record**.
+    ![Screenshot of the resource record properties showing the new hostTemp A record and the New button selected.](../../media/add-a-dns-resource-record/ipam_dnsrr_r2_01.jpg)
+9. The dialog box expands to reveal **New Resource Record**. Select **Resource record type**. The list of resource record types appears. Select the resource record type that you want to add.
+10. In **New Resource Record**, in **Name**, type a resource record name. In **IP Address**, type an IP address, and then select the resource record properties that are appropriate for your deployment. Select **Add Resource Record**.
 
-    ![Screenshot of the Resource record page of the Add Resource Record wizard with the Add Resource Record option highlighted.](../../media/add-a-dns-resource-record/ipam_dnsrr_r2_02.jpg)
-11. If you want to add more resource records, repeat the process for creating records. When you are done creating new resource records, click **Apply**.
+    ![Screenshot of the New Resource Record section configured to add an MX record with mail server priority 10.](../../media/add-a-dns-resource-record/ipam_dnsrr_r2_02.jpg)
+11. If you want to add more resource records, repeat the process for creating records. When you're done creating new resource records, select **Apply**.
 
-    ![Complete resource record creation](../../media/add-a-dns-resource-record/ipam_dnsrr_r2_03.jpg)
+    ![Screenshot of the resource record properties listing the hostTemp A record and MxTemp MX record with Apply highlighted.](../../media/add-a-dns-resource-record/ipam_dnsrr_r2_03.jpg)
 12. The **Add Resource Record** dialog box displays a resource records summary while IPAM creates the resource records on the DNS server that you specified. When the records are successfully created, the **Status** of the record is **Success**.
 
-    ![Record addition status](../../media/add-a-dns-resource-record/ipam_dnsrr_r2_04.jpg)
-13. Click **OK**.
+    ![Screenshot of the Add Resource Record summary showing Success for two Create DNS resource record tasks.](../../media/add-a-dns-resource-record/ipam_dnsrr_r2_04.jpg)
+13. Select **OK**.

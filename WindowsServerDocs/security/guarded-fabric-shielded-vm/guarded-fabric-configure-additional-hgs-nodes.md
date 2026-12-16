@@ -62,7 +62,7 @@ Make sure that each additional node:
 1. Run [Install-HgsServer](https://technet.microsoft.com/itpro/powershell/windows/hgsserver/install-hgsserver) to join the domain and promote the node to a domain controller.
 
     ```powershell
-    $adSafeModePassword = ConvertTo-SecureString -AsPlainText '<password>' -Force
+    $adSafeModePassword = Read-Host -AsSecureString 'Enter the Directory Services Restore Mode password'
     
     $cred = Get-Credential 'relecloud\Administrator'
     
@@ -89,7 +89,7 @@ Initialize-HgsServer -HgsServerIPAddress <IP address of first HGS Server>
 1. Run [Install-HgsServer](https://technet.microsoft.com/itpro/powershell/windows/hgsserver/install-hgsserver) to join the domain and promote the node to a domain controller.
 
     ```powershell
-    $adSafeModePassword = ConvertTo-SecureString -AsPlainText '<password>' -Force
+    $adSafeModePassword = Read-Host -AsSecureString 'Enter the Directory Services Restore Mode password'
     
     $cred = Get-Credential 'relecloud\Administrator'
     
