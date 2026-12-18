@@ -138,13 +138,9 @@ After you add the tag, trigger the entitlement task and check the registry and e
 1. Sign out of Windows on the VM, and then sign in again to trigger the `ClipESU` scheduled task.
 2. Wait at least 10 minutes for the task's delayed trigger to run.
 3. In Registry Editor, go to `Computer\HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\SoftwareProtectionPlatform\ESU`, and verify that the `AzureVMESUEntitled` value equals `1`.
-4. In Event Viewer, go to **Applications and Services Logs** &gt; **Microsoft** &gt; **Windows** &gt; **ClipESU** &gt; **Operational**. Find event ID 135, and verify that it contains the following text:
+4. In Event Viewer, go to **Applications and Services Logs** &gt; **Microsoft** &gt; **Windows** &gt; **ClipESU** &gt; **Admin**. Find event ID 135, and verify that the entitlement state is `Entitled`.
 
-    ```text
-    Azure VM ESU entitlement state: (Entitled). Entitlement tag: (true)
-    ```
-
-The VM is entitled to receive Windows Server 2016 ESUs when the registry value and event show the expected results.
+The VM is entitled to receive Windows Server 2016 ESUs if the registry value equals `1` and event ID 135 shows an entitlement state of `Entitled`.
 
 ::: zone-end
 

@@ -152,7 +152,7 @@ Before you run any of the example Windows PowerShell commands and scripts provid
     # Update the IPv4 Routes that are reachable over the site-to-site VPN Tunnel
     $nwConnectionProperties.Routes = @()
     $ipv4Route = New-Object Microsoft.Windows.NetworkController.RouteInfo
-    $ipv4Route.DestinationPrefix = "14.1.10.1/32"
+    $ipv4Route.DestinationPrefix = "192.0.2.1/32"
     $ipv4Route.metric = 10
     $nwConnectionProperties.Routes += $ipv4Route
     
@@ -182,7 +182,7 @@ Before you run any of the example Windows PowerShell commands and scripts provid
     # Update the IPv4 Routes that are reachable over the site-to-site VPN Tunnel
     $nwConnectionProperties.Routes = @()
     $ipv4Route = New-Object Microsoft.Windows.NetworkController.RouteInfo
-    $ipv4Route.DestinationPrefix = "14.2.20.1/32"
+    $ipv4Route.DestinationPrefix = "198.51.100.1/32"
     $ipv4Route.metric = 10
     $nwConnectionProperties.Routes += $ipv4Route
     
@@ -255,7 +255,7 @@ Before you run any of the example Windows PowerShell commands and scripts provid
         # Update the IPv4 Routes that are reachable over the site-to-site VPN Tunnel
         $nwConnectionProperties.Routes = @()
         $ipv4Route = New-Object Microsoft.Windows.NetworkController.RouteInfo
-        $ipv4Route.DestinationPrefix = "14.2.20.1/32"
+        $ipv4Route.DestinationPrefix = "198.51.100.1/32"
         $ipv4Route.metric = 10
         $nwConnectionProperties.Routes += $ipv4Route
         
@@ -285,7 +285,7 @@ Before you run any of the example Windows PowerShell commands and scripts provid
         $bgpPeerProperties = New-Object Microsoft.Windows.NetworkController.VGwBgpPeerProperties
         
         # Update the BGP Peer properties
-        $bgpPeerProperties.PeerIpAddress = "14.1.10.1"
+        $bgpPeerProperties.PeerIpAddress = "192.0.2.1"
         $bgpPeerProperties.AsNumber = 64521
         $bgpPeerProperties.ExtAsNumber = "0.64521"
         
@@ -356,7 +356,7 @@ $ipSecConnection.Properties.PeerIPAddresses = @()
 $ipSecConnection.Properties.Routes = @()
 
 $ipv4Route = New-Object Microsoft.Windows.NetworkController.RouteInfo
-$ipv4Route.DestinationPrefix = "14.1.10.1/32"
+$ipv4Route.DestinationPrefix = "192.0.2.1/32"
 $ipv4Route.metric = 10
 $ipSecConnection.Properties.Routes += $ipv4Route
 
@@ -380,7 +380,7 @@ $greConnection.Properties.PeerIPAddresses = @()
 $greConnection.Properties.Routes = @()
 
 $ipv4Route = New-Object Microsoft.Windows.NetworkController.RouteInfo
-$ipv4Route.DestinationPrefix = "14.2.20.1/32"
+$ipv4Route.DestinationPrefix = "198.51.100.1/32"
 $ipv4Route.metric = 10
 $greConnection.Properties.Routes += $ipv4Route
 
@@ -411,7 +411,7 @@ $l3Connection.Properties.PeerIPAddresses = @("10.127.134.65")
 
 $l3Connection.Properties.Routes = @()
 $ipv4Route = New-Object Microsoft.Windows.NetworkController.RouteInfo
-$ipv4Route.DestinationPrefix = "14.2.20.1/32"
+$ipv4Route.DestinationPrefix = "198.51.100.1/32"
 $ipv4Route.metric = 10
 $l3Connection.Properties.Routes += $ipv4Route
 
@@ -431,7 +431,7 @@ $bgpPeer_IPSec = New-Object Microsoft.Windows.NetworkController.VGwBgpPeer
 $bgpPeer_IPSec.ResourceId = "Contoso_IPSec_Peer"
 
 $bgpPeer_IPSec.Properties = New-Object Microsoft.Windows.NetworkController.VGwBgpPeerProperties
-$bgpPeer_IPSec.Properties.PeerIpAddress = "14.1.10.1"
+$bgpPeer_IPSec.Properties.PeerIpAddress = "192.0.2.1"
 $bgpPeer_IPSec.Properties.AsNumber = 64521
 $bgpPeer_IPSec.Properties.ExtAsNumber = "0.64521"
 
@@ -442,7 +442,7 @@ $bgpPeer_Gre = New-Object Microsoft.Windows.NetworkController.VGwBgpPeer
 $bgpPeer_Gre.ResourceId = "Contoso_Gre_Peer"
 
 $bgpPeer_Gre.Properties = New-Object Microsoft.Windows.NetworkController.VGwBgpPeerProperties
-$bgpPeer_Gre.Properties.PeerIpAddress = "14.2.20.1"
+$bgpPeer_Gre.Properties.PeerIpAddress = "198.51.100.1"
 $bgpPeer_Gre.Properties.AsNumber = 64522
 $bgpPeer_Gre.Properties.ExtAsNumber = "0.64522"
 
@@ -453,7 +453,7 @@ $bgpPeer_L3 = New-Object Microsoft.Windows.NetworkController.VGwBgpPeer
 $bgpPeer_L3.ResourceId = "Contoso_L3_Peer"
 
 $bgpPeer_L3.Properties = New-Object Microsoft.Windows.NetworkController.VGwBgpPeerProperties
-$bgpPeer_L3.Properties.PeerIpAddress = "14.3.30.1"
+$bgpPeer_L3.Properties.PeerIpAddress = "203.0.113.1"
 $bgpPeer_L3.Properties.AsNumber = 64523
 $bgpPeer_L3.Properties.ExtAsNumber = "0.64523"
 

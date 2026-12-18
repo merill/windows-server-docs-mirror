@@ -76,12 +76,12 @@ If the organization requires failover across multiple datacenters, it's recommen
 
 | Category | Feature | Supported by WID | Supported by SQL |
 | --- | --- | --- | --- |
-| AD FS Features | Federation server farm deployment | Yes | Yes |
-| AD FS Features | SAML artifact resolution. Note: This isn't common for SAML applications | No | Yes |
-| AD FS Features | SAML/WS-Federation token replay detection. Note: only required when AD FS receives tokens from external IDPs. This isn't required if AD FS isn't acting as a federation partner. | No | Yes |
-| Database Features | Basic database redundancy using pull replication, where one or more servers hosting a read-only copy of the database request changes that are made on a source server host a read/write copy of the database | No | No |
-| Database Features | Database redundancy using high Availability solutions, such as clustering or mirroring (at the database layer) | No | Yes |
-| Additional Features | OAuth Authcode Scenario | Yes | Yes |
+| **AD FS features** | Federation server farm deployment | Yes | Yes |
+| **AD FS features** | SAML artifact resolution. Note: This feature isn't common for SAML applications | No | Yes |
+| **AD FS features** | SAML/WS-Federation token replay detection. Note: This feature is only required when AD FS receives tokens from external IDPs. This feature isn't required if AD FS isn't acting as a federation partner. | No | Yes |
+| **Database features** | Basic database redundancy using pull replication, where one or more servers hosting a read-only copy of the database request changes that are made on a source server host a read/write copy of the database | No | No |
+| **Database features** | Database redundancy using high availability solutions, such as clustering or mirroring (at the database layer) | No | Yes |
+| **Additional features** | OAuth Authcode Scenario | Yes | Yes |
 
 If you're a large organization with more than 100 trust relationships that need to provide both their internal users and external users with single-sign on access to federation applications or services, SQL is the recommended option.
 
@@ -167,7 +167,7 @@ The Windows Server Failover Cluster role provides the For more information on Wi
 3. On the Before You Begin page, select Next.
 4. On the Select Servers or a Cluster page, in the Enter name box, enter the NetBIOS name or the fully qualified domain name of a server that you plan to add as a failover cluster node, and then select Add. Repeat this step for each server that you want to add. To add multiple servers at the same time, separate the names by a comma or by a semicolon. For example, enter the names in the format server1.contoso.com, server2.contoso.com. When you're finished, select Next.
 
-![Screenshot of the Validate a Configuration Wizard with fabvm10 and fabvm11 selected for cluster validation.](media/ad-fs-always-on/clustervalidationservers.png)
+![Screenshot of the Validate a Configuration Wizard after you select fabvm10 and fabvm11 for cluster validation.](media/ad-fs-always-on/clustervalidationservers.png)
 
 1. On the Testing Options page, select Run all tests (recommended), and then select Next.
 2. On the Confirmation page, select Next. The Validating page displays the status of the running tests.
@@ -175,7 +175,7 @@ The Windows Server Failover Cluster role provides the For more information on Wi
 
 - If the results indicate that the tests completed successfully and the configuration is suited for clustering, and you want to create the cluster immediately, make sure that the Create the cluster now using the validated nodes check box is selected, and then select Finish. Then, continue to step 4 of the [Create the failover cluster procedure](../../../failover-clustering/create-failover-cluster#create-the-failover-cluster).
 
-![Screenshot of the Validate a Configuration Wizard showing that both nodes passed validation and that all tests shown were successful.](media/ad-fs-always-on/clustervalidationresults.png)
+![Screenshot of the Validate a Configuration Wizard showing that both nodes passed validation and that all tests in the screenshot were successful.](media/ad-fs-always-on/clustervalidationresults.png)
 
 - If the results indicate that there were warnings or failures, select View Report to view the details and determine which issues must be corrected. Realize that a warning for a particular validation test indicates that this aspect of the failover cluster can be supported, but might not meet the recommended best practices.
 
@@ -258,10 +258,10 @@ Back up the AD FS configuration and artifact databases with the full transaction
 
 | Tab | Brief Description |
 | --- | --- |
-| Replicas | Use this tab to specify each instance of SQL Server that will host a secondary replica. Note that the server instance to which you're currently connected must host the primary replica. |
-| Endpoints | Use this tab to verify any existing database mirroring endpoints and also, if this endpoint is lacking on a server instance whose service accounts use Windows Authentication, to create the endpoint automatically. |
-| Backup Preferences | Use this tab to specify your backup preference for the availability group as a whole and your backup priorities for the individual availability replicas. |
-| Listener | Use this tab to create an availability group listener. By default, the wizard doesn't create a listener. |
+| **Replicas** | Use this tab to specify each instance of SQL Server that will host a secondary replica. Note that the server instance to which you're currently connected must host the primary replica. |
+| **Endpoints** | Use this tab to verify any existing database mirroring endpoints and also, if this endpoint is lacking on a server instance whose service accounts use Windows Authentication, to create the endpoint automatically. |
+| **Backup Preferences** | Use this tab to specify your backup preference for the availability group as a whole and your backup priorities for the individual availability replicas. |
+| **Listener** | Use this tab to create an availability group listener. By default, the wizard doesn't create a listener. |
 
 ![Screenshot of the New Availability Group wizard showing FABVM10 as the primary replica and FABVM11 as the secondary replica.](media/ad-fs-always-on/createaoachoosereplica.png)
 

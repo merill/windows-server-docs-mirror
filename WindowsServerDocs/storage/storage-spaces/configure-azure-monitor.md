@@ -67,7 +67,7 @@ The following sections explain how to configure these alerts.
 
 Using Windows Admin Center, you can onboard your cluster to Azure Monitor.
 
-![Screenshot of an animation of Windows Admin Center onboarding two cluster nodes and connecting them to an Azure Monitor workspace.](media/configure-azure-monitor/onboarding.gif)
+![Screenshot of an animation showing Windows Admin Center onboarding two cluster nodes to an Azure Monitor workspace.](media/configure-azure-monitor/onboarding.gif)
 
 During onboarding, the process runs the following steps in the background. To set up your cluster manually, follow the configuration guidance in the sections that follow.
 
@@ -159,7 +159,7 @@ To understand the supported configuration, review [supported Windows operating s
 
 In Windows Admin Center, you can configure default alerts that will apply to all servers in your Log Analytics workspace.
 
-![Screenshot of an animation of Windows Admin Center creating default Azure Monitor alerts for connected cluster nodes.](media/configure-azure-monitor/setup1.gif)
+![Screenshot of an animation showing Windows Admin Center creating Azure Monitor alerts for connected cluster nodes.](media/configure-azure-monitor/setup1.gif)
 
 These are the alerts and their default conditions that you can opt into:
 
@@ -174,7 +174,7 @@ These are the alerts and their default conditions that you can opt into:
 
 Once you configure the alerts in Windows Admin Center, you can see the alerts in your log analytics workspace in Azure.
 
-![Screenshot of an animation of Windows Admin Center opening the Azure portal to show the created alert rules.](media/configure-azure-monitor/setup2.gif)
+![Screenshot of an animation showing Windows Admin Center opening the Azure portal to display created alert rules.](media/configure-azure-monitor/setup2.gif)
 
 During onboarding, the process runs the following steps in the background. To set up your cluster manually, follow the configuration guidance in the sections that follow.
 
@@ -263,7 +263,7 @@ Now, let's walk through an example for creating an alert.
 
 The following animation shows how to open an Azure Monitor alert from the cluster dashboard.
 
-![Screenshot of an animation of Windows Admin Center opening an Azure Monitor alert from the cluster dashboard.](media/configure-azure-monitor/alert.gif)
+![Screenshot of an animation showing Windows Admin Center opening an Azure Monitor alert from the cluster dashboard.](media/configure-azure-monitor/alert.gif)
 
 The following screenshot shows an example email from Azure Monitor:
 
