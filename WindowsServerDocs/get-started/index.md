@@ -99,6 +99,7 @@ Windows Server builds connected app, network, and web service infrastructure fro
 ### How-To Guide
 
 - [Connect Windows Server to Azure Arc](/en-us/azure/azure-arc/servers/onboard-windows-server?toc=/windows-server/get-started/toc.json&amp;bc=/windows-server/breadcrumbs/toc.json)
-- [Get Extended Security Updates](extended-security-updates-deploy)
+- [Get Extended Security Updates for Windows Server 2016](extended-security-updates-windows-server-2016)
+- [Historical guidance for Extended Security Updates for Windows Server 2012 and Windows Server 2012 R2](extended-security-updates-deploy)
 - [Deliver Extended Security Updates with Azure Arc](/en-us/azure/azure-arc/servers/deliver-extended-security-updates?toc=/windows-server/get-started/toc.json&amp;bc=/windows-server/breadcrumbs/toc.json)
 - [Enable Hotpatch for Azure Arc-enabled servers](enable-hotpatch-azure-arc-enabled-servers)

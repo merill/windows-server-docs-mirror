@@ -39,7 +39,7 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverd
 
 ## Configure TLS cipher suite order
 
-A cipher suite is a set of cryptographic algorithms. Different Windows versions support different TLS cipher suites and priority order. See [Cipher Suites in TLS/SSL (Schannel SSP)](/en-us/windows/win32/secauthn/cipher-suites-in-schannel) for the default order supported by the Microsoft Schannel Provider in different Windows versions.
+A cipher suite is a set of cryptographic algorithms. Different Windows versions support different TLS cipher suites and priority order. For the latest TLS supported groups, including post-quantum groups, in Windows 11, version 24H2 and later, and Windows Server 2025, see [TLS supported groups in Windows 11 version 24H2 and later, and Windows Server 2025](/en-us/windows/win32/secauthn/tls-supported-groups-in-windows-11-24h2-and-later). For other Windows versions, see [the default cipher suite order that the Microsoft Schannel Provider supports](/en-us/windows/win32/secauthn/cipher-suites-in-schannel).
 
 Note
 

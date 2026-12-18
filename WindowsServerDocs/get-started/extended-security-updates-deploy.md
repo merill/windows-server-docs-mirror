@@ -15,8 +15,9 @@ ms.update-cycle: 365-days
 ms.topic: how-to
 author: robinharwood
 ms.author: roharwoo
-ms.date: 2025-05-23T00:00:00Z
+ms.date: 2026-12-16T00:00:00Z
 ms.mktglfcycl: manage
+ai-usage: ai-assisted
 document_id: 7dcff2c4-c085-edf7-3c48-5efb66b5e20f
 document_version_independent_id: df733284-d817-5fef-ccf3-861737734fdf
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/get-started/extended-security-updates-deploy.md
@@ -37,6 +38,8 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/windowsserverd
 # How to get Extended Security Updates (ESU) for Windows Server 2012, and 2012 R2
 
 Extended Security Updates (ESU) for Windows Server include security updates and bulletins rated *critical* and *important*. Before using ESU, you should read [Extended Security Updates for Windows Server Overview](extended-security-updates-overview) to understand what ESUs are, how long they're available for, and what your options are.
+
+Support for Windows Server 2012 and Windows Server 2012 R2 ended on October 10, 2023, and the three-year ESU period ended on October 13, 2026. This article documents the historical delivery options. For Windows Server 2016 guidance, see [Get Extended Security Updates for Windows Server 2016](extended-security-updates-windows-server-2016).
 
 How you get ESUs depends on where your server is hosted. You can get access to ESUs through the following options.
 
