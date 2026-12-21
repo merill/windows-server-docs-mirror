@@ -62,7 +62,7 @@ To begin using the Azure Monitor workbook for App Control for Business, see [How
 Caution
 
 Flight-signed binaries aren't permitted. Failure to comply with this requirement results in the inability to start your device.
-- The OSConfig PowerShell module must be installed on your server device. See [Install the OSConfig PowerShell module](osconfig-how-to-configure-security-baselines#install-the-osconfig-powershell-module) for details.
+- The OSConfig PowerShell module must be installed on your server device. For more information, see [Install the OSConfig PowerShell module](/en-us/windows-server/security/osconfig/osconfig-how-to-configure-security-baselines#install-the-osconfig-powershell-module).
 - You must be running Windows 10 version 1909 or later on your client device, and have the [App Control Wizard](https://webapp-wdac-wizard.azurewebsites.net/) installed.
 
 Note

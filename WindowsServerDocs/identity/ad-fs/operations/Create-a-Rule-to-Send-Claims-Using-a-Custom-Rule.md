@@ -16,6 +16,7 @@ ms.author: justinha
 author: Justinha
 ms.date: 2024-02-13T00:00:00Z
 ms.topic: how-to
+ai-usage: ai-assisted
 document_id: c7af208e-5cab-271a-05bb-752a5372e9ae
 document_version_independent_id: e6eb887b-1962-7d10-d2e6-fa5d5f2b1373
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-fs/operations/Create-a-Rule-to-Send-Claims-Using-a-Custom-Rule.md
@@ -43,41 +44,41 @@ Membership in **Administrators**, or equivalent, on the local computer is the mi
 
 ## To create a rule to pass through or filter an incoming claim on a Relying Party Trust in Windows Server 2016
 
-1. In Server Manager, click **Tools**, and then select **AD FS Management**.
-2. In the console tree, under **AD FS**, click **Relying Party Trusts**. ![Screenshot that shows where to select Relying Party Trusts in the console tree when you create a rule to pass through or filter an incoming claim on a Relying Party Trust in Windows Server 2016.](media/create-a-rule-to-pass-through-or-filter-an-incoming-claim/claimrule9.png)
-3. Right-click the selected trust, and then click **Edit Claim Issuance Policy**. ![Screenshot that shows where to select the Edit Claim Issuance Policy menu option when you create a rule to pass through or filter an incoming claim on a Relying Party Trust in Windows Server 2016.](media/create-a-rule-to-pass-through-or-filter-an-incoming-claim/claimrule10.png)
-4. In the **Edit Claim Issuance Policy** dialog box, under **Issuance Transform Rules** click **Add Rule** to start the rule wizard. ![Screenshot that shows where to select Add Rule when you create a rule to pass through or filter an incoming claim on a Relying Party Trust in Windows Server 2016.](media/create-a-rule-to-pass-through-or-filter-an-incoming-claim/claimrule11.png)
-5. On the **Select Rule Template** page, under **Claim rule template**, select **Send Claims Using a Custom Rule** from the list, and then click **Next**. ![Screenshot that shows where to select the Send Claims Using a Custom Rule when you create a rule to pass through or filter an incoming claim on a Relying Party Trust in Windows Server 2016.](media/create-a-rule-to-send-claims-using-a-custom-rule/custom3.png)
-6. On the **Configure Rule** page, under **Claim rule name**, type the display name for this rule. Under **Custom rule**, type or paste the claim rule language syntax that you want for this rule. ![Screenshot that shows where type the claim rule name.](media/create-a-rule-to-send-claims-using-a-custom-rule/custom4.png)
-7. Click **Finish**.
-8. In the **Edit Claim Rules** dialog box, click **OK** to save the rule.
+1. In Server Manager, select **Tools**, and then select **AD FS Management**.
+2. In the console tree, under **AD FS**, select **Relying Party Trusts**. ![Screenshot of AD FS Management with Relying Party Trusts highlighted in the console tree.](media/create-a-rule-to-pass-through-or-filter-an-incoming-claim/claimrule9.png)
+3. Open the shortcut menu for the selected trust, and then select **Edit Claim Issuance Policy**. ![Screenshot of AD FS Management with Edit Claim Issuance Policy highlighted for the selected relying party trust.](media/create-a-rule-to-pass-through-or-filter-an-incoming-claim/claimrule10.png)
+4. In the **Edit Claim Issuance Policy** dialog box, under **Issuance Transform Rules** select **Add Rule** to start the rule wizard. ![Screenshot of the Edit Claim Issuance Policy dialog box with the Add Rule button available.](media/create-a-rule-to-pass-through-or-filter-an-incoming-claim/claimrule11.png)
+5. On the **Select Rule Template** page, under **Claim rule template**, select **Send Claims Using a Custom Rule** from the list, and then select **Next**. ![Screenshot of the AD FS Select Rule Template page for a Windows Server 2016 relying party trust with Send Claims Using a Custom Rule selected.](media/create-a-rule-to-send-claims-using-a-custom-rule/custom3.png)
+6. On the **Configure Rule** page, under **Claim rule name**, type the display name for this rule. Under **Custom rule**, type or paste the claim rule language syntax that you want for this rule. ![Screenshot of the AD FS Configure Rule page for a Windows Server 2016 relying party trust with empty Claim rule name and Custom rule fields.](media/create-a-rule-to-send-claims-using-a-custom-rule/custom4.png)
+7. Select **Finish**.
+8. In the **Edit Claim Rules** dialog box, select **OK** to save the rule.
 
 ## To create a rule to pass through or filter an incoming claim on a Claims Provider Trust in Windows Server 2016
 
-1. In Server Manager, click **Tools**, and then select **AD FS Management**.
-2. In the console tree, under **AD FS**, click **Claims Provider Trusts**. ![Screenshot that shows where to select Claims Provider Trusts when you create a rule to pass through or filter an incoming claim on a Claims Provider Trust in Windows Server 2016](media/create-a-rule-to-pass-through-or-filter-an-incoming-claim/claimrule1.png)
-3. Right-click the selected trust, and then click **Edit Claim Rules**. ![Screenshot that shows where to select Edit Claim Rules when you create a rule to pass through or filter an incoming claim on a Claims Provider Trust in Windows Server 2016.](media/create-a-rule-to-pass-through-or-filter-an-incoming-claim/claimrule2.png)
-4. In the **Edit Claim Rules** dialog box, under **Acceptance Transform Rules** click **Add Rule** to start the rule wizard. ![Screenshot that shows where to select Add Rule when you create a rule to pass through or filter an incoming claim on a Claims Provider Trust in Windows Server 2016.](media/create-a-rule-to-pass-through-or-filter-an-incoming-claim/claimrule3.png)
-5. On the **Select Rule Template** page, under **Claim rule template**, select **Send Claims Using a Custom Rule** from the list, and then click **Next**. ![Screenshot that shows where so select the Send Claim Using a Custom Rule template when you create a rule to pass through or filter an incoming claim on a Claims Provider Trust in Windows Server 2016.](media/create-a-rule-to-send-claims-using-a-custom-rule/custom3.png)
-6. On the **Configure Rule** page, under **Claim rule name**, type the display name for this rule. Under **Custom rule**, type or paste the claim rule language syntax that you want for this rule. ![Screenshot that shows where to type the claim rule name when you create a rule to pass through or filter an incoming claim on a Claims Provider Trust in Windows Server 2016.](media/create-a-rule-to-send-claims-using-a-custom-rule/custom4.png)
-7. Click **Finish**.
-8. In the **Edit Claim Rules** dialog box, click **OK** to save the rule.
+1. In Server Manager, select **Tools**, and then select **AD FS Management**.
+2. In the console tree, under **AD FS**, select **Claims Provider Trusts**. ![Screenshot of AD FS Management with Claims Provider Trusts highlighted in the console tree.](media/create-a-rule-to-pass-through-or-filter-an-incoming-claim/claimrule1.png)
+3. Open the shortcut menu for the selected trust, and then select **Edit Claim Rules**. ![Screenshot of AD FS Management with Edit Claim Rules highlighted for the selected claims provider trust.](media/create-a-rule-to-pass-through-or-filter-an-incoming-claim/claimrule2.png)
+4. In the **Edit Claim Rules** dialog box, under **Acceptance Transform Rules** select **Add Rule** to start the rule wizard. ![Screenshot of the Edit Claim Rules dialog box with the Add Rule button highlighted on the Acceptance Transform Rules tab.](media/create-a-rule-to-pass-through-or-filter-an-incoming-claim/claimrule3.png)
+5. On the **Select Rule Template** page, under **Claim rule template**, select **Send Claims Using a Custom Rule** from the list, and then select **Next**. ![Screenshot of the AD FS Select Rule Template page for a Windows Server 2016 claims provider trust with Send Claims Using a Custom Rule selected.](media/create-a-rule-to-send-claims-using-a-custom-rule/custom3.png)
+6. On the **Configure Rule** page, under **Claim rule name**, type the display name for this rule. Under **Custom rule**, type or paste the claim rule language syntax that you want for this rule. ![Screenshot of the AD FS Configure Rule page for a Windows Server 2016 claims provider trust with empty Claim rule name and Custom rule fields.](media/create-a-rule-to-send-claims-using-a-custom-rule/custom4.png)
+7. Select **Finish**.
+8. In the **Edit Claim Rules** dialog box, select **OK** to save the rule.
 
 ## To create a rule to send claims by using a custom claim in Windows Server 2012 R2
 
-1. In Server Manager, click **Tools**, and then click **AD FS Management**.
-2. In the console tree, under **AD FS\Trust Relationships**, click either **Claims Provider Trusts** or **Relying Party Trusts**, and then click a specific trust in the list where you want to create this rule.
-3. Right-click the selected trust, and then click **Edit Claim Rules**. ![Screenshot that shows where to select Edit Claim Rules when you create a rule to send claims by using a custom claim in Windows Server 2012 R2.](media/create-a-rule-to-pass-through-or-filter-an-incoming-claim/claimrule6.png)
-4. In the **Edit Claim Rules** dialog box, select one the following tabs, which depends on the trust that you are editing and in which rule set you want to create this rule, and then click **Add Rule** to start the rule wizard that is associated with that rule set:
+1. In Server Manager, select **Tools**, and then select **AD FS Management**.
+2. In the console tree, under **AD FS\Trust Relationships**, select either **Claims Provider Trusts** or **Relying Party Trusts**, and then, in the list, select the trust for which you want to create the rule.
+3. Open the shortcut menu for the selected trust, and then select **Edit Claim Rules**. ![Screenshot of AD FS Management in Windows Server 2012 R2 with Edit Claim Rules highlighted for the selected relying party trust.](media/create-a-rule-to-pass-through-or-filter-an-incoming-claim/claimrule6.png)
+4. In the **Edit Claim Rules** dialog box, select one of the following tabs based on the trust you're editing and the rule set where you want to create the rule, and then select **Add Rule** to start the wizard for that rule set:
 
     - **Acceptance Transform Rules**
     - **Issuance Transform Rules**
     - **Issuance Authorization Rules**
-    - **Delegation Authorization Rules**![create rule](media/create-a-rule-to-permit-all-users/permitall5.png)
-5. On the **Select Rule Template** page, under **Claim rule template**, select **Send Claims Using a Custom Rule** from the list, and then click **Next**. ![Screenshot that shows where to select the Send Claims Using a Custom Rule template when you create a rule to send claims by using a custom claim in Windows Server 2012 R2.](media/create-a-rule-to-send-claims-using-a-custom-rule/custom1.png)
-6. On the **Configure Rule** page, under **Claim rule name**, type the display name for this rule. Under **Custom rule**, type or paste the claim rule language syntax that you want for this rule. ![Screenshot that shows where to type the claim rule name when you create a rule to send claims by using a custom claim in Windows Server 2012 R2.](media/create-a-rule-to-send-claims-using-a-custom-rule/custom2.png)
-7. Click **Finish**.
-8. In the **Edit Claim Rules** dialog box, click **OK** to save the rule.
+    - **Delegation Authorization Rules**![Screenshot of the Edit Claim Rules dialog box with the Issuance Authorization Rules tab selected and the Add Rule button available.](media/create-a-rule-to-permit-all-users/permitall5.png)
+5. On the **Select Rule Template** page, under **Claim rule template**, select **Send Claims Using a Custom Rule** from the list, and then select **Next**. ![Screenshot of the AD FS Select Rule Template page for a Windows Server 2012 R2 trust with Send Claims Using a Custom Rule selected.](media/create-a-rule-to-send-claims-using-a-custom-rule/custom1.png)
+6. On the **Configure Rule** page, under **Claim rule name**, type the display name for this rule. Under **Custom rule**, type or paste the claim rule language syntax that you want for this rule. ![Screenshot of the AD FS Configure Rule page for a Windows Server 2012 R2 trust with empty Claim rule name and Custom rule fields.](media/create-a-rule-to-send-claims-using-a-custom-rule/custom2.png)
+7. Select **Finish**.
+8. In the **Edit Claim Rules** dialog box, select **OK** to save the rule.
 
 ## Additional references
 

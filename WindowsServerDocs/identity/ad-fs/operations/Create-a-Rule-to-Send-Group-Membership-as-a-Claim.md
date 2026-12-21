@@ -16,6 +16,7 @@ ms.author: justinha
 author: Justinha
 ms.date: 2024-02-13T00:00:00Z
 ms.topic: how-to
+ai-usage: ai-assisted
 document_id: b2db6276-d90b-8680-4fce-6e2ac0ee275b
 document_version_independent_id: 5377acf2-9f0f-25ce-2425-2b4ff25bcd65
 original_content_git_url: https://github.com/MicrosoftDocs/windowsserverdocs-pr/blob/live/WindowsServerDocs/identity/ad-fs/operations/Create-a-Rule-to-Send-Group-Membership-as-a-Claim.md
@@ -43,41 +44,41 @@ Membership in **Administrators**, or equivalent, on the local computer is the mi
 
 ## To create a rule to send group membership as a claim on a Relying Party Trust in Windows Server 2016
 
-1. In Server Manager, click **Tools**, and then select **AD FS Management**.
-2. In the console tree, under **AD FS**, click **Relying Party Trusts**. ![Screenshot that shows where to select Relying Party Trusts when you create a rule to send group membership as a claim on a Relying Party Trust in Windows Server 2016.](media/create-a-rule-to-pass-through-or-filter-an-incoming-claim/claimrule9.png)
-3. Right-click the selected trust, and then click **Edit Claim Issuance Policy**. ![Screenshot that shows where to select Edit Claim Issuance Policy when you create a rule to send group membership as a claim on a Relying Party Trust in Windows Server 2016.](media/create-a-rule-to-pass-through-or-filter-an-incoming-claim/claimrule10.png)
-4. In the **Edit Claim Issuance Policy** dialog box, under **Issuance Transform Rules** click **Add Rule** to start the rule wizard. ![Screenshot that shows where to select Add Rule when you create a rule to send group membership as a claim on a Relying Party Trust in Windows Server 2016.](media/create-a-rule-to-pass-through-or-filter-an-incoming-claim/claimrule11.png)
-5. On the **Select Rule Template** page, under **Claim rule template**, select **Send Group Membership as Claim** from the list, and then click **Next**. ![Screenshot that shows where to select the Send Group Membership as Claim template when you create a rule to send group membership as a claim on a Relying Party Trust in Windows Server 2016.](media/create-a-rule-to-send-group-membership-as-a-claim/group3.png)
-6. On the **Configure Rule** page under **Claim rule name** type the display name for this rule, in **User's group** click **Browse** and select a group, under **Outgoing claim type** select the desired claim type, and then under **Outgoing Claim Type** type a value. ![Screenshot that shows where to type the claim rule name when you create a rule to send group membership as a claim on a Relying Party Trust in Windows Server 2016.](media/create-a-rule-to-send-group-membership-as-a-claim/group4.png)
-7. Click the **Finish** button.
-8. In the **Edit Claim Rules** dialog box, click **OK** to save the rule.
+1. In Server Manager, select **Tools**, and then select **AD FS Management**.
+2. In the console tree, under **AD FS**, select **Relying Party Trusts**. ![Screenshot of AD FS Management with Relying Party Trusts highlighted in the console tree.](media/create-a-rule-to-pass-through-or-filter-an-incoming-claim/claimrule9.png)
+3. Open the shortcut menu for the selected trust, and then select **Edit Claim Issuance Policy**. ![Screenshot of AD FS Management with Edit Claim Issuance Policy highlighted for the selected relying party trust.](media/create-a-rule-to-pass-through-or-filter-an-incoming-claim/claimrule10.png)
+4. In the **Edit Claim Issuance Policy** dialog box, under **Issuance Transform Rules** select **Add Rule** to start the rule wizard. ![Screenshot of the Edit Claim Issuance Policy dialog with Add Rule available under Issuance Transform Rules.](media/create-a-rule-to-pass-through-or-filter-an-incoming-claim/claimrule11.png)
+5. On the **Select Rule Template** page, under **Claim rule template**, select **Send Group Membership as Claim** from the list, and then select **Next**. ![Screenshot of the AD FS Add Transform Claim Rule Wizard for a relying party trust with Send Group Membership as a Claim selected.](media/create-a-rule-to-send-group-membership-as-a-claim/group3.png)
+6. On the **Configure Rule** page under **Claim rule name** type the display name for this rule, in **User's group** select **Browse** and select a group, under **Outgoing claim type** select the desired claim type, and then under **Outgoing Claim Type** type a value. ![Screenshot of the AD FS Configure Rule page for a relying party trust with fields for the rule name, user's group, claim type, and claim value.](media/create-a-rule-to-send-group-membership-as-a-claim/group4.png)
+7. Select the **Finish** button.
+8. In the **Edit Claim Rules** dialog box, select **OK** to save the rule.
 
 ## To create a rule to send group membership as a claim on a Claims Provider Trust in Windows Server 2016
 
-1. In Server Manager, click **Tools**, and then select **AD FS Management**.
-2. In the console tree, under **AD FS**, click **Claims Provider Trusts**. ![Screenshot that shows where to select Claims Provider Trusts when you create a rule to send group membership as a claim on a Claims Provider Trust in Windows Server 2016.](media/create-a-rule-to-pass-through-or-filter-an-incoming-claim/claimrule1.png)
-3. Right-click the selected trust, and then click **Edit Claim Rules**. ![Screenshot that shows where to select Edit Claim Rules when you create a rule to send group membership as a claim on a Claims Provider Trust in Windows Server 2016.](media/create-a-rule-to-pass-through-or-filter-an-incoming-claim/claimrule2.png)
-4. In the **Edit Claim Rules** dialog box, under **Acceptance Transform Rules** click **Add Rule** to start the rule wizard. ![Screenshot that shows where to select Add Rule when you create a rule to send group membership as a claim on a Claims Provider Trust in Windows Server 2016.](media/create-a-rule-to-pass-through-or-filter-an-incoming-claim/claimrule3.png)
-5. On the **Select Rule Template** page, under **Claim rule template**, select **Send Group Membership as Claim** from the list, and then click **Next**. ![Screenshot that shows where to select the Send Group Membership as Claim template when you create a rule to send group membership as a claim on a Claims Provider Trust in Windows Server 2016.](media/create-a-rule-to-send-group-membership-as-a-claim/group3.png)
-6. On the **Configure Rule** page under **Claim rule name** type the display name for this rule, in **User's group** click **Browse** and select a group, under **Outgoing claim type** select the desired claim type, and then under **Outgoing Claim Type** type a value. ![Screenshot that shows where to type the claim rule name when you create a rule to send group membership as a claim on a Claims Provider Trust in Windows Server 2016.](media/create-a-rule-to-send-group-membership-as-a-claim/group4.png)
-7. Click the **Finish** button.
-8. In the **Edit Claim Rules** dialog box, click **OK** to save the rule.
+1. In Server Manager, select **Tools**, and then select **AD FS Management**.
+2. In the console tree, under **AD FS**, select **Claims Provider Trusts**. ![Screenshot of AD FS Management with Claims Provider Trusts highlighted in the console tree.](media/create-a-rule-to-pass-through-or-filter-an-incoming-claim/claimrule1.png)
+3. Open the shortcut menu for the selected trust, and then select **Edit Claim Rules**. ![Screenshot of AD FS Management with Edit Claim Rules highlighted for the selected claims provider trust.](media/create-a-rule-to-pass-through-or-filter-an-incoming-claim/claimrule2.png)
+4. In the **Edit Claim Rules** dialog box, under **Acceptance Transform Rules** select **Add Rule** to start the rule wizard. ![Screenshot of the Edit Claim Rules dialog with Add Rule highlighted under Acceptance Transform Rules.](media/create-a-rule-to-pass-through-or-filter-an-incoming-claim/claimrule3.png)
+5. On the **Select Rule Template** page, under **Claim rule template**, select **Send Group Membership as Claim** from the list, and then select **Next**. ![Screenshot of the AD FS Add Transform Claim Rule Wizard for a claims provider trust with Send Group Membership as a Claim selected.](media/create-a-rule-to-send-group-membership-as-a-claim/group3.png)
+6. On the **Configure Rule** page under **Claim rule name** type the display name for this rule, in **User's group** select **Browse** and select a group, under **Outgoing claim type** select the desired claim type, and then under **Outgoing Claim Type** type a value. ![Screenshot of the AD FS Configure Rule page for a claims provider trust with fields for the rule name, user's group, claim type, and claim value.](media/create-a-rule-to-send-group-membership-as-a-claim/group4.png)
+7. Select the **Finish** button.
+8. In the **Edit Claim Rules** dialog box, select **OK** to save the rule.
 
 ## To create a rule to send group membership as a claim in Windows Server 2012 R2
 
-1. In Server Manager, click **Tools**, and then select **AD FS Management**.
-2. In the console tree, under **AD FS\Trust Relationships**, click either **Claims Provider Trusts** or **Relying Party Trusts**, and then click a specific trust in the list where you want to create this rule.
-3. Right-click the selected trust, and then click **Edit Claim Rules**. ![Screenshot that shows where to select Edit Claim Rules when you create a rule to send group membership as a claim in Windows Server 2012 R2.](media/create-a-rule-to-pass-through-or-filter-an-incoming-claim/claimrule6.png)
-4. In the **Edit Claim Rules** dialog box, select one the following tabs, depending on the trust that you are editing and which rule set you want to create this rule in, and then click **Add Rule** to start the rule wizard that is associated with that rule set:
+1. In Server Manager, select **Tools**, and then select **AD FS Management**.
+2. In the console tree, under **AD FS\Trust Relationships**, select either **Claims Provider Trusts** or **Relying Party Trusts**, and then select the trust where you want to create the rule.
+3. Open the shortcut menu for the selected trust, and then select **Edit Claim Rules**. ![Screenshot of AD FS Management with Edit Claim Rules highlighted for the selected relying party trust.](media/create-a-rule-to-pass-through-or-filter-an-incoming-claim/claimrule6.png)
+4. In the **Edit Claim Rules** dialog box, select the tab for the trust you're editing and the rule set where you want to create the rule, and then select **Add Rule** to start the rule wizard for that rule set:
 
     - **Acceptance Transform Rules**
     - **Issuance Transform Rules**
     - **Issuance Authorization Rules**
-    - **Delegation Authorization Rules**![create rule](media/create-a-rule-to-permit-all-users/permitall5.png)
-5. On the **Select Rule Template** page, under **Claim rule template**, select **Send Group Membership as a Claim** from the list, and then click **Next**. ![Screenshot that shows where to select the Send Group Membership as a Claim template when you create a rule to send group membership as a claim in Windows Server 2012 R2.](media/create-a-rule-to-send-group-membership-as-a-claim/group1.png)
-6. On the **Configure Rule** page under **Claim rule name** type the display name for this rule, in **User's group** click **Browse** and select a group, under **Outgoing claim type** select the desired claim type, and then under **Outgoing Claim Type** type a value. ![Screenshot that shows where to type the claim rule name when you create a rule to send group membership as a claim in Windows Server 2012 R2.](media/create-a-rule-to-send-group-membership-as-a-claim/group2.png)
-7. Click **Finish**.
-8. In the **Edit Claim Rules** dialog box, click **OK** to save the rule.
+    - **Delegation Authorization Rules**![Screenshot of the Edit Claim Rules dialog with the Issuance Authorization Rules tab selected and Add Rule available.](media/create-a-rule-to-permit-all-users/permitall5.png)
+5. On the **Select Rule Template** page, under **Claim rule template**, select **Send Group Membership as a Claim** from the list, and then select **Next**. ![Screenshot of the AD FS Add Transform Claim Rule Wizard for a Windows Server 2012 R2 trust with Send Group Membership as a Claim selected.](media/create-a-rule-to-send-group-membership-as-a-claim/group1.png)
+6. On the **Configure Rule** page under **Claim rule name** type the display name for this rule, in **User's group** select **Browse** and select a group, under **Outgoing claim type** select the desired claim type, and then under **Outgoing Claim Type** type a value. ![Screenshot of the AD FS Configure Rule page for Windows Server 2012 R2 with the rule name, user's group, claim type, and claim value fields.](media/create-a-rule-to-send-group-membership-as-a-claim/group2.png)
+7. Select **Finish**.
+8. In the **Edit Claim Rules** dialog box, select **OK** to save the rule.
 
 ## Additional references
 
